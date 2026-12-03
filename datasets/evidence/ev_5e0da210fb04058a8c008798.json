@@ -1,0 +1,26 @@
+{
+  "contentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_37a1ad13760f6322",
+    "ver_b4873634e8f8a88c",
+    "ver_d6a2e32e409e76fc",
+    "ver_e764b60b702cc7f2"
+  ],
+  "id": "ev_5e0da210fb04058a8c008798",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Historical license revision (2021-07-29 commit beff1d8) fetched for conflict review: same family source declares two divergent OFL.txt revisions; pending human determination of the governing text.",
+  "retrievedAt": "2026-12-03T08:41:00.305Z",
+  "rights": "third-party-original",
+  "sourceFileName": "ofl/notosanssc/OFL.txt",
+  "sourceId": "gf-noto-sans-sc@revision-review",
+  "sourceRevision": "beff1d8226e598dfaf06f9f8312c01021f70e9d2",
+  "sourceType": "repository_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "needs_review",
+  "verifiedAt": null
+}

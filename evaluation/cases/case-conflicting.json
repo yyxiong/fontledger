@@ -13,9 +13,9 @@
   },
   "expect": {
     "verificationStatus": "conflicting",
-    "ruleVersion": "unknown-v1",
+    "ruleVersion": "conflict-v1",
     "ruleStatus": {
-      "commercial_website": "unknown"
+      "commercial_website": "conflicting"
     }
   }
 }

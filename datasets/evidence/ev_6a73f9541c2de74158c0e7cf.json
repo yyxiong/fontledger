@@ -1,0 +1,23 @@
+{
+  "contentHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+  "finalUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_263e045dea138f71",
+    "ver_3019fbb0361f8464"
+  ],
+  "id": "ev_6a73f9541c2de74158c0e7cf",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-03T08:35:32.619Z",
+  "rights": "third-party-original",
+  "sourceId": "notofonts-noto-sans-sc@2.004",
+  "sourceRevision": "523d033d6cb47f4a80c58a35753646f5c3608a78",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

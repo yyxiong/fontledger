@@ -1,0 +1,22 @@
+{
+  "contentHash": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+  "finalUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/LICENSE.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ee0d9be693f64fd4"
+  ],
+  "id": "ev_7e6b2818edbd8f6a01ae8064",
+  "licenseIds": [
+    "lic_afd589f3bff15eed"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-03T08:38:12.635Z",
+  "rights": "third-party-original",
+  "sourceId": "ibm-plex-sans",
+  "sourceRevision": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/LICENSE.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

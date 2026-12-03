@@ -1,14 +1,15 @@
 {
   "aliases": [],
   "createdAt": "2026-12-03T07:50:29.875Z",
-  "foundry": "Google Fonts catalogue",
+  "foundry": "Rasmus Andersson",
   "id": "fam_bba6147401abc7bc",
   "name": "Inter",
   "normalizedName": "inter",
-  "repositoryUrl": "https://github.com/google/fonts",
+  "repositoryUrl": "https://github.com/rsms/inter",
   "rights": "own-cc0",
   "tags": [
-    "sans-serif"
+    "sans-serif",
+    "upstream-foundry"
   ],
-  "updatedAt": "2026-12-03T07:50:29.875Z"
+  "updatedAt": "2026-12-03T08:35:33.683Z"
 }

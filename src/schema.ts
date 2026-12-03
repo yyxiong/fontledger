@@ -68,6 +68,8 @@ export const SourceRecord = z.object({
   licenseUrl: z.string().min(1),
   expectedLicense: z.string().optional(),
   officialUrl: z.string().optional(),
+  // 字体自身版本（来自官方 release tag / 版本说明）；多版本家族每条 source 声明一个。
+  version: z.string().nullable().optional(),
   tags: z.array(z.string()).default([]),
 });
 
@@ -83,6 +85,9 @@ export const CandidateRecord = z.object({
   repositoryCommit: z.string().nullable().optional(),
   expectedLicense: z.string().optional(),
   tags: z.array(z.string()).default([]),
+  // queued = 自动发现待人工确认；confirmed = 进入 fetch/normalize 流水线；
+  // dismissed = 人工否决（保留记录用于审计）。
+  status: z.enum(['queued', 'confirmed', 'dismissed']).default('confirmed'),
   // fetch 阶段回填：同一内容 hash 只生成一条 evidence，可被多候选共享。
   evidenceIds: z.array(z.string()).optional(),
   discoveredAt: z.string().min(1),
@@ -198,6 +203,13 @@ export const ManifestRecord = z.object({
   lastCleanedAt: z.string().nullable(),
   // 数据集内容聚合 hash；内容不变时 lastCleanedAt 保持不变（可复现输出）。
   datasetHash: z.string().optional(),
+  // B7 指标：D1 来源可追溯占比、D2 版本/文件级绑定占比（目标 ≥80%）。
+  metrics: z
+    .object({
+      d1SourceTraceability: z.number().min(0).max(1),
+      d2VersionBinding: z.number().min(0).max(1),
+    })
+    .optional(),
   sourcesPinned: z.number().int().nonnegative(),
   records: z.record(z.string(), z.number().int().nonnegative()),
   notes: z.string().optional(),

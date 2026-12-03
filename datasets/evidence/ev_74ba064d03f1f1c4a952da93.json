@@ -1,0 +1,22 @@
+{
+  "contentHash": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lato/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9723f02e3a504856"
+  ],
+  "id": "ev_74ba064d03f1f1c4a952da93",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-03T08:44:14.795Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-lato",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lato/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

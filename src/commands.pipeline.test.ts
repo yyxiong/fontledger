@@ -2,7 +2,7 @@ import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { normalize, discover, validate } from './commands.js';
+import { normalize, discover, validate, metrics } from './commands.js';
 import { getDataDir, setDataDir, sha256, writeJson } from './util.js';
 
 const COMMIT = '9710da1eacb3be272583c3224dcb70f9da6eadbb';
@@ -161,6 +161,98 @@ describe('normalize A0 behavior', () => {
     expect(candidate.tags).toEqual(['sans-serif']);
   });
 
+  it('discover carries the declared font version from the source', async () => {
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'adobe-test',
+        name: 'Test Sans',
+        type: 'official_repository',
+        repositoryUrl: 'https://github.com/adobe-fonts/test',
+        repoPath: 'LICENSE.txt',
+        pinnedCommit: COMMIT,
+        licenseUrl: `https://raw.githubusercontent.com/adobe-fonts/test/${COMMIT}/LICENSE.txt`,
+        expectedLicense: 'OFL-1.1',
+        version: '2.001',
+        tags: [],
+      },
+    ]);
+    await discover();
+    const [candidate] = await readJsonArray<Record<string, unknown>>(
+      join(temp, 'imports', 'candidates.json'),
+    );
+    expect(candidate.version).toBe('2.001');
+  });
+
+  it('builds independent version-scoped records for two versions of one family (L3)', async () => {
+    const oldCommit = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa';
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_v2',
+        sourceId: 'adobe-test-2.005',
+        name: 'Test Sans',
+        licenseUrl: `https://raw.githubusercontent.com/adobe-fonts/test/${COMMIT}/LICENSE.txt`,
+        version: '2.005',
+        repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+        evidenceIds: [`ev_${sha256('OFL v2.005 text').slice(0, 24)}`],
+      },
+      {
+        id: 'cand_v1',
+        sourceId: 'adobe-test-2.001',
+        name: 'Test Sans',
+        licenseUrl: `https://raw.githubusercontent.com/adobe-fonts/test/${oldCommit}/LICENSE.txt`,
+        version: '2.001',
+        repositoryCommit: oldCommit,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+        evidenceIds: [`ev_${sha256('OFL v2.001 text').slice(0, 24)}`],
+      },
+    ]);
+    for (const [text, sourceId] of [
+      ['OFL v2.005 text', 'adobe-test-2.005'],
+      ['OFL v2.001 text', 'adobe-test-2.001'],
+    ] as const) {
+      await writeJson(join(temp, 'evidence', `ev_${sha256(text).slice(0, 24)}.json`), {
+        id: `ev_${sha256(text).slice(0, 24)}`,
+        sourceId,
+        sourceType: 'license_file',
+        sourceUrl: `https://example.com/${sourceId}/LICENSE.txt`,
+        contentHash: sha256(text),
+        retrievedAt: '2026-12-03T00:00:00.000Z',
+        verifiedAt: null,
+        verificationStatus: 'community_submitted',
+        textStorage: 'external_only',
+        rights: 'third-party-original',
+      });
+    }
+    await normalize();
+
+    const families = await readCollection<{ id: string; name: string }>('families');
+    expect(families).toHaveLength(1);
+    const versions = await readCollection<{
+      id: string;
+      version: string | null;
+      repositoryCommit: string | null;
+      evidenceIds: string[];
+    }>('versions');
+    expect(versions).toHaveLength(2);
+    const byVersion = new Map(versions.map((item) => [item.version, item]));
+    expect(byVersion.get('2.005')?.repositoryCommit).toBe(COMMIT);
+    expect(byVersion.get('2.001')?.repositoryCommit).toBe(oldCommit);
+    // 版本级绑定：每个版本绑定自己的 evidence，不共享
+    expect(byVersion.get('2.005')?.evidenceIds).toEqual([`ev_${sha256('OFL v2.005 text').slice(0, 24)}`]);
+    expect(byVersion.get('2.001')?.evidenceIds).toEqual([`ev_${sha256('OFL v2.001 text').slice(0, 24)}`]);
+    // 每个版本独立 11 条 usage rules
+    const rules = await readCollection<{ fontVersionId: string; dimension: string }>('usage-rules');
+    expect(rules).toHaveLength(22);
+    for (const version of versions) {
+      expect(rules.filter((rule) => rule.fontVersionId === version.id)).toHaveLength(11);
+    }
+  });
+
   it('does not change evidence identity when linked to entities', async () => {
     await seedCandidate();
     await normalize();
@@ -239,13 +331,47 @@ describe('normalize A0 behavior', () => {
     ) as Array<{ sourceId: string; hashes: string[] }>;
     expect(conflicts).toHaveLength(1);
     expect(conflicts[0].hashes).toHaveLength(2);
-    // 冲突时不套 OFL 模板
+    // 冲突时不套 OFL 模板：规则进入 conflicting 一等状态（validate 要求 ≥2 证据）
     const rules = await readCollection<Record<string, unknown>>('usage-rules');
-    for (const rule of rules) expect(rule.ruleVersion).toBe('unknown-v1');
+    for (const rule of rules) {
+      expect(rule.status).toBe('conflicting');
+      expect(rule.ruleVersion).toBe('conflict-v1');
+      expect((rule.evidenceIds as string[]).length).toBeGreaterThanOrEqual(2);
+    }
   });
 
-  it('produces identical output across repeated normalize runs', async () => {
+  it('computes D1 traceability and D2 version-binding metrics into manifest (B7)', async () => {
     await seedCandidate();
+    await normalize();
+    await metrics();
+    const manifest = JSON.parse(
+      await readFile(join(temp, 'manifest.json'), 'utf8'),
+    ) as { metrics?: { d1SourceTraceability: number; d2VersionBinding: number } };
+    expect(manifest.metrics).toBeDefined();
+    expect(manifest.metrics!.d1SourceTraceability).toBe(1);
+    expect(manifest.metrics!.d2VersionBinding).toBe(1);
+    // 重跑 metrics：数值不变时 manifest 不变（可复现）
+    const before = await readFile(join(temp, 'manifest.json'), 'utf8');
+    await metrics();
+    expect(await readFile(join(temp, 'manifest.json'), 'utf8')).toBe(before);
+  });
+
+  it('marks untraceable evidence and lowers D1', async () => {
+    await seedCandidate();
+    await normalize();
+    // 一条 evidence 的 sourceUrl 为空 → 不可追溯
+    const evFile = join(temp, 'evidence', `ev_${sha256(LICENSE_TEXT).slice(0, 24)}.json`);
+    const evidence = JSON.parse(await readFile(evFile, 'utf8')) as Record<string, unknown>;
+    delete evidence.sourceUrl;
+    await writeJson(evFile, evidence);
+    await metrics();
+    const manifest = JSON.parse(
+      await readFile(join(temp, 'manifest.json'), 'utf8'),
+    ) as { metrics: { d1SourceTraceability: number } };
+    expect(manifest.metrics.d1SourceTraceability).toBe(0);
+  });
+
+  it('produces identical output across repeated normalize runs', async () => {    await seedCandidate();
     await normalize();
     const snapshot = async (): Promise<string> => {
       const parts: string[] = [];

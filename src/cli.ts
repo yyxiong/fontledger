@@ -15,6 +15,7 @@ async function main(): Promise<void> {
           '  normalize      生成 families / versions / licenses / usage-rules',
           '  validate       schema / 引用 / 规则 / 合规门禁',
           '  monitor        检查上游 commit 变化',
+          '  metrics        计算 D1/D2 指标写入 manifest',
           '  release        生成 dist/dataset.json 与 SHA256SUMS',
           '  inspect-font   本地字体元数据（需要文件路径）',
           '',
@@ -51,6 +52,11 @@ async function main(): Promise<void> {
     case 'monitor': {
       const { monitor } = await import('./commands.js');
       return monitor();
+    }
+    case 'metrics': {
+      const { metrics } = await import('./commands.js');
+      await metrics();
+      return;
     }
     case 'release': {
       const { release } = await import('./commands.js');

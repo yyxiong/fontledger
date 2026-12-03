@@ -1,0 +1,15 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-03T08:38:14.354Z",
+  "foundry": "DejaVu community (Bitstream Vera derivative)",
+  "id": "fam_72e548ffa107a6fd",
+  "name": "DejaVu Sans",
+  "normalizedName": "dejavu sans",
+  "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+  "rights": "own-cc0",
+  "tags": [
+    "sans-serif",
+    "custom-license"
+  ],
+  "updatedAt": "2026-12-03T08:38:14.354Z"
+}

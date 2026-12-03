@@ -96,6 +96,7 @@ export async function discover(): Promise<void> {
     // 首次运行没有候选文件
   }
   const previousDiscoveredAt = new Map(existing.map((item) => [item.id, item.discoveredAt]));
+  const previousStatus = new Map(existing.map((item) => [item.id, item.status]));
   const candidates: Candidate[] = sources.map((source) => {
     const id = stableId('cand', [source.id, source.pinnedCommit ?? source.licenseUrl]);
     return {
@@ -105,13 +106,142 @@ export async function discover(): Promise<void> {
       foundry: source.foundry,
       licenseUrl: source.licenseUrl,
       repositoryUrl: source.repositoryUrl,
-      version: null,
+      version: source.version ?? null,
       repositoryCommit: source.pinnedCommit ?? null,
       expectedLicense: source.expectedLicense,
       tags: source.tags ?? [],
+      status: previousStatus.get(id) ?? 'confirmed',
       discoveredAt: previousDiscoveredAt.get(id) ?? now(),
     };
   });
+
+  // 上游发现：Git Trees API 递归扫描含 OFL 目录的仓库（如 google/fonts）。
+  // 以 curated 来源的 pinned commit 为扫描锚点，保证结果可复现。
+  const scanSource = sources.find(
+    (source) =>
+      source.pinnedCommit &&
+      source.repositoryUrl?.includes('github.com/') &&
+      source.repoPath?.startsWith('ofl/'),
+  );
+  if (scanSource) {
+    const [, owner, repo] = new URL(scanSource.repositoryUrl!).pathname.split('/');
+    const commit = scanSource.pinnedCommit!;
+    // 既有自动发现候选全部保留（status/discoveredAt 不丢），并把锚点刷新到当前 pin。
+    const carried = existing
+      .filter((item) => item.sourceId === 'tree-scan')
+      .map((item) => {
+        const match = item.licenseUrl.match(/\/(ofl\/[^/]+\/OFL\.txt)$/i);
+        if (!match) return item;
+        return {
+          ...item,
+          licenseUrl: `https://raw.githubusercontent.com/${owner}/${repo}/${commit}/${match[1]}`,
+          repositoryCommit: commit,
+        };
+      });
+    candidates.push(...carried);
+
+    const treeUrl = `https://api.github.com/repos/${owner}/${repo}/git/trees/${commit}?recursive=1`;
+    const githubHeaders = {
+      accept: 'application/vnd.github+json',
+      ...(process.env.GITHUB_TOKEN
+        ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+        : {}),
+    };
+    const cachePath = join(getDataDir(), 'imports', 'discover-cache.json');
+    let cache: { commit: string; etag: string | null; paths: string[]; scannedAt: string } | null = null;
+    try {
+      cache = await readJson(cachePath);
+    } catch {
+      // 无缓存时全量拉取
+    }
+
+    function parseTree(text: string): string[] {
+      const parsed = JSON.parse(text) as { truncated?: boolean; tree?: Array<{ path?: string }> };
+      if (parsed.truncated) {
+        console.warn('discover: tree response truncated; results may be incomplete');
+      }
+      return (parsed.tree ?? [])
+        .map((entry) => entry.path ?? '')
+        .filter((path) => /^ofl\/[^/]+\/OFL\.txt$/.test(path))
+        .sort();
+    }
+
+    let paths: string[] | null = null;
+    let etag: string | null = null;
+    if (cache?.commit === commit && cache.etag) {
+      // 条件请求：命中 304 时复用缓存路径列表，省流量且保持输出稳定。
+      try {
+        const result = await safeFetchText(treeUrl, {
+          headers: { ...githubHeaders, 'if-none-match': cache.etag },
+          allowNotModified: true,
+        });
+        if (result.notModified) {
+          paths = cache.paths;
+        } else {
+          paths = parseTree(result.text);
+          etag = result.etag;
+        }
+      } catch (error) {
+        console.warn(
+          `discover: conditional tree request failed (${error instanceof Error ? error.message : String(error)})`,
+        );
+      }
+    }
+    if (!paths) {
+      try {
+        // 递归树 JSON（全仓 ~15000 条目）较大，放宽读取上限；仍是元数据而非二进制。
+        const result = await safeFetchText(treeUrl, { headers: githubHeaders, maxBytes: 20_000_000 });
+        paths = parseTree(result.text);
+        etag = result.etag;
+      } catch (error) {
+        console.warn(
+          `discover: tree scan failed (${error instanceof Error ? error.message : String(error)}); no upstream candidates this run`,
+        );
+      }
+    }
+
+    if (paths) {
+      await writeJson(cachePath, {
+        commit,
+        etag: etag ?? cache?.etag ?? null,
+        paths,
+        scannedAt: now(),
+      });
+      // 已知家族：curated 来源 + 既有候选（含人工确认过的发现项），避免重复候选。
+      const known = new Set<string>(
+        sources.map((source) => source.repoPath?.toLowerCase()).filter((p): p is string => Boolean(p)),
+      );
+      for (const item of existing) {
+        const match = item.licenseUrl.match(/\/(ofl\/[^/]+)\/OFL\.txt/i);
+        if (match) known.add(match[1].toLowerCase());
+      }
+      const discovered = paths
+        .filter((path) => !known.has(path.slice(0, path.lastIndexOf('/')).toLowerCase()))
+        .map((path): Candidate => {
+          const slug = path.split('/')[1];
+          const id = stableId('cand', ['tree-scan', path]);
+          return {
+            id,
+            sourceId: 'tree-scan',
+            name: slug,
+            licenseUrl: `https://raw.githubusercontent.com/${owner}/${repo}/${commit}/${path}`,
+            repositoryUrl: `https://github.com/${owner}/${repo}`,
+            version: null,
+            repositoryCommit: commit,
+            expectedLicense: 'OFL-1.1',
+            tags: [`${owner}/${repo}`, 'discovered'],
+            // 人工已确认/否决的状态不因重跑被降级。
+            status: previousStatus.get(id) ?? 'queued',
+            discoveredAt: previousDiscoveredAt.get(id) ?? now(),
+          };
+        });
+      candidates.push(...discovered);
+      console.log(
+        `discover: ${discovered.length} new candidate(s) from ${owner}/${repo} tree scan at ${commit.slice(0, 12)}`,
+      );
+    }
+  }
+
   await writeJson(join(getDataDir(), 'imports', 'candidates.json'), candidates);
   console.log(`discover: ${candidates.length} candidates → datasets/imports/candidates.json`);
 }
@@ -119,10 +249,12 @@ export async function discover(): Promise<void> {
 export async function fetch(): Promise<void> {
   const candidatesPath = join(getDataDir(), 'imports', 'candidates.json');
   const candidates = await readJson<Candidate[]>(candidatesPath);
+  // queued（自动发现待审）/ dismissed（人工否决）不进入抓取；回写时保留原状态。
+  const active = candidates.filter((item) => (item.status ?? 'confirmed') === 'confirmed');
   const errors: Array<{ sourceId: string; url: string; error: string }> = [];
   const seen = new Map<string, Evidence>();
 
-  for (const candidate of candidates) {
+  for (const candidate of active) {
     try {
       const result = await safeFetchText(candidate.licenseUrl);
       const id = `ev_${result.sha256.slice(0, 24)}`;
@@ -171,7 +303,9 @@ export async function fetch(): Promise<void> {
 }
 
 export async function normalize(): Promise<void> {
-  const candidates = await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json'));
+  const candidates = (await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')))
+    // 只对进入流水线（confirmed，旧数据无 status 视为 confirmed）的候选建记录。
+    .filter((item) => (item.status ?? 'confirmed') === 'confirmed');
   const evidence = await loadCollection<Evidence>('evidence');
 
   // 重建前读取现有记录：内容未变的记录保留时间戳，保证同输入同输出。
@@ -294,7 +428,10 @@ export async function normalize(): Promise<void> {
     for (const dimension of DIMENSIONS) {
       const template = useTemplate
         ? OFL_TEMPLATE[dimension]
-        : { status: 'unknown' as const, conditions: [] as string[] };
+        : isConflict
+          // 冲突是一等状态：不允许推断为允许/禁止，等人工复核（validate 要求 ≥2 证据）。
+          ? ({ status: 'conflicting' as const, conditions: [] as string[] })
+          : { status: 'unknown' as const, conditions: [] as string[] };
       rules.push({
         id: stableId('rule', [versionId, dimension]),
         fontVersionId: versionId,
@@ -303,7 +440,7 @@ export async function normalize(): Promise<void> {
         status: template.status,
         conditions: template.conditions,
         evidenceIds: sourceEvidence.map((item) => item.id),
-        ruleVersion: useTemplate ? 'ofl-v1' : 'unknown-v1',
+        ruleVersion: useTemplate ? 'ofl-v1' : isConflict ? 'conflict-v1' : 'unknown-v1',
         reviewedAt: null,
       });
     }
@@ -524,6 +661,59 @@ export async function monitor(): Promise<void> {
 
   await writeJson(join(getDataDir(), 'changes', 'pending.json'), changes);
   console.log(`monitor: ${changes.length} pending change(s) → datasets/changes/pending.json`);
+}
+
+export async function metrics(): Promise<{
+  d1SourceTraceability: number;
+  d2VersionBinding: number;
+}> {
+  const [evidence, versions, rules] = await Promise.all([
+    loadCollection<Evidence>('evidence'),
+    loadCollection<Version>('versions'),
+    loadCollection<UsageRule>('usage-rules'),
+  ]);
+
+  // D1 来源可追溯占比：evidence 的 sourceUrl/finalUrl 指向官方域且为 https。
+  const OFFICIAL_HOSTS = new Set([
+    'github.com',
+    'raw.githubusercontent.com',
+    'objects.githubusercontent.com',
+    'fonts.google.com',
+    'fonts.gstatic.com',
+    'spdx.org',
+  ]);
+  const traceable = evidence.filter((item) => {
+    const url = item.sourceUrl || item.finalUrl;
+    if (!url || !url.startsWith('https://')) return false;
+    try {
+      return OFFICIAL_HOSTS.has(new URL(url).hostname);
+    } catch {
+      return false;
+    }
+  });
+  const d1 = evidence.length === 0 ? 1 : traceable.length / evidence.length;
+
+  // D2 版本/文件级绑定占比：规则绑定到「具名版本号或 commit 锚点」的版本记录。
+  const boundVersionIds = new Set(
+    versions
+      .filter((item) => item.version !== null || Boolean(item.repositoryCommit))
+      .map((item) => item.id),
+  );
+  const boundRules = rules.filter((item) => boundVersionIds.has(item.fontVersionId)).length;
+  const d2 = rules.length === 0 ? 1 : boundRules / rules.length;
+
+  const round4 = (value: number): number => Math.round(value * 10000) / 10000;
+  const next = { d1SourceTraceability: round4(d1), d2VersionBinding: round4(d2) };
+  const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
+  // 数值不变时不写 manifest：重跑输出保持稳定（可复现门禁）。
+  if (stableStringify(manifest.metrics ?? null) !== stableStringify(next)) {
+    manifest.metrics = next;
+    await writeJson(join(getDataDir(), 'manifest.json'), manifest);
+  }
+  console.log(
+    `metrics: D1 source traceability ${(d1 * 100).toFixed(2)}%, D2 version binding ${(d2 * 100).toFixed(2)}% → manifest.json`,
+  );
+  return next;
 }
 
 export async function release(): Promise<void> {

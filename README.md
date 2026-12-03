@@ -32,6 +32,24 @@ npm run release       # 生成 dist/dataset.json 与 SHA256SUMS
 npm run inspect-font -- path/to/font.ttf   # 本地字体元数据（fontkit）
 ```
 
+discover 上游扫描需要 `GITHUB_TOKEN`（匿名 API 限流 60 次/小时，共享出口 IP 很容易耗尽）：
+
+```sh
+GITHUB_TOKEN=$(gh auth token) npm run discover
+```
+
+## Pin 审核操作说明
+
+`sources.json` 中每个来源的 `pinnedCommit` 是数据集引用上游的锚点。审核流程：
+
+1. **触发**：`npm run monitor` 报告 `needsPin`（无 pin）或 `pinned ≠ latest`（上游前进），详见 `datasets/changes/pending.json`。
+2. **确认**：检查上游 `repoPath` 的最新 commit 是否影响我们引用的内容（`OFL.txt` / `LICENSE.txt` 等）。用 `gh api repos/<owner>/<repo>/commits?path=<repoPath>&per_page=1` 查看；对 release 型仓库优先 pin release tag 对应的 commit（不可变）。
+3. **更新**：改 `sources.json` 的 `pinnedCommit` 与 `licenseUrl`（URL 中嵌入同一 commit），提交信息注明依据（release tag / commit 日期 / diff 结论）。
+4. **重跑**：`npm run fetch && npm run normalize && npm run validate`。若 License 文本内容 hash 变化，会生成新的 append-only evidence 并把该版本标记为 `conflicting`，等待人工复核 —— 这是预期行为，不是错误。
+5. **留痕**：`datasets/CHANGELOG.md` 记录 pin 变更。
+
+数据策略：pin 前进**不自动跟随**；monitor 只报告差异，重 pin 必须人工确认后提交。
+
 ## 质量门禁
 
 - **门禁（validate）**：schema / ID 唯一 / 引用一致性 / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条证据 / License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。

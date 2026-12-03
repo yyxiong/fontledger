@@ -80,6 +80,9 @@ export interface FetchResult {
   sha256: string;
   fetchedAt: string;
   contentType: string | null;
+  etag: string | null;
+  // 条件请求命中 304 时为 true，此时 text/sha256 无内容。
+  notModified?: boolean;
 }
 
 export async function safeFetchText(
@@ -89,6 +92,8 @@ export async function safeFetchText(
     timeoutMs?: number;
     headers?: Record<string, string>;
     maxRedirects?: number;
+    // 允许 304 Not Modified 作为正常返回（ETag 条件请求）。
+    allowNotModified?: boolean;
   } = {},
 ): Promise<FetchResult> {
   const maxBytes = options.maxBytes ?? 1_000_000;
@@ -115,6 +120,17 @@ export async function safeFetchText(
     });
 
     if (response.status >= 300 && response.status < 400) {
+      if (response.status === 304 && options.allowNotModified) {
+        return {
+          text: '',
+          finalUrl: url,
+          sha256: '',
+          fetchedAt: new Date().toISOString(),
+          contentType: response.headers.get('content-type'),
+          etag: response.headers.get('etag'),
+          notModified: true,
+        };
+      }
       const location = response.headers.get('location');
       if (!location) throw new Error(`Redirect without Location: ${url}`);
       url = new URL(location, url).toString();
@@ -152,6 +168,7 @@ export async function safeFetchText(
       sha256: sha256(bytes),
       fetchedAt: new Date().toISOString(),
       contentType: response.headers.get('content-type'),
+      etag: response.headers.get('etag'),
     };
   }
 

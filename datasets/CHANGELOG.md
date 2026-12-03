@@ -2,6 +2,16 @@
 
 > 格式：`data-vX.Y.Z (YYYY-MM-DD) — 摘要`。由 `npm run release` 与人工审核共同维护。
 
+## data-v0.1.0 (2026-12-03)
+
+首批深度样本数据集发布：24 families / 29 versions / 4 licenses / 23 evidence / 319 usage rules，D1 来源可追溯 100%、D2 版本级绑定 100%，validate + Golden Dataset 全绿。
+
+- CJK 覆盖：Noto Sans/Serif SC·TC·JP、Noto Sans KR/Thai/Arabic/Hebrew、Source Han Sans（2 版本）、Ma Shan Zheng、ZCOOL QingKe HuangYou。
+- 版本差异（L3）：Inter、Noto Sans SC/TC、Source Han Sans 均为多版本家族，版本级独立 evidence + 用途规则绑定。
+- 自定义 Foundry（L4）：IBM Plex Sans、DejaVu Sans（LicenseRef-*）+ Material Icons（Apache-2.0），全部 unknown 状态待人工解析。
+- 冲突实例（L5）：Noto Sans SC license revision 冲突（两份真实 OFL.txt revision），rules 进入 conflicting 一等状态。
+- 全部 evidence 指向官方域（GitHub raw），内容寻址去重；每个家族 100% 有 officialUrl + pinned commit。
+
 ## Unreleased
 
 - 初始化数据仓结构（Node.js/TypeScript pipeline）。
@@ -18,3 +28,30 @@
   - validate 门禁补全：`restricted` 必有证据、`conflicting` 必须 ≥2 条证据、License `spdxId`/`licenseRef` 互斥校验、SPDX 官方 URL 校验。
   - Golden Dataset 回归：`evaluation/cases/` 4 类 case 随 validate 运行。
   - 可复现门禁：normalize 内容不变时时间戳稳定 + manifest `datasetHash`；CI 双跑 diff 检查。
+- 里程碑 B1（discover 升级）：
+  - Git Trees API（`?recursive=1`）扫描 google/fonts `ofl/` 目录，自动发现新家族候选（status=queued，待人工确认）。
+  - ETag `If-None-Match` 条件请求 + `imports/discover-cache.json` 缓存，304 复用路径列表。
+  - `Candidate.status`（queued/confirmed/dismissed）：queued/dismissed 不进入 fetch/normalize；人工确认状态不因重跑降级。
+  - 实测：pinned commit 扫描发现 2000 个新家族候选；重复运行 diff 为空。
+- 里程碑 B2（Source Han Sans pin）：
+  - `adobe-source-han-sans` pin 到 `6c709ca72d3d7c46ab42ebecc1a26e7d69595a37`（2.005R release，2025-06-18）；`licenseUrl` 同步指向 pinned commit。
+  - LICENSE.txt 内容 hash 与此前 `release` 分支抓取一致，evidence 复用无冲突。
+  - README 增加「Pin 审核操作说明」（monitor 触发 → 人工确认 → pin 更新 → 重跑 → 留痕）。
+- 里程碑 B3（版本差异样本 L3）：
+  - `Source` 增加 `version` 字段（官方 release 版本），discover 透传到候选；多版本家族每条 source 声明一个版本。
+  - 新增 3 条历史版本 source：`adobe-source-han-sans@2.001`（2.001R）、`rsms-inter@4.1`（上游 Foundry 官方仓）、`notofonts-noto-sans-sc@2.004` / `-tc@2.004`（Sans2.004）。
+  - 4 个家族均达到双版本（8 versions / 88 usage rules / 6 evidence），每版本绑定独立 evidence 与 11 条用途规则；validate 版本级引用一致性通过。
+- 里程碑 B4（自定义 Foundry 样本）：
+  - 新增 3 个非标准授权家族：IBM Plex Sans（`LicenseRef-IBM-Plex-License`）、DejaVu Sans（`LicenseRef-DejaVu-Font-License`）、Material Icons（Apache-2.0，非 OFL 模板）。
+  - 非 OFL 文本统一走 `unknown` 路径（有证据、`LicenseRef-*` 命名合规、conditional 条件留待人工解析，不调 AI）。
+  - 数据集现为 7 families / 11 versions / 4 licenses / 9 evidence / 121 rules，validate 全绿。
+- 里程碑 B5（conflicting 样本 L5）：
+  - 新增 `gf-noto-sans-sc@revision-review` 来源：同一候选持两份真实抓取的 OFL.txt revision（当前 hotfix2 hash `1c05c68c...` vs 2021-07-29 历史 revision `5e0da210...`）。
+  - normalize 行为调整：冲突候选的用途规则进入 `conflicting` 一等状态（`conflict-v1`，不再回退 unknown），validate 的「conflicting ≥2 证据」门禁对样本生效。
+  - `changes/conflicts.json` 记录矛盾 hash 对；golden case `case-conflicting` 期望同步更新。
+- 里程碑 B6（样本扩充 + v0.1.0）：
+  - 从 Trees API 发现队列提升 17 个家族进 sources.json（CJK Serif/JP/KR/Thai/Arabic/Hebrew、通用 sans/serif/display、monospace ×3、中文手写/标题），全部 pin `9710da1eacb3` 并带 officialUrl。
+  - 数据集达 24 families / 29 versions / 319 rules / 23 evidence，validate 全绿。
+- 里程碑 B7（指标自检）：
+  - 新增 `metrics` 命令：D1（官方域 https 来源的 evidence 占比）与 D2（绑定具名版本/commit 的版本所辖规则占比）写入 `manifest.metrics`；数值不变不重写 manifest。
+  - 当前 D1 = 100%、D2 = 100%（目标 ≥80%）。

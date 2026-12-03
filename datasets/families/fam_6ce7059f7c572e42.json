@@ -1,0 +1,15 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-03T08:38:14.354Z",
+  "foundry": "IBM",
+  "id": "fam_6ce7059f7c572e42",
+  "name": "IBM Plex Sans",
+  "normalizedName": "ibm plex sans",
+  "repositoryUrl": "https://github.com/IBM/plex",
+  "rights": "own-cc0",
+  "tags": [
+    "sans-serif",
+    "custom-license"
+  ],
+  "updatedAt": "2026-12-03T08:38:14.354Z"
+}

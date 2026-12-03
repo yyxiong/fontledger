@@ -1,0 +1,13 @@
+{
+  "conditions": [],
+  "dimension": "video",
+  "evidenceIds": [
+    "ev_7e6b2818edbd8f6a01ae8064"
+  ],
+  "fontVersionId": "ver_ee0d9be693f64fd4",
+  "id": "rule_7e04ef14f574a1d8",
+  "licenseId": "lic_afd589f3bff15eed",
+  "reviewedAt": null,
+  "ruleVersion": "unknown-v1",
+  "status": "unknown"
+}

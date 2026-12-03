@@ -1,0 +1,22 @@
+{
+  "contentHash": "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolqingkehuangyou/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2d6ea42657a64a07"
+  ],
+  "id": "ev_f1bce31b817dee01c1e4ef8b",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-03T08:44:17.761Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-zcoolqingkehuangyou",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolqingkehuangyou/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,15 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-03T08:38:14.354Z",
+  "foundry": "Google",
+  "id": "fam_9b0e990dade8d19c",
+  "name": "Material Icons",
+  "normalizedName": "material icons",
+  "repositoryUrl": "https://github.com/google/material-design-icons",
+  "rights": "own-cc0",
+  "tags": [
+    "icon-font",
+    "apache-license"
+  ],
+  "updatedAt": "2026-12-03T08:38:14.354Z"
+}

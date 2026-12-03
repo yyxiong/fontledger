@@ -1,0 +1,22 @@
+{
+  "contentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
+  "finalUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_28fdfd09115a3ab1"
+  ],
+  "id": "ev_7a083b136e64d064794c3419",
+  "licenseIds": [
+    "lic_c8b5b89a05aae37e"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-03T08:38:13.005Z",
+  "rights": "third-party-original",
+  "sourceId": "dejavu-sans",
+  "sourceRevision": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}
