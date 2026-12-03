@@ -15379,6 +15379,9 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.603Z",
+    "evidenceIds": [
+      "ev_4fff27d35db0e22cd81d58da"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_6e8e9ced8588dde2",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwwenkaitc/OFL.txt",
@@ -15386,7 +15389,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
       "google/fonts",
       "discovered"
