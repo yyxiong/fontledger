@@ -27,7 +27,7 @@ npm run discover      # 读取 datasets/sources.json，生成候选（重复运�
 npm run fetch         # 条件请求抓取官方授权文本，计算 SHA256，写 evidence（内容寻址去重）
 npm run normalize     # 规范化为 schema，绑定版本与证据，生成用途规则（内容不变时时间戳稳定）
 npm run validate      # 结构 / 引用 / 规则 / 合规门禁 + Golden Dataset 回归
-npm run monitor       # 检查上游 commit / License hash 变化
+npm run monitor       # 检查上游 commit / License hash / Release tag / 链接可用性
 npm run release       # 生成 dist/dataset.json 与 SHA256SUMS
 npm run inspect-font -- path/to/font.ttf   # 本地字体元数据（fontkit）
 ```

@@ -60,3 +60,8 @@
   - DCO 负向测试通过（无签名提交被拦截）；数据审核 PR #2（LXGW WenKai TC）人工合并，家族数 25。
   - 安全加固：Actions 固定完整 SHA（checkout v4.2.2 / setup-node v4.4.0）；discover-cache 树路径不变不重写；bot 提交带 DCO 签名。
   - monitor 实测：上游变更 Issue 创建 + 评论去重生效（google/fonts 3 条 pin 落后待人工复核）。
+- 里程碑 D（监控完备）：
+  - D1/D3：License hash 监控 + 链接失效检查（单次 GET，重试 1 次），结果写入 `changes/license-hashes.json`；hash 变化 → fetch + normalize + validate → `data-bot/license-watch` PR（needs_review）；失效只标记不删历史。
+  - D2：`/releases/latest` 监控，lastSeenTag 持久化（`changes/releases.json`），tag 前进报告一次 → upstream-release Issue。
+  - D4（Foundry EULA 页面监控）取消：当前样本无此需求。
+  - 本地 + 远端实测：29 commit 变化 / 0 license 变化 / 0 失效 / 0 新 release，无误报。
