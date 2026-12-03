@@ -87,3 +87,4 @@ fixtures/              测试字体（不提交生产字体）
 - 第三方 License 原文、字体文件、商标保留原授权；见 `NOTICE` 与每条记录的 `rights` 字段。
 
 贡献需 DCO 1.1（`git commit -s`），并在 PR 中声明数据来源与权利。
+# DCO negative test
