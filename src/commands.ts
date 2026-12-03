@@ -664,7 +664,125 @@ export async function monitor(): Promise<void> {
   }
 
   await writeJson(join(getDataDir(), 'changes', 'pending.json'), changes);
-  console.log(`monitor: ${changes.length} pending change(s) → datasets/changes/pending.json`);
+
+  // D1 + D3：License 文件 hash 监控 + 链接失效检查（一次 GET 同时得出结论）。
+  const evidence = await loadCollection<Evidence>('evidence');
+  const licenseWatch: Array<{
+    sourceId: string;
+    url: string;
+    knownHashes: string[];
+    currentHash: string | null;
+    changed: boolean;
+    linkStatus: 'ok' | 'unavailable';
+    detail?: string;
+    checkedAt: string;
+  }> = [];
+  for (const source of sources) {
+    const known = [
+      ...new Set(
+        evidence
+          .filter((item) => item.sourceId === source.id && item.sourceType === 'license_file')
+          .map((item) => item.contentHash),
+      ),
+    ];
+    const row = {
+      sourceId: source.id,
+      url: source.licenseUrl,
+      knownHashes: known,
+      currentHash: null as string | null,
+      changed: false,
+      linkStatus: 'unavailable' as 'ok' | 'unavailable',
+      detail: undefined as string | undefined,
+      checkedAt: now(),
+    };
+    try {
+      const result = await safeFetchText(source.licenseUrl, { maxBytes: 2_000_000 });
+      row.linkStatus = 'ok';
+      row.currentHash = result.sha256;
+      row.changed = known.length > 0 && !known.includes(result.sha256);
+    } catch (error) {
+      // 有限重试一次，避免瞬时抖动误报失效。
+      await new Promise((resolve) => setTimeout(resolve, 1000));
+      try {
+        const retry = await safeFetchText(source.licenseUrl, { maxBytes: 2_000_000 });
+        row.linkStatus = 'ok';
+        row.currentHash = retry.sha256;
+        row.changed = known.length > 0 && !known.includes(retry.sha256);
+      } catch (retryError) {
+        row.detail = retryError instanceof Error ? retryError.message : String(retryError);
+      }
+    }
+    if (row.changed || row.linkStatus === 'unavailable') {
+      console.warn(
+        `monitor ${source.id}: ${row.linkStatus === 'unavailable' ? `link unavailable (${row.detail ?? 'error'})` : 'license hash changed'}`,
+      );
+    }
+    licenseWatch.push(row);
+  }
+  await writeJson(join(getDataDir(), 'changes', 'license-hashes.json'), licenseWatch);
+
+  // D2：Release/tag 监控。首见 seed lastSeenTag 不报告；tag 前进报告一次并更新记录。
+  const releasesPath = join(getDataDir(), 'changes', 'releases.json');
+  let previousReleases: Array<{ sourceId: string; repo: string; lastSeenTag: string | null; latestTag: string | null; newRelease: boolean; checkedAt: string }> = [];
+  try {
+    previousReleases = await readJson(releasesPath);
+  } catch {
+    // 首次运行没有记录
+  }
+  const previousTags = new Map(previousReleases.map((row) => [row.sourceId, row.lastSeenTag]));
+  const releaseRows: Array<{
+    sourceId: string;
+    repo: string;
+    lastSeenTag: string | null;
+    latestTag: string | null;
+    newRelease: boolean;
+    checkedAt: string;
+  }> = [];
+  for (const source of sources) {
+    if (!source.repositoryUrl?.includes('github.com/')) continue;
+    const [, owner, repo] = new URL(source.repositoryUrl).pathname.split('/');
+    const repoSlug = `${owner}/${repo}`;
+    const url = `https://api.github.com/repos/${owner}/${repo}/releases/latest`;
+    let latestTag: string | null = null;
+    try {
+      const result = await safeFetchText(url, {
+        headers: {
+          accept: 'application/vnd.github+json',
+          ...(process.env.GITHUB_TOKEN
+            ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+            : {}),
+        },
+      });
+      latestTag = (JSON.parse(result.text) as { tag_name?: string }).tag_name ?? null;
+    } catch (error) {
+      // 404 = 无 release；其他错误记 warning，latestTag 保持 null 不更新 lastSeen。
+      const message = error instanceof Error ? error.message : String(error);
+      if (!message.includes('404')) {
+        console.warn(`monitor release ${source.id}: ${message}`);
+      }
+    }
+    const lastSeenTag = previousTags.get(source.id) ?? null;
+    const newRelease = Boolean(lastSeenTag && latestTag && latestTag !== lastSeenTag);
+    releaseRows.push({
+      sourceId: source.id,
+      repo: repoSlug,
+      lastSeenTag: latestTag ?? lastSeenTag,
+      latestTag,
+      newRelease,
+      checkedAt: now(),
+    });
+    if (newRelease) {
+      console.warn(`monitor release ${source.id}: ${lastSeenTag} → ${latestTag}`);
+    }
+  }
+  await writeJson(releasesPath, releaseRows);
+
+  const licenseChanged = licenseWatch.filter((row) => row.changed).length;
+  const unavailable = licenseWatch.filter((row) => row.linkStatus === 'unavailable').length;
+  const newReleases = releaseRows.filter((row) => row.newRelease).length;
+  console.log(
+    `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s) → datasets/changes/`,
+  );
 }
 
 export async function metrics(): Promise<{

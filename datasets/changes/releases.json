@@ -1,0 +1,234 @@
+[
+  {
+    "checkedAt": "2026-12-03T10:08:24.715Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-inter"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:25.420Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-noto-sans-sc"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:25.929Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-noto-sans-sc@revision-review"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:26.468Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-noto-sans-tc"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:26.963Z",
+    "lastSeenTag": "2.005R",
+    "latestTag": "2.005R",
+    "newRelease": false,
+    "repo": "adobe-fonts/source-han-sans",
+    "sourceId": "adobe-source-han-sans"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:27.420Z",
+    "lastSeenTag": "2.005R",
+    "latestTag": "2.005R",
+    "newRelease": false,
+    "repo": "adobe-fonts/source-han-sans",
+    "sourceId": "adobe-source-han-sans@2.001"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:27.862Z",
+    "lastSeenTag": "v4.1",
+    "latestTag": "v4.1",
+    "newRelease": false,
+    "repo": "rsms/inter",
+    "sourceId": "rsms-inter@4.1"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:28.311Z",
+    "lastSeenTag": "Serif2.003",
+    "latestTag": "Serif2.003",
+    "newRelease": false,
+    "repo": "notofonts/noto-cjk",
+    "sourceId": "notofonts-noto-sans-sc@2.004"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:28.761Z",
+    "lastSeenTag": "Serif2.003",
+    "latestTag": "Serif2.003",
+    "newRelease": false,
+    "repo": "notofonts/noto-cjk",
+    "sourceId": "notofonts-noto-sans-tc@2.004"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:29.202Z",
+    "lastSeenTag": "@ibm/plex-sans@1.3.6",
+    "latestTag": "@ibm/plex-sans@1.3.6",
+    "newRelease": false,
+    "repo": "IBM/plex",
+    "sourceId": "ibm-plex-sans"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:29.754Z",
+    "lastSeenTag": "version_2_37",
+    "latestTag": "version_2_37",
+    "newRelease": false,
+    "repo": "dejavu-fonts/dejavu-fonts",
+    "sourceId": "dejavu-sans"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:30.350Z",
+    "lastSeenTag": "4.0.0",
+    "latestTag": "4.0.0",
+    "newRelease": false,
+    "repo": "google/material-design-icons",
+    "sourceId": "google-material-icons"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:30.881Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notoserifsc"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:31.421Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notoseriftc"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:32.002Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notosanskr"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:32.736Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notoserifjp"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:33.382Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notosansthai"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:33.913Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notosansarabic"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:34.468Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-notosanshebrew"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:35.010Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-roboto"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:35.557Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-opensans"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:36.165Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-lato"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:36.710Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-montserrat"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:37.247Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-playfairdisplay"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:37.807Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-firacode"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:38.310Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-jetbrainsmono"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:38.906Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-sourcecodepro"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:39.463Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-mashanzheng"
+  },
+  {
+    "checkedAt": "2026-12-03T10:08:40.088Z",
+    "lastSeenTag": null,
+    "latestTag": null,
+    "newRelease": false,
+    "repo": "google/fonts",
+    "sourceId": "gf-zcoolqingkehuangyou"
+  }
+]

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
   pull-requests: write
 
@@ -27,21 +27,98 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run monitor
-      - name: Report pending changes
+      - name: Ensure labels exist
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create upstream-change --color d93f0b --force 2>/dev/null || true
+          gh label create upstream-release --color 1d76db --force 2>/dev/null || true
+          gh label create needs_review --color e99695 --force 2>/dev/null || true
+      - name: Report pending changes (commit drift)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          gh label create upstream-change --color d93f0b --force 2>/dev/null || true
           count=$(node -e "const c=require('./datasets/changes/pending.json'); console.log(c.length)")
           if [ "$count" -eq 0 ]; then
-            echo "No upstream changes."
+            echo "No upstream commit changes."
             exit 0
           fi
           existing=$(gh issue list --label upstream-change --state open --json number --jq '.[0].number')
           body=$(node -e "const c=require('./datasets/changes/pending.json'); console.log(c.map(x=>'- '+x.sourceId+': '+x.pinned+' → '+x.latest).join('\n'))")
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --body "New upstream detection:\n$body"
+            gh issue comment "$existing" --body "New upstream detection: $body"
           else
             gh issue create --label upstream-change --title "Upstream license source changed" --body "$body"
+          fi
+      - name: Report new upstream releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          new=$(node -e "
+            const r=require('./datasets/changes/releases.json');
+            const rows=r.filter(x=>x.newRelease);
+            console.log(rows.map(x=>'- '+x.sourceId+': '+x.lastSeenTag+' → '+x.latestTag).join('\n'));
+            process.exit(0);
+          ")
+          if [ -z "$new" ]; then
+            echo "No new upstream releases."
+            exit 0
+          fi
+          existing=$(gh issue list --label upstream-release --state open --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "New upstream release detection: $new"
+          else
+            gh issue create --label upstream-release \
+              --title "Upstream release published — evidence re-parse needed" \
+              --body "New release(s) detected. Associated evidence must be re-parsed after re-pinning: $new"
+          fi
+      - name: Open PR for license changes (needs_review)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          changed=$(node -e "
+            const w=require('./datasets/changes/license-hashes.json');
+            console.log(w.filter(x=>x.changed).map(x=>x.sourceId).join('\n'));
+            process.exit(0);
+          ")
+          unavailable=$(node -e "
+            const w=require('./datasets/changes/license-hashes.json');
+            console.log(w.filter(x=>x.linkStatus==='unavailable').length);
+            process.exit(0);
+          ")
+          if [ -n "$unavailable" ] && [ "$unavailable" -gt 0 ]; then
+            echo "::warning::$unavailable license link(s) unavailable — evidence history kept, no deletion."
+          fi
+          if [ -z "$changed" ]; then
+            echo "No license content changes."
+            exit 0
+          fi
+          echo "License content changed for: $changed"
+          # 抓取新文本生成 append-only evidence，normalize 将受影响版本标为 conflicting，
+          # 人工复核后在 PR 中确认/重 pin。
+          npm run fetch
+          npm run normalize
+          npm run validate
+          git config user.name "fontledger-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B data-bot/license-watch
+          git add datasets
+          if git diff --cached --quiet; then
+            echo "No evidence changes to commit."
+            exit 0
+          fi
+          git commit -s -m "data: license watch evidence update (needs_review) for $(echo "$changed" | tr '\n' ',')"
+          git push -f origin data-bot/license-watch
+          body="License file content changed for: $changed. New evidence is append-only; affected versions are marked conflicting pending human review."
+          if gh pr view data-bot/license-watch >/dev/null 2>&1; then
+            gh pr edit data-bot/license-watch --add-label needs_review \
+              --body "$body"
+          elif ! gh pr create --base main --head data-bot/license-watch \
+            --label needs_review \
+            --title "data: license watch — needs_review" \
+            --body "$body"; then
+            echo "::warning::Could not create PR; branch data-bot/license-watch was pushed. Create it manually."
           fi

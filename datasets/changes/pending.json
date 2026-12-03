@@ -1,6 +1,6 @@
 [
   {
-    "detectedAt": "2026-12-03T08:31:51.666Z",
+    "detectedAt": "2026-12-03T10:07:54.177Z",
     "latest": "dbfdcd6cf817c18d0ea706577a40d9c490f2d821",
     "needsPin": false,
     "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
@@ -8,7 +8,7 @@
     "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Finter&per_page=1"
   },
   {
-    "detectedAt": "2026-12-03T08:31:52.367Z",
+    "detectedAt": "2026-12-03T10:07:54.803Z",
     "latest": "a85815a42757630ce188fdad368c2dfc444d4773",
     "needsPin": false,
     "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
@@ -16,7 +16,15 @@
     "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosanssc&per_page=1"
   },
   {
-    "detectedAt": "2026-12-03T08:31:52.925Z",
+    "detectedAt": "2026-12-03T10:07:55.642Z",
+    "latest": "a85815a42757630ce188fdad368c2dfc444d4773",
+    "needsPin": false,
+    "pinned": "2894aab31764f10f29c421bdfd2340d3b382d384",
+    "sourceId": "gf-noto-sans-sc@revision-review",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosanssc&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:07:56.422Z",
     "latest": "3be1884c48c3e45b52ecc725676a08f87776373e",
     "needsPin": false,
     "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
@@ -24,11 +32,203 @@
     "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosanstc&per_page=1"
   },
   {
-    "detectedAt": "2026-12-03T08:31:53.474Z",
+    "detectedAt": "2026-12-03T10:07:56.878Z",
     "latest": "0b993716f6910f0c8e00f957c767ab3cf5cb7602",
     "needsPin": false,
     "pinned": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
     "sourceId": "adobe-source-han-sans",
     "url": "https://api.github.com/repos/adobe-fonts/source-han-sans/commits?path=LICENSE.txt&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:07:57.353Z",
+    "latest": "0b993716f6910f0c8e00f957c767ab3cf5cb7602",
+    "needsPin": false,
+    "pinned": "a69eda09a2fb57836e055bddb0a9a61b162ad1e6",
+    "sourceId": "adobe-source-han-sans@2.001",
+    "url": "https://api.github.com/repos/adobe-fonts/source-han-sans/commits?path=LICENSE.txt&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:07:58.076Z",
+    "latest": "3ac1bd32a473ea60d40d8f444820247e96dd7e70",
+    "needsPin": false,
+    "pinned": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+    "sourceId": "rsms-inter@4.1",
+    "url": "https://api.github.com/repos/rsms/inter/commits?path=LICENSE.txt&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:07:58.652Z",
+    "latest": "a99a4354c68964f6bfac488d01010b1fb6d9178a",
+    "needsPin": false,
+    "pinned": "523d033d6cb47f4a80c58a35753646f5c3608a78",
+    "sourceId": "notofonts-noto-sans-sc@2.004",
+    "url": "https://api.github.com/repos/notofonts/noto-cjk/commits?path=LICENSE&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:07:59.335Z",
+    "latest": "a99a4354c68964f6bfac488d01010b1fb6d9178a",
+    "needsPin": false,
+    "pinned": "523d033d6cb47f4a80c58a35753646f5c3608a78",
+    "sourceId": "notofonts-noto-sans-tc@2.004",
+    "url": "https://api.github.com/repos/notofonts/noto-cjk/commits?path=LICENSE&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:07:59.919Z",
+    "latest": "2d89ed6610c5e67b148f7bce6768e65c4abef979",
+    "needsPin": false,
+    "pinned": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+    "sourceId": "ibm-plex-sans",
+    "url": "https://api.github.com/repos/IBM/plex/commits?path=LICENSE.txt&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:00.463Z",
+    "latest": "07522768850b2dd674fe45f5f9e144588805a599",
+    "needsPin": false,
+    "pinned": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+    "sourceId": "dejavu-sans",
+    "url": "https://api.github.com/repos/dejavu-fonts/dejavu-fonts/commits?path=LICENSE&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:01.046Z",
+    "latest": "68e015dbbb6b730b5fe4934e8507cd5a465c8a3d",
+    "needsPin": false,
+    "pinned": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+    "sourceId": "google-material-icons",
+    "url": "https://api.github.com/repos/google/material-design-icons/commits?path=LICENSE&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:01.939Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notoserifsc",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotoserifsc&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:02.645Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notoseriftc",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotoseriftc&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:03.278Z",
+    "latest": "b38c5c93af322c45f633e17ac440ec1e6c94d489",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notosanskr",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosanskr&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:03.917Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notoserifjp",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotoserifjp&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:04.601Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notosansthai",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosansthai&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:05.261Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notosansarabic",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosansarabic&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:06.217Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-notosanshebrew",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fnotosanshebrew&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:06.888Z",
+    "latest": "1c627bfa375fc51cf86fabeca4f6e08a95f0aa5c",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-roboto",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Froboto&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:07.780Z",
+    "latest": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-opensans",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fopensans&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:08.514Z",
+    "latest": "15e8fc68b03a0214ace8b52ca0153e1b597345ec",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-lato",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Flato&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:09.274Z",
+    "latest": "26975696d3c3e450ebae6be2da3f2b86ad65500e",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-montserrat",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fmontserrat&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:09.929Z",
+    "latest": "f4f3b47f2c7e88edeb26d0127d314f75be2b1bb3",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-playfairdisplay",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fplayfairdisplay&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:10.607Z",
+    "latest": "11b01af086713d61eabfea108b6406f2717be7db",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-firacode",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Ffiracode&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:11.372Z",
+    "latest": "5b2a790a0441798066e4271b1052c4aa2237eeee",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-jetbrainsmono",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fjetbrainsmono&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:12.183Z",
+    "latest": "bd62bd8b4715f007af6905b0c9fd030f8410b289",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-sourcecodepro",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fsourcecodepro&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:13.135Z",
+    "latest": "406197b91ff39a93061c2c2eeaee67ddf2ae1f0d",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-mashanzheng",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fmashanzheng&per_page=1"
+  },
+  {
+    "detectedAt": "2026-12-03T10:08:14.007Z",
+    "latest": "7f1b83ecdae8ccb7507fa6e06396e57bc0a5665d",
+    "needsPin": false,
+    "pinned": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceId": "gf-zcoolqingkehuangyou",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl%2Fzcoolqingkehuangyou&per_page=1"
   }
 ]

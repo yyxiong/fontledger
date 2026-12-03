@@ -1,0 +1,307 @@
+[
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:14.034Z",
+    "currentHash": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "knownHashes": [
+      "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-inter",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:14.586Z",
+    "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "gf-noto-sans-sc",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssc/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:15.037Z",
+    "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "gf-noto-sans-sc@revision-review",
+    "url": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:15.426Z",
+    "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "knownHashes": [
+      "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-noto-sans-tc",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:15.875Z",
+    "currentHash": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+    "knownHashes": [
+      "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "adobe-source-han-sans",
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:16.174Z",
+    "currentHash": "0983abed9371adc8958c321bf8d8036324b4a2e8cc324682b0fe0c699e63a009",
+    "knownHashes": [
+      "0983abed9371adc8958c321bf8d8036324b4a2e8cc324682b0fe0c699e63a009"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "adobe-source-han-sans@2.001",
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a69eda09a2fb57836e055bddb0a9a61b162ad1e6/LICENSE.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:16.485Z",
+    "currentHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "knownHashes": [
+      "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "rsms-inter@4.1",
+    "url": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:16.871Z",
+    "currentHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "knownHashes": [
+      "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "notofonts-noto-sans-sc@2.004",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:17.143Z",
+    "currentHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "notofonts-noto-sans-tc@2.004",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:17.184Z",
+    "currentHash": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "knownHashes": [
+      "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "ibm-plex-sans",
+    "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/LICENSE.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:17.524Z",
+    "currentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
+    "knownHashes": [
+      "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "dejavu-sans",
+    "url": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:17.837Z",
+    "currentHash": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "knownHashes": [
+      "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "google-material-icons",
+    "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:18.184Z",
+    "currentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "gf-notoserifsc",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifsc/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:18.572Z",
+    "currentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "gf-notoseriftc",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoseriftc/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:18.918Z",
+    "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "gf-notosanskr",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskr/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:19.236Z",
+    "currentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "knownHashes": [],
+    "linkStatus": "ok",
+    "sourceId": "gf-notoserifjp",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifjp/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:19.621Z",
+    "currentHash": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
+    "knownHashes": [
+      "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-notosansthai",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthai/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:19.951Z",
+    "currentHash": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
+    "knownHashes": [
+      "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-notosansarabic",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansarabic/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:20.277Z",
+    "currentHash": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+    "knownHashes": [
+      "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-notosanshebrew",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanshebrew/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:20.670Z",
+    "currentHash": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+    "knownHashes": [
+      "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-roboto",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:20.986Z",
+    "currentHash": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602",
+    "knownHashes": [
+      "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-opensans",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:21.337Z",
+    "currentHash": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+    "knownHashes": [
+      "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-lato",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lato/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:21.719Z",
+    "currentHash": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "knownHashes": [
+      "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-montserrat",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:22.026Z",
+    "currentHash": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+    "knownHashes": [
+      "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-playfairdisplay",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:22.374Z",
+    "currentHash": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369",
+    "knownHashes": [
+      "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-firacode",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firacode/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:22.772Z",
+    "currentHash": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+    "knownHashes": [
+      "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-jetbrainsmono",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jetbrainsmono/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:23.090Z",
+    "currentHash": "cb30d3086a8b3ce0b9e3690bf48d6620402b61160bc658076f95180ccd9e9dae",
+    "knownHashes": [
+      "cb30d3086a8b3ce0b9e3690bf48d6620402b61160bc658076f95180ccd9e9dae"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-sourcecodepro",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:23.425Z",
+    "currentHash": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+    "knownHashes": [
+      "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-mashanzheng",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mashanzheng/OFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-03T10:08:23.819Z",
+    "currentHash": "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d",
+    "knownHashes": [
+      "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d"
+    ],
+    "linkStatus": "ok",
+    "sourceId": "gf-zcoolqingkehuangyou",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolqingkehuangyou/OFL.txt"
+  }
+]
