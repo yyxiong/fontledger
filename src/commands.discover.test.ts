@@ -126,7 +126,10 @@ describe('discover command (mocked network)', () => {
       return new Response(null, { status: 304, headers: { etag: ETAG } });
     }));
     await discover();
+    const cacheAfterFirst = await readFile(join(temp, 'imports', 'discover-cache.json'), 'utf8');
     await discover();
+    // 304 复用：paths 不变时 cache 不重写（scannedAt 稳定，避免 bot PR 噪音）
+    expect(await readFile(join(temp, 'imports', 'discover-cache.json'), 'utf8')).toBe(cacheAfterFirst);
     expect(calls).toBe(2);
     const candidates = await loadCandidates();
     expect(candidates.filter((item) => item.name === 'freshfont')).toHaveLength(1);

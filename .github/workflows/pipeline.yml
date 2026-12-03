@@ -52,10 +52,12 @@ jobs:
           # bot 提交也必须满足 DCO 门禁（validate.yml 的 pull_request 检查）
           git commit -s -m "data: automated clean $(date -u +%Y-%m-%d)"
           git push -f origin data-bot/pipeline
+          # PR 创建需要仓库设置「Allow GitHub Actions to create and approve pull requests」；
+          # 未开启时给出警告并保留分支，人工或持有 admin token 的环境可手动创建。
           if gh pr view data-bot/pipeline >/dev/null 2>&1; then
             gh pr edit data-bot/pipeline --title "data: automated clean" --body "Automated pipeline output. Requires human review before merge."
-          else
-            gh pr create --base main --head data-bot/pipeline \
-              --title "data: automated clean" \
-              --body "Automated pipeline output. Evidence is append-only; verified_at is written only after human review."
+          elif ! gh pr create --base main --head data-bot/pipeline \
+            --title "data: automated clean" \
+            --body "Automated pipeline output. Evidence is append-only; verified_at is written only after human review."; then
+            echo "::warning::Could not create PR (enable 'Allow GitHub Actions to create and approve pull requests' in repo Settings → Actions → General). Branch data-bot/pipeline was pushed; create the PR manually."
           fi

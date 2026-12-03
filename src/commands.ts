@@ -201,12 +201,16 @@ export async function discover(): Promise<void> {
     }
 
     if (paths) {
-      await writeJson(cachePath, {
-        commit,
-        etag: etag ?? cache?.etag ?? null,
-        paths,
-        scannedAt: now(),
-      });
+      // 路径列表未变化时不重写 cache（etag/scannedAt 不稳定会造成 bot PR 噪音）。
+      const unchanged = cache?.commit === commit && stableStringify(cache.paths) === stableStringify(paths);
+      if (!unchanged) {
+        await writeJson(cachePath, {
+          commit,
+          etag: etag ?? cache?.etag ?? null,
+          paths,
+          scannedAt: now(),
+        });
+      }
       // 已知家族：curated 来源 + 既有候选（含人工确认过的发现项），避免重复候选。
       const known = new Set<string>(
         sources.map((source) => source.repoPath?.toLowerCase()).filter((p): p is string => Boolean(p)),

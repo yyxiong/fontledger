@@ -145,7 +145,8 @@ describe('normalize A0 behavior', () => {
         name: 'Test Sans',
         type: 'official_repository',
         repositoryUrl: 'https://github.com/google/fonts',
-        repoPath: 'ofl/testsans',
+        // 非 ofl/ 路径不触发上游 tree scan，测试不依赖外网。
+        repoPath: 'LICENSE.txt',
         pinnedCommit: COMMIT,
         licenseUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/OFL.txt`,
         expectedLicense: 'OFL-1.1',
@@ -404,7 +405,7 @@ describe('normalize A0 behavior', () => {
         name: 'Test Sans',
         type: 'official_repository',
         repositoryUrl: 'https://github.com/google/fonts',
-        repoPath: 'ofl/testsans',
+        repoPath: 'LICENSE.txt',
         pinnedCommit: COMMIT,
         licenseUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/OFL.txt`,
         expectedLicense: 'OFL-1.1',
