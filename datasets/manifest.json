@@ -1,0 +1,16 @@
+{
+  "datasetHash": "a787605b6556dfff10abfeb0b94fdb7717cf8ed01aaeb49b6d601edcb17698cf",
+  "lastCleanedAt": "2026-12-03T08:11:39.751Z",
+  "notes": "由 npm run normalize / release 更新；上游 commit 与核验日期逐条记录在 sources.json 与 evidence 中。",
+  "pipelineVersion": "0.1.0",
+  "records": {
+    "evidence": 3,
+    "families": 4,
+    "files": 0,
+    "licenses": 1,
+    "usageRules": 44,
+    "versions": 4
+  },
+  "schemaVersion": "1.0",
+  "sourcesPinned": 3
+}

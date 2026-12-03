@@ -1,0 +1,12 @@
+SPDX-License-Identifier: CC0-1.0
+
+FontLedger self-authored factual metadata in datasets/ (family/version/file
+records, license IDs, evidence metadata, usage rules, verification status and
+dates) is dedicated to the public domain under CC0 1.0 Universal.
+
+Canonical legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Exclusions: third-party license texts, excerpts, font binaries, trademarks,
+and any data marked `rights: third-party-original` or `rights: link-only`
+are NOT covered by this dedication. They retain their original licenses.
+See NOTICE and each record's `rights` field.

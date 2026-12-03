@@ -1,0 +1,77 @@
+[
+  {
+    "discoveredAt": "2026-12-03T02:39:25.517Z",
+    "evidenceIds": [
+      "ev_5b9321a4298cfeb6b3435416"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "foundry": "Google Fonts catalogue",
+    "id": "cand_58f2aca0f0d66afe",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt",
+    "name": "Inter",
+    "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "sourceId": "gf-inter",
+    "tags": [
+      "sans-serif"
+    ],
+    "version": null
+  },
+  {
+    "discoveredAt": "2026-12-03T02:39:25.519Z",
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "foundry": "Google Fonts catalogue",
+    "id": "cand_cd49a8aaadcf82e1",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssc/OFL.txt",
+    "name": "Noto Sans SC",
+    "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "sourceId": "gf-noto-sans-sc",
+    "tags": [
+      "cjk",
+      "sans-serif"
+    ],
+    "version": null
+  },
+  {
+    "discoveredAt": "2026-12-03T02:39:25.519Z",
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "foundry": "Google Fonts catalogue",
+    "id": "cand_098168f61fd1dc37",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt",
+    "name": "Noto Sans TC",
+    "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "sourceId": "gf-noto-sans-tc",
+    "tags": [
+      "cjk",
+      "sans-serif"
+    ],
+    "version": null
+  },
+  {
+    "discoveredAt": "2026-12-03T02:39:25.519Z",
+    "evidenceIds": [
+      "ev_fcac737e761ec63dbfbdce11"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "foundry": "Adobe",
+    "id": "cand_184b2c3addf6edd7",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt",
+    "name": "Source Han Sans",
+    "repositoryCommit": null,
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "sourceId": "adobe-source-han-sans",
+    "tags": [
+      "cjk",
+      "sans-serif"
+    ],
+    "version": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gf-inter",
+    "name": "Inter",
+    "foundry": "Google Fonts catalogue",
+    "type": "official_repository",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "repoPath": "ofl/inter",
+    "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt",
+    "expectedLicense": "OFL-1.1",
+    "officialUrl": "https://fonts.google.com/specimen/Inter"
+  },
+  {
+    "id": "gf-noto-sans-sc",
+    "name": "Noto Sans SC",
+    "foundry": "Google Fonts catalogue",
+    "type": "official_repository",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "repoPath": "ofl/notosanssc",
+    "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssc/OFL.txt",
+    "expectedLicense": "OFL-1.1",
+    "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC"
+  },
+  {
+    "id": "gf-noto-sans-tc",
+    "name": "Noto Sans TC",
+    "foundry": "Google Fonts catalogue",
+    "type": "official_repository",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "repoPath": "ofl/notosanstc",
+    "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt",
+    "expectedLicense": "OFL-1.1",
+    "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+TC"
+  },
+  {
+    "id": "adobe-source-han-sans",
+    "name": "Source Han Sans",
+    "foundry": "Adobe",
+    "type": "official_repository",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "repoPath": "LICENSE.txt",
+    "pinnedCommit": null,
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt",
+    "expectedLicense": "OFL-1.1",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans"
+  }
+]

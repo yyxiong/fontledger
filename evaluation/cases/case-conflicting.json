@@ -1,0 +1,21 @@
+{
+  "id": "case-conflicting",
+  "description": "同一来源两份不同 hash 的 OFL 文本 → conflicting 一等状态",
+  "input": {
+    "sourceId": "eval-conflict",
+    "name": "Conflict Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "3333333333333333333333333333333333333333",
+    "licenseTexts": [
+      "OFL-1.1 revision A for Conflict Sans",
+      "OFL-1.1 revision B for Conflict Sans"
+    ]
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "unknown-v1",
+    "ruleStatus": {
+      "commercial_website": "unknown"
+    }
+  }
+}

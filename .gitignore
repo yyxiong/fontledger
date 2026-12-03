@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+.fontledger-cache/
+artifacts/
+fixtures/fonts/*
+!fixtures/fonts/.gitkeep

@@ -1,0 +1,34 @@
+{
+  "name": "fontledger",
+  "version": "0.1.0",
+  "description": "Evidence-backed font license data: Node.js data cleaning and monitoring pipeline",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "discover": "tsx src/cli.ts discover",
+    "fetch": "tsx src/cli.ts fetch",
+    "normalize": "tsx src/cli.ts normalize",
+    "validate": "tsx src/cli.ts validate",
+    "monitor": "tsx src/cli.ts monitor",
+    "release": "tsx src/cli.ts release",
+    "inspect-font": "tsx src/cli.ts inspect-font",
+    "pipeline": "npm run discover && npm run fetch && npm run normalize && npm run validate",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fontkit": "^3.0.0",
+    "yaml": "^2.8.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.0.0"
+  }
+}

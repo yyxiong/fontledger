@@ -1,0 +1,20 @@
+{
+  "contentHash": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+  "finalUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt",
+  "fontVersionIds": [
+    "ver_91759c59fd586108"
+  ],
+  "id": "ev_fcac737e761ec63dbfbdce11",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-03T02:39:27.925Z",
+  "rights": "third-party-original",
+  "sourceId": "adobe-source-han-sans",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

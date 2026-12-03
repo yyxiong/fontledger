@@ -1,0 +1,73 @@
+import { parseArgs } from './util.js';
+
+const { command, args } = parseArgs();
+
+async function main(): Promise<void> {
+  switch (command) {
+    case 'help':
+      console.log(
+        [
+          'FontLedger data pipeline',
+          '',
+          'Commands:',
+          '  discover       读取 sources.json，生成候选',
+          '  fetch          抓取官方授权文本，写 evidence（不存全文）',
+          '  normalize      生成 families / versions / licenses / usage-rules',
+          '  validate       schema / 引用 / 规则 / 合规门禁',
+          '  monitor        检查上游 commit 变化',
+          '  release        生成 dist/dataset.json 与 SHA256SUMS',
+          '  inspect-font   本地字体元数据（需要文件路径）',
+          '',
+          'Usage: npm run <command> 或 tsx src/cli.ts <command> [args]',
+        ].join('\n'),
+      );
+      return;
+    case 'discover': {
+      const { discover } = await import('./commands.js');
+      return discover();
+    }
+    case 'fetch': {
+      const { fetch } = await import('./commands.js');
+      return fetch();
+    }
+    case 'normalize': {
+      const { normalize } = await import('./commands.js');
+      return normalize();
+    }
+    case 'validate': {
+      const { validate } = await import('./commands.js');
+      const { evaluateCases } = await import('./evaluation.js');
+      const result = await validate();
+      const evaluation = await evaluateCases();
+      for (const failure of evaluation.failures) {
+        console.error(`golden case ${failure.caseId}: ${failure.failures.join('; ')}`);
+      }
+      if (evaluation.passed.length > 0) {
+        console.log(`golden dataset: ${evaluation.passed.length}/${evaluation.total} cases passed`);
+      }
+      if (!result.ok || evaluation.failures.length > 0) process.exitCode = 1;
+      return;
+    }
+    case 'monitor': {
+      const { monitor } = await import('./commands.js');
+      return monitor();
+    }
+    case 'release': {
+      const { release } = await import('./commands.js');
+      return release();
+    }
+    case 'inspect-font': {
+      const { inspectFont } = await import('./commands.js');
+      if (!args[0]) throw new Error('inspect-font requires a font file path');
+      console.log(JSON.stringify(await inspectFont(args[0]), null, 2));
+      return;
+    }
+    default:
+      throw new Error(`Unknown command: ${command} (try "help")`);
+  }
+}
+
+main().catch((error) => {
+  console.error(error instanceof Error ? error.message : error);
+  process.exitCode = 1;
+});

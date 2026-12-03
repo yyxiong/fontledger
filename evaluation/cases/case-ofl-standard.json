@@ -1,0 +1,22 @@
+{
+  "id": "case-ofl-standard",
+  "description": "标准 OFL-1.1 license 文本命中模板规则",
+  "input": {
+    "sourceId": "eval-ofl",
+    "name": "Eval Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "1111111111111111111111111111111111111111",
+    "licenseTexts": [
+      "OFL-1.1 standard text for Eval Sans"
+    ]
+  },
+  "expect": {
+    "verificationStatus": "needs_review",
+    "ruleVersion": "ofl-v1",
+    "ruleStatus": {
+      "standalone_resale": "restricted",
+      "redistribution": "conditional",
+      "commercial_website": "allowed"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+name: data-pipeline
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Discover / fetch / normalize / validate
+        run: npm run pipeline
+      - name: Reproducibility check (second pipeline run must be identical)
+        run: |
+          set -euo pipefail
+          git status --porcelain datasets > /tmp/first-run.txt || true
+          npm run normalize
+          git status --porcelain datasets > /tmp/second-run.txt || true
+          if ! diff /tmp/first-run.txt /tmp/second-run.txt > /dev/null; then
+            echo "::error::Pipeline output is not deterministic (second normalize run changed datasets/)"
+            diff /tmp/first-run.txt /tmp/second-run.txt || true
+            exit 1
+          fi
+          echo "Reproducibility check passed."
+      - name: Open PR with cleaned data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "fontledger-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B data-bot/pipeline
+          git add datasets
+          if git diff --cached --quiet; then
+            echo "No dataset changes."
+            exit 0
+          fi
+          git commit -m "data: automated clean $(date -u +%Y-%m-%d)"
+          git push -f origin data-bot/pipeline
+          if gh pr view data-bot/pipeline >/dev/null 2>&1; then
+            gh pr edit data-bot/pipeline --title "data: automated clean" --body "Automated pipeline output. Requires human review before merge."
+          else
+            gh pr create --base main --head data-bot/pipeline \
+              --title "data: automated clean" \
+              --body "Automated pipeline output. Evidence is append-only; verified_at is written only after human review."
+          fi

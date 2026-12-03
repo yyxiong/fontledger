@@ -1,0 +1,46 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  check-upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Detect upstream changes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run monitor
+      - name: Report pending changes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          count=$(node -e "const c=require('./datasets/changes/pending.json'); console.log(c.length)")
+          if [ "$count" -eq 0 ]; then
+            echo "No upstream changes."
+            exit 0
+          fi
+          existing=$(gh issue list --label upstream-change --state open --json number --jq '.[0].number')
+          body=$(node -e "const c=require('./datasets/changes/pending.json'); console.log(c.map(x=>'- '+x.sourceId+': '+x.pinned+' → '+x.latest).join('\n'))")
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "New upstream detection:\n$body"
+          else
+            gh issue create --label upstream-change --title "Upstream license source changed" --body "$body"
+          fi

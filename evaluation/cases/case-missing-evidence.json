@@ -1,0 +1,19 @@
+{
+  "id": "case-missing-evidence",
+  "description": "候选抓取失败（无 evidence）→ 全维度 unknown，不得默认 allowed",
+  "input": {
+    "sourceId": "eval-missing",
+    "name": "Missing Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "4444444444444444444444444444444444444444",
+    "licenseTexts": []
+  },
+  "expect": {
+    "verificationStatus": "needs_review",
+    "ruleVersion": "unknown-v1",
+    "ruleStatus": {
+      "commercial_website": "unknown",
+      "standalone_resale": "unknown"
+    }
+  }
+}

@@ -1,0 +1,435 @@
+import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { normalize, discover, validate } from './commands.js';
+import { getDataDir, setDataDir, sha256, writeJson } from './util.js';
+
+const COMMIT = '9710da1eacb3be272583c3224dcb70f9da6eadbb';
+const LICENSE_TEXT = 'OFL-1.1 standard text for a family';
+
+describe('normalize A0 behavior', () => {
+  let temp: string;
+  let original: string;
+
+  beforeEach(async () => {
+    original = getDataDir();
+    temp = await mkdtemp(join(tmpdir(), 'fontledger-test-'));
+    setDataDir(temp);
+    await writeJson(join(temp, 'manifest.json'), {
+      schemaVersion: '1.0',
+      pipelineVersion: '0.1.0',
+      lastCleanedAt: null,
+      sourcesPinned: 0,
+      records: {},
+    });
+  });
+
+  afterEach(async () => {
+    setDataDir(original);
+    await rm(temp, { recursive: true, force: true });
+  });
+
+  async function seedCandidate(overrides: Record<string, unknown> = {}): Promise<void> {
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_test',
+        sourceId: 'gf-test',
+        name: 'Test Sans',
+        foundry: 'Google Fonts catalogue',
+        licenseUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/OFL.txt`,
+        repositoryUrl: 'https://github.com/google/fonts',
+        version: null,
+        repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1',
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+        ...overrides,
+      },
+    ]);
+    await writeJson(join(temp, 'evidence', `ev_${sha256(LICENSE_TEXT).slice(0, 24)}.json`), {
+      id: `ev_${sha256(LICENSE_TEXT).slice(0, 24)}`,
+      sourceId: 'gf-test',
+      sourceType: 'license_file',
+      sourceUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/OFL.txt`,
+      contentHash: sha256(LICENSE_TEXT),
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+  }
+
+  async function readCollection<T>(dir: string): Promise<T[]> {
+    let files: string[];
+    try {
+      files = await readdir(join(temp, dir));
+    } catch {
+      return [];
+    }
+    const out: T[] = [];
+    for (const file of files.filter((name) => name.endsWith('.json'))) {
+      out.push(JSON.parse(await readFile(join(temp, dir, file), 'utf8')) as T);
+    }
+    return out;
+  }
+
+  async function readJsonArray<T>(path: string): Promise<T[]> {
+    return JSON.parse(await readFile(path, 'utf8')) as T[];
+  }
+
+  it('stores commit separately and leaves font version unknown without font metadata', async () => {
+    await seedCandidate();
+    await normalize();
+    const [version] = await readCollection<Record<string, unknown>>('versions');
+    expect(version.repositoryCommit).toBe(COMMIT);
+    expect(version.version).toBeNull();
+  });
+
+  it('does not create placeholder font files without font metadata', async () => {
+    await seedCandidate();
+    await normalize();
+    const files = await readCollection<unknown>('files');
+    expect(files).toHaveLength(0);
+  });
+
+  it('prunes stale versions and rules after version key changes', async () => {
+    await seedCandidate();
+    await writeJson(join(temp, 'versions', 'ver_stale.json'), {
+      id: 'ver_stale',
+      fontFamilyId: 'fam_test',
+      version: null,
+      sourceType: 'official_repository',
+      verificationStatus: 'needs_review',
+      evidenceIds: [],
+      createdAt: '2026-12-03T00:00:00.000Z',
+    });
+    await writeJson(join(temp, 'usage-rules', 'rule_stale.json'), {
+      id: 'rule_stale',
+      fontVersionId: 'ver_stale',
+      licenseId: 'lic_test',
+      dimension: 'print',
+      status: 'unknown',
+      conditions: [],
+      evidenceIds: [],
+      ruleVersion: 'unknown-v1',
+      reviewedAt: null,
+    });
+    await normalize();
+    const versions = await readCollection<{ id: string }>('versions');
+    const rules = await readCollection<{ id: string }>('usage-rules');
+    expect(versions.some((item) => item.id === 'ver_stale')).toBe(false);
+    expect(rules.some((item) => item.id === 'rule_stale')).toBe(false);
+  });
+
+  it('points the license record at the SPDX definition, not the family license file', async () => {
+    await seedCandidate();
+    await normalize();
+    const [license] = await readCollection<Record<string, unknown>>('licenses');
+    expect(license.spdxId).toBe('OFL-1.1');
+    expect(license.officialUrl).toBe('https://spdx.org/licenses/OFL-1.1.html');
+    expect(license.textHash).toBeNull();
+  });
+
+  it('derives family tags from candidate metadata', async () => {
+    await seedCandidate({ tags: ['cjk', 'sans-serif'] });
+    await normalize();
+    const [family] = await readCollection<Record<string, unknown>>('families');
+    expect(family.tags).toEqual(['cjk', 'sans-serif']);
+  });
+
+  it('discover writes repositoryCommit instead of overloading version', async () => {
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'gf-test',
+        name: 'Test Sans',
+        type: 'official_repository',
+        repositoryUrl: 'https://github.com/google/fonts',
+        repoPath: 'ofl/testsans',
+        pinnedCommit: COMMIT,
+        licenseUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/OFL.txt`,
+        expectedLicense: 'OFL-1.1',
+        tags: ['sans-serif'],
+      },
+    ]);
+    await discover();
+    const [candidate] = await readJsonArray<Record<string, unknown>>(
+      join(temp, 'imports', 'candidates.json'),
+    );
+    expect(candidate.repositoryCommit).toBe(COMMIT);
+    expect(candidate.version).toBeNull();
+    expect(candidate.tags).toEqual(['sans-serif']);
+  });
+
+  it('does not change evidence identity when linked to entities', async () => {
+    await seedCandidate();
+    await normalize();
+    const [version] = await readCollection<{ id: string; evidenceIds: string[] }>('versions');
+    const [license] = await readCollection<{ id: string }>('licenses');
+    const [evidence] = await readCollection<Record<string, unknown>>('evidence');
+    expect(evidence.id).toBe(version.evidenceIds[0]);
+    expect(evidence.licenseIds).toContain(license.id);
+    expect(evidence.fontVersionIds).toContain(version.id);
+  });
+
+  it('generates the full OFL template for a verified OFL candidate', async () => {
+    await seedCandidate();
+    await normalize();
+    const rules = await readCollection<Record<string, unknown>>('usage-rules');
+    expect(rules).toHaveLength(11);
+    const byDimension = new Map(rules.map((r) => [r.dimension, r]));
+    expect(byDimension.get('standalone_resale')).toMatchObject({ status: 'restricted', ruleVersion: 'ofl-v1' });
+    expect(byDimension.get('commercial_website')).toMatchObject({ status: 'allowed' });
+    expect(byDimension.get('redistribution')).toMatchObject({ status: 'conditional' });
+    for (const rule of rules) {
+      expect((rule.conditions as string[]).length).toBeGreaterThan(0);
+      expect(rule.evidenceIds).toHaveLength(1);
+    }
+  });
+
+  it('falls back to unknown rules when a candidate has no evidence', async () => {
+    await seedCandidate();
+    // 移除 evidence 关联，模拟抓取失败
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      JSON.parse(await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'))[0],
+    ]);
+    const candidates = JSON.parse(await readFile(join(temp, 'imports', 'candidates.json'), 'utf8')) as Array<Record<string, unknown>>;
+    delete candidates[0].evidenceIds;
+    await writeJson(join(temp, 'imports', 'candidates.json'), candidates);
+    // 删除 evidence 目录
+    await rm(join(temp, 'evidence'), { recursive: true, force: true });
+    await normalize();
+    const rules = await readCollection<Record<string, unknown>>('usage-rules');
+    expect(rules).toHaveLength(11);
+    for (const rule of rules) {
+      expect(rule.status).toBe('unknown');
+      expect(rule.ruleVersion).toBe('unknown-v1');
+      expect(rule.evidenceIds).toHaveLength(0);
+    }
+  });
+
+  it('marks conflicting status and records conflicts for divergent license hashes', async () => {
+    await seedCandidate();
+    const secondHash = sha256('a different OFL revision');
+    await writeJson(join(temp, 'evidence', `ev_${secondHash.slice(0, 24)}.json`), {
+      id: `ev_${secondHash.slice(0, 24)}`,
+      sourceId: 'gf-test',
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/old/OFL.txt',
+      contentHash: secondHash,
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    const candidates = JSON.parse(
+      await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'),
+    ) as Array<{ evidenceIds?: string[] }>;
+    candidates[0].evidenceIds = [
+      `ev_${sha256(LICENSE_TEXT).slice(0, 24)}`,
+      `ev_${secondHash.slice(0, 24)}`,
+    ];
+    await writeJson(join(temp, 'imports', 'candidates.json'), candidates);
+    await normalize();
+    const [version] = await readCollection<Record<string, unknown>>('versions');
+    expect(version.verificationStatus).toBe('conflicting');
+    const conflicts = JSON.parse(
+      await readFile(join(temp, 'changes', 'conflicts.json'), 'utf8'),
+    ) as Array<{ sourceId: string; hashes: string[] }>;
+    expect(conflicts).toHaveLength(1);
+    expect(conflicts[0].hashes).toHaveLength(2);
+    // 冲突时不套 OFL 模板
+    const rules = await readCollection<Record<string, unknown>>('usage-rules');
+    for (const rule of rules) expect(rule.ruleVersion).toBe('unknown-v1');
+  });
+
+  it('produces identical output across repeated normalize runs', async () => {
+    await seedCandidate();
+    await normalize();
+    const snapshot = async (): Promise<string> => {
+      const parts: string[] = [];
+      for (const dir of ['families', 'versions', 'licenses', 'usage-rules', 'changes', 'manifest.json']) {
+        const target = join(temp, dir);
+        try {
+          const stat = await (await import('node:fs/promises')).stat(target);
+          if (stat.isDirectory()) {
+            for (const file of (await readdir(target)).sort()) {
+              parts.push(`${dir}/${file}: ${await readFile(join(target, file), 'utf8')}`);
+            }
+          } else {
+            parts.push(`${dir}: ${await readFile(target, 'utf8')}`);
+          }
+        } catch {
+          parts.push(`${dir}: <missing>`);
+        }
+      }
+      return parts.join('\n');
+    };
+    const first = await snapshot();
+    await normalize();
+    expect(await snapshot()).toBe(first);
+  });
+
+  it('discover keeps discoveredAt stable across repeated runs', async () => {
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'gf-test',
+        name: 'Test Sans',
+        type: 'official_repository',
+        repositoryUrl: 'https://github.com/google/fonts',
+        repoPath: 'ofl/testsans',
+        pinnedCommit: COMMIT,
+        licenseUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/OFL.txt`,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+      },
+    ]);
+    await discover();
+    const first = await readFile(join(temp, 'imports', 'candidates.json'), 'utf8');
+    await discover();
+    expect(await readFile(join(temp, 'imports', 'candidates.json'), 'utf8')).toBe(first);
+  });
+
+  it('shares identical evidence across sources without losing source attribution', async () => {
+    // SC/TC 场景：同一份 OFL 文本、不同 sourceId，fetch 按 hash 去重。
+    const hash = sha256('identical OFL');
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_a', sourceId: 'gf-a', name: 'Noto Sans SC',
+        licenseUrl: 'https://example.com/a/OFL.txt', version: null, repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1', discoveredAt: '2026-12-03T00:00:00.000Z',
+        evidenceIds: [`ev_${hash.slice(0, 24)}`],
+      },
+      {
+        id: 'cand_b', sourceId: 'gf-b', name: 'Noto Sans TC',
+        licenseUrl: 'https://example.com/b/OFL.txt', version: null, repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1', discoveredAt: '2026-12-03T00:00:00.000Z',
+        evidenceIds: [`ev_${hash.slice(0, 24)}`],
+      },
+    ]);
+    await writeJson(join(temp, 'evidence', `ev_${hash.slice(0, 24)}.json`), {
+      id: `ev_${hash.slice(0, 24)}`,
+      sourceId: 'gf-a',
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/a/OFL.txt',
+      contentHash: hash,
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    await normalize();
+    const versions = await readCollection<{ id: string; evidenceIds: string[] }>('versions');
+    expect(versions).toHaveLength(2);
+    for (const version of versions) expect(version.evidenceIds).toHaveLength(1);
+  });
+});
+
+describe('A4 validate gates', () => {
+  let temp: string;
+  let original: string;
+
+  beforeEach(async () => {
+    original = getDataDir();
+    temp = await mkdtemp(join(tmpdir(), 'fontledger-gate-'));
+    setDataDir(temp);
+    await writeJson(join(temp, 'manifest.json'), {
+      schemaVersion: '1.0',
+      pipelineVersion: '0.1.0',
+      lastCleanedAt: null,
+      sourcesPinned: 0,
+      records: {},
+    });
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_g',
+        sourceId: 'src-g',
+        name: 'Gate Sans',
+        licenseUrl: 'https://example.com/OFL.txt',
+        version: null,
+        repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+        evidenceIds: ['ev_g1'],
+      },
+    ]);
+    await writeJson(join(temp, 'evidence', 'ev_g1.json'), {
+      id: 'ev_g1',
+      sourceId: 'src-g',
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/OFL.txt',
+      contentHash: sha256('gate'),
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    await normalize();
+  });
+
+  afterEach(async () => {
+    setDataDir(original);
+    await rm(temp, { recursive: true, force: true });
+  });
+
+  async function seedLicense(overrides: Record<string, unknown>): Promise<void> {
+    const files = await readdir(join(temp, 'licenses'));
+    const license = JSON.parse(
+      await readFile(join(temp, 'licenses', files[0]), 'utf8'),
+    ) as Record<string, unknown>;
+    await writeJson(join(temp, 'licenses', files[0]), { ...license, ...overrides });
+  }
+
+  async function patchRule(patch: (rule: Record<string, unknown>) => void): Promise<void> {
+    const files = await readdir(join(temp, 'usage-rules'));
+    const first = files[0];
+    const rule = JSON.parse(
+      await readFile(join(temp, 'usage-rules', first), 'utf8'),
+    ) as Record<string, unknown>;
+    patch(rule);
+    await writeJson(join(temp, 'usage-rules', first), rule);
+  }
+
+  it('accepts a well-formed dataset', async () => {
+    const result = await validate();
+    expect(result.ok).toBe(true);
+  });
+
+  it('rejects a license without spdxId and licenseRef', async () => {
+    await seedLicense({ spdxId: null, licenseRef: undefined });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('license');
+  });
+
+  it('rejects an SPDX license whose officialUrl is not the SPDX definition', async () => {
+    await seedLicense({ officialUrl: 'https://example.com/family-file.txt' });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('spdx.org/licenses');
+  });
+
+  it('rejects a conflicting rule with fewer than two evidence records', async () => {
+    await patchRule((rule) => {
+      rule.status = 'conflicting';
+      rule.evidenceIds = ['ev_g1'];
+    });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('conflicting');
+  });
+
+  it('rejects restricted rules without evidence', async () => {
+    await patchRule((rule) => {
+      rule.status = 'restricted';
+      rule.evidenceIds = [];
+    });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('restricted');
+  });
+});

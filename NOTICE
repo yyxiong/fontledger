@@ -1,0 +1,16 @@
+FontLedger
+Copyright 2026 FontLedger contributors
+
+This repository's original code and database records are licensed under
+Apache-2.0 (see LICENSE). The database records describe third-party font
+licenses; they do not relicense the fonts, trademarks or third-party license
+texts. Self-authored factual metadata is dedicated under CC0-1.0
+(datasets/LICENSE-DATA); original explanatory documentation is CC BY 4.0
+(docs/LICENSE-DOCS).
+
+Third-party material is NOT relicensed. Each dataset record carries a
+`rights` field: `own-cc0`, `third-party-original`, or `link-only`.
+Font binaries are not redistributed by this repository.
+
+Dependencies are listed in package.json / package-lock.json and pinned by
+version; GitHub Actions are pinned to full commit SHAs in workflows.

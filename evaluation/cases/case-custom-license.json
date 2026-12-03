@@ -1,0 +1,25 @@
+{
+  "id": "case-custom-license",
+  "description": "非标准自定义授权走 unknown 路径并生成 LicenseRef",
+  "input": {
+    "sourceId": "eval-custom",
+    "name": "Custom Sans",
+    "expectedLicense": "Acme Font EULA 2024",
+    "repositoryCommit": "2222222222222222222222222222222222222222",
+    "licenseTexts": [
+      "You may use this font in up to 5 projects. Embedding allowed with license purchase."
+    ]
+  },
+  "expect": {
+    "verificationStatus": "needs_review",
+    "ruleVersion": "unknown-v1",
+    "ruleStatus": {
+      "commercial_website": "unknown",
+      "modification": "unknown"
+    },
+    "license": {
+      "spdxId": null,
+      "licenseRef": "LicenseRef-Acme-Font-EULA-2024"
+    }
+  }
+}
