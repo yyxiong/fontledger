@@ -55,3 +55,8 @@
 - 里程碑 B7（指标自检）：
   - 新增 `metrics` 命令：D1（官方域 https 来源的 evidence 占比）与 D2（绑定具名版本/commit 的版本所辖规则占比）写入 `manifest.metrics`；数值不变不重写 manifest。
   - 当前 D1 = 100%、D2 = 100%（目标 ≥80%）。
+- 里程碑 C（CI/CD 实测）：
+  - 远端 `yyxiong/fontledger` 建立，validate/publish/monitor/pipeline 四 workflow 实测全绿；data-v0.1.0 Release 产物校验和一致。
+  - DCO 负向测试通过（无签名提交被拦截）；数据审核 PR #2（LXGW WenKai TC）人工合并，家族数 25。
+  - 安全加固：Actions 固定完整 SHA（checkout v4.2.2 / setup-node v4.4.0）；discover-cache 树路径不变不重写；bot 提交带 DCO 签名。
+  - monitor 实测：上游变更 Issue 创建 + 评论去重生效（google/fonts 3 条 pin 落后待人工复核）。
