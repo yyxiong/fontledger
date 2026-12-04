@@ -2,12 +2,12 @@
   "conditions": [
     "Subject to OFL-1.1 and Reserved Font Names."
   ],
-  "dimension": "video",
+  "dimension": "print",
   "evidenceIds": [
     "ev_4fff27d35db0e22cd81d58da"
   ],
-  "fontVersionId": "ver_4ea10c2508f49c1e",
-  "id": "rule_adf79cdd339d11d6",
+  "fontVersionId": "ver_68c070565ac1687c",
+  "id": "rule_609b7d3d4a25120c",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
   "ruleVersion": "ofl-v1",

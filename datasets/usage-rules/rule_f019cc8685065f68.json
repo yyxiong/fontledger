@@ -2,12 +2,12 @@
   "conditions": [
     "Subject to OFL-1.1 and Reserved Font Names."
   ],
-  "dimension": "desktop_software",
+  "dimension": "mobile_app",
   "evidenceIds": [
     "ev_4fff27d35db0e22cd81d58da"
   ],
-  "fontVersionId": "ver_4ea10c2508f49c1e",
-  "id": "rule_650770685bb604d4",
+  "fontVersionId": "ver_68c070565ac1687c",
+  "id": "rule_f019cc8685065f68",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
   "ruleVersion": "ofl-v1",

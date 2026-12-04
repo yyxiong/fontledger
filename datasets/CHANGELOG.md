@@ -68,3 +68,7 @@
 - Pin 落后复核（Issue #3，2026-12-03）：
   - 对全部 21 个 google/fonts 来源做 `compare/{pinned}...{OFL.txt 最后修改 commit}` 拓扑检查，21/21 `ahead=0`：pin 之后 license 内容零变更。
   - 结论：**无需重 pin**。commit 漂移为信息性报告（上游字体文件更新不影响 license 锚点）；pin 仅在 license 内容变化时前进（保 datasetHash 可复现）。
+
+### 修正（2026-12-04）
+
+- `lxgwwenkaitc` 显示名修正：B6 从发现队列提升时 name 误用了目录 slug；现改为官方显示名 **LXGW WenKai TC**（familyId 相应重算 `fam_76d0411632f5e9fa`，旧记录重建式清理）。修复后 licenya 预览的 GF specimen 下载链接可用。发布 `data-v0.1.1`。
