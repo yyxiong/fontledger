@@ -1,4 +1,4 @@
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -30,6 +30,8 @@ interface CandidateFile {
   expectedLicense?: string;
   tags: string[];
   status?: string;
+  evidenceIds?: string[];
+  licenseHistory?: string[];
   discoveredAt: string;
 }
 
@@ -151,6 +153,59 @@ describe('discover command (mocked network)', () => {
     expect(after.find((item) => item.name === 'freshfont')?.status).toBe('confirmed');
   });
 
+  it('carries evidenceIds across a re-pin by sourceId (L5 regression)', async () => {
+    const oldCommit = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa';
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_previous_pin',
+        sourceId: 'gf-inter',
+        name: 'Inter',
+        licenseUrl: `https://raw.githubusercontent.com/google/fonts/${oldCommit}/ofl/inter/OFL.txt`,
+        repositoryCommit: oldCommit,
+        version: null,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        status: 'confirmed',
+        evidenceIds: ['ev_old_revision', 'ev_current_revision'],
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+      },
+    ]);
+    vi.stubGlobal('fetch', vi.fn(async () =>
+      new Response(JSON.stringify(TREE), { status: 200, headers: { etag: ETAG } }),
+    ));
+    await discover();
+
+    const seed = (await loadCandidates()).find((item) => item.sourceId === 'gf-inter');
+    // pin 前进后 candidate id 会变，但旧 revision 证据必须继续挂在该来源下。
+    expect(seed?.id).not.toBe('cand_previous_pin');
+    expect(seed?.evidenceIds).toEqual(['ev_current_revision', 'ev_old_revision']);
+  });
+
+  it('copies licenseHistory from the source onto the candidate', async () => {
+    const historyUrl = `https://raw.githubusercontent.com/google/fonts/${'b'.repeat(40)}/ofl/inter/OFL.txt`;
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'gf-inter',
+        name: 'Inter',
+        type: 'official_repository',
+        repositoryUrl: 'https://github.com/google/fonts',
+        repoPath: 'ofl/inter',
+        pinnedCommit: COMMIT,
+        licenseUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/inter/OFL.txt`,
+        licenseHistory: [historyUrl],
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+      },
+    ]);
+    vi.stubGlobal('fetch', vi.fn(async () =>
+      new Response(JSON.stringify(TREE), { status: 200, headers: { etag: ETAG } }),
+    ));
+    await discover();
+
+    const seed = (await loadCandidates()).find((item) => item.sourceId === 'gf-inter');
+    expect(seed?.licenseHistory).toEqual([historyUrl]);
+  });
+
   it('survives tree API failure and still writes seed candidates', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response('rate limited', { status: 403 })));
     await discover();
@@ -231,5 +286,49 @@ describe('queued candidates stay out of fetch/normalize (mocked network)', () =>
     ) as { records: { families: number; versions: number } };
     expect(families.records.families).toBe(1);
     expect(families.records.versions).toBe(1);
+  });
+
+  it('fetches declared licenseHistory revisions and marks the candidate conflicting', async () => {
+    const currentCommit = 'c'.repeat(40);
+    const oldCommit = 'b'.repeat(40);
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_conflict',
+        sourceId: 'gf-conflict',
+        name: 'Conflict Sans',
+        licenseUrl: `https://raw.githubusercontent.com/google/fonts/${currentCommit}/ofl/conflictsans/OFL.txt`,
+        licenseHistory: [
+          `https://raw.githubusercontent.com/google/fonts/${oldCommit}/ofl/conflictsans/OFL.txt`,
+        ],
+        version: null,
+        repositoryCommit: currentCommit,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        status: 'confirmed',
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+      },
+    ]);
+    vi.stubGlobal('fetch', vi.fn(async (url: string) =>
+      new Response(url.includes(oldCommit) ? 'OFL revision A' : 'OFL revision B', { status: 200 }),
+    ));
+
+    await fetch();
+    const [candidate] = JSON.parse(
+      await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'),
+    ) as Array<{ evidenceIds?: string[] }>;
+    expect(candidate.evidenceIds).toHaveLength(2);
+
+    await normalize();
+    const versionFiles = (await readdir(join(temp, 'versions'))).filter((name) => name.endsWith('.json'));
+    const versions = await Promise.all(versionFiles.map(async (name) =>
+      JSON.parse(await readFile(join(temp, 'versions', name), 'utf8')) as { verificationStatus: string },
+    ));
+    expect(versions).toHaveLength(1);
+    expect(versions[0].verificationStatus).toBe('conflicting');
+    const conflicts = JSON.parse(
+      await readFile(join(temp, 'changes', 'conflicts.json'), 'utf8'),
+    ) as Array<{ sourceId: string; hashes: string[] }>;
+    expect(conflicts).toHaveLength(1);
+    expect(conflicts[0].hashes).toHaveLength(2);
   });
 });

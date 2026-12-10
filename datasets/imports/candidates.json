@@ -36,11 +36,15 @@
   {
     "discoveredAt": "2026-12-03T08:41:18.594Z",
     "evidenceIds": [
-      "ev_1c05c68c34f9708415aada51"
+      "ev_1c05c68c34f9708415aada51",
+      "ev_5e0da210fb04058a8c008798"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_3ca47726688f849b",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt",
     "name": "Noto Sans SC",
     "repositoryCommit": "2894aab31764f10f29c421bdfd2340d3b382d384",
@@ -558,6 +562,27 @@
     "tags": [
       "cjk",
       "display"
+    ],
+    "version": null
+  },
+  {
+    "discoveredAt": "2026-12-07T05:43:08.710Z",
+    "evidenceIds": [
+      "ev_2f0015108d68627bd788d313"
+    ],
+    "expectedLicense": "Ubuntu Font License",
+    "foundry": "Dalton Maag / Canonical",
+    "id": "cand_e8f753e9b6b50258",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ufl/ubuntu/UFL.txt",
+    "name": "Ubuntu",
+    "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "sourceId": "gf-ubuntu-ufl",
+    "status": "confirmed",
+    "tags": [
+      "sans-serif",
+      "custom-license",
+      "ufl"
     ],
     "version": null
   },
@@ -4579,15 +4604,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.599Z",
+    "evidenceIds": [
+      "ev_e753d7155d53c747d037a445"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_67ccbb6dd9b11f78",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bizudgothic/OFL.txt",
-    "name": "bizudgothic",
+    "name": "BIZ UDGothic",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -14963,15 +14992,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.603Z",
+    "evidenceIds": [
+      "ev_ff56684b0212481e7c3886c2"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_02d99dc9ab8b7f41",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/liujianmaocao/OFL.txt",
-    "name": "liujianmaocao",
+    "name": "Liu Jian Mao Cao",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -15139,15 +15172,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.603Z",
+    "evidenceIds": [
+      "ev_603546b7219a94bb59bf8294"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_299a97a17240de6f",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/longcang/OFL.txt",
-    "name": "longcang",
+    "name": "Long Cang",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -15347,15 +15384,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.603Z",
+    "evidenceIds": [
+      "ev_58e494ff4a5177d593a97ffc"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_0152beb1d1bef1ae",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwmarkergothic/OFL.txt",
-    "name": "lxgwmarkergothic",
+    "name": "LXGW Marker Gothic",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -15363,15 +15404,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.603Z",
+    "evidenceIds": [
+      "ev_4fff27d35db0e22cd81d58da"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_ada517d013e172f8",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwwenkaimonotc/OFL.txt",
-    "name": "lxgwwenkaimonotc",
+    "name": "LXGW WenKai Mono TC",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -18982,15 +19027,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.604Z",
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_a0bf6928c0cca049",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanshk/OFL.txt",
-    "name": "notosanshk",
+    "name": "Noto Sans HK",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -19078,15 +19127,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.604Z",
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_69b861f5077f4872",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansjp/OFL.txt",
-    "name": "notosansjp",
+    "name": "Noto Sans JP",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -21222,15 +21275,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.605Z",
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_48790a6b413765ff",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifhk/OFL.txt",
-    "name": "notoserifhk",
+    "name": "Noto Serif HK",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -21318,15 +21375,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.605Z",
+    "evidenceIds": [
+      "ev_5e0da210fb04058a8c008798"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_ad63c831daba42d2",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifkr/OFL.txt",
-    "name": "notoserifkr",
+    "name": "Noto Serif KR",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -27702,15 +27763,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.607Z",
+    "evidenceIds": [
+      "ev_5f247fad3e8a86b6c0779dff"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_21df27fb8d025f95",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sawarabigothic/OFL.txt",
-    "name": "sawarabigothic",
+    "name": "Sawarabi Gothic",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -28182,15 +28247,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.608Z",
+    "evidenceIds": [
+      "ev_41fba056279be5f45ff9a99e"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_23619ed4ff67c713",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/shipporimincho/OFL.txt",
-    "name": "shipporimincho",
+    "name": "Shippori Mincho",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -32294,15 +32363,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.609Z",
+    "evidenceIds": [
+      "ev_538078469839b4a2e7ad22be"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_19056baa6268eb76",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolkuaile/OFL.txt",
-    "name": "zcoolkuaile",
+    "name": "ZCOOL KuaiLe",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -32326,15 +32399,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.609Z",
+    "evidenceIds": [
+      "ev_a094514ca57cf8f9c5e8d8d1"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_4e9542113e0f1be0",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolxiaowei/OFL.txt",
-    "name": "zcoolxiaowei",
+    "name": "ZCOOL XiaoWei",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -32454,15 +32531,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.609Z",
+    "evidenceIds": [
+      "ev_2a20cf7ce1909d8ee1e94909"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_0ade9bcc69a12b6f",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zenmarugothic/OFL.txt",
-    "name": "zenmarugothic",
+    "name": "Zen Maru Gothic",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -32470,15 +32551,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.609Z",
+    "evidenceIds": [
+      "ev_469d214f9842809659c827b7"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_51f5b2b71d085c2c",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zenoldmincho/OFL.txt",
-    "name": "zenoldmincho",
+    "name": "Zen Old Mincho",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],
@@ -32518,15 +32603,19 @@
   },
   {
     "discoveredAt": "2026-12-03T08:29:46.609Z",
+    "evidenceIds": [
+      "ev_10947328199e369a3e6b4a67"
+    ],
     "expectedLicense": "OFL-1.1",
     "id": "cand_aa405bd2b1ee6d6a",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zhimangxing/OFL.txt",
-    "name": "zhimangxing",
+    "name": "Zhi Mang Xing",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "confirmed",
     "tags": [
+      "cjk",
       "google/fonts",
       "discovered"
     ],

@@ -1,0 +1,16 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-07T05:43:45.546Z",
+  "foundry": "Dalton Maag / Canonical",
+  "id": "fam_2b7e42dea8f5cba3",
+  "name": "Ubuntu",
+  "normalizedName": "ubuntu",
+  "repositoryUrl": "https://github.com/google/fonts",
+  "rights": "own-cc0",
+  "tags": [
+    "sans-serif",
+    "custom-license",
+    "ufl"
+  ],
+  "updatedAt": "2026-12-07T05:43:45.546Z"
+}

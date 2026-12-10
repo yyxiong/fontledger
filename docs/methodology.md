@@ -9,6 +9,7 @@
 - **Version-aware**：授权绑定到具体版本 / 文件；家族级标签不能代替版本级证据。
 - **Rule-first**：标准 License 用确定性规则；AI 只作为非标准文本的候选解析。
 - **Append-only evidence**：新证据写新文件，不覆盖旧证据；冲突保留并标记 `conflicting`。
+- **Official display name**：家族 `name` 以官方 specimen 页或上游仓库 `METADATA.pb` 为准，不得直接取目录 slug（曾把 `lxgwwenkaitc` 误作显示名，正确为 `LXGW WenKai TC`）。
 - **No legal overclaim**：输出是信息辅助，不是法律意见。
 
 ## 流水线

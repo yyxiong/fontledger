@@ -35,6 +35,18 @@ const COLLECTIONS = [
 
 const now = (): string => new Date().toISOString();
 
+/** 从 raw.githubusercontent.com URL 中解析 commit revision（owner/repo/revision/path）。 */
+function rawRevisionFromUrl(url: string): string | undefined {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname !== 'raw.githubusercontent.com') return undefined;
+    const revision = parsed.pathname.split('/')[3];
+    return revision && /^[0-9a-f]{7,40}$/i.test(revision) ? revision : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 type ConditionMap = Record<string, { status: UsageRule['status']; conditions: string[] }>;
 
 const OFL_TEMPLATE: ConditionMap = {
@@ -97,8 +109,18 @@ export async function discover(): Promise<void> {
   }
   const previousDiscoveredAt = new Map(existing.map((item) => [item.id, item.discoveredAt]));
   const previousStatus = new Map(existing.map((item) => [item.id, item.status]));
+  // curated 来源的 evidenceIds 必须按 sourceId 保留：pin 前进后 candidate id 会变，
+  // 若随重建丢弃旧 revision 证据，真实冲突会退化为无冲突（L5 回退）。
+  const previousEvidence = new Map<string, Set<string>>();
+  for (const item of existing) {
+    if (item.sourceId === 'tree-scan') continue;
+    const ids = previousEvidence.get(item.sourceId) ?? new Set<string>();
+    for (const id of item.evidenceIds ?? []) ids.add(id);
+    previousEvidence.set(item.sourceId, ids);
+  }
   const candidates: Candidate[] = sources.map((source) => {
     const id = stableId('cand', [source.id, source.pinnedCommit ?? source.licenseUrl]);
+    const carriedEvidence = previousEvidence.get(source.id);
     return {
       id,
       sourceId: source.id,
@@ -112,6 +134,8 @@ export async function discover(): Promise<void> {
       tags: source.tags ?? [],
       status: previousStatus.get(id) ?? 'confirmed',
       discoveredAt: previousDiscoveredAt.get(id) ?? now(),
+      ...(carriedEvidence?.size ? { evidenceIds: [...carriedEvidence].sort() } : {}),
+      ...(source.licenseHistory?.length ? { licenseHistory: source.licenseHistory } : {}),
     };
   });
 
@@ -259,43 +283,58 @@ export async function fetch(): Promise<void> {
   const seen = new Map<string, Evidence>();
 
   for (const candidate of active) {
-    try {
-      const result = await safeFetchText(candidate.licenseUrl);
-      const id = `ev_${result.sha256.slice(0, 24)}`;
-      let evidence = seen.get(id);
-      if (!evidence) {
-        const evidencePath = join(getDataDir(), 'evidence', `${id}.json`);
-        try {
-          evidence = await readJson<Evidence>(evidencePath);
-        } catch {
-          evidence = {
-            id,
-            sourceId: candidate.sourceId,
-            sourceType: 'license_file',
-            sourceUrl: candidate.licenseUrl,
-            finalUrl: result.finalUrl,
-            sourceRevision: candidate.repositoryCommit ?? undefined,
-            contentHash: result.sha256,
-            retrievedAt: result.fetchedAt,
-            verifiedAt: null,
-            verificationStatus: 'community_submitted',
-            textStorage: 'external_only',
-            notes: `Fetched ${result.contentType ?? 'unknown content-type'}; full text not stored by default.`,
-            rights: 'third-party-original',
-            fontVersionIds: [],
-            fontFileIds: [],
-            licenseIds: [],
-          };
+    // 当前 revision + 声明的历史 revision 都抓取；同一来源的多份 hash 会在 normalize 里生成 conflicting。
+    const urls = [candidate.licenseUrl, ...(candidate.licenseHistory ?? [])];
+    const evidenceIds = [...(candidate.evidenceIds ?? [])];
+    for (const url of urls) {
+      const isHistory = url !== candidate.licenseUrl;
+      try {
+        const result = await safeFetchText(url);
+        const id = `ev_${result.sha256.slice(0, 24)}`;
+        let evidence = seen.get(id);
+        if (!evidence) {
+          const evidencePath = join(getDataDir(), 'evidence', `${id}.json`);
+          try {
+            evidence = await readJson<Evidence>(evidencePath);
+          } catch {
+            evidence = {
+              id,
+              sourceId: candidate.sourceId,
+              sourceType: 'license_file',
+              sourceUrl: url,
+              finalUrl: result.finalUrl,
+              sourceRevision: isHistory
+                ? rawRevisionFromUrl(url)
+                : candidate.repositoryCommit ?? rawRevisionFromUrl(url),
+              contentHash: result.sha256,
+              retrievedAt: result.fetchedAt,
+              verifiedAt: null,
+              verificationStatus: 'community_submitted',
+              textStorage: 'external_only',
+              notes: isHistory
+                ? `Historical license revision declared in source.licenseHistory (${result.contentType ?? 'unknown content-type'}); full text not stored by default.`
+                : `Fetched ${result.contentType ?? 'unknown content-type'}; full text not stored by default.`,
+              rights: 'third-party-original',
+              fontVersionIds: [],
+              fontFileIds: [],
+              licenseIds: [],
+            };
+          }
+          seen.set(id, evidence);
         }
-        seen.set(id, evidence);
+        if (!evidenceIds.includes(id)) evidenceIds.push(id);
+        console.log(
+          `fetch: ${candidate.sourceId}${isHistory ? ' [history]' : ''} → ${result.sha256.slice(0, 12)}`,
+        );
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        errors.push({ sourceId: candidate.sourceId, url, error: message });
+        console.warn(
+          `fetch FAILED ${candidate.sourceId}${isHistory ? ' [history]' : ''}: ${message}`,
+        );
       }
-      candidate.evidenceIds = [...new Set([...(candidate.evidenceIds ?? []), id])];
-      console.log(`fetch: ${candidate.sourceId} → ${result.sha256.slice(0, 12)}`);
-    } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      errors.push({ sourceId: candidate.sourceId, url: candidate.licenseUrl, error: message });
-      console.warn(`fetch FAILED ${candidate.sourceId}: ${message}`);
     }
+    if (evidenceIds.length) candidate.evidenceIds = evidenceIds;
   }
 
   for (const item of seen.values()) {

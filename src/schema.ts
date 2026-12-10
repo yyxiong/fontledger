@@ -70,6 +70,8 @@ export const SourceRecord = z.object({
   officialUrl: z.string().optional(),
   // 字体自身版本（来自官方 release tag / 版本说明）；多版本家族每条 source 声明一个。
   version: z.string().nullable().optional(),
+  // 同一来源的历史授权 revision URL（L5 冲突复核）；fetch 与当前 licenseUrl 一并抓取并关联证据。
+  licenseHistory: z.array(z.string().min(1)).optional(),
   tags: z.array(z.string()).default([]),
 });
 
@@ -90,6 +92,8 @@ export const CandidateRecord = z.object({
   status: z.enum(['queued', 'confirmed', 'dismissed']).default('confirmed'),
   // fetch 阶段回填：同一内容 hash 只生成一条 evidence，可被多候选共享。
   evidenceIds: z.array(z.string()).optional(),
+  // 从 source 继承的历史 revision URL；fetch 额外抓取以保留矛盾证据。
+  licenseHistory: z.array(z.string().min(1)).optional(),
   discoveredAt: z.string().min(1),
 });
 

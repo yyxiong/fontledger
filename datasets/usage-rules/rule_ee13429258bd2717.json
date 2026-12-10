@@ -1,0 +1,13 @@
+{
+  "conditions": [],
+  "dimension": "mobile_app",
+  "evidenceIds": [
+    "ev_2f0015108d68627bd788d313"
+  ],
+  "fontVersionId": "ver_ee3565ed281a95bb",
+  "id": "rule_ee13429258bd2717",
+  "licenseId": "lic_e2fa4904b3f81791",
+  "reviewedAt": null,
+  "ruleVersion": "unknown-v1",
+  "status": "unknown"
+}

@@ -27,6 +27,9 @@
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "gf-noto-sans-sc@revision-review",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt",
     "name": "Noto Sans SC",
     "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
@@ -443,6 +446,23 @@
     "tags": [
       "cjk",
       "display"
+    ],
+    "type": "official_repository"
+  },
+  {
+    "expectedLicense": "Ubuntu Font License",
+    "foundry": "Dalton Maag / Canonical",
+    "id": "gf-ubuntu-ufl",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ufl/ubuntu/UFL.txt",
+    "name": "Ubuntu",
+    "officialUrl": "https://fonts.google.com/specimen/Ubuntu",
+    "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "repoPath": "ufl/ubuntu",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "tags": [
+      "sans-serif",
+      "custom-license",
+      "ufl"
     ],
     "type": "official_repository"
   }

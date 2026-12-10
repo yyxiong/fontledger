@@ -72,3 +72,24 @@
 ### 修正（2026-12-04）
 
 - `lxgwwenkaitc` 显示名修正：B6 从发现队列提升时 name 误用了目录 slug；现改为官方显示名 **LXGW WenKai TC**（familyId 相应重算 `fam_76d0411632f5e9fa`，旧记录重建式清理）。修复后 licenya 预览的 GF specimen 下载链接可用。发布 `data-v0.1.1`。
+
+## data-v0.2.0 (2026-12-10)
+
+F1 样本扩充：从 2000 queued 候选提升 17 个家族（16 个 CJK + Ubuntu/UFL 自定义授权），显示名均以官方 specimen 页 / 上游 `METADATA.pb` 核对（防 `lxgwwenkaitc` 类 slug 误用）。`discover → fetch → normalize → validate` 全链路重跑，数据集达 **42 families / 47 versions / 5 licenses / 36 evidence / 517 usage rules**；D1 来源可追溯 100%、D2 版本级绑定 100%；`npm test`（61 项）、`npm run typecheck`、`npm run validate`、`npm run metrics`、`npm run release` 全绿。
+
+- 新增 CJK（16）：LXGW Marker Gothic、LXGW WenKai Mono TC、Long Cang、Liu Jian Mao Cao、Zhi Mang Xing、ZCOOL KuaiLe、ZCOOL XiaoWei、Noto Sans HK、Noto Serif HK、Noto Sans JP、Noto Serif KR、BIZ UDGothic、Shippori Mincho、Zen Maru Gothic、Zen Old Mincho、Sawarabi Gothic；统一 pin `9710da1eacb3`，tags 增加 `cjk`。
+- 自定义授权（1）：Ubuntu（`LicenseRef-Ubuntu-Font-License`，`ufl/ubuntu/UFL.txt`，Dalton Maag / Canonical）；非 OFL 文本走 `unknown`，未推断为 allowed。
+- 审核清单：`.github/PULL_REQUEST_TEMPLATE.md` 与 `docs/methodology.md` 增加「官方显示名核对」项。
+- **L5 冲突回退修复（2026-12-10）**：
+  - 根因：`discover` 重建 curated 候选只保留 `status/discoveredAt`，丢弃 `evidenceIds`；且 candidate id 含 pinnedCommit，pin 前进后旧 revision 证据必然脱钩，`changes/conflicts.json` 退化为空。
+  - 修复：`discover` 按 `sourceId` 继承历史 `evidenceIds`（tree-scan 共享 sourceId 除外，仍按 candidate 保留）；`SourceRecord/CandidateRecord` 新增可选 `licenseHistory`，`fetch` 对当前 `licenseUrl` 与声明的历史 revision 一并抓取并关联证据。
+  - 数据恢复：`gf-noto-sans-sc@revision-review` 声明历史 revision `beff1d8`，与当前 `2894aab` 两份 OFL 共存；该版本及 11 条用途规则回到 `conflicting`，`changes/conflicts.json` 记录 hash 对 `1c05c68c…` vs `5e0da210…`。
+  - 回归：新增「跨 re-pin 保留 evidenceIds」与「licenseHistory 触发 conflicting」单测（61/61 通过）。
+- 监控快照仍是 2026-12-03 的 29 条来源记录；F1 后共 30 条来源，待下次 `npm run monitor` 刷新。
+
+### 监控灰度复盘（F4，2026-12-07）
+
+- 快照：`pending.json` 29 条（29 commit 漂移 / 0 needsPin），`license-hashes.json` 29 条（0 hash 变化 / 0 链接失效），`releases.json` 29 条（0 新 release / 8 条有 latestTag）。定时任务在新快照前未产生新数据，暂无「跑满一周」样本。
+- 误报：commit 漂移 29/29 属信息性（pin-drift 复核 21/21 google/fonts 来源 license 内容零变更），但 `monitor.yml` 每 6h 对同一 Issue 追加评论 → 告警疲劳。建议按 `(sourceId, latest)` 去重、仅在 license hash 变化时开 Issue，或降为每日摘要。
+- 漏报：`license-hashes.json` 7/29 来源 `knownHashes` 为空（如 `gf-noto-sans-sc`、`gf-notoserifsc`）；monitor 按 `evidence.sourceId === source.id` 取基线，而 OFL 文本按内容 hash 去重只归属首个抓取来源，共享来源失去基线 → `changed` 恒为 false。建议从候选 `evidenceIds` 聚合已知 hash。
+- 阈值调优：hash 变化连续 2 次不同值再开 PR（抗换行/空白扰动）；链接失效区分 404（立即）与 5xx/429（连续 2–3 次 + 指数退避）；release 只作信息性 Issue 并按 tag 去重；Actions 建 PR 失败当前只是 warning，需人工核查（见 T4 报告 F2）。
