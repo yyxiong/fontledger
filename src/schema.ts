@@ -32,6 +32,21 @@ export const UsageDimension = z.enum([
 
 export const FontFormat = z.enum(['ttf', 'otf', 'woff', 'woff2', 'other']);
 
+// 冲突分类见 datasets/imports/conflict-taxonomy.md；冲突是保留的事实，不是法律结论。
+export const ConflictType = z.enum([
+  'source_mismatch',
+  'license_revision',
+  'license_change',
+  'additional_terms',
+  'file_level',
+]);
+
+export const ConflictMeta = z.object({
+  type: ConflictType,
+  // 差异点与适用版本/commit；normalize 会并入冲突规则的 conditions。
+  note: z.string().min(1),
+});
+
 export const SourceType = z.enum([
   'official_site',
   'github_release',
@@ -72,6 +87,8 @@ export const SourceRecord = z.object({
   version: z.string().nullable().optional(),
   // 同一来源的历史授权 revision URL（L5 冲突复核）；fetch 与当前 licenseUrl 一并抓取并关联证据。
   licenseHistory: z.array(z.string().min(1)).optional(),
+  // 声明冲突类型与差异说明；仅当 licenseHistory 产生多个 contentHash 时生效。
+  conflict: ConflictMeta.optional(),
   tags: z.array(z.string()).default([]),
 });
 
@@ -97,6 +114,8 @@ export const CandidateRecord = z.object({
   evidenceIds: z.array(z.string()).optional(),
   // 从 source 继承的历史 revision URL；fetch 额外抓取以保留矛盾证据。
   licenseHistory: z.array(z.string().min(1)).optional(),
+  // 从 source 继承的冲突类型与说明。
+  conflict: ConflictMeta.optional(),
   discoveredAt: z.string().min(1),
 });
 
@@ -160,6 +179,8 @@ export const FontVersionRecord = z.object({
   releasedAt: z.string().optional(),
   sourceType: SourceType,
   verificationStatus: VerificationStatus,
+  // conflicting 版本必填（validate 强制）；记录冲突类型与差异说明。
+  conflict: ConflictMeta.optional(),
   evidenceIds: z.array(z.string()),
   createdAt: z.string().min(1),
 });
@@ -198,6 +219,8 @@ export const LicenseRecord = z.object({
 export const UsageRuleRecord = z.object({
   id: z.string().min(1),
   fontVersionId: z.string().min(1),
+  // 可选：文件级规则优先于版本级规则；引用必须属于同一版本。
+  fontFileId: z.string().min(1).optional(),
   licenseId: z.string().min(1),
   dimension: UsageDimension,
   status: RuleStatus,
@@ -213,11 +236,13 @@ export const ManifestRecord = z.object({
   lastCleanedAt: z.string().nullable(),
   // 数据集内容聚合 hash；内容不变时 lastCleanedAt 保持不变（可复现输出）。
   datasetHash: z.string().optional(),
-  // B7 指标：D1 来源可追溯占比、D2 版本/文件级绑定占比（目标 ≥80%）。
+  // B7 指标：D1 来源可追溯占比、D2 版本绑定占比、D2b 文件级绑定占比。
   metrics: z
     .object({
       d1SourceTraceability: z.number().min(0).max(1),
       d2VersionBinding: z.number().min(0).max(1),
+      // deep 版本中至少有一个 FontFile 记录的比例。
+      d2bFileBinding: z.number().min(0).max(1).optional(),
     })
     .optional(),
   sourcesPinned: z.number().int().nonnegative(),

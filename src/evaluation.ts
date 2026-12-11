@@ -11,12 +11,16 @@ export interface GoldenCaseInput {
   expectedLicense: string;
   repositoryCommit: string;
   licenseTexts: string[];
+  conflict?: { type: string; note: string };
 }
 
 export interface GoldenCaseExpect {
   verificationStatus?: string;
   ruleVersion?: string;
   ruleStatus?: Record<string, string>;
+  // 冲突样例：版本 conflict.type 必须匹配，且每条规则 conditions 包含指定片段。
+  conflictType?: string;
+  ruleConditionsInclude?: string[];
   license?: { spdxId?: string | null; licenseRef?: string };
 }
 
@@ -91,6 +95,7 @@ async function runCase(testCase: GoldenCase, temp: string): Promise<CaseResult> 
         tags: [],
         discoveredAt: '2026-12-03T00:00:00.000Z',
         ...(evidenceIds.length > 0 ? { evidenceIds } : {}),
+        ...(testCase.input.conflict ? { conflict: testCase.input.conflict } : {}),
       },
     ]);
 
@@ -116,6 +121,22 @@ async function runCase(testCase: GoldenCase, temp: string): Promise<CaseResult> 
         const mismatch = rules.filter((rule) => rule.ruleVersion !== testCase.expect.ruleVersion);
         if (mismatch.length > 0) {
           failures.push(`${mismatch.length} rule(s) not ${testCase.expect.ruleVersion}`);
+        }
+      }
+      if (testCase.expect.conflictType) {
+        const type = (version.conflict as { type?: string } | undefined)?.type;
+        if (type !== testCase.expect.conflictType) {
+          failures.push(
+            `conflict.type: expected ${testCase.expect.conflictType}, got ${String(type)}`,
+          );
+        }
+      }
+      for (const fragment of testCase.expect.ruleConditionsInclude ?? []) {
+        const missing = rules.filter(
+          (rule) => !(rule.conditions as string[] | undefined)?.some((line) => line.includes(fragment)),
+        );
+        if (missing.length > 0) {
+          failures.push(`${missing.length} rule(s) missing condition fragment "${fragment}"`);
         }
       }
       for (const [dimension, expected] of Object.entries(testCase.expect.ruleStatus ?? {})) {

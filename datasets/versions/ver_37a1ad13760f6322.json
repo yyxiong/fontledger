@@ -1,4 +1,8 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ.",
+    "type": "license_revision"
+  },
   "createdAt": "2026-12-03T08:41:24.194Z",
   "evidenceIds": [
     "ev_1c05c68c34f9708415aada51",

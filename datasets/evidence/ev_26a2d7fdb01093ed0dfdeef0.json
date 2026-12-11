@@ -1,0 +1,21 @@
+{
+  "contentHash": "26a2d7fdb01093ed0dfdeef073ee755bcd39bb0ccea4437a1b84a584dd275c81",
+  "finalUrl": "https://canonical.com/legal/trademarks",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ee3565ed281a95bb"
+  ],
+  "id": "ev_26a2d7fdb01093ed0dfdeef0",
+  "licenseIds": [
+    "lic_e2fa4904b3f81791"
+  ],
+  "notes": "Historical license revision declared in source.licenseHistory (text/html; charset=utf-8); full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:18:27.534Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-ubuntu-ufl",
+  "sourceType": "license_file",
+  "sourceUrl": "https://canonical.com/legal/trademarks",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

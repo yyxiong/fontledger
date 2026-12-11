@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+    "type": "source_mismatch"
+  },
   "createdAt": "2026-12-03T07:50:29.875Z",
   "evidenceIds": [
+    "ev_262481e844521b326f5ecd05",
     "ev_5b9321a4298cfeb6b3435416"
   ],
   "fontFamilyId": "fam_bba6147401abc7bc",
   "id": "ver_20787a41ea708b34",
   "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

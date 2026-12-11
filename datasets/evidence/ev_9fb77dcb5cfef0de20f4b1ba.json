@@ -1,0 +1,22 @@
+{
+  "contentHash": "9fb77dcb5cfef0de20f4b1ba296e3127320bcd7cc408ded5f61cd884f7bbb4dc",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/113bac0943d5b85dcc6c2c01b48fae88d4b5c52a/ofl/roboto/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_30ce7c9121bd7806"
+  ],
+  "id": "ev_9fb77dcb5cfef0de20f4b1ba",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Historical license revision declared in source.licenseHistory (text/plain; charset=utf-8); full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:18:26.538Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-roboto",
+  "sourceRevision": "113bac0943d5b85dcc6c2c01b48fae88d4b5c52a",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/113bac0943d5b85dcc6c2c01b48fae88d4b5c52a/ofl/roboto/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

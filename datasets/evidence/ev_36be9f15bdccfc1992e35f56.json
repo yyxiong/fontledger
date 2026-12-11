@@ -1,0 +1,22 @@
+{
+  "contentHash": "36be9f15bdccfc1992e35f56123723652e8a31e753b8d8caafab97a8d53e8693",
+  "finalUrl": "https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9c3cfa73ea934d75"
+  ],
+  "id": "ev_36be9f15bdccfc1992e35f56",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Historical license revision declared in source.licenseHistory (text/plain; charset=utf-8); full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:18:47.548Z",
+  "rights": "third-party-original",
+  "sourceId": "rsms-inter@4.1",
+  "sourceRevision": "3b1fffade1473f20f2558733fbd218f4580fc7c3",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

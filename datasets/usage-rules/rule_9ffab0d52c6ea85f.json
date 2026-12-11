@@ -1,5 +1,11 @@
 {
-  "conditions": [],
+  "conditions": [
+    "Conflict type: license_revision.",
+    "Note: Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ.",
+    "Pinned repository commit: 2894aab31764f10f29c421bdfd2340d3b382d384.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt (sha256 1c05c68c34f9).",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt (sha256 5e0da210fb04, revision beff1d8226e598dfaf06f9f8312c01021f70e9d2)."
+  ],
   "dimension": "desktop_software",
   "evidenceIds": [
     "ev_1c05c68c34f9708415aada51",

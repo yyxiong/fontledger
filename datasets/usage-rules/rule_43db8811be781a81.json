@@ -1,15 +1,21 @@
 {
   "conditions": [
-    "Subject to OFL-1.1 and Reserved Font Names."
+    "Conflict type: license_revision.",
+    "Note: Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar.",
+    "Applicable font version: 4.1.",
+    "Pinned repository commit: e3a3d4c57d5ecc01453a575621882a384c1995a3.",
+    "Evidence: https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt (sha256 36be9f15bdcc, revision 3b1fffade1473f20f2558733fbd218f4580fc7c3).",
+    "Evidence: https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt (sha256 262481e84452, revision e3a3d4c57d5ecc01453a575621882a384c1995a3)."
   ],
   "dimension": "logo_branding",
   "evidenceIds": [
-    "ev_262481e844521b326f5ecd05"
+    "ev_262481e844521b326f5ecd05",
+    "ev_36be9f15bdccfc1992e35f56"
   ],
   "fontVersionId": "ver_9c3cfa73ea934d75",
   "id": "rule_43db8811be781a81",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

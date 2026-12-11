@@ -1,0 +1,32 @@
+{
+  "id": "case-conflict-license-change",
+  "description": "授权种类从 Apache-2.0 变为 OFL-1.1 → license_change 冲突（高风险）",
+  "input": {
+    "sourceId": "eval-conflict-change",
+    "name": "Changed Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "7777777777777777777777777777777777777777",
+    "licenseTexts": [
+      "Apache License Version 2.0, January 2004. Licensed under the Apache License, Version 2.0.",
+      "SIL Open Font License Version 1.1. This Font Software is licensed under the SIL Open Font License."
+    ],
+    "conflict": {
+      "type": "license_change",
+      "note": "Earlier revision used Apache-2.0; current revision uses OFL-1.1."
+    }
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "conflict-v1",
+    "ruleStatus": {
+      "commercial_website": "conflicting",
+      "redistribution": "conflicting",
+      "standalone_resale": "conflicting"
+    },
+    "conflictType": "license_change",
+    "ruleConditionsInclude": [
+      "Conflict type: license_change.",
+      "Note: Earlier revision used Apache-2.0; current revision uses OFL-1.1."
+    ]
+  }
+}

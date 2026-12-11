@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin.",
+    "type": "license_revision"
+  },
   "createdAt": "2026-12-03T08:44:18.856Z",
   "evidenceIds": [
-    "ev_8b7141c03fa4f8d44e6345d5"
+    "ev_8b7141c03fa4f8d44e6345d5",
+    "ev_c54957d55e7c9e66c28e474c"
   ],
   "fontFamilyId": "fam_2438d67cd4e99454",
   "id": "ver_970d810a49c0acf6",
   "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

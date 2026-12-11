@@ -1,15 +1,20 @@
 {
   "conditions": [
-    "Subject to OFL-1.1 and Reserved Font Names."
+    "Conflict type: license_revision.",
+    "Note: Google Fonts OFL.txt copyright line changed from Google 2012 to Noto Project Authors 2022; the Reserved Font Name wording also differs. The earlier revision text is content-identical to the shared Noto OFL revision ingested for Noto Sans SC.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthai/OFL.txt (sha256 2e98fd23a52d, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb).",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt (sha256 5e0da210fb04, revision beff1d8226e598dfaf06f9f8312c01021f70e9d2)."
   ],
   "dimension": "commercial_website",
   "evidenceIds": [
-    "ev_2e98fd23a52d253db8612cd5"
+    "ev_2e98fd23a52d253db8612cd5",
+    "ev_5e0da210fb04058a8c008798"
   ],
   "fontVersionId": "ver_990cbf06a4fa7390",
   "id": "rule_e4b97f9fb8a9abc2",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

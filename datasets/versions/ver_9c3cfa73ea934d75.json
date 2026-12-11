@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar.",
+    "type": "license_revision"
+  },
   "createdAt": "2026-12-03T08:35:33.683Z",
   "evidenceIds": [
-    "ev_262481e844521b326f5ecd05"
+    "ev_262481e844521b326f5ecd05",
+    "ev_36be9f15bdccfc1992e35f56"
   ],
   "fontFamilyId": "fam_bba6147401abc7bc",
   "id": "ver_9c3cfa73ea934d75",
   "repositoryCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": "4.1"
 }

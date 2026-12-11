@@ -1,0 +1,22 @@
+{
+  "contentHash": "c54957d55e7c9e66c28e474cd39de75dc044e8f69056788cae44eb78841ceef1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_970d810a49c0acf6"
+  ],
+  "id": "ev_c54957d55e7c9e66c28e474c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Historical license revision declared in source.licenseHistory (text/plain; charset=utf-8); full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:18:26.503Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-montserrat",
+  "sourceRevision": "90abd17b4f97671435798b6147b698aa9087612f",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

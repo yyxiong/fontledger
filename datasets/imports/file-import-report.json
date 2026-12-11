@@ -1,0 +1,15 @@
+{
+  "failures": [
+    {
+      "family": "DejaVu Sans",
+      "reason": "no font files found",
+      "versionId": "ver_28fdfd09115a3ab1"
+    }
+  ],
+  "generatedAt": "2026-12-11T07:09:38.836Z",
+  "recordsTotal": 107,
+  "recordsWritten": 0,
+  "skipped": 46,
+  "totalBytes": 0,
+  "versionsProcessed": 47
+}

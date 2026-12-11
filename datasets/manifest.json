@@ -1,16 +1,17 @@
 {
-  "datasetHash": "822539da427a44693ce0334e8633e14b219fe028b485ce398378dd509b402ae9",
-  "lastCleanedAt": "2026-12-11T03:29:15.164Z",
+  "datasetHash": "1ec02b64a6e72efeaed90ff521e4c30d5152a759bf931ce920692d3f75363dd7",
+  "lastCleanedAt": "2026-12-11T07:18:52.321Z",
   "metrics": {
     "d1SourceTraceability": 1,
-    "d2VersionBinding": 1
+    "d2VersionBinding": 1,
+    "d2bFileBinding": 0.9787
   },
   "notes": "由 npm run normalize / release 更新；上游 commit 与核验日期逐条记录在 sources.json 与 evidence 中。",
   "pipelineVersion": "0.1.0",
   "records": {
-    "evidence": 1455,
+    "evidence": 1463,
     "families": 1906,
-    "files": 0,
+    "files": 107,
     "licenses": 5,
     "usageRules": 21021,
     "versions": 1911

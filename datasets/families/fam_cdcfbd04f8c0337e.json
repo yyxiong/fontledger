@@ -5,7 +5,7 @@
   "id": "fam_cdcfbd04f8c0337e",
   "name": "Noto Sans TC",
   "normalizedName": "noto sans tc",
-  "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+TC",
+  "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
   "popularity": 45,
   "repositoryUrl": "https://github.com/notofonts/noto-cjk",
   "rights": "own-cc0",
@@ -16,5 +16,5 @@
     "sans-serif"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T03:28:17.344Z"
+  "updatedAt": "2026-12-11T07:18:52.321Z"
 }

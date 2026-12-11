@@ -1,15 +1,21 @@
 {
   "conditions": [
-    "Modified versions must respect Reserved Font Names and remain under OFL-1.1."
+    "Conflict type: license_change.",
+    "Note: LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+    "Applicable font version: 2.005.",
+    "Pinned repository commit: 6c709ca72d3d7c46ab42ebecc1a26e7d69595a37.",
+    "Evidence: https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt (sha256 2ca6fada3697, revision f25136e6c310c99be8354d447b7e17404075415f).",
+    "Evidence: https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt (sha256 fcac737e761e)."
   ],
   "dimension": "modification",
   "evidenceIds": [
+    "ev_2ca6fada369794fb76573c24",
     "ev_fcac737e761ec63dbfbdce11"
   ],
   "fontVersionId": "ver_8ea659a1d0bfd670",
   "id": "rule_6d77af98cb61851d",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

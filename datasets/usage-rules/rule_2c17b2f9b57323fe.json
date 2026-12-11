@@ -1,15 +1,20 @@
 {
   "conditions": [
-    "Subject to OFL-1.1 and Reserved Font Names."
+    "Conflict type: source_mismatch.",
+    "Note: Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt (sha256 5b9321a4298c).",
+    "Evidence: https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt (sha256 262481e84452, revision e3a3d4c57d5ecc01453a575621882a384c1995a3)."
   ],
   "dimension": "logo_branding",
   "evidenceIds": [
+    "ev_262481e844521b326f5ecd05",
     "ev_5b9321a4298cfeb6b3435416"
   ],
   "fontVersionId": "ver_20787a41ea708b34",
   "id": "rule_2c17b2f9b57323fe",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

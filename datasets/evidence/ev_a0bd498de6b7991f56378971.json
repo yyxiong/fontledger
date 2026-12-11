@@ -1,0 +1,22 @@
+{
+  "contentHash": "a0bd498de6b7991f563789715e3cf9f9a77860b6bb5b2c2b072fb3bb36361008",
+  "finalUrl": "https://raw.githubusercontent.com/google/material-design-icons/95c4d7afc1909d357a81ec5bfe43f1228342771d/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6e210309d120aea4"
+  ],
+  "id": "ev_a0bd498de6b7991f56378971",
+  "licenseIds": [
+    "lic_2bf54efcbd095675"
+  ],
+  "notes": "Historical license revision declared in source.licenseHistory (text/plain; charset=utf-8); full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:18:47.526Z",
+  "rights": "third-party-original",
+  "sourceId": "google-material-icons",
+  "sourceRevision": "95c4d7afc1909d357a81ec5bfe43f1228342771d",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/material-design-icons/95c4d7afc1909d357a81ec5bfe43f1228342771d/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

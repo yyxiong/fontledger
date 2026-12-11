@@ -1,13 +1,20 @@
 {
-  "conditions": [],
+  "conditions": [
+    "Conflict type: additional_terms.",
+    "Note: Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+    "Pinned repository commit: 9b5d1b2ffeec20c7b46aa89c0223d783c02762cf.",
+    "Evidence: https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE (sha256 6b07a2a6b192, revision 358190f40e90e1b633b7a93f6a4b0da33d2b8cdd).",
+    "Evidence: https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE (sha256 7a083b136e64, revision 9b5d1b2ffeec20c7b46aa89c0223d783c02762cf)."
+  ],
   "dimension": "redistribution",
   "evidenceIds": [
+    "ev_6b07a2a6b192d39baeca18f3",
     "ev_7a083b136e64d064794c3419"
   ],
   "fontVersionId": "ver_28fdfd09115a3ab1",
   "id": "rule_a84c4a1a825306ef",
   "licenseId": "lic_c8b5b89a05aae37e",
   "reviewedAt": null,
-  "ruleVersion": "unknown-v1",
-  "status": "unknown"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

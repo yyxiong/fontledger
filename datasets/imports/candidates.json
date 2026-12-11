@@ -1,14 +1,23 @@
 [
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+      "type": "source_mismatch"
+    },
     "discoveredAt": "2026-12-03T02:39:25.517Z",
     "evidenceIds": [
-      "ev_5b9321a4298cfeb6b3435416"
+      "ev_5b9321a4298cfeb6b3435416",
+      "ev_262481e844521b326f5ecd05"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_58f2aca0f0d66afe",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt",
     "name": "Inter",
+    "officialUrl": "https://fonts.google.com/specimen/Inter",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-inter",
@@ -26,6 +35,7 @@
     "id": "cand_cd49a8aaadcf82e1",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssc/OFL.txt",
     "name": "Noto Sans SC",
+    "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-noto-sans-sc",
@@ -34,6 +44,10 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:41:18.594Z",
     "evidenceIds": [
       "ev_1c05c68c34f9708415aada51",
@@ -47,6 +61,7 @@
     ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt",
     "name": "Noto Sans SC",
+    "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
     "repositoryCommit": "2894aab31764f10f29c421bdfd2340d3b382d384",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-noto-sans-sc@revision-review",
@@ -58,15 +73,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+      "type": "source_mismatch"
+    },
     "discoveredAt": "2026-12-03T02:39:25.519Z",
     "evidenceIds": [
-      "ev_1c05c68c34f9708415aada51"
+      "ev_1c05c68c34f9708415aada51",
+      "ev_6a73f9541c2de74158c0e7cf"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_098168f61fd1dc37",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt",
     "name": "Noto Sans TC",
+    "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+TC",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-noto-sans-tc",
@@ -75,15 +99,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+      "type": "license_change"
+    },
     "discoveredAt": "2026-12-03T08:35:29.269Z",
     "evidenceIds": [
-      "ev_fcac737e761ec63dbfbdce11"
+      "ev_fcac737e761ec63dbfbdce11",
+      "ev_2ca6fada369794fb76573c24"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Adobe",
     "id": "cand_4a73d2c5bbd90a1b",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt",
     "name": "Source Han Sans",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
     "repositoryCommit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
     "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
     "sourceId": "adobe-source-han-sans",
@@ -101,6 +134,7 @@
     "id": "cand_e4a300c0f565fe8c",
     "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a69eda09a2fb57836e055bddb0a9a61b162ad1e6/LICENSE.txt",
     "name": "Source Han Sans",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.001R",
     "repositoryCommit": "a69eda09a2fb57836e055bddb0a9a61b162ad1e6",
     "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
     "sourceId": "adobe-source-han-sans@2.001",
@@ -112,15 +146,24 @@
     "version": "2.001"
   },
   {
+    "conflict": {
+      "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:35:29.270Z",
     "evidenceIds": [
-      "ev_262481e844521b326f5ecd05"
+      "ev_262481e844521b326f5ecd05",
+      "ev_36be9f15bdccfc1992e35f56"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Rasmus Andersson",
     "id": "cand_f6428ef60d5beed0",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
     "name": "Inter",
+    "officialUrl": "https://github.com/rsms/inter/releases/tag/v4.1",
     "repositoryCommit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
     "repositoryUrl": "https://github.com/rsms/inter",
     "sourceId": "rsms-inter@4.1",
@@ -141,6 +184,7 @@
     "id": "cand_41dca66c886f0db1",
     "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
     "name": "Noto Sans SC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
     "repositoryCommit": "523d033d6cb47f4a80c58a35753646f5c3608a78",
     "repositoryUrl": "https://github.com/notofonts/noto-cjk",
     "sourceId": "notofonts-noto-sans-sc@2.004",
@@ -161,6 +205,7 @@
     "id": "cand_84536f0acdc321e6",
     "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
     "name": "Noto Sans TC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
     "repositoryCommit": "523d033d6cb47f4a80c58a35753646f5c3608a78",
     "repositoryUrl": "https://github.com/notofonts/noto-cjk",
     "sourceId": "notofonts-noto-sans-tc@2.004",
@@ -181,6 +226,7 @@
     "id": "cand_a94a1b329fe9f3dd",
     "licenseUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/LICENSE.txt",
     "name": "IBM Plex Sans",
+    "officialUrl": "https://github.com/IBM/plex",
     "repositoryCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
     "repositoryUrl": "https://github.com/IBM/plex",
     "sourceId": "ibm-plex-sans",
@@ -192,15 +238,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+      "type": "additional_terms"
+    },
     "discoveredAt": "2026-12-03T08:38:09.382Z",
     "evidenceIds": [
-      "ev_7a083b136e64d064794c3419"
+      "ev_7a083b136e64d064794c3419",
+      "ev_6b07a2a6b192d39baeca18f3"
     ],
     "expectedLicense": "DejaVu Font License",
     "foundry": "DejaVu community (Bitstream Vera derivative)",
     "id": "cand_2f0ccd739486e6b3",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
     "name": "DejaVu Sans",
+    "officialUrl": "https://dejavu-fonts.github.io/",
     "repositoryCommit": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
     "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
     "sourceId": "dejavu-sans",
@@ -212,15 +267,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+      "type": "license_change"
+    },
     "discoveredAt": "2026-12-03T08:38:09.382Z",
     "evidenceIds": [
-      "ev_58d1e17ffe5109a7ae296caa"
+      "ev_58d1e17ffe5109a7ae296caa",
+      "ev_a0bd498de6b7991f56378971"
     ],
     "expectedLicense": "Apache-2.0",
     "foundry": "Google",
     "id": "cand_2a14d34b37991937",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/material-design-icons/95c4d7afc1909d357a81ec5bfe43f1228342771d/LICENSE"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE",
     "name": "Material Icons",
+    "officialUrl": "https://fonts.google.com/icons",
     "repositoryCommit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
     "repositoryUrl": "https://github.com/google/material-design-icons",
     "sourceId": "google-material-icons",
@@ -241,6 +305,7 @@
     "id": "cand_974e3554f70912e8",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifsc/OFL.txt",
     "name": "Noto Serif SC",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Serif+SC",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notoserifsc",
@@ -261,6 +326,7 @@
     "id": "cand_a60b7f83c9a4dda5",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoseriftc/OFL.txt",
     "name": "Noto Serif TC",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Serif+TC",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notoseriftc",
@@ -272,15 +338,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
+      "type": "source_mismatch"
+    },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_1c05c68c34f9708415aada51"
+      "ev_1c05c68c34f9708415aada51",
+      "ev_6a73f9541c2de74158c0e7cf"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_0e3ae4975c3cf55c",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskr/OFL.txt",
     "name": "Noto Sans KR",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Sans+KR",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notosanskr",
@@ -301,6 +376,7 @@
     "id": "cand_73776816fc0afa89",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifjp/OFL.txt",
     "name": "Noto Serif JP",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Serif+JP",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notoserifjp",
@@ -312,15 +388,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt copyright line changed from Google 2012 to Noto Project Authors 2022; the Reserved Font Name wording also differs. The earlier revision text is content-identical to the shared Noto OFL revision ingested for Noto Sans SC.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_2e98fd23a52d253db8612cd5"
+      "ev_2e98fd23a52d253db8612cd5",
+      "ev_5e0da210fb04058a8c008798"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_90d56c0e528cdce1",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/a559a6efcfed22bf50219f52ecefcf20b9522408/ofl/notosansthai/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthai/OFL.txt",
     "name": "Noto Sans Thai",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Sans+Thai",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notosansthai",
@@ -341,6 +426,7 @@
     "id": "cand_89c3a54e190c2757",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansarabic/OFL.txt",
     "name": "Noto Sans Arabic",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Sans+Arabic",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notosansarabic",
@@ -361,6 +447,7 @@
     "id": "cand_0a60434e1278b504",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanshebrew/OFL.txt",
     "name": "Noto Sans Hebrew",
+    "officialUrl": "https://fonts.google.com/specimen/Noto+Sans+Hebrew",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-notosanshebrew",
@@ -372,15 +459,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_061402327a96aadb0bfb694a"
+      "ev_061402327a96aadb0bfb694a",
+      "ev_9fb77dcb5cfef0de20f4b1ba"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_fe5279e69982cea5",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/113bac0943d5b85dcc6c2c01b48fae88d4b5c52a/ofl/roboto/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/OFL.txt",
     "name": "Roboto",
+    "officialUrl": "https://fonts.google.com/specimen/Roboto",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-roboto",
@@ -400,6 +496,7 @@
     "id": "cand_3f2b0f3c017ae47a",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OFL.txt",
     "name": "Open Sans",
+    "officialUrl": "https://fonts.google.com/specimen/Open+Sans",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-opensans",
@@ -419,6 +516,7 @@
     "id": "cand_391ce71fb920aeae",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lato/OFL.txt",
     "name": "Lato",
+    "officialUrl": "https://fonts.google.com/specimen/Lato",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-lato",
@@ -429,15 +527,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_8b7141c03fa4f8d44e6345d5"
+      "ev_8b7141c03fa4f8d44e6345d5",
+      "ev_c54957d55e7c9e66c28e474c"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_e7d0d66c33ddd717",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt",
     "name": "Montserrat",
+    "officialUrl": "https://fonts.google.com/specimen/Montserrat",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-montserrat",
@@ -449,15 +556,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_566be814f8e96e93dfa16101"
+      "ev_566be814f8e96e93dfa16101",
+      "ev_04121cc1103e6000878792da"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_7d500568ee090428",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt",
     "name": "Playfair Display",
+    "officialUrl": "https://fonts.google.com/specimen/Playfair+Display",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-playfairdisplay",
@@ -469,15 +585,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "Google Fonts OFL.txt copyright attribution changed from Mozilla/Telefónica to Fira Code Project Authors.",
+      "type": "license_revision"
+    },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_926041dac670e6922505e35a"
+      "ev_926041dac670e6922505e35a",
+      "ev_8f24842e9174beda18a556c2"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "cand_2d3f32c8f75e63cb",
+    "licenseHistory": [
+      "https://raw.githubusercontent.com/google/fonts/a5b584e16d11b7895a12dcd87055ae3923476803/ofl/firacode/OFL.txt"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firacode/OFL.txt",
     "name": "Fira Code",
+    "officialUrl": "https://fonts.google.com/specimen/Fira+Code",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-firacode",
@@ -497,6 +622,7 @@
     "id": "cand_5002b1f6ee688c68",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jetbrainsmono/OFL.txt",
     "name": "JetBrains Mono",
+    "officialUrl": "https://fonts.google.com/specimen/JetBrains+Mono",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-jetbrainsmono",
@@ -516,6 +642,7 @@
     "id": "cand_1382933875e23242",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/OFL.txt",
     "name": "Source Code Pro",
+    "officialUrl": "https://fonts.google.com/specimen/Source+Code+Pro",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-sourcecodepro",
@@ -535,6 +662,7 @@
     "id": "cand_a4a0fb705fafb05c",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mashanzheng/OFL.txt",
     "name": "Ma Shan Zheng",
+    "officialUrl": "https://fonts.google.com/specimen/Ma+Shan+Zheng",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-mashanzheng",
@@ -555,6 +683,7 @@
     "id": "cand_8757ed1d296442bc",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolqingkehuangyou/OFL.txt",
     "name": "ZCOOL QingKe HuangYou",
+    "officialUrl": "https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-zcoolqingkehuangyou",
@@ -566,15 +695,24 @@
     "version": null
   },
   {
+    "conflict": {
+      "note": "UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
+      "type": "additional_terms"
+    },
     "discoveredAt": "2026-12-07T05:43:08.710Z",
     "evidenceIds": [
-      "ev_2f0015108d68627bd788d313"
+      "ev_2f0015108d68627bd788d313",
+      "ev_26a2d7fdb01093ed0dfdeef0"
     ],
     "expectedLicense": "Ubuntu Font License",
     "foundry": "Dalton Maag / Canonical",
     "id": "cand_e8f753e9b6b50258",
+    "licenseHistory": [
+      "https://canonical.com/legal/trademarks"
+    ],
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ufl/ubuntu/UFL.txt",
     "name": "Ubuntu",
+    "officialUrl": "https://fonts.google.com/specimen/Ubuntu",
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "gf-ubuntu-ufl",

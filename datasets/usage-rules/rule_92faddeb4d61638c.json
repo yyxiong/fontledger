@@ -1,13 +1,20 @@
 {
-  "conditions": [],
+  "conditions": [
+    "Conflict type: additional_terms.",
+    "Note: UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://canonical.com/legal/trademarks (sha256 26a2d7fdb010).",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ufl/ubuntu/UFL.txt (sha256 2f0015108d68, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb)."
+  ],
   "dimension": "redistribution",
   "evidenceIds": [
+    "ev_26a2d7fdb01093ed0dfdeef0",
     "ev_2f0015108d68627bd788d313"
   ],
   "fontVersionId": "ver_ee3565ed281a95bb",
   "id": "rule_92faddeb4d61638c",
   "licenseId": "lic_e2fa4904b3f81791",
   "reviewedAt": null,
-  "ruleVersion": "unknown-v1",
-  "status": "unknown"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

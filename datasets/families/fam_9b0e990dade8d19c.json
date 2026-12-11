@@ -5,6 +5,7 @@
   "id": "fam_9b0e990dade8d19c",
   "name": "Material Icons",
   "normalizedName": "material icons",
+  "officialUrl": "https://fonts.google.com/icons",
   "repositoryUrl": "https://github.com/google/material-design-icons",
   "rights": "own-cc0",
   "tags": [
@@ -12,5 +13,5 @@
     "icon-font"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T03:28:17.344Z"
+  "updatedAt": "2026-12-11T07:18:52.321Z"
 }

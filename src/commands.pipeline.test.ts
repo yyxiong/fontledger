@@ -318,26 +318,44 @@ describe('normalize A0 behavior', () => {
     });
     const candidates = JSON.parse(
       await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'),
-    ) as Array<{ evidenceIds?: string[] }>;
+    ) as Array<{ evidenceIds?: string[]; conflict?: Record<string, string> }>;
     candidates[0].evidenceIds = [
       `ev_${sha256(LICENSE_TEXT).slice(0, 24)}`,
       `ev_${secondHash.slice(0, 24)}`,
     ];
+    candidates[0].conflict = {
+      type: 'license_revision',
+      note: 'OFL copyright line changed between revisions.',
+    };
     await writeJson(join(temp, 'imports', 'candidates.json'), candidates);
     await normalize();
     const [version] = await readCollection<Record<string, unknown>>('versions');
     expect(version.verificationStatus).toBe('conflicting');
+    expect(version.conflict).toEqual({
+      type: 'license_revision',
+      note: 'OFL copyright line changed between revisions.',
+    });
     const conflicts = JSON.parse(
       await readFile(join(temp, 'changes', 'conflicts.json'), 'utf8'),
-    ) as Array<{ sourceId: string; hashes: string[] }>;
+    ) as Array<{ sourceId: string; type: string; note: string; evidenceIds: string[]; hashes: string[] }>;
     expect(conflicts).toHaveLength(1);
+    expect(conflicts[0]).toMatchObject({
+      sourceId: 'gf-test',
+      type: 'license_revision',
+      note: 'OFL copyright line changed between revisions.',
+    });
     expect(conflicts[0].hashes).toHaveLength(2);
-    // 冲突时不套 OFL 模板：规则进入 conflicting 一等状态（validate 要求 ≥2 证据）
+    expect(conflicts[0].evidenceIds).toHaveLength(2);
+    // 冲突时不套 OFL 模板：规则进入 conflicting 一等状态，conditions 说明差异与来源。
     const rules = await readCollection<Record<string, unknown>>('usage-rules');
     for (const rule of rules) {
       expect(rule.status).toBe('conflicting');
       expect(rule.ruleVersion).toBe('conflict-v1');
       expect((rule.evidenceIds as string[]).length).toBeGreaterThanOrEqual(2);
+      const conditions = rule.conditions as string[];
+      expect(conditions[0]).toBe('Conflict type: license_revision.');
+      expect(conditions.some((line) => line.includes('Pinned repository commit'))).toBe(true);
+      expect(conditions.filter((line) => line.startsWith('Evidence:'))).toHaveLength(2);
     }
   });
 
@@ -347,14 +365,36 @@ describe('normalize A0 behavior', () => {
     await metrics();
     const manifest = JSON.parse(
       await readFile(join(temp, 'manifest.json'), 'utf8'),
-    ) as { metrics?: { d1SourceTraceability: number; d2VersionBinding: number } };
+    ) as { metrics?: { d1SourceTraceability: number; d2VersionBinding: number; d2bFileBinding: number } };
     expect(manifest.metrics).toBeDefined();
     expect(manifest.metrics!.d1SourceTraceability).toBe(1);
     expect(manifest.metrics!.d2VersionBinding).toBe(1);
+    // 没有 FontFile 记录时，deep 版本的文件级绑定为 0。
+    expect(manifest.metrics!.d2bFileBinding).toBe(0);
     // 重跑 metrics：数值不变时 manifest 不变（可复现）
     const before = await readFile(join(temp, 'manifest.json'), 'utf8');
     await metrics();
     expect(await readFile(join(temp, 'manifest.json'), 'utf8')).toBe(before);
+  });
+
+  it('raises D2b when a deep version has a FontFile record', async () => {
+    await seedCandidate();
+    await normalize();
+    const [version] = await readCollection<{ id: string }>('versions');
+    await writeJson(join(temp, 'files', 'file_test.json'), {
+      id: 'file_test',
+      fontVersionId: version.id,
+      filename: 'TestSans-Regular.ttf',
+      format: 'ttf',
+      sourceUrl: `https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/testsans/TestSans-Regular.ttf`,
+      sha256: sha256('binary'),
+      fileSize: 6,
+    });
+    await metrics();
+    const manifest = JSON.parse(
+      await readFile(join(temp, 'manifest.json'), 'utf8'),
+    ) as { metrics?: { d2bFileBinding: number } };
+    expect(manifest.metrics!.d2bFileBinding).toBe(1);
   });
 
   it('marks untraceable evidence and lowers D1', async () => {
@@ -548,6 +588,40 @@ describe('A4 validate gates', () => {
     const result = await validate();
     expect(result.ok).toBe(false);
     expect(result.errors.join('\n')).toContain('conflicting');
+  });
+
+  it('rejects a conflicting rule whose evidence shares the same content hash', async () => {
+    await writeJson(join(temp, 'evidence', 'ev_g2.json'), {
+      id: 'ev_g2',
+      sourceId: 'src-g',
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/duplicate/OFL.txt',
+      contentHash: sha256('gate'),
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    await patchRule((rule) => {
+      rule.status = 'conflicting';
+      rule.evidenceIds = ['ev_g1', 'ev_g2'];
+      rule.conditions = ['Conflict type: license_revision.'];
+      rule.reviewedAt = null;
+    });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('distinct content hashes');
+  });
+
+  it('rejects a conflicting version without curated conflict metadata', async () => {
+    const files = await readdir(join(temp, 'versions'));
+    const path = join(temp, 'versions', files[0]);
+    const version = JSON.parse(await readFile(path, 'utf8')) as Record<string, unknown>;
+    await writeJson(path, { ...version, verificationStatus: 'conflicting' });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('curated conflict metadata');
   });
 
   it('rejects restricted rules without evidence', async () => {

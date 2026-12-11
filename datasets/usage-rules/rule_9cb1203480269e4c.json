@@ -1,15 +1,20 @@
 {
   "conditions": [
-    "Subject to OFL-1.1 and Reserved Font Names."
+    "Conflict type: license_revision.",
+    "Note: Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt (sha256 04121cc1103e, revision 90abd17b4f97671435798b6147b698aa9087612f).",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt (sha256 566be814f8e9, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb)."
   ],
   "dimension": "merchandise",
   "evidenceIds": [
+    "ev_04121cc1103e6000878792da",
     "ev_566be814f8e96e93dfa16101"
   ],
   "fontVersionId": "ver_a3f945c3393a706b",
   "id": "rule_9cb1203480269e4c",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

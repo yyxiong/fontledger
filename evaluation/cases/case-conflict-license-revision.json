@@ -1,0 +1,32 @@
+{
+  "id": "case-conflict-license-revision",
+  "description": "同一种 OFL-1.1 在两个 revision 间版权行变化 → license_revision 冲突",
+  "input": {
+    "sourceId": "eval-conflict-revision",
+    "name": "Revision Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "5555555555555555555555555555555555555555",
+    "licenseTexts": [
+      "Copyright 2017 Interface Project. This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "Copyright 2016 Inter Project. This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    ],
+    "conflict": {
+      "type": "license_revision",
+      "note": "Copyright holder and year changed between the two OFL revisions."
+    }
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "conflict-v1",
+    "ruleStatus": {
+      "commercial_website": "conflicting",
+      "standalone_resale": "conflicting"
+    },
+    "conflictType": "license_revision",
+    "ruleConditionsInclude": [
+      "Conflict type: license_revision.",
+      "Note: Copyright holder and year changed between the two OFL revisions.",
+      "Pinned repository commit: 5555555555555555555555555555555555555555."
+    ]
+  }
+}

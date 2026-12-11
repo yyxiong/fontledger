@@ -1,9 +1,226 @@
 [
   {
+    "evidenceIds": [
+      "ev_262481e844521b326f5ecd05",
+      "ev_5b9321a4298cfeb6b3435416"
+    ],
+    "familyId": "fam_bba6147401abc7bc",
+    "familyName": "Inter",
+    "hashes": [
+      "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    ],
+    "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+    "sourceId": "gf-inter",
+    "type": "source_mismatch",
+    "versionId": "ver_20787a41ea708b34"
+  },
+  {
+    "evidenceIds": [
+      "ev_6b07a2a6b192d39baeca18f3",
+      "ev_7a083b136e64d064794c3419"
+    ],
+    "familyId": "fam_72e548ffa107a6fd",
+    "familyName": "DejaVu Sans",
+    "hashes": [
+      "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    ],
+    "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+    "sourceId": "dejavu-sans",
+    "type": "additional_terms",
+    "versionId": "ver_28fdfd09115a3ab1"
+  },
+  {
+    "evidenceIds": [
+      "ev_061402327a96aadb0bfb694a",
+      "ev_9fb77dcb5cfef0de20f4b1ba"
+    ],
+    "familyId": "fam_2ec8c15143991b9f",
+    "familyName": "Roboto",
+    "hashes": [
+      "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+      "9fb77dcb5cfef0de20f4b1ba296e3127320bcd7cc408ded5f61cd884f7bbb4dc"
+    ],
+    "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
+    "sourceId": "gf-roboto",
+    "type": "license_revision",
+    "versionId": "ver_30ce7c9121bd7806"
+  },
+  {
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51",
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "familyId": "fam_17cdeb19f20df5e1",
+    "familyName": "Noto Sans KR",
+    "hashes": [
+      "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    ],
+    "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
+    "sourceId": "gf-notosanskr",
+    "type": "source_mismatch",
+    "versionId": "ver_3642b45242b2ea49"
+  },
+  {
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51",
+      "ev_5e0da210fb04058a8c008798"
+    ],
+    "familyId": "fam_3b22172e4ae52b21",
+    "familyName": "Noto Sans SC",
     "hashes": [
       "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
       "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
     ],
-    "sourceId": "gf-noto-sans-sc@revision-review"
+    "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ.",
+    "sourceId": "gf-noto-sans-sc@revision-review",
+    "type": "license_revision",
+    "versionId": "ver_37a1ad13760f6322"
+  },
+  {
+    "evidenceIds": [
+      "ev_8f24842e9174beda18a556c2",
+      "ev_926041dac670e6922505e35a"
+    ],
+    "familyId": "fam_577bd176dc9720ff",
+    "familyName": "Fira Code",
+    "hashes": [
+      "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd",
+      "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369"
+    ],
+    "note": "Google Fonts OFL.txt copyright attribution changed from Mozilla/Telefónica to Fira Code Project Authors.",
+    "sourceId": "gf-firacode",
+    "type": "license_revision",
+    "versionId": "ver_4f6502889b081bd6"
+  },
+  {
+    "evidenceIds": [
+      "ev_58d1e17ffe5109a7ae296caa",
+      "ev_a0bd498de6b7991f56378971"
+    ],
+    "familyId": "fam_9b0e990dade8d19c",
+    "familyName": "Material Icons",
+    "hashes": [
+      "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "a0bd498de6b7991f563789715e3cf9f9a77860b6bb5b2c2b072fb3bb36361008"
+    ],
+    "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+    "sourceId": "google-material-icons",
+    "type": "license_change",
+    "versionId": "ver_6e210309d120aea4"
+  },
+  {
+    "evidenceIds": [
+      "ev_2ca6fada369794fb76573c24",
+      "ev_fcac737e761ec63dbfbdce11"
+    ],
+    "familyId": "fam_f81fc7a020733d5c",
+    "familyName": "Source Han Sans",
+    "hashes": [
+      "2ca6fada369794fb76573c242ce196441a6c967a44f786124e00114361e2fc31",
+      "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2"
+    ],
+    "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+    "sourceId": "adobe-source-han-sans",
+    "type": "license_change",
+    "versionId": "ver_8ea659a1d0bfd670"
+  },
+  {
+    "evidenceIds": [
+      "ev_8b7141c03fa4f8d44e6345d5",
+      "ev_c54957d55e7c9e66c28e474c"
+    ],
+    "familyId": "fam_2438d67cd4e99454",
+    "familyName": "Montserrat",
+    "hashes": [
+      "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+      "c54957d55e7c9e66c28e474cd39de75dc044e8f69056788cae44eb78841ceef1"
+    ],
+    "note": "Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin.",
+    "sourceId": "gf-montserrat",
+    "type": "license_revision",
+    "versionId": "ver_970d810a49c0acf6"
+  },
+  {
+    "evidenceIds": [
+      "ev_2e98fd23a52d253db8612cd5",
+      "ev_5e0da210fb04058a8c008798"
+    ],
+    "familyId": "fam_2bfb91ddadffbd1a",
+    "familyName": "Noto Sans Thai",
+    "hashes": [
+      "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
+      "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    ],
+    "note": "Google Fonts OFL.txt copyright line changed from Google 2012 to Noto Project Authors 2022; the Reserved Font Name wording also differs. The earlier revision text is content-identical to the shared Noto OFL revision ingested for Noto Sans SC.",
+    "sourceId": "gf-notosansthai",
+    "type": "license_revision",
+    "versionId": "ver_990cbf06a4fa7390"
+  },
+  {
+    "evidenceIds": [
+      "ev_262481e844521b326f5ecd05",
+      "ev_36be9f15bdccfc1992e35f56"
+    ],
+    "familyId": "fam_bba6147401abc7bc",
+    "familyName": "Inter",
+    "hashes": [
+      "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "36be9f15bdccfc1992e35f56123723652e8a31e753b8d8caafab97a8d53e8693"
+    ],
+    "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar.",
+    "sourceId": "rsms-inter@4.1",
+    "type": "license_revision",
+    "versionId": "ver_9c3cfa73ea934d75"
+  },
+  {
+    "evidenceIds": [
+      "ev_04121cc1103e6000878792da",
+      "ev_566be814f8e96e93dfa16101"
+    ],
+    "familyId": "fam_b397e34b5b4daeee",
+    "familyName": "Playfair Display",
+    "hashes": [
+      "04121cc1103e6000878792da201584fc564f02442b74a77aafe4e8b543910960",
+      "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+    ],
+    "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017.",
+    "sourceId": "gf-playfairdisplay",
+    "type": "license_revision",
+    "versionId": "ver_a3f945c3393a706b"
+  },
+  {
+    "evidenceIds": [
+      "ev_1c05c68c34f9708415aada51",
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "familyId": "fam_cdcfbd04f8c0337e",
+    "familyName": "Noto Sans TC",
+    "hashes": [
+      "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    ],
+    "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+    "sourceId": "gf-noto-sans-tc",
+    "type": "source_mismatch",
+    "versionId": "ver_b62c46a2ed822691"
+  },
+  {
+    "evidenceIds": [
+      "ev_26a2d7fdb01093ed0dfdeef0",
+      "ev_2f0015108d68627bd788d313"
+    ],
+    "familyId": "fam_2b7e42dea8f5cba3",
+    "familyName": "Ubuntu",
+    "hashes": [
+      "26a2d7fdb01093ed0dfdeef073ee755bcd39bb0ccea4437a1b84a584dd275c81",
+      "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002"
+    ],
+    "note": "UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
+    "sourceId": "gf-ubuntu-ufl",
+    "type": "additional_terms",
+    "versionId": "ver_ee3565ed281a95bb"
   }
 ]

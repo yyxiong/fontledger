@@ -1,15 +1,20 @@
 {
   "conditions": [
-    "Subject to OFL-1.1 and Reserved Font Names."
+    "Conflict type: license_revision.",
+    "Note: Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt (sha256 c54957d55e7c, revision 90abd17b4f97671435798b6147b698aa9087612f).",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt (sha256 8b7141c03fa4, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb)."
   ],
   "dimension": "video",
   "evidenceIds": [
-    "ev_8b7141c03fa4f8d44e6345d5"
+    "ev_8b7141c03fa4f8d44e6345d5",
+    "ev_c54957d55e7c9e66c28e474c"
   ],
   "fontVersionId": "ver_970d810a49c0acf6",
   "id": "rule_dfedd417f894b97f",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

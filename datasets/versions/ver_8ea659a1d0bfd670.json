@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+    "type": "license_change"
+  },
   "createdAt": "2026-12-03T08:35:33.683Z",
   "evidenceIds": [
+    "ev_2ca6fada369794fb76573c24",
     "ev_fcac737e761ec63dbfbdce11"
   ],
   "fontFamilyId": "fam_f81fc7a020733d5c",
   "id": "ver_8ea659a1d0bfd670",
   "repositoryCommit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": "2.005"
 }

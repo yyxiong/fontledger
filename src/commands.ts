@@ -3,6 +3,7 @@ import { join, resolve } from 'node:path';
 import { ALL_SCHEMAS } from './schema.js';
 import type {
   Candidate,
+  Conflict,
   Evidence,
   Family,
   FontFile,
@@ -247,6 +248,7 @@ export async function discover(): Promise<void> {
       discoveredAt: previousDiscoveredAt.get(id) ?? now(),
       ...(carriedEvidence?.size ? { evidenceIds: [...carriedEvidence].sort() } : {}),
       ...(source.licenseHistory?.length ? { licenseHistory: source.licenseHistory } : {}),
+      ...(source.conflict ? { conflict: source.conflict } : {}),
     };
   });
 
@@ -732,6 +734,30 @@ export async function fetch(options: { force?: boolean; concurrency?: number } =
   );
 }
 
+// 冲突规则的说明：类型、差异点、适用版本/commit，以及每条证据的 URL + hash。
+// 不含抓取时间，避免重抓 evidence 时 normalize 输出漂移。
+function conflictRuleConditions(
+  candidate: Candidate,
+  conflict: Conflict,
+  sourceEvidence: Evidence[],
+): string[] {
+  const conditions = [`Conflict type: ${conflict.type}.`, `Note: ${conflict.note}`];
+  if (candidate.version) conditions.push(`Applicable font version: ${candidate.version}.`);
+  if (candidate.repositoryCommit) {
+    conditions.push(`Pinned repository commit: ${candidate.repositoryCommit}.`);
+  }
+  const ordered = [...sourceEvidence].sort(
+    (a, b) => a.sourceUrl.localeCompare(b.sourceUrl) || a.contentHash.localeCompare(b.contentHash),
+  );
+  for (const item of ordered) {
+    const revision = item.sourceRevision ? `, revision ${item.sourceRevision}` : '';
+    conditions.push(
+      `Evidence: ${item.sourceUrl} (sha256 ${item.contentHash.slice(0, 12)}${revision}).`,
+    );
+  }
+  return conditions;
+}
+
 export async function normalize(): Promise<void> {
   const candidates = (await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')))
     // 只对进入流水线（confirmed，旧数据无 status 视为 confirmed）的候选建记录。
@@ -743,6 +769,7 @@ export async function normalize(): Promise<void> {
   const previousFamilies = new Map((await loadCollection<Family>('families')).map((r) => [r.id, r]));
   const previousVersions = new Map((await loadCollection<Version>('versions')).map((r) => [r.id, r]));
   const previousLicenses = new Map((await loadCollection<License>('licenses')).map((r) => [r.id, r]));
+  const fontFiles = await loadCollection<FontFile>('files');
 
   const bySource = new Map<string, Evidence[]>();
   for (const item of evidence) {
@@ -755,7 +782,16 @@ export async function normalize(): Promise<void> {
   const versions = new Map<string, Version>();
   const licenses = new Map<string, License>();
   const rules: UsageRule[] = [];
-  const conflicts: Array<{ sourceId: string; hashes: string[] }> = [];
+  const conflicts: Array<{
+    sourceId: string;
+    familyId: string;
+    familyName: string;
+    versionId: string;
+    type: Conflict['type'];
+    note: string;
+    evidenceIds: string[];
+    hashes: string[];
+  }> = [];
   const catalogFamilyIds = new Set<string>();
   const catalogVersionIds = new Set<string>();
   const timestamp = now();
@@ -809,10 +845,21 @@ export async function normalize(): Promise<void> {
     const sourceEvidence = candidate.evidenceIds?.length
       ? evidence.filter((item) => candidate.evidenceIds!.includes(item.id))
       : bySource.get(candidate.sourceId) ?? [];
-    const hashes = [...new Set(sourceEvidence.map((item) => item.contentHash))];
+    const hashes = [...new Set(sourceEvidence.map((item) => item.contentHash))].sort();
     const isConflict = hashes.length > 1;
+    const conflictMeta = isConflict ? candidate.conflict : undefined;
     if (isConflict) {
-      conflicts.push({ sourceId: candidate.sourceId, hashes: hashes.sort() });
+      conflicts.push({
+        sourceId: candidate.sourceId,
+        familyId,
+        familyName,
+        versionId,
+        // validate 强制冲突版本必须带 curated 元数据；缺失时先留空以便门禁报错。
+        type: conflictMeta?.type ?? 'source_mismatch',
+        note: conflictMeta?.note ?? 'Conflict metadata missing; curation required.',
+        evidenceIds: sourceEvidence.map((item) => item.id).sort(),
+        hashes,
+      });
     }
 
     families.set(familyId, withStableTimestamp(
@@ -845,6 +892,7 @@ export async function normalize(): Promise<void> {
         repositoryCommit: candidate.repositoryCommit ?? null,
         sourceType: 'official_repository',
         verificationStatus: isConflict ? 'conflicting' : 'needs_review',
+        ...(conflictMeta ? { conflict: conflictMeta } : {}),
         evidenceIds: sourceEvidence.map((item) => item.id),
         createdAt: timestamp,
       } satisfies Version,
@@ -871,12 +919,15 @@ export async function normalize(): Promise<void> {
     // 没有真实字体元数据时不生成占位 File 记录；File 由字体扫描/显式导入产生。
 
     const useTemplate = licenseName.startsWith('OFL') && !isConflict && sourceEvidence.length > 0;
+    const conflictConditions = conflictMeta
+      ? conflictRuleConditions(candidate, conflictMeta, sourceEvidence)
+      : [];
     for (const dimension of DIMENSIONS) {
       const template = useTemplate
         ? OFL_TEMPLATE[dimension]
         : isConflict
-          // 冲突是一等状态：不允许推断为允许/禁止，等人工复核（validate 要求 ≥2 证据）。
-          ? ({ status: 'conflicting' as const, conditions: [] as string[] })
+          // 冲突是一等状态：不允许推断为允许/禁止，等人工复核（validate 要求 ≥2 证据且 hash 不同）。
+          ? { status: 'conflicting' as const, conditions: conflictConditions }
           : { status: 'unknown' as const, conditions: [] as string[] };
       rules.push({
         id: stableId('rule', [versionId, dimension]),
@@ -933,6 +984,9 @@ export async function normalize(): Promise<void> {
     await writeJson(join(catalogDir, 'versions.json'), catalogVersions);
     await writeJson(join(catalogDir, 'usage-rules.json'), catalogRules);
   }
+  conflicts.sort(
+    (a, b) => a.versionId.localeCompare(b.versionId) || a.sourceId.localeCompare(b.sourceId),
+  );
   await writeJson(join(getDataDir(), 'changes', 'conflicts.json'), conflicts);
 
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
@@ -940,6 +994,7 @@ export async function normalize(): Promise<void> {
     stableStringify([
       [...families.values()].sort((a, b) => a.id.localeCompare(b.id)),
       [...versions.values()].sort((a, b) => a.id.localeCompare(b.id)),
+      [...fontFiles].sort((a, b) => a.id.localeCompare(b.id)),
       [...licenses.values()].sort((a, b) => a.id.localeCompare(b.id)),
       [...rules].sort((a, b) => a.id.localeCompare(b.id)),
     ]),
@@ -955,7 +1010,7 @@ export async function normalize(): Promise<void> {
   manifest.records = {
     families: families.size,
     versions: versions.size,
-    files: 0,
+    files: fontFiles.length,
     licenses: licenses.size,
     evidence: evidence.length,
     usageRules: rules.length,
@@ -963,7 +1018,7 @@ export async function normalize(): Promise<void> {
   await writeJson(join(getDataDir(), 'manifest.json'), manifest);
 
   console.log(
-    `normalize: ${families.size} families, ${versions.size} versions, ${licenses.size} licenses, ${rules.length} rules, ${conflicts.length} conflicts`,
+    `normalize: ${families.size} families, ${versions.size} versions, ${fontFiles.length} files, ${licenses.size} licenses, ${rules.length} rules, ${conflicts.length} conflicts`,
   );
 }
 
@@ -1033,6 +1088,7 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
 
   const families = collections.families as Family[];
   const versions = collections.versions as Version[];
+  const fontFiles = collections.files as FontFile[];
   const licenses = collections.licenses as License[];
   const evidence = collections.evidence as Evidence[];
   const rules = collections['usage-rules'] as UsageRule[];
@@ -1040,6 +1096,8 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
   const versionIds = new Set(versions.map((item) => item.id));
   const licenseIds = new Set(licenses.map((item) => item.id));
   const evidenceIds = new Set(evidence.map((item) => item.id));
+  const evidenceHashes = new Map(evidence.map((item) => [item.id, item.contentHash]));
+  const filesById = new Map(fontFiles.map((item) => [item.id, item]));
 
   const normalizedNames = new Map<string, string>();
   const versionsByFamily = new Set(versions.map((item) => item.fontFamilyId));
@@ -1071,10 +1129,31 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     for (const id of version.evidenceIds) {
       if (!evidenceIds.has(id)) errors.push(`version ${version.id}: missing evidence ${id}`);
     }
+    if (version.verificationStatus === 'conflicting' && !version.conflict) {
+      errors.push(`version ${version.id}: conflicting requires curated conflict metadata`);
+    }
+    if (version.verificationStatus !== 'conflicting' && version.conflict) {
+      errors.push(`version ${version.id}: conflict metadata requires conflicting status`);
+    }
+  }
+  for (const file of fontFiles) {
+    if (!versionIds.has(file.fontVersionId)) {
+      errors.push(`file ${file.id}: missing version ${file.fontVersionId}`);
+    }
+    if (!file.sourceUrl) errors.push(`file ${file.id}: requires sourceUrl`);
+    if (!file.sha256) errors.push(`file ${file.id}: requires sha256`);
   }
   for (const rule of rules) {
     if (!versionIds.has(rule.fontVersionId)) errors.push(`rule ${rule.id}: missing version`);
     if (!licenseIds.has(rule.licenseId)) errors.push(`rule ${rule.id}: missing license`);
+    if (rule.fontFileId) {
+      const file = filesById.get(rule.fontFileId);
+      if (!file) {
+        errors.push(`rule ${rule.id}: missing file ${rule.fontFileId}`);
+      } else if (file.fontVersionId !== rule.fontVersionId) {
+        errors.push(`rule ${rule.id}: file ${rule.fontFileId} belongs to another version`);
+      }
+    }
     if (rule.status === 'conditional' && rule.conditions.length === 0) {
       errors.push(`rule ${rule.id}: conditional without conditions`);
     }
@@ -1084,8 +1163,22 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     if (rule.status === 'restricted' && rule.evidenceIds.length === 0) {
       errors.push(`rule ${rule.id}: restricted without evidence`);
     }
-    if (rule.status === 'conflicting' && rule.evidenceIds.length < 2) {
-      errors.push(`rule ${rule.id}: conflicting requires at least 2 evidence records`);
+    if (rule.status === 'conflicting') {
+      if (rule.evidenceIds.length < 2) {
+        errors.push(`rule ${rule.id}: conflicting requires at least 2 evidence records`);
+      }
+      const ruleHashes = new Set(
+        rule.evidenceIds.map((id) => evidenceHashes.get(id)).filter(Boolean),
+      );
+      if (ruleHashes.size < 2) {
+        errors.push(`rule ${rule.id}: conflicting requires evidence with at least 2 distinct content hashes`);
+      }
+      if (rule.conditions.length === 0) {
+        errors.push(`rule ${rule.id}: conflicting requires conditions describing the conflict`);
+      }
+      if (rule.reviewedAt !== null) {
+        errors.push(`rule ${rule.id}: conflicting must keep reviewedAt null until human review`);
+      }
     }
     for (const id of rule.evidenceIds) {
       if (!evidenceIds.has(id)) errors.push(`rule ${rule.id}: missing evidence ${id}`);
@@ -1301,11 +1394,14 @@ export async function monitor(): Promise<void> {
 export async function metrics(): Promise<{
   d1SourceTraceability: number;
   d2VersionBinding: number;
+  d2bFileBinding: number;
 }> {
-  const [evidence, versions, rules] = await Promise.all([
+  const [families, evidence, versions, rules, files] = await Promise.all([
+    loadCollection<Family>('families'),
     loadCollection<Evidence>('evidence'),
     loadCollection<Version>('versions'),
     loadCollection<UsageRule>('usage-rules'),
+    loadCollection<FontFile>('files'),
   ]);
 
   // D1 来源可追溯占比：evidence 的 sourceUrl/finalUrl 指向官方域且为 https。
@@ -1316,6 +1412,8 @@ export async function metrics(): Promise<{
     'fonts.google.com',
     'fonts.gstatic.com',
     'spdx.org',
+    // Canonical 的商标政策是 Ubuntu 字体的官方附加条款来源。
+    'canonical.com',
   ]);
   const traceable = evidence.filter((item) => {
     const url = item.sourceUrl || item.finalUrl;
@@ -1337,8 +1435,22 @@ export async function metrics(): Promise<{
   const boundRules = rules.filter((item) => boundVersionIds.has(item.fontVersionId)).length;
   const d2 = rules.length === 0 ? 1 : boundRules / rules.length;
 
+  // D2b 文件级绑定：deep 版本中至少有一个 FontFile 记录的比例。
+  const deepFamilyIds = new Set(
+    families.filter((item) => (item.tier ?? 'deep') !== 'catalog').map((item) => item.id),
+  );
+  const deepVersions = versions.filter((item) => deepFamilyIds.has(item.fontFamilyId));
+  const versionsWithFiles = new Set(files.map((item) => item.fontVersionId));
+  const d2b = deepVersions.length === 0
+    ? 1
+    : deepVersions.filter((item) => versionsWithFiles.has(item.id)).length / deepVersions.length;
+
   const round4 = (value: number): number => Math.round(value * 10000) / 10000;
-  const next = { d1SourceTraceability: round4(d1), d2VersionBinding: round4(d2) };
+  const next = {
+    d1SourceTraceability: round4(d1),
+    d2VersionBinding: round4(d2),
+    d2bFileBinding: round4(d2b),
+  };
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   // 数值不变时不写 manifest：重跑输出保持稳定（可复现门禁）。
   if (stableStringify(manifest.metrics ?? null) !== stableStringify(next)) {
@@ -1346,9 +1458,330 @@ export async function metrics(): Promise<{
     await writeJson(join(getDataDir(), 'manifest.json'), manifest);
   }
   console.log(
-    `metrics: D1 source traceability ${(d1 * 100).toFixed(2)}%, D2 version binding ${(d2 * 100).toFixed(2)}% → manifest.json`,
+    `metrics: D1 source traceability ${(d1 * 100).toFixed(2)}%, D2 version binding ${(d2 * 100).toFixed(2)}%, D2b file binding ${(d2b * 100).toFixed(2)}% → manifest.json`,
   );
   return next;
+}
+
+const FONT_FILE_FORMATS: Record<string, FontFile['format']> = {
+  '.ttf': 'ttf',
+  '.otf': 'otf',
+  '.woff': 'woff',
+  '.woff2': 'woff2',
+};
+
+const MAX_FILES_PER_VERSION = 6;
+const MAX_FILE_BYTES = 32 * 1024 * 1024;
+const MAX_VERSION_BYTES = 60 * 1024 * 1024;
+
+interface GitHubRawRef {
+  owner: string;
+  repo: string;
+  commit: string;
+  path: string;
+}
+
+interface GitHubEntry {
+  path: string;
+  size: number;
+}
+
+function parseRawGitHubUrl(url: string): GitHubRawRef | null {
+  const match = url.match(
+    /^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([0-9a-f]{7,40})\/(.+?)(?:[?#].*)?$/i,
+  );
+  if (!match) return null;
+  let path = match[4];
+  try {
+    path = decodeURIComponent(path);
+  } catch {
+    // 保留原始路径
+  }
+  return { owner: match[1], repo: match[2], commit: match[3], path };
+}
+
+function fontFileFormat(path: string): FontFile['format'] | null {
+  const ext = path.toLowerCase().match(/\.[a-z0-9]+$/)?.[0];
+  return ext ? FONT_FILE_FORMATS[ext] ?? null : null;
+}
+
+function rawGitHubUrl(ref: GitHubRawRef, path: string): string {
+  const encoded = path.split('/').map((segment) => encodeURIComponent(segment)).join('/');
+  return `https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${ref.commit}/${encoded}`;
+}
+
+function githubHeaders(): Record<string, string> {
+  const headers: Record<string, string> = {
+    accept: 'application/vnd.github+json',
+    'user-agent': 'fontledger-import-files',
+  };
+  if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  return headers;
+}
+
+async function githubJson<T>(url: string): Promise<T> {
+  let lastError: unknown;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    let response: Response | undefined;
+    try {
+      response = await globalThis.fetch(url, { headers: githubHeaders() });
+    } catch (error) {
+      lastError = error;
+    }
+    if (response) {
+      if (response.ok) {
+        try {
+          return (await response.json()) as T;
+        } catch (error) {
+          lastError = error;
+        }
+      } else {
+        const error = new Error(`GitHub API ${response.status} ${url}`);
+        const retryable = response.status === 403 || response.status === 429 || response.status >= 500;
+        if (!retryable) throw error;
+        lastError = error;
+      }
+    }
+    await sleep(500 * (attempt + 1));
+  }
+  throw lastError instanceof Error ? lastError : new Error(String(lastError));
+}
+
+async function listDirectoryFiles(ref: GitHubRawRef, dir: string): Promise<GitHubEntry[]> {
+  const encoded = dir.split('/').filter(Boolean).map((segment) => encodeURIComponent(segment)).join('/');
+  const url = `https://api.github.com/repos/${ref.owner}/${ref.repo}/contents/${encoded}?ref=${ref.commit}`;
+  try {
+    const data = await githubJson<Array<{ path: string; type: string; size?: number }>>(url);
+    if (!Array.isArray(data)) return [];
+    return data
+      .filter((entry) => entry.type === 'file')
+      .map((entry) => ({ path: entry.path, size: entry.size ?? 0 }));
+  } catch (error) {
+    if (error instanceof Error && error.message.includes('404')) return [];
+    throw error;
+  }
+}
+
+async function listTreeFiles(ref: GitHubRawRef): Promise<GitHubEntry[]> {
+  const url = `https://api.github.com/repos/${ref.owner}/${ref.repo}/git/trees/${ref.commit}?recursive=1`;
+  const data = await githubJson<{
+    tree?: Array<{ path: string; type: string; size?: number }>;
+    truncated?: boolean;
+  }>(url);
+  if (data.truncated) throw new Error(`tree truncated for ${ref.owner}/${ref.repo}`);
+  return (data.tree ?? [])
+    .filter((entry) => entry.type === 'blob')
+    .map((entry) => ({ path: entry.path, size: entry.size ?? 0 }));
+}
+
+// 大仓库的 recursive tree 会被截断：回退到仓库根 + 常见字体目录的一层清单。
+async function shallowRepoFontEntries(ref: GitHubRawRef): Promise<GitHubEntry[]> {
+  const url = `https://api.github.com/repos/${ref.owner}/${ref.repo}/contents?ref=${ref.commit}`;
+  const root = await githubJson<Array<{ path: string; type: string; size?: number }>>(url);
+  const entries: GitHubEntry[] = (root ?? [])
+    .filter((entry) => entry.type === 'file')
+    .map((entry) => ({ path: entry.path, size: entry.size ?? 0 }));
+  const fontDir = /^(font|fonts|ttf|otf|build|dist|output|variable)$/i;
+  for (const dir of (root ?? []).filter((entry) => entry.type === 'dir' && fontDir.test(entry.path))) {
+    entries.push(...(await listDirectoryFiles(ref, dir.path)));
+  }
+  return entries;
+}
+
+async function listTreeOrShallow(ref: GitHubRawRef): Promise<GitHubEntry[]> {
+  try {
+    return await listTreeFiles(ref);
+  } catch (error) {
+    if (!(error instanceof Error) || !error.message.includes('tree truncated')) throw error;
+    return shallowRepoFontEntries(ref);
+  }
+}
+
+function rankFontPath(path: string): number {
+  const lower = path.toLowerCase();
+  const base = lower.split('/').pop() ?? lower;
+  let rank = 0;
+  if (lower.includes('variable') || /\[[a-z,]+\]/.test(lower) || /-vf\./.test(lower)) rank -= 3;
+  if (base.includes('regular')) rank -= 2;
+  return rank;
+}
+
+function pickFontEntries(entries: GitHubEntry[], familyName: string): GitHubEntry[] {
+  const key = normalizeKey(familyName);
+  const isFont = (entry: GitHubEntry): boolean => fontFileFormat(entry.path) !== null;
+  const matched = entries.filter((entry) => {
+    if (!isFont(entry)) return false;
+    const base = (entry.path.split('/').pop() ?? '').replace(/\.[^.]+$/, '');
+    return normalizeKey(base).startsWith(key);
+  });
+  const pool = matched.length ? matched : entries.filter(isFont);
+  const sorted = pool.sort(
+    (a, b) => rankFontPath(a.path) - rankFontPath(b.path) || a.path.localeCompare(b.path),
+  );
+  const selected: GitHubEntry[] = [];
+  let totalBytes = 0;
+  for (const entry of sorted) {
+    if (selected.length >= MAX_FILES_PER_VERSION) break;
+    if (entry.size > MAX_FILE_BYTES) continue;
+    if (totalBytes + entry.size > MAX_VERSION_BYTES) continue;
+    selected.push(entry);
+    totalBytes += entry.size;
+  }
+  return selected;
+}
+
+async function downloadFontFile(ref: GitHubRawRef, path: string): Promise<{ sha256: string; size: number }> {
+  const url = rawGitHubUrl(ref, path);
+  let lastError: unknown;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    let retry = true;
+    try {
+      const response = await globalThis.fetch(url, { headers: { 'user-agent': 'fontledger-import-files' } });
+      if (response.ok) {
+        const bytes = Buffer.from(await response.arrayBuffer());
+        return { sha256: sha256(bytes), size: bytes.byteLength };
+      }
+      lastError = new Error(`raw ${response.status} ${url}`);
+      retry = response.status === 429 || response.status >= 500;
+    } catch (error) {
+      lastError = error;
+    }
+    if (!retry) break;
+    await sleep(500 * (attempt + 1));
+  }
+  throw lastError instanceof Error ? lastError : new Error(String(lastError));
+}
+
+export interface ImportFilesOptions {
+  family?: string;
+  concurrency?: number;
+  force?: boolean;
+}
+
+export async function importFiles(options: ImportFilesOptions = {}): Promise<void> {
+  const candidates = (
+    await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json'))
+  ).filter(
+    (item) =>
+      (item.status ?? 'confirmed') === 'confirmed' && (item.tier ?? 'deep') !== 'catalog',
+  );
+  const versionsById = new Map(
+    (await loadCollection<Version>('versions')).map((item) => [item.id, item]),
+  );
+  const familyFilter = options.family?.toLowerCase();
+
+  interface ImportTask {
+    versionId: string;
+    familyName: string;
+    ref: GitHubRawRef;
+    licenseDir: string;
+  }
+
+  const tasks = new Map<string, ImportTask>();
+  const unparsable: Array<{ family: string; reason: string }> = [];
+  for (const candidate of candidates) {
+    if (familyFilter && candidate.name.toLowerCase() !== familyFilter) continue;
+    const ref = parseRawGitHubUrl(candidate.licenseUrl);
+    if (!ref) {
+      unparsable.push({ family: candidate.name, reason: `unsupported license URL: ${candidate.licenseUrl}` });
+      continue;
+    }
+    const familyId = stableId('fam', [candidate.name.toLowerCase()]);
+    const versionKey = candidate.version ?? `commit:${candidate.repositoryCommit ?? candidate.licenseUrl}`;
+    const versionId = stableId('ver', [familyId, versionKey]);
+    if (!versionsById.has(versionId)) continue;
+    const licenseDir = ref.path.split('/').slice(0, -1).join('/');
+    tasks.set(versionId, { versionId, familyName: candidate.name, ref, licenseDir });
+  }
+
+  const dirCache = new Map<string, GitHubEntry[]>();
+  const treeCache = new Map<string, GitHubEntry[]>();
+  const existing = await loadCollection<FontFile>('files');
+  const versionsWithFiles = new Set(existing.map((item) => item.fontVersionId));
+  const files: FontFile[] = [];
+  const succeeded = new Set<string>();
+  const failures: Array<{ versionId: string; family: string; reason: string }> = [];
+  let skipped = 0;
+  let totalBytes = 0;
+
+  for (const task of [...tasks.values()].sort((a, b) => a.versionId.localeCompare(b.versionId))) {
+    // 默认幂等：已有该版本文件记录时跳过；--force 重新抓取。
+    if (!options.force && versionsWithFiles.has(task.versionId)) {
+      skipped += 1;
+      continue;
+    }
+    try {
+      const refKey = `${task.ref.owner}/${task.ref.repo}@${task.ref.commit}`;
+      let entries: GitHubEntry[] = [];
+      if (task.licenseDir) {
+        const dirKey = `${refKey}:${task.licenseDir}`;
+        entries = dirCache.get(dirKey) ?? (await listDirectoryFiles(task.ref, task.licenseDir));
+        dirCache.set(dirKey, entries);
+      }
+      let picked = pickFontEntries(entries, task.familyName);
+      if (picked.length === 0) {
+        const tree = treeCache.get(refKey) ?? (await listTreeOrShallow(task.ref));
+        treeCache.set(refKey, tree);
+        picked = pickFontEntries(tree, task.familyName);
+      }
+      if (picked.length === 0) {
+        failures.push({ versionId: task.versionId, family: task.familyName, reason: 'no font files found' });
+        continue;
+      }
+      const downloaded = await mapLimit(
+        picked,
+        options.concurrency ?? 2,
+        async (entry) => ({ entry, hash: await downloadFontFile(task.ref, entry.path) }),
+      );
+      for (const { entry, hash } of downloaded) {
+        const format = fontFileFormat(entry.path);
+        if (!format) continue;
+        files.push({
+          id: stableId('file', [task.versionId, entry.path]),
+          fontVersionId: task.versionId,
+          filename: entry.path.split('/').pop() ?? entry.path,
+          format,
+          sourceUrl: rawGitHubUrl(task.ref, entry.path),
+          sha256: hash.sha256,
+          fileSize: hash.size,
+        });
+        totalBytes += hash.size;
+      }
+      succeeded.add(task.versionId);
+    } catch (error) {
+      failures.push({
+        versionId: task.versionId,
+        family: task.familyName,
+        reason: error instanceof Error ? error.message : String(error),
+      });
+    }
+  }
+
+  // 本次抓取失败的版本保留旧记录，避免一次网络抖动清空已有元数据。
+  const kept = existing.filter((item) => !succeeded.has(item.fontVersionId));
+  const all = [...kept, ...files].sort((a, b) => a.id.localeCompare(b.id));
+  const filesDir = join(getDataDir(), 'files');
+  const { rm } = await import('node:fs/promises');
+  await rm(filesDir, { recursive: true, force: true });
+  await mkdirCompat(filesDir);
+  for (const file of all) await writeJson(join(filesDir, `${file.id}.json`), file);
+
+  await writeJson(join(getDataDir(), 'imports', 'file-import-report.json'), {
+    generatedAt: now(),
+    versionsProcessed: tasks.size,
+    skipped,
+    recordsWritten: files.length,
+    recordsTotal: all.length,
+    totalBytes,
+    failures: [...failures, ...unparsable.map((item) => ({ versionId: '', ...item }))],
+  });
+
+  console.log(
+    `import-files: ${tasks.size} versions (${skipped} skipped), ${files.length} records (${(totalBytes / 1024 / 1024).toFixed(1)} MB), ${failures.length} failed`,
+  );
+  for (const failure of failures) {
+    console.warn(`import-files ${failure.family}: ${failure.reason}`);
+  }
 }
 
 export async function release(): Promise<void> {

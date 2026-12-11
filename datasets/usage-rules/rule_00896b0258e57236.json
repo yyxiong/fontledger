@@ -1,15 +1,20 @@
 {
   "conditions": [
-    "Modified versions must respect Reserved Font Names and remain under OFL-1.1."
+    "Conflict type: license_revision.",
+    "Note: Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/113bac0943d5b85dcc6c2c01b48fae88d4b5c52a/ofl/roboto/OFL.txt (sha256 9fb77dcb5cfe, revision 113bac0943d5b85dcc6c2c01b48fae88d4b5c52a).",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/OFL.txt (sha256 061402327a96, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb)."
   ],
   "dimension": "modification",
   "evidenceIds": [
-    "ev_061402327a96aadb0bfb694a"
+    "ev_061402327a96aadb0bfb694a",
+    "ev_9fb77dcb5cfef0de20f4b1ba"
   ],
   "fontVersionId": "ver_30ce7c9121bd7806",
   "id": "rule_00896b0258e57236",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

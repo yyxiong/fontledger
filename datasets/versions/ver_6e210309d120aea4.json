@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+    "type": "license_change"
+  },
   "createdAt": "2026-12-03T08:38:14.354Z",
   "evidenceIds": [
-    "ev_58d1e17ffe5109a7ae296caa"
+    "ev_58d1e17ffe5109a7ae296caa",
+    "ev_a0bd498de6b7991f56378971"
   ],
   "fontFamilyId": "fam_9b0e990dade8d19c",
   "id": "ver_6e210309d120aea4",
   "repositoryCommit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

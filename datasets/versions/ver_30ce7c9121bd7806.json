@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
+    "type": "license_revision"
+  },
   "createdAt": "2026-12-03T08:44:18.856Z",
   "evidenceIds": [
-    "ev_061402327a96aadb0bfb694a"
+    "ev_061402327a96aadb0bfb694a",
+    "ev_9fb77dcb5cfef0de20f4b1ba"
   ],
   "fontFamilyId": "fam_2ec8c15143991b9f",
   "id": "ver_30ce7c9121bd7806",
   "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

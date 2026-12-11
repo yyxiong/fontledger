@@ -29,6 +29,7 @@ npm run discover      # 读取 datasets/sources.json，生成候选（重复运�
 npm run enrich        # 拉取 Google Fonts 元数据，建立候选 → 显示名/官方页/排序索引
 npm run promote -- --all              # 将匹配元数据的 OFL 排队候选提升为 catalog（--batch N 分批）
 npm run fetch         # 并发抓取官方授权文本（--force / --concurrency N），内容寻址去重
+npm run import-files  # 从 pinned commit 抓取 deep 版本字体文件元数据（--force / --family X / --concurrency N）
 npm run normalize     # 规范化为 schema，绑定版本与证据；deep 逐文件、catalog bundle
 npm run validate      # 结构 / 引用 / 规则 / 合规门禁 + Golden Dataset 回归
 npm run monitor       # 检查上游 commit / License hash / Release tag / 链接可用性
@@ -41,6 +42,8 @@ discover 上游扫描需要 `GITHUB_TOKEN`（匿名 API 限流 60 次/小时，�
 ```sh
 GITHUB_TOKEN=$(gh auth token) npm run discover
 ```
+
+`import-files` 同样会读取 `GITHUB_TOKEN`（Contents / Trees API），首次全量约 600MB 下载，只保留 sha256/size 元数据。
 
 ## Pin 审核操作说明
 
@@ -56,7 +59,7 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 
 ## 质量门禁
 
-- **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条证据 / License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
+- **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条 evidence 且 ≥2 个不同 `contentHash`、带 conditions 与 curated `conflict` 元数据（见 `datasets/imports/conflict-taxonomy.md`）/ License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
 - **Golden Dataset**：`evaluation/cases/`（标准 OFL / 自定义授权 / 冲突 / 缺失 4 类），随 validate 每次回归。
 - **可复现**：normalize 对内容未变的记录保留时间戳；manifest 以 `datasetHash` 判定内容变化；CI 中第二次 normalize 必须产出与第一次完全一致的结果。
 

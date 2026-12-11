@@ -1,15 +1,20 @@
 {
   "conditions": [
-    "Modified versions must respect Reserved Font Names and remain under OFL-1.1."
+    "Conflict type: source_mismatch.",
+    "Note: Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
+    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt (sha256 1c05c68c34f9).",
+    "Evidence: https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE (sha256 6a73f9541c2d, revision 523d033d6cb47f4a80c58a35753646f5c3608a78)."
   ],
   "dimension": "modification",
   "evidenceIds": [
-    "ev_1c05c68c34f9708415aada51"
+    "ev_1c05c68c34f9708415aada51",
+    "ev_6a73f9541c2de74158c0e7cf"
   ],
   "fontVersionId": "ver_b62c46a2ed822691",
   "id": "rule_e3d1f29f86b25997",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "ofl-v1",
-  "status": "allowed"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

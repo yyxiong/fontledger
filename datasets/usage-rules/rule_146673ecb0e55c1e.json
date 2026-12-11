@@ -1,13 +1,20 @@
 {
-  "conditions": [],
+  "conditions": [
+    "Conflict type: license_change.",
+    "Note: LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+    "Pinned repository commit: 10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7.",
+    "Evidence: https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE (sha256 58d1e17ffe51, revision 10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7).",
+    "Evidence: https://raw.githubusercontent.com/google/material-design-icons/95c4d7afc1909d357a81ec5bfe43f1228342771d/LICENSE (sha256 a0bd498de6b7, revision 95c4d7afc1909d357a81ec5bfe43f1228342771d)."
+  ],
   "dimension": "template",
   "evidenceIds": [
-    "ev_58d1e17ffe5109a7ae296caa"
+    "ev_58d1e17ffe5109a7ae296caa",
+    "ev_a0bd498de6b7991f56378971"
   ],
   "fontVersionId": "ver_6e210309d120aea4",
   "id": "rule_146673ecb0e55c1e",
   "licenseId": "lic_2bf54efcbd095675",
   "reviewedAt": null,
-  "ruleVersion": "unknown-v1",
-  "status": "unknown"
+  "ruleVersion": "conflict-v1",
+  "status": "conflicting"
 }

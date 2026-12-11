@@ -1,0 +1,31 @@
+{
+  "id": "case-conflict-rfn-revision",
+  "description": "OFL-1.1 的 Reserved Font Name 声明在不同 revision 间变化 → license_revision 冲突",
+  "input": {
+    "sourceId": "eval-conflict-rfn",
+    "name": "RFN Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "6666666666666666666666666666666666666666",
+    "licenseTexts": [
+      "Copyright 2022 Noto Project Authors. SIL Open Font License 1.1. Reserved Font Name 'Source'.",
+      "Copyright 2012 Google Inc. SIL Open Font License 1.1. No Reserved Font Name declared."
+    ],
+    "conflict": {
+      "type": "license_revision",
+      "note": "Reserved Font Name 'Source' was added and the copyright holder changed."
+    }
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "conflict-v1",
+    "ruleStatus": {
+      "modification": "conflicting",
+      "redistribution": "conflicting"
+    },
+    "conflictType": "license_revision",
+    "ruleConditionsInclude": [
+      "Conflict type: license_revision.",
+      "Note: Reserved Font Name 'Source' was added and the copyright holder changed."
+    ]
+  }
+}

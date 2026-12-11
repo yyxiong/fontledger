@@ -2,6 +2,18 @@
 
 > 格式：`data-vX.Y.Z (YYYY-MM-DD) — 摘要`。由 `npm run release` 与人工审核共同维护。
 
+## data-v0.4.0 (unreleased, 2026-12-11)
+
+DIF-02 冲突语料扩展：**14 个冲突版本 / 13 个家族 / 4 类冲突**（`license_revision` 7、`source_mismatch` 3、`license_change` 2、`additional_terms` 2）。
+
+- 新增冲突分类法 `datasets/imports/conflict-taxonomy.md`（含 `file_level` 预留类型）。
+- `Source`/`Candidate`/`Version` 增加 `conflict: { type, note }`；discover/normalize 全链路传递。
+- 冲突版本 11 维规则使用 `conflict-v1`，`conditions` 写明类型、差异说明、适用版本/commit 与每条 evidence 的 URL/hash；`reviewedAt` 保持 null。
+- `changes/conflicts.json` 扩充为 `sourceId/familyId/familyName/versionId/type/note/evidenceIds/hashes`。
+- validate：冲突规则需 ≥2 evidence 且 ≥2 个不同 contentHash、非空 conditions、reviewedAt 为 null；冲突版本必须带 curated `conflict` 元数据。
+- Golden Dataset：新增 5 个冲突案例（覆盖 4 类），总计 9/9 通过。
+- 代表家族：Inter、Roboto、Montserrat、Playfair Display、Fira Code、Noto Sans Thai/KR/SC/TC、Source Han Sans、Material Icons、Ubuntu、DejaVu Sans。
+
 ## data-v0.1.0 (2026-12-03)
 
 首批深度样本数据集发布：24 families / 29 versions / 4 licenses / 23 evidence / 319 usage rules，D1 来源可追溯 100%、D2 版本级绑定 100%，validate + Golden Dataset 全绿。

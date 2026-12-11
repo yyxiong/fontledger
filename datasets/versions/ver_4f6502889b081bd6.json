@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt copyright attribution changed from Mozilla/Telefónica to Fira Code Project Authors.",
+    "type": "license_revision"
+  },
   "createdAt": "2026-12-03T08:44:18.856Z",
   "evidenceIds": [
+    "ev_8f24842e9174beda18a556c2",
     "ev_926041dac670e6922505e35a"
   ],
   "fontFamilyId": "fam_577bd176dc9720ff",
   "id": "ver_4f6502889b081bd6",
   "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

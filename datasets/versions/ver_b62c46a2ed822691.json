@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+    "type": "source_mismatch"
+  },
   "createdAt": "2026-12-03T07:50:29.875Z",
   "evidenceIds": [
-    "ev_1c05c68c34f9708415aada51"
+    "ev_1c05c68c34f9708415aada51",
+    "ev_6a73f9541c2de74158c0e7cf"
   ],
   "fontFamilyId": "fam_cdcfbd04f8c0337e",
   "id": "ver_b62c46a2ed822691",
   "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

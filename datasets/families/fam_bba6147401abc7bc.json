@@ -5,7 +5,7 @@
   "id": "fam_bba6147401abc7bc",
   "name": "Inter",
   "normalizedName": "inter",
-  "officialUrl": "https://fonts.google.com/specimen/Inter",
+  "officialUrl": "https://github.com/rsms/inter/releases/tag/v4.1",
   "popularity": 8,
   "repositoryUrl": "https://github.com/rsms/inter",
   "rights": "own-cc0",
@@ -15,5 +15,5 @@
     "upstream-foundry"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T03:28:17.344Z"
+  "updatedAt": "2026-12-11T07:18:52.321Z"
 }

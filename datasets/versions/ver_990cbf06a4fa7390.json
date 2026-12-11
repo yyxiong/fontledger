@@ -1,12 +1,17 @@
 {
+  "conflict": {
+    "note": "Google Fonts OFL.txt copyright line changed from Google 2012 to Noto Project Authors 2022; the Reserved Font Name wording also differs. The earlier revision text is content-identical to the shared Noto OFL revision ingested for Noto Sans SC.",
+    "type": "license_revision"
+  },
   "createdAt": "2026-12-03T08:44:18.856Z",
   "evidenceIds": [
-    "ev_2e98fd23a52d253db8612cd5"
+    "ev_2e98fd23a52d253db8612cd5",
+    "ev_5e0da210fb04058a8c008798"
   ],
   "fontFamilyId": "fam_2bfb91ddadffbd1a",
   "id": "ver_990cbf06a4fa7390",
   "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "sourceType": "official_repository",
-  "verificationStatus": "needs_review",
+  "verificationStatus": "conflicting",
   "version": null
 }

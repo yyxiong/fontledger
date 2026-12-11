@@ -1,0 +1,22 @@
+{
+  "contentHash": "04121cc1103e6000878792da201584fc564f02442b74a77aafe4e8b543910960",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a3f945c3393a706b"
+  ],
+  "id": "ev_04121cc1103e6000878792da",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Historical license revision declared in source.licenseHistory (text/plain; charset=utf-8); full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:18:26.499Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-playfairdisplay",
+  "sourceRevision": "90abd17b4f97671435798b6147b698aa9087612f",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

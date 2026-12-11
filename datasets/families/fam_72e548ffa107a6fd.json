@@ -5,6 +5,7 @@
   "id": "fam_72e548ffa107a6fd",
   "name": "DejaVu Sans",
   "normalizedName": "dejavu sans",
+  "officialUrl": "https://dejavu-fonts.github.io/",
   "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
   "rights": "own-cc0",
   "tags": [
@@ -12,5 +13,5 @@
     "sans-serif"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T03:28:17.344Z"
+  "updatedAt": "2026-12-11T07:18:52.321Z"
 }

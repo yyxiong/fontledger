@@ -1,0 +1,31 @@
+{
+  "id": "case-conflict-additional-terms",
+  "description": "UFL-1.0 之外存在独立的商标政策文档 → additional_terms 冲突",
+  "input": {
+    "sourceId": "eval-conflict-additional",
+    "name": "Additional Terms Sans",
+    "expectedLicense": "Ubuntu Font License",
+    "repositoryCommit": "9999999999999999999999999999999999999999",
+    "licenseTexts": [
+      "UBUNTU FONT LICENCE Version 1.0. This licence allows the licensed fonts to be used, studied, modified and redistributed freely.",
+      "Canonical trademark policy: use of the Ubuntu name and logo is subject to Canonical's trademark guidelines and permission requirements."
+    ],
+    "conflict": {
+      "type": "additional_terms",
+      "note": "UFL-1.0 is accompanied by a separate Canonical trademark policy."
+    }
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "conflict-v1",
+    "ruleStatus": {
+      "logo_branding": "conflicting",
+      "merchandise": "conflicting"
+    },
+    "conflictType": "additional_terms",
+    "ruleConditionsInclude": [
+      "Conflict type: additional_terms.",
+      "Note: UFL-1.0 is accompanied by a separate Canonical trademark policy."
+    ]
+  }
+}

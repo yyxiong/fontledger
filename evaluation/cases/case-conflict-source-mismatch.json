@@ -1,0 +1,31 @@
+{
+  "id": "case-conflict-source-mismatch",
+  "description": "Google Fonts 发布包与上游 foundry 仓库的 OFL 文本不同 → source_mismatch 冲突",
+  "input": {
+    "sourceId": "eval-conflict-mismatch",
+    "name": "Mismatch Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "8888888888888888888888888888888888888888",
+    "licenseTexts": [
+      "Copyright 2024 Google LLC. OFL-1.1. Reserved Font Name 'Source'. Permissions & Conditions: https://fonts.google.com.",
+      "Copyright 2024 Acme Type. OFL-1.1. Permission is hereby granted, free of charge. https://acme.example/license."
+    ],
+    "conflict": {
+      "type": "source_mismatch",
+      "note": "Google Fonts OFL text differs from the upstream foundry LICENSE in copyright and permission wording."
+    }
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "conflict-v1",
+    "ruleStatus": {
+      "commercial_website": "conflicting",
+      "template": "conflicting"
+    },
+    "conflictType": "source_mismatch",
+    "ruleConditionsInclude": [
+      "Conflict type: source_mismatch.",
+      "Note: Google Fonts OFL text differs from the upstream foundry LICENSE in copyright and permission wording."
+    ]
+  }
+}
