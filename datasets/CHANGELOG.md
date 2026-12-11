@@ -2,7 +2,7 @@
 
 > 格式：`data-vX.Y.Z (YYYY-MM-DD) — 摘要`。由 `npm run release` 与人工审核共同维护。
 
-## data-v0.4.0 (unreleased, 2026-12-11)
+## data-v0.4.0 (2026-12-11)
 
 DIF-02 冲突语料扩展：**14 个冲突版本 / 13 个家族 / 4 类冲突**（`license_revision` 7、`source_mismatch` 3、`license_change` 2、`additional_terms` 2）。
 
