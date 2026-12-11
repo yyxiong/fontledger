@@ -1,4 +1,5 @@
 {
+  "commitDate": "2026-09-30T09:54:00Z",
   "conflict": {
     "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
     "type": "source_mismatch"

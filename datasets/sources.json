@@ -16,7 +16,8 @@
     "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repoPath": "ofl/inter",
     "repositoryUrl": "https://github.com/google/fonts",
-    "type": "official_repository"
+    "type": "official_repository",
+    "commitDate": "2026-09-30T09:54:00Z"
   },
   {
     "expectedLicense": "OFL-1.1",
@@ -28,7 +29,8 @@
     "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repoPath": "ofl/notosanssc",
     "repositoryUrl": "https://github.com/google/fonts",
-    "type": "official_repository"
+    "type": "official_repository",
+    "commitDate": "2026-09-30T09:54:00Z"
   },
   {
     "conflict": {
@@ -51,7 +53,8 @@
       "cjk",
       "license-revision-review"
     ],
-    "type": "official_repository"
+    "type": "official_repository",
+    "commitDate": "2022-12-09T13:35:10Z"
   },
   {
     "conflict": {
@@ -70,7 +73,8 @@
     "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repoPath": "ofl/notosanstc",
     "repositoryUrl": "https://github.com/google/fonts",
-    "type": "official_repository"
+    "type": "official_repository",
+    "commitDate": "2026-09-30T09:54:00Z"
   },
   {
     "conflict": {
@@ -90,7 +94,8 @@
     "repoPath": "LICENSE.txt",
     "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
     "type": "official_repository",
-    "version": "2.005"
+    "version": "2.005",
+    "commitDate": "2025-06-18T20:34:01Z"
   },
   {
     "expectedLicense": "OFL-1.1",
@@ -107,7 +112,27 @@
       "historical-version"
     ],
     "type": "official_repository",
-    "version": "2.001"
+    "version": "2.001",
+    "commitDate": "2019-04-09T15:14:39Z"
+  },
+  {
+    "expectedLicense": "Apache-2.0",
+    "foundry": "Adobe",
+    "id": "adobe-source-han-sans@1.000",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt",
+    "name": "Source Han Sans",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/tree/f25136e6c310c99be8354d447b7e17404075415f",
+    "pinnedCommit": "f25136e6c310c99be8354d447b7e17404075415f",
+    "repoPath": "LICENSE.txt",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "tags": [
+      "cjk",
+      "historical-version",
+      "apache-license"
+    ],
+    "type": "official_repository",
+    "version": "1.000",
+    "commitDate": "2014-07-11T11:18:18Z"
   },
   {
     "conflict": {
@@ -131,7 +156,8 @@
       "upstream-foundry"
     ],
     "type": "official_repository",
-    "version": "4.1"
+    "version": "4.1",
+    "commitDate": "2024-11-16T00:16:18Z"
   },
   {
     "expectedLicense": "OFL-1.1",
@@ -148,7 +174,8 @@
       "historical-version"
     ],
     "type": "official_repository",
-    "version": "2.004"
+    "version": "2.004",
+    "commitDate": "2022-01-27T06:59:44Z"
   },
   {
     "expectedLicense": "OFL-1.1",
@@ -165,7 +192,8 @@
       "historical-version"
     ],
     "type": "official_repository",
-    "version": "2.004"
+    "version": "2.004",
+    "commitDate": "2022-01-27T06:59:44Z"
   },
   {
     "expectedLicense": "IBM Plex License",
@@ -375,7 +403,27 @@
     "tags": [
       "sans-serif"
     ],
-    "type": "official_repository"
+    "type": "official_repository",
+    "commitDate": "2026-09-30T09:54:00Z"
+  },
+  {
+    "expectedLicense": "Apache-2.0",
+    "foundry": "Google",
+    "id": "google-roboto@2.138",
+    "licenseUrl": "https://raw.githubusercontent.com/google/roboto/ab4876f650a4aeb9b661c83fee47f908c739bb70/LICENSE",
+    "name": "Roboto",
+    "officialUrl": "https://github.com/google/roboto/tree/v2.138",
+    "pinnedCommit": "ab4876f650a4aeb9b661c83fee47f908c739bb70",
+    "repoPath": "LICENSE",
+    "repositoryUrl": "https://github.com/google/roboto",
+    "tags": [
+      "sans-serif",
+      "historical-version",
+      "apache-license"
+    ],
+    "type": "official_repository",
+    "version": "2.138",
+    "commitDate": "2017-05-25T19:40:37Z"
   },
   {
     "expectedLicense": "OFL-1.1",
@@ -390,7 +438,26 @@
     "tags": [
       "sans-serif"
     ],
-    "type": "official_repository"
+    "type": "official_repository",
+    "commitDate": "2026-09-30T09:54:00Z"
+  },
+  {
+    "expectedLicense": "Apache-2.0",
+    "foundry": "Google Fonts catalogue",
+    "id": "gf-opensans@apache",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/LICENSE.txt",
+    "name": "Open Sans",
+    "officialUrl": "https://github.com/google/fonts/tree/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans",
+    "pinnedCommit": "49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd",
+    "repoPath": "apache/opensans",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "tags": [
+      "sans-serif",
+      "historical-version",
+      "apache-license"
+    ],
+    "type": "official_repository",
+    "commitDate": "2016-09-26T14:51:46Z"
   },
   {
     "expectedLicense": "OFL-1.1",

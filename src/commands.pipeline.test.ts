@@ -377,8 +377,52 @@ describe('normalize A0 behavior', () => {
     expect(await readFile(join(temp, 'manifest.json'), 'utf8')).toBe(before);
   });
 
-  it('raises D2b when a deep version has a FontFile record', async () => {
+  it('computes D9 drift resolution median from drift events and keeps it stable', async () => {
     await seedCandidate();
+    await normalize();
+    await writeJson(join(temp, 'changes', 'drift-events.json'), [
+      {
+        sourceId: 'gf-test',
+        kind: 'license_hash',
+        firstDetectedAt: '2026-12-01T00:00:00.000Z',
+        lastSeenAt: '2026-12-01T00:00:00.000Z',
+        resolvedAt: '2026-12-03T00:00:00.000Z',
+      },
+      {
+        sourceId: 'gf-test',
+        kind: 'commit',
+        firstDetectedAt: '2026-12-01T00:00:00.000Z',
+        lastSeenAt: '2026-12-02T00:00:00.000Z',
+        resolvedAt: '2026-12-05T00:00:00.000Z',
+      },
+      {
+        sourceId: 'gf-test',
+        kind: 'commit',
+        firstDetectedAt: '2026-12-06T00:00:00.000Z',
+        lastSeenAt: '2026-12-06T00:00:00.000Z',
+        resolvedAt: null,
+      },
+    ]);
+    await metrics();
+    const manifest = JSON.parse(
+      await readFile(join(temp, 'manifest.json'), 'utf8'),
+    ) as {
+      metrics: {
+        d9DriftResolutionDays: number | null;
+        d9ResolvedDriftEvents: number;
+        d9OpenDriftEvents: number;
+      };
+    };
+    expect(manifest.metrics.d9DriftResolutionDays).toBe(3);
+    expect(manifest.metrics.d9ResolvedDriftEvents).toBe(2);
+    expect(manifest.metrics.d9OpenDriftEvents).toBe(1);
+    // 重跑 metrics：事件未变时 manifest 不变。
+    const before = await readFile(join(temp, 'manifest.json'), 'utf8');
+    await metrics();
+    expect(await readFile(join(temp, 'manifest.json'), 'utf8')).toBe(before);
+  });
+
+  it('raises D2b when a deep version has a FontFile record', async () => {    await seedCandidate();
     await normalize();
     const [version] = await readCollection<{ id: string }>('versions');
     await writeJson(join(temp, 'files', 'file_test.json'), {

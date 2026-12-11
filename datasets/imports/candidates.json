@@ -1,13 +1,14 @@
 [
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
       "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
       "type": "source_mismatch"
     },
     "discoveredAt": "2026-12-03T02:39:25.517Z",
     "evidenceIds": [
-      "ev_5b9321a4298cfeb6b3435416",
-      "ev_262481e844521b326f5ecd05"
+      "ev_262481e844521b326f5ecd05",
+      "ev_5b9321a4298cfeb6b3435416"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -26,6 +27,7 @@
     "version": null
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "discoveredAt": "2026-12-03T02:39:25.519Z",
     "evidenceIds": [
       "ev_1c05c68c34f9708415aada51"
@@ -44,6 +46,7 @@
     "version": null
   },
   {
+    "commitDate": "2022-12-09T13:35:10Z",
     "conflict": {
       "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ.",
       "type": "license_revision"
@@ -73,6 +76,7 @@
     "version": null
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
       "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
       "type": "source_mismatch"
@@ -99,14 +103,15 @@
     "version": null
   },
   {
+    "commitDate": "2025-06-18T20:34:01Z",
     "conflict": {
       "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
       "type": "license_change"
     },
     "discoveredAt": "2026-12-03T08:35:29.269Z",
     "evidenceIds": [
-      "ev_fcac737e761ec63dbfbdce11",
-      "ev_2ca6fada369794fb76573c24"
+      "ev_2ca6fada369794fb76573c24",
+      "ev_fcac737e761ec63dbfbdce11"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Adobe",
@@ -125,6 +130,7 @@
     "version": "2.005"
   },
   {
+    "commitDate": "2019-04-09T15:14:39Z",
     "discoveredAt": "2026-12-03T08:35:29.270Z",
     "evidenceIds": [
       "ev_0983abed9371adc8958c321b"
@@ -146,6 +152,30 @@
     "version": "2.001"
   },
   {
+    "commitDate": "2014-07-11T11:18:18Z",
+    "discoveredAt": "2026-12-11T07:42:02.954Z",
+    "evidenceIds": [
+      "ev_2ca6fada369794fb76573c24"
+    ],
+    "expectedLicense": "Apache-2.0",
+    "foundry": "Adobe",
+    "id": "cand_ff2ae3e64e780c12",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt",
+    "name": "Source Han Sans",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/tree/f25136e6c310c99be8354d447b7e17404075415f",
+    "repositoryCommit": "f25136e6c310c99be8354d447b7e17404075415f",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "sourceId": "adobe-source-han-sans@1.000",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "historical-version",
+      "apache-license"
+    ],
+    "version": "1.000"
+  },
+  {
+    "commitDate": "2024-11-16T00:16:18Z",
     "conflict": {
       "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar.",
       "type": "license_revision"
@@ -175,6 +205,7 @@
     "version": "4.1"
   },
   {
+    "commitDate": "2022-01-27T06:59:44Z",
     "discoveredAt": "2026-12-03T08:35:29.270Z",
     "evidenceIds": [
       "ev_6a73f9541c2de74158c0e7cf"
@@ -196,6 +227,7 @@
     "version": "2.004"
   },
   {
+    "commitDate": "2022-01-27T06:59:44Z",
     "discoveredAt": "2026-12-03T08:35:29.270Z",
     "evidenceIds": [
       "ev_6a73f9541c2de74158c0e7cf"
@@ -244,8 +276,8 @@
     },
     "discoveredAt": "2026-12-03T08:38:09.382Z",
     "evidenceIds": [
-      "ev_7a083b136e64d064794c3419",
-      "ev_6b07a2a6b192d39baeca18f3"
+      "ev_6b07a2a6b192d39baeca18f3",
+      "ev_7a083b136e64d064794c3419"
     ],
     "expectedLicense": "DejaVu Font License",
     "foundry": "DejaVu community (Bitstream Vera derivative)",
@@ -459,6 +491,7 @@
     "version": null
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
       "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
       "type": "license_revision"
@@ -487,6 +520,30 @@
     "version": null
   },
   {
+    "commitDate": "2017-05-25T19:40:37Z",
+    "discoveredAt": "2026-12-11T07:42:02.962Z",
+    "evidenceIds": [
+      "ev_c71d239df91726fc519c6eb7"
+    ],
+    "expectedLicense": "Apache-2.0",
+    "foundry": "Google",
+    "id": "cand_56dfd316e2212151",
+    "licenseUrl": "https://raw.githubusercontent.com/google/roboto/ab4876f650a4aeb9b661c83fee47f908c739bb70/LICENSE",
+    "name": "Roboto",
+    "officialUrl": "https://github.com/google/roboto/tree/v2.138",
+    "repositoryCommit": "ab4876f650a4aeb9b661c83fee47f908c739bb70",
+    "repositoryUrl": "https://github.com/google/roboto",
+    "sourceId": "google-roboto@2.138",
+    "status": "confirmed",
+    "tags": [
+      "sans-serif",
+      "historical-version",
+      "apache-license"
+    ],
+    "version": "2.138"
+  },
+  {
+    "commitDate": "2026-09-30T09:54:00Z",
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
       "ev_fbbbcfef55318de350562559"
@@ -503,6 +560,29 @@
     "status": "confirmed",
     "tags": [
       "sans-serif"
+    ],
+    "version": null
+  },
+  {
+    "commitDate": "2016-09-26T14:51:46Z",
+    "discoveredAt": "2026-12-11T07:42:02.962Z",
+    "evidenceIds": [
+      "ev_3ddf9be5c28fe27dad143a5d"
+    ],
+    "expectedLicense": "Apache-2.0",
+    "foundry": "Google Fonts catalogue",
+    "id": "cand_6245a81120a17fec",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/LICENSE.txt",
+    "name": "Open Sans",
+    "officialUrl": "https://github.com/google/fonts/tree/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans",
+    "repositoryCommit": "49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd",
+    "repositoryUrl": "https://github.com/google/fonts",
+    "sourceId": "gf-opensans@apache",
+    "status": "confirmed",
+    "tags": [
+      "sans-serif",
+      "historical-version",
+      "apache-license"
     ],
     "version": null
   },
@@ -562,8 +642,8 @@
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_566be814f8e96e93dfa16101",
-      "ev_04121cc1103e6000878792da"
+      "ev_04121cc1103e6000878792da",
+      "ev_566be814f8e96e93dfa16101"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -591,8 +671,8 @@
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
     "evidenceIds": [
-      "ev_926041dac670e6922505e35a",
-      "ev_8f24842e9174beda18a556c2"
+      "ev_8f24842e9174beda18a556c2",
+      "ev_926041dac670e6922505e35a"
     ],
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -701,8 +781,8 @@
     },
     "discoveredAt": "2026-12-07T05:43:08.710Z",
     "evidenceIds": [
-      "ev_2f0015108d68627bd788d313",
-      "ev_26a2d7fdb01093ed0dfdeef0"
+      "ev_26a2d7fdb01093ed0dfdeef0",
+      "ev_2f0015108d68627bd788d313"
     ],
     "expectedLicense": "Ubuntu Font License",
     "foundry": "Dalton Maag / Canonical",

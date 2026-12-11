@@ -2,6 +2,16 @@
 
 > 格式：`data-vX.Y.Z (YYYY-MM-DD) — 摘要`。由 `npm run release` 与人工审核共同维护。
 
+## data-v0.5.0 (2026-12-11)
+
+DIF-03 版本差异视图：补录 3 个历史版本，站点样张页支持同家族 A/B 版本对比。
+
+- 新增历史来源：`google-roboto@2.138`（Apache-2.0，2017-05-25）、`gf-opensans@apache`（Apache-2.0，2016-09-26）、`adobe-source-han-sans@1.000`（Apache-2.0，2014-07-11），均指向官方 commit 与授权文本。
+- `Source` / `Candidate` / `Version` 增加可选 `commitDate`；discover/normalize 全链路透传；多版本家族按提交日期排序（缺失时回退版本号），不再依赖来源顺序。
+- 多版本家族增至 6 个：Source Han Sans（3）、Noto Sans SC（3）、Inter（2）、Roboto（2）、Open Sans（2）、Noto Sans TC（2）；Roboto、Open Sans、Source Han Sans 出现真实许可证或规则差异（OFL-1.1 ↔ Apache-2.0）。
+- 站点样张页新增版本对比：license、11 个用途维度 status/conditions、证据数量与 commit 的 A/B 矩阵；条件差异单独展开；`?a=<versionId>&b=<versionId>` 可分享并刷新复现；无 JS 时降级为最新版本摘要；仍只请求单家族切片。
+- 当前规模：1906 families / 1914 versions / 21054 rules / 1465 evidence；D1 100%、D2 100%、D2b 92.00%。
+
 ## data-v0.4.0 (2026-12-11)
 
 DIF-02 冲突语料扩展：**14 个冲突版本 / 13 个家族 / 4 类冲突**（`license_revision` 7、`source_mismatch` 3、`license_change` 2、`additional_terms` 2）。

@@ -2,7 +2,8 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { monitor } from './commands.js';
+import { buildFreshness, monitor } from './commands.js';
+import type { Evidence, Family, Version } from './types.js';
 import { getDataDir, setDataDir, sha256, writeJson } from './util.js';
 
 const COMMIT = '9710da1eacb3be272583c3224dcb70f9da6eadbb';
@@ -130,6 +131,34 @@ describe('monitor license watch (D1/D3)', () => {
     ) as Record<string, unknown>;
     expect(evidence.contentHash).toBe(sha256('old license'));
   });
+
+  it('tracks drift events from detection through resolution (D9)', async () => {
+    routeFetch([
+      { match: (u) => u.includes('/commits?path='), respond: () => jsonResponse([{ sha: COMMIT }]) },
+      { match: (u) => u.includes('example.com/ofl/testsans/OFL.txt'), respond: () => new Response('new license text', { status: 200 }) },
+    ]);
+    await monitor();
+    let events = JSON.parse(
+      await readFile(join(temp, 'changes', 'drift-events.json'), 'utf8'),
+    ) as Array<{ sourceId: string; kind: string; firstDetectedAt: string; resolvedAt: string | null }>;
+    expect(events).toHaveLength(1);
+    expect(events[0].kind).toBe('license_hash');
+    expect(events[0].resolvedAt).toBeNull();
+    const firstDetectedAt = events[0].firstDetectedAt;
+
+    // 接下来抓取到与已知 hash 一致的内容：事件解决，首次检测时间保留。
+    routeFetch([
+      { match: (u) => u.includes('/commits?path='), respond: () => jsonResponse([{ sha: COMMIT }]) },
+      { match: (u) => u.includes('example.com/ofl/testsans/OFL.txt'), respond: () => new Response('old license', { status: 200 }) },
+    ]);
+    await monitor();
+    events = JSON.parse(
+      await readFile(join(temp, 'changes', 'drift-events.json'), 'utf8'),
+    ) as typeof events;
+    expect(events).toHaveLength(1);
+    expect(events[0].resolvedAt).not.toBeNull();
+    expect(events[0].firstDetectedAt).toBe(firstDetectedAt);
+  });
 });
 
 describe('monitor release watch (D2)', () => {
@@ -219,5 +248,65 @@ describe('monitor release watch (D2)', () => {
     const rows = await readReleases();
     expect(rows[0].lastSeenTag).toBeNull();
     expect(rows[0].newRelease).toBe(false);
+  });
+});
+
+describe('release freshness (DIF-07)', () => {
+  let temp: string;
+  let original: string;
+
+  beforeEach(async () => {
+    original = getDataDir();
+    temp = await mkdtemp(join(tmpdir(), 'fontledger-fresh-'));
+    setDataDir(temp);
+  });
+
+  afterEach(async () => {
+    setDataDir(original);
+    await rm(temp, { recursive: true, force: true });
+  });
+
+  it('maps monitor drift to family freshness without changing conclusions', async () => {
+    await writeJson(join(temp, 'changes', 'pending.json'), [
+      { sourceId: 'gf-test', pinned: COMMIT, latest: 'f'.repeat(40), needsPin: false, detectedAt: '2026-12-02T00:00:00.000Z', url: '' },
+    ]);
+    await writeJson(join(temp, 'changes', 'license-hashes.json'), [
+      { sourceId: 'gf-test', url: '', knownHashes: [], currentHash: null, changed: true, linkStatus: 'ok', checkedAt: '2026-12-03T00:00:00.000Z' },
+    ]);
+    await writeJson(join(temp, 'changes', 'releases.json'), [
+      { sourceId: 'gf-test', repo: 'google/fonts', lastSeenTag: 'v1', latestTag: 'v1', newRelease: false, checkedAt: '2026-12-03T00:00:00.000Z' },
+    ]);
+    await writeJson(join(temp, 'changes', 'drift-events.json'), [
+      { sourceId: 'gf-test', kind: 'license_hash', firstDetectedAt: '2026-12-02T00:00:00.000Z', lastSeenAt: '2026-12-03T00:00:00.000Z', resolvedAt: null },
+    ]);
+    const families = [{ id: 'fam_test', name: 'Test Sans' }] as unknown as Family[];
+    const versions = [{ id: 'ver_test', fontFamilyId: 'fam_test', evidenceIds: ['ev_test'] }] as unknown as Version[];
+    const evidence = [
+      { id: 'ev_test', sourceId: 'gf-test', retrievedAt: '2026-12-01T00:00:00.000Z', verifiedAt: null },
+    ] as unknown as Evidence[];
+
+    const freshness = await buildFreshness(families, versions, evidence, '2026-12-11T00:00:00.000Z');
+    expect(freshness.generatedAt).toBe('2026-12-11T00:00:00.000Z');
+    expect(freshness.monitor.pendingSources).toBe(1);
+    expect(freshness.families.fam_test).toEqual({
+      lastVerifiedAt: '2026-12-01T00:00:00.000Z',
+      checkedAt: '2026-12-03T00:00:00.000Z',
+      upstreamPending: true,
+      pendingSince: '2026-12-02T00:00:00.000Z',
+      reasons: ['commit', 'license_hash'],
+    });
+
+    // 事件解决且上游无漂移后，家庭不再标记待复核；最后核验时间仍来自 evidence。
+    await writeJson(join(temp, 'changes', 'pending.json'), []);
+    await writeJson(join(temp, 'changes', 'license-hashes.json'), [
+      { sourceId: 'gf-test', url: '', knownHashes: [], currentHash: null, changed: false, linkStatus: 'ok', checkedAt: '2026-12-04T00:00:00.000Z' },
+    ]);
+    await writeJson(join(temp, 'changes', 'drift-events.json'), [
+      { sourceId: 'gf-test', kind: 'license_hash', firstDetectedAt: '2026-12-02T00:00:00.000Z', lastSeenAt: '2026-12-03T00:00:00.000Z', resolvedAt: '2026-12-04T00:00:00.000Z' },
+    ]);
+    const clear = await buildFreshness(families, versions, evidence, '2026-12-11T00:00:00.000Z');
+    expect(clear.families.fam_test.upstreamPending).toBe(false);
+    expect(clear.families.fam_test.pendingSince).toBeUndefined();
+    expect(clear.families.fam_test.lastVerifiedAt).toBe('2026-12-01T00:00:00.000Z');
   });
 });

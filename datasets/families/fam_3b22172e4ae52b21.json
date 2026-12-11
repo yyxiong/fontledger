@@ -1,20 +1,21 @@
 {
   "aliases": [],
   "createdAt": "2026-12-03T07:50:29.875Z",
-  "foundry": "Noto (Google)",
+  "foundry": "Google Fonts catalogue",
   "id": "fam_3b22172e4ae52b21",
   "name": "Noto Sans SC",
   "normalizedName": "noto sans sc",
-  "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
+  "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
   "popularity": 75,
-  "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+  "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
     "historical-version",
     "latin",
+    "license-revision-review",
     "sans-serif"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T07:18:52.321Z"
+  "updatedAt": "2026-12-11T07:42:30.617Z"
 }

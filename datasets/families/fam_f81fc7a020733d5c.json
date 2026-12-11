@@ -5,13 +5,14 @@
   "id": "fam_f81fc7a020733d5c",
   "name": "Source Han Sans",
   "normalizedName": "source han sans",
-  "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.001R",
+  "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
   "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
   "rights": "own-cc0",
   "tags": [
+    "apache-license",
     "cjk",
     "historical-version"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T07:18:52.321Z"
+  "updatedAt": "2026-12-11T07:42:30.617Z"
 }

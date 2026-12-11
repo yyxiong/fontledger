@@ -1,0 +1,22 @@
+{
+  "contentHash": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "finalUrl": "https://raw.githubusercontent.com/google/roboto/ab4876f650a4aeb9b661c83fee47f908c739bb70/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e0e760ceeae11a81"
+  ],
+  "id": "ev_c71d239df91726fc519c6eb7",
+  "licenseIds": [
+    "lic_2bf54efcbd095675"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:42:27.545Z",
+  "rights": "third-party-original",
+  "sourceId": "google-roboto@2.138",
+  "sourceRevision": "ab4876f650a4aeb9b661c83fee47f908c739bb70",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/roboto/ab4876f650a4aeb9b661c83fee47f908c739bb70/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,4 +1,5 @@
 {
+  "commitDate": "2026-09-30T09:54:00Z",
   "conflict": {
     "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
     "type": "source_mismatch"

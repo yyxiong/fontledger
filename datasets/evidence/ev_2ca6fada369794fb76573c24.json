@@ -3,10 +3,12 @@
   "finalUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt",
   "fontFileIds": [],
   "fontVersionIds": [
-    "ver_8ea659a1d0bfd670"
+    "ver_8ea659a1d0bfd670",
+    "ver_d8b68e017209df9d"
   ],
   "id": "ev_2ca6fada369794fb76573c24",
   "licenseIds": [
+    "lic_2bf54efcbd095675",
     "lic_a0ed475e091f0916"
   ],
   "notes": "Historical license revision declared in source.licenseHistory (text/plain; charset=utf-8); full text not stored by default.",

@@ -1,4 +1,5 @@
 {
+  "commitDate": "2026-09-30T09:54:00Z",
   "conflict": {
     "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
     "type": "license_revision"

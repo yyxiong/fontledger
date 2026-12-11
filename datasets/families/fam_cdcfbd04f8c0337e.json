@@ -1,13 +1,13 @@
 {
   "aliases": [],
   "createdAt": "2026-12-03T07:50:29.875Z",
-  "foundry": "Noto (Google)",
+  "foundry": "Google Fonts catalogue",
   "id": "fam_cdcfbd04f8c0337e",
   "name": "Noto Sans TC",
   "normalizedName": "noto sans tc",
-  "officialUrl": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
+  "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+TC",
   "popularity": 45,
-  "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+  "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
@@ -16,5 +16,5 @@
     "sans-serif"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T07:18:52.321Z"
+  "updatedAt": "2026-12-11T07:42:30.617Z"
 }

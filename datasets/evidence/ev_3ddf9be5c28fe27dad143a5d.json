@@ -1,0 +1,22 @@
+{
+  "contentHash": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/LICENSE.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_cd88b1975ceb56d3"
+  ],
+  "id": "ev_3ddf9be5c28fe27dad143a5d",
+  "licenseIds": [
+    "lic_2bf54efcbd095675"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T07:42:07.371Z",
+  "rights": "third-party-original",
+  "sourceId": "gf-opensans@apache",
+  "sourceRevision": "49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/LICENSE.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

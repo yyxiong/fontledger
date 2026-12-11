@@ -10,9 +10,11 @@
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
+    "apache-license",
+    "historical-version",
     "latin",
     "sans-serif"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T03:29:15.164Z"
+  "updatedAt": "2026-12-11T07:42:30.617Z"
 }

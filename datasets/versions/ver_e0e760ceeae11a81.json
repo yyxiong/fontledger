@@ -1,0 +1,13 @@
+{
+  "commitDate": "2017-05-25T19:40:37Z",
+  "createdAt": "2026-12-11T07:42:30.617Z",
+  "evidenceIds": [
+    "ev_c71d239df91726fc519c6eb7"
+  ],
+  "fontFamilyId": "fam_2ec8c15143991b9f",
+  "id": "ver_e0e760ceeae11a81",
+  "repositoryCommit": "ab4876f650a4aeb9b661c83fee47f908c739bb70",
+  "sourceType": "official_repository",
+  "verificationStatus": "needs_review",
+  "version": "2.138"
+}

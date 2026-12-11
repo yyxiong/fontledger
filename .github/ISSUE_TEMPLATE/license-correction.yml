@@ -1,0 +1,53 @@
+name: License record correction
+description: Report an incorrect license, usage rule, or evidence link in a font record
+title: "[Correction] "
+labels:
+  - correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the font license dataset accurate. Please include a public source we can verify.
+        Do not paste confidential contracts or personal data.
+  - type: input
+    id: family-id
+    attributes:
+      label: Font family ID
+      description: From the record URL or the audit snapshot.
+      placeholder: fam_2ec8c15143991b9f
+    validations:
+      required: true
+  - type: input
+    id: version-id
+    attributes:
+      label: Version ID (optional)
+      placeholder: ver_30ce7c9121bd7806
+  - type: input
+    id: evidence-url
+    attributes:
+      label: Current evidence URL
+      description: The source currently cited by the record.
+      placeholder: https://raw.githubusercontent.com/...
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected value and rationale
+      description: What should the record say, and why?
+      placeholder: The modification rule should be "conditional" because...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source
+      description: Official license page, repository file, or release note supporting the correction.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included confidential information or personal data.
+          required: true

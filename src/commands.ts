@@ -242,6 +242,7 @@ export async function discover(): Promise<void> {
       officialUrl: source.officialUrl,
       version: source.version ?? null,
       repositoryCommit: source.pinnedCommit ?? null,
+      ...(source.commitDate ? { commitDate: source.commitDate } : {}),
       expectedLicense: source.expectedLicense,
       tags: source.tags ?? [],
       status: previousStatus.get(id) ?? 'confirmed',
@@ -862,19 +863,30 @@ export async function normalize(): Promise<void> {
       });
     }
 
+    // 多版本家族会多次进入循环：家族级字段取首个非空值，tags 跨版本取并集，
+    // 避免结果依赖 sources.json 中历史版本的排列顺序。
+    const existingFamily = families.get(familyId);
     families.set(familyId, withStableTimestamp(
       {
         id: familyId,
         name: familyName,
         normalizedName: familyName.toLowerCase(),
-        foundry: candidate.foundry,
-        officialUrl: candidate.officialUrl ?? meta?.officialUrl,
-        repositoryUrl: candidate.repositoryUrl,
-        aliases:
-          tier === 'catalog' && meta && candidate.name !== meta.name
-            ? [candidate.name]
-            : [],
-        tags: [...new Set([...(candidate.tags ?? []), ...(meta?.tags ?? [])])].sort(),
+        foundry: existingFamily?.foundry ?? candidate.foundry,
+        officialUrl: existingFamily?.officialUrl ?? candidate.officialUrl ?? meta?.officialUrl,
+        repositoryUrl: existingFamily?.repositoryUrl ?? candidate.repositoryUrl,
+        aliases: [
+          ...new Set([
+            ...(existingFamily?.aliases ?? []),
+            ...(tier === 'catalog' && meta && candidate.name !== meta.name ? [candidate.name] : []),
+          ]),
+        ].sort(),
+        tags: [
+          ...new Set([
+            ...(existingFamily?.tags ?? []),
+            ...(candidate.tags ?? []),
+            ...(meta?.tags ?? []),
+          ]),
+        ].sort(),
         tier,
         ...(meta?.popularity ? { popularity: meta.popularity } : {}),
         rights: 'own-cc0',
@@ -890,6 +902,7 @@ export async function normalize(): Promise<void> {
         fontFamilyId: familyId,
         version: candidate.version ?? null,
         repositoryCommit: candidate.repositoryCommit ?? null,
+        ...(candidate.commitDate ? { commitDate: candidate.commitDate } : {}),
         sourceType: 'official_repository',
         verificationStatus: isConflict ? 'conflicting' : 'needs_review',
         ...(conflictMeta ? { conflict: conflictMeta } : {}),
@@ -1241,6 +1254,7 @@ export async function monitor(): Promise<void> {
     detectedAt: string;
     url: string;
   }> = [];
+  const commitChecked = new Set<string>();
 
   for (const source of sources) {
     if (!source.repositoryUrl || !source.repoPath || !source.repositoryUrl.includes('github.com/')) {
@@ -1258,6 +1272,7 @@ export async function monitor(): Promise<void> {
         },
       });
       const parsed = JSON.parse(result.text) as Array<{ sha: string }>;
+      commitChecked.add(source.id);
       const latest = parsed[0]?.sha ?? null;
       if (!source.pinnedCommit) {
         changes.push({ sourceId: source.id, pinned: null, latest, needsPin: true, detectedAt: now(), url });
@@ -1283,6 +1298,7 @@ export async function monitor(): Promise<void> {
     detail?: string;
     checkedAt: string;
   }> = [];
+  const licenseChecked = new Set<string>();
   for (const source of sources) {
     const known = [
       ...new Set(
@@ -1323,6 +1339,7 @@ export async function monitor(): Promise<void> {
         `monitor ${source.id}: ${row.linkStatus === 'unavailable' ? `link unavailable (${row.detail ?? 'error'})` : 'license hash changed'}`,
       );
     }
+    if (row.linkStatus === 'ok') licenseChecked.add(source.id);
     licenseWatch.push(row);
   }
   await writeJson(join(getDataDir(), 'changes', 'license-hashes.json'), licenseWatch);
@@ -1383,11 +1400,80 @@ export async function monitor(): Promise<void> {
   }
   await writeJson(releasesPath, releaseRows);
 
+  // D9：漂移事件历史（检测 → 解决）。commit 漂移在重 pin 后解决，License hash 变化
+  // 在 evidence 重新抓取后解决；两者都以数据集更新为终点，用于计算处理时延中位数。
+  type DriftKind = 'commit' | 'license_hash';
+  interface DriftEvent {
+    sourceId: string;
+    kind: DriftKind;
+    firstDetectedAt: string;
+    lastSeenAt: string;
+    resolvedAt: string | null;
+    detail?: string;
+  }
+  const driftPath = join(getDataDir(), 'changes', 'drift-events.json');
+  let previousDrift: DriftEvent[] = [];
+  try {
+    previousDrift = await readJson<DriftEvent[]>(driftPath);
+  } catch {
+    // 首次运行
+  }
+  const activeDrift = new Map<string, DriftEvent>();
+  for (const event of previousDrift.filter((item) => !item.resolvedAt)) {
+    activeDrift.set(`${event.sourceId}:${event.kind}`, event);
+  }
+  const currentDrift: Array<{ sourceId: string; kind: DriftKind; detail?: string }> = [];
+  for (const change of changes) {
+    currentDrift.push({
+      sourceId: change.sourceId,
+      kind: 'commit',
+      detail: `${change.pinned ?? 'none'} → ${change.latest ?? 'unknown'}`,
+    });
+  }
+  for (const row of licenseWatch) {
+    if (row.changed) {
+      currentDrift.push({ sourceId: row.sourceId, kind: 'license_hash' });
+    }
+  }
+  const driftRunAt = now();
+  const nextDrift: DriftEvent[] = [];
+  const seenDrift = new Set<string>();
+  for (const current of currentDrift) {
+    const key = `${current.sourceId}:${current.kind}`;
+    if (seenDrift.has(key)) continue;
+    seenDrift.add(key);
+    const previous = activeDrift.get(key);
+    nextDrift.push({
+      sourceId: current.sourceId,
+      kind: current.kind,
+      firstDetectedAt: previous?.firstDetectedAt ?? driftRunAt,
+      lastSeenAt: driftRunAt,
+      resolvedAt: null,
+      ...(current.detail ? { detail: current.detail } : {}),
+    });
+    activeDrift.delete(key);
+  }
+  for (const event of activeDrift.values()) {
+    // 本轮抓取失败时保留未解决状态，避免瞬时网络抖动误判为已解决。
+    const checked = event.kind === 'commit'
+      ? commitChecked.has(event.sourceId)
+      : licenseChecked.has(event.sourceId);
+    nextDrift.push(checked ? { ...event, resolvedAt: driftRunAt } : event);
+  }
+  nextDrift.sort(
+    (a, b) =>
+      a.sourceId.localeCompare(b.sourceId) ||
+      a.kind.localeCompare(b.kind) ||
+      a.firstDetectedAt.localeCompare(b.firstDetectedAt),
+  );
+  await writeJson(driftPath, nextDrift);
+
   const licenseChanged = licenseWatch.filter((row) => row.changed).length;
   const unavailable = licenseWatch.filter((row) => row.linkStatus === 'unavailable').length;
   const newReleases = releaseRows.filter((row) => row.newRelease).length;
+  const openDrift = nextDrift.filter((event) => !event.resolvedAt).length;
   console.log(
-    `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s) → datasets/changes/`,
+    `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s), ${openDrift} open drift event(s) → datasets/changes/`,
   );
 }
 
@@ -1446,10 +1532,38 @@ export async function metrics(): Promise<{
     : deepVersions.filter((item) => versionsWithFiles.has(item.id)).length / deepVersions.length;
 
   const round4 = (value: number): number => Math.round(value * 10000) / 10000;
+
+  // D9：漂移检测 → 解决的日中位天数。仅统计已解决事件；无事件时输出 null。
+  let driftEvents: Array<{ firstDetectedAt: string; resolvedAt: string | null }> = [];
+  try {
+    driftEvents = await readJson(join(getDataDir(), 'changes', 'drift-events.json'));
+  } catch {
+    // 未运行过 monitor
+  }
+  const resolvedDays = driftEvents
+    .filter((event) => event.resolvedAt)
+    .map((event) => {
+      const detected = new Date(event.firstDetectedAt).getTime();
+      const resolved = new Date(event.resolvedAt as string).getTime();
+      return detected && resolved ? Math.max(0, (resolved - detected) / 86_400_000) : null;
+    })
+    .filter((days): days is number => days !== null)
+    .sort((a, b) => a - b);
+  const medianDays = resolvedDays.length
+    ? round4(
+        resolvedDays.length % 2
+          ? resolvedDays[(resolvedDays.length - 1) / 2]
+          : (resolvedDays[resolvedDays.length / 2 - 1] + resolvedDays[resolvedDays.length / 2]) / 2,
+      )
+    : null;
+
   const next = {
     d1SourceTraceability: round4(d1),
     d2VersionBinding: round4(d2),
     d2bFileBinding: round4(d2b),
+    d9DriftResolutionDays: medianDays,
+    d9ResolvedDriftEvents: resolvedDays.length,
+    d9OpenDriftEvents: driftEvents.filter((event) => !event.resolvedAt).length,
   };
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   // 数值不变时不写 manifest：重跑输出保持稳定（可复现门禁）。
@@ -1458,7 +1572,7 @@ export async function metrics(): Promise<{
     await writeJson(join(getDataDir(), 'manifest.json'), manifest);
   }
   console.log(
-    `metrics: D1 source traceability ${(d1 * 100).toFixed(2)}%, D2 version binding ${(d2 * 100).toFixed(2)}%, D2b file binding ${(d2b * 100).toFixed(2)}% → manifest.json`,
+    `metrics: D1 source traceability ${(d1 * 100).toFixed(2)}%, D2 version binding ${(d2 * 100).toFixed(2)}%, D2b file binding ${(d2b * 100).toFixed(2)}%, D9 drift resolution ${medianDays === null ? 'n/a' : `${medianDays.toFixed(2)}d`} (${resolvedDays.length} resolved / ${next.d9OpenDriftEvents} open) → manifest.json`,
   );
   return next;
 }
@@ -1784,6 +1898,129 @@ export async function importFiles(options: ImportFilesOptions = {}): Promise<voi
   }
 }
 
+export interface FreshnessFamily {
+  lastVerifiedAt: string | null;
+  checkedAt?: string;
+  upstreamPending: boolean;
+  pendingSince?: string;
+  reasons?: string[];
+}
+
+export interface FreshnessFile {
+  schemaVersion: 1;
+  generatedAt: string;
+  monitor: {
+    checkedAt: string | null;
+    pendingSources: number;
+    unreachableLinks: number;
+    newReleases: number;
+  };
+  families: Record<string, FreshnessFamily>;
+}
+
+async function readChangesFile<T>(name: string): Promise<T[]> {
+  try {
+    return await readJson<T[]>(join(getDataDir(), 'changes', name));
+  } catch {
+    return [];
+  }
+}
+
+export async function buildFreshness(
+  families: Family[],
+  versions: Version[],
+  evidence: Evidence[],
+  generatedAt: string,
+): Promise<FreshnessFile> {
+  const [pending, licenseWatch, releases, driftEvents] = await Promise.all([
+    readChangesFile<{ sourceId: string; detectedAt: string; needsPin: boolean }>('pending.json'),
+    readChangesFile<{
+      sourceId: string;
+      changed: boolean;
+      linkStatus: 'ok' | 'unavailable';
+      checkedAt: string;
+    }>('license-hashes.json'),
+    readChangesFile<{ sourceId: string; newRelease: boolean; checkedAt: string }>('releases.json'),
+    readChangesFile<{ sourceId: string; firstDetectedAt: string; resolvedAt: string | null }>(
+      'drift-events.json',
+    ),
+  ]);
+  const evidenceById = new Map(evidence.map((item) => [item.id, item]));
+  const pendingBySource = new Map(pending.map((row) => [row.sourceId, row]));
+  const licenseBySource = new Map(licenseWatch.map((row) => [row.sourceId, row]));
+  const releaseBySource = new Map(releases.map((row) => [row.sourceId, row]));
+  const driftBySource = new Map<string, string>();
+  for (const event of driftEvents) {
+    if (event.resolvedAt) continue;
+    const current = driftBySource.get(event.sourceId);
+    if (!current || event.firstDetectedAt < current) {
+      driftBySource.set(event.sourceId, event.firstDetectedAt);
+    }
+  }
+
+  const versionsByFamily = new Map<string, Version[]>();
+  for (const version of versions) {
+    const list = versionsByFamily.get(version.fontFamilyId) || [];
+    list.push(version);
+    versionsByFamily.set(version.fontFamilyId, list);
+  }
+
+  const out: Record<string, FreshnessFamily> = {};
+  for (const family of families) {
+    const sources = new Set<string>();
+    let lastVerifiedAt: string | null = null;
+    for (const version of versionsByFamily.get(family.id) || []) {
+      for (const id of version.evidenceIds || []) {
+        const item = evidenceById.get(id);
+        if (!item) continue;
+        sources.add(item.sourceId);
+        for (const stamp of [item.retrievedAt, item.verifiedAt ?? '']) {
+          if (stamp && (!lastVerifiedAt || stamp > lastVerifiedAt)) lastVerifiedAt = stamp;
+        }
+      }
+    }
+    const reasons = new Set<string>();
+    let checkedAt: string | undefined;
+    let pendingSince: string | undefined;
+    for (const sourceId of sources) {
+      const license = licenseBySource.get(sourceId);
+      if (license?.checkedAt && (!checkedAt || license.checkedAt > checkedAt)) {
+        checkedAt = license.checkedAt;
+      }
+      if (pendingBySource.has(sourceId)) reasons.add('commit');
+      if (license?.changed) reasons.add('license_hash');
+      if (license?.linkStatus === 'unavailable') reasons.add('license_link');
+      if (releaseBySource.get(sourceId)?.newRelease) reasons.add('release');
+      const since = driftBySource.get(sourceId) ?? pendingBySource.get(sourceId)?.detectedAt;
+      if (since && (!pendingSince || since < pendingSince)) pendingSince = since;
+    }
+    out[family.id] = {
+      lastVerifiedAt,
+      ...(checkedAt ? { checkedAt } : {}),
+      upstreamPending: reasons.size > 0,
+      ...(pendingSince && reasons.size > 0 ? { pendingSince } : {}),
+      ...(reasons.size ? { reasons: [...reasons].sort() } : {}),
+    };
+  }
+
+  const checkedStamps = [
+    ...licenseWatch.map((row) => row.checkedAt),
+    ...releases.map((row) => row.checkedAt),
+    ...pending.map((row) => row.detectedAt),
+  ].sort();
+  return {
+    schemaVersion: 1,
+    generatedAt,
+    monitor: {
+      checkedAt: checkedStamps.length ? checkedStamps[checkedStamps.length - 1] : null,
+      pendingSources: new Set([...pending.map((row) => row.sourceId)]).size,
+      unreachableLinks: licenseWatch.filter((row) => row.linkStatus === 'unavailable').length,
+      newReleases: releases.filter((row) => row.newRelease).length,
+    },
+    families: out,
+  };
+}
+
 export async function release(): Promise<void> {
   const [families, versions, files, licenses, evidence, rules] = await Promise.all([
     loadCollection<Family>('families'),
@@ -1806,12 +2043,22 @@ export async function release(): Promise<void> {
     usageRules: rules,
   };
   const text = stableStringify(bundle);
+  const freshnessText = stableStringify(
+    await buildFreshness(families, versions, evidence, manifest.lastCleanedAt ?? now()),
+  );
   const { mkdir, writeFile } = await import('node:fs/promises');
   const dist = resolve(process.cwd(), 'dist');
   await mkdir(dist, { recursive: true });
   await writeFile(join(dist, 'dataset.json'), text, 'utf8');
-  await writeFile(join(dist, 'SHA256SUMS'), `${sha256(text)}  dataset.json\n`, 'utf8');
-  console.log(`release: dist/dataset.json (${sha256(text).slice(0, 16)})`);
+  await writeFile(join(dist, 'freshness.json'), freshnessText, 'utf8');
+  await writeFile(
+    join(dist, 'SHA256SUMS'),
+    `${sha256(text)}  dataset.json\n${sha256(freshnessText)}  freshness.json\n`,
+    'utf8',
+  );
+  console.log(
+    `release: dist/dataset.json (${sha256(text).slice(0, 16)}), dist/freshness.json (${sha256(freshnessText).slice(0, 16)})`,
+  );
 }
 
 export interface FontInspection {

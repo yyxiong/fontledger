@@ -32,8 +32,8 @@ npm run fetch         # 并发抓取官方授权文本（--force / --concurrency
 npm run import-files  # 从 pinned commit 抓取 deep 版本字体文件元数据（--force / --family X / --concurrency N）
 npm run normalize     # 规范化为 schema，绑定版本与证据；deep 逐文件、catalog bundle
 npm run validate      # 结构 / 引用 / 规则 / 合规门禁 + Golden Dataset 回归
-npm run monitor       # 检查上游 commit / License hash / Release tag / 链接可用性
-npm run release       # 生成 dist/dataset.json 与 SHA256SUMS
+npm run monitor       # 检查上游 commit / License hash / Release tag / 链接可用性（写入漂移事件历史）
+npm run release       # 生成 dist/dataset.json、dist/freshness.json 与 SHA256SUMS
 npm run inspect-font -- path/to/font.ttf   # 本地字体元数据（fontkit）
 ```
 
@@ -56,6 +56,14 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 5. **留痕**：`datasets/CHANGELOG.md` 记录 pin 变更。
 
 数据策略：pin 前进**不自动跟随**；monitor 只报告差异，重 pin 必须人工确认后提交。
+
+## 新鲜度与处理 SLA
+
+- `monitor` 每 6 小时运行一次，维护 `datasets/changes/{pending,license-hashes,releases,drift-events}.json`。
+- `drift-events.json` 是 append-only 的漂移事件历史：`firstDetectedAt` 记录首次发现，snapshot 恢复正常后写入 `resolvedAt`。
+- `npm run release` 由上述输出与 evidence 生成 `dist/freshness.json`：每家族的 `lastVerifiedAt`（evidence 最后获取/核验）、`checkedAt`（monitor 最后检查）、`upstreamPending`、`pendingSince` 与原因。站点从 Release 资产读取，不新增 network 请求。
+- **SLA**：已发现的 commit / License hash 漂移在 **7 天内**完成复核；无法复核的链接保持 `unavailable` 并在发布说明中保留。漂移标记不改变既有授权结论。
+- **D9 指标**：`npm run metrics` 计算"漂移首次检测 → 事件解决"的日中位天数（`d9DriftResolutionDays`），同时输出已解决/未解决事件数；无已解决事件时为 `null`。事件未变化时重跑输出与 manifest 均保持稳定。
 
 ## 质量门禁
 

@@ -80,6 +80,8 @@ export const SourceRecord = z.object({
   repositoryUrl: z.string().optional(),
   repoPath: z.string().optional(),
   pinnedCommit: z.string().nullable().optional(),
+  // pinned commit 的提交日期（ISO 8601）；多版本家族用于确定版本先后。
+  commitDate: z.string().optional(),
   licenseUrl: z.string().min(1),
   expectedLicense: z.string().optional(),
   officialUrl: z.string().optional(),
@@ -105,6 +107,7 @@ export const CandidateRecord = z.object({
   // 字体自身版本未知时为 null；上游锚点放在 repositoryCommit。
   version: z.string().nullable().default(null),
   repositoryCommit: z.string().nullable().optional(),
+  commitDate: z.string().optional(),
   expectedLicense: z.string().optional(),
   tags: z.array(z.string()).default([]),
   // queued = 自动发现待人工确认；confirmed = 进入 fetch/normalize 流水线；
@@ -175,6 +178,7 @@ export const FontVersionRecord = z.object({
     .regex(/^[0-9a-f]{7,40}$/i)
     .nullable()
     .optional(),
+  commitDate: z.string().optional(),
   releaseUrl: z.string().optional(),
   releasedAt: z.string().optional(),
   sourceType: SourceType,
@@ -243,6 +247,10 @@ export const ManifestRecord = z.object({
       d2VersionBinding: z.number().min(0).max(1),
       // deep 版本中至少有一个 FontFile 记录的比例。
       d2bFileBinding: z.number().min(0).max(1).optional(),
+      // D9：漂移检测 → 解决的日中位天数（仅统计已解决事件；无事件时为 null）。
+      d9DriftResolutionDays: z.number().nonnegative().nullable().optional(),
+      d9ResolvedDriftEvents: z.number().int().nonnegative().optional(),
+      d9OpenDriftEvents: z.number().int().nonnegative().optional(),
     })
     .optional(),
   sourcesPinned: z.number().int().nonnegative(),
