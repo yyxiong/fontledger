@@ -1,0 +1,22 @@
+{
+  "contentHash": "bc0330d5973ab1f200553f51b4cb4ef11b81187fdcd0249f7f83992726c02a48",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yomogi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d094e2a70fc2b02a"
+  ],
+  "id": "ev_bc0330d5973ab1f200553f51",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:10.626Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yomogi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

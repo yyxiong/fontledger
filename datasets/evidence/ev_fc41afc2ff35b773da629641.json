@@ -1,0 +1,22 @@
+{
+  "contentHash": "fc41afc2ff35b773da629641500b5b99d8243f121571c10b54cceabe516330b3",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskhudawadi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_02f540c3c009ad56"
+  ],
+  "id": "ev_fc41afc2ff35b773da629641",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:36.746Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskhudawadi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "9261dcb61fb5e3c587d50d7a9fdae12bc7422d8822d7ac06b8f34550479575de",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/monasans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_cbc79b786d3887e9"
+  ],
+  "id": "ev_9261dcb61fb5e3c587d50d7a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.593Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/monasans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

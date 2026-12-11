@@ -1,0 +1,23 @@
+{
+  "contentHash": "aa8a8196a3e22c3bd985e33cd3245ae9a38accba5e79fc0e3b292612a8d6b337",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/suezone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b289f27c808bc4ef",
+    "ver_d9fea9dc2781da01"
+  ],
+  "id": "ev_aa8a8196a3e22c3bd985e33c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:04.343Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/suezone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

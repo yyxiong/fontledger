@@ -1,0 +1,22 @@
+{
+  "contentHash": "ecabb888bd0f68305f514ad22d780951da537fba72370ccb36f6209cdb14325f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifbalinese/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5d98cd12e948a623"
+  ],
+  "id": "ev_ecabb888bd0f68305f514ad2",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:41.277Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifbalinese/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

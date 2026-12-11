@@ -1,0 +1,22 @@
+{
+  "contentHash": "7fb2b048e87a37f6f5b5002ac2dd95ba82bbdf4e02ecbdc44a8cfd8cba3dc80a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gurajada/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0f26894dcb41c930"
+  ],
+  "id": "ev_7fb2b048e87a37f6f5b5002a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.216Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gurajada/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

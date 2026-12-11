@@ -1,0 +1,22 @@
+{
+  "contentHash": "bfa22e938e1c9844e5126461e9fcd12315007cae3d9442e940e4ab322403ce9f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lisubosa/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7b06823a99faa969"
+  ],
+  "id": "ev_bfa22e938e1c9844e5126461",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:25.998Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lisubosa/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

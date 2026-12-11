@@ -1,0 +1,22 @@
+{
+  "contentHash": "aad1e82802172d4c1d22dd015a5b8b4275e5665a49c1df54ed64716fca7ae194",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/corben/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7e6cc0be83db9d12"
+  ],
+  "id": "ev_aad1e82802172d4c1d22dd01",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:04.592Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/corben/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

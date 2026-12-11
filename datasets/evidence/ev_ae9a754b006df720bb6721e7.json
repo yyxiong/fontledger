@@ -1,0 +1,22 @@
+{
+  "contentHash": "ae9a754b006df720bb6721e7b78c04990df734f87195c6033140fceab60bebf6",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/antonio/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_687501c576a420b1"
+  ],
+  "id": "ev_ae9a754b006df720bb6721e7",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:52.347Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/antonio/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "c4cd9f38c3246ee6a68c264f017320dc1af09677d386166d8cda806d9a12e0d2",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jockeyone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_300af5e7cb160c71"
+  ],
+  "id": "ev_c4cd9f38c3246ee6a68c264f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:20.192Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jockeyone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "4ec46c3e4469afa19f0156bac6917472974f9c85c189f9220cf8735d3e810401",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kristi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7cd724c9ece4d86f"
+  ],
+  "id": "ev_4ec46c3e4469afa19f0156ba",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:23.251Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kristi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

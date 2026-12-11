@@ -1,0 +1,22 @@
+{
+  "contentHash": "5a8469d3fe72117eb9b630747cfd9f50a31d81b7d18c112cfc9fb368509fe739",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/girassol/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_49abcda6f80779ee"
+  ],
+  "id": "ev_5a8469d3fe72117eb9b63074",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:13.425Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/girassol/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

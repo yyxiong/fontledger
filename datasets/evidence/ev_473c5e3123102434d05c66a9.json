@@ -1,0 +1,22 @@
+{
+  "contentHash": "473c5e3123102434d05c66a9fc8b19cf285a3bf71cd8a91a41acef44d1448e62",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sevillana/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a5c6a824f942309b"
+  ],
+  "id": "ev_473c5e3123102434d05c66a9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:59.975Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sevillana/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

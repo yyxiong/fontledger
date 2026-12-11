@@ -1,0 +1,22 @@
+{
+  "contentHash": "e338828ef7e0686999d6e041d8b2020a952e537179c4bec70a43cf04000f1202",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/agbalumo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ac775e6d6f9dd702"
+  ],
+  "id": "ev_e338828ef7e0686999d6e041",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:48.673Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/agbalumo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

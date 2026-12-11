@@ -1,0 +1,31 @@
+{
+  "contentHash": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/imfelldoublepica/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_060a2d8187d6c5d9",
+    "ver_246a1a269c79f211",
+    "ver_369960b4d486717d",
+    "ver_57f9f676a70df306",
+    "ver_652c7f2779d08ae3",
+    "ver_6be4867d25134026",
+    "ver_8105a8d31141a992",
+    "ver_89a4759362273505",
+    "ver_de7f2bad9996613f",
+    "ver_fb76bc1df7f4ecb4"
+  ],
+  "id": "ev_2a3ca501fc4d5efcad979853",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:17.628Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/imfelldoublepica/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

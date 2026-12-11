@@ -1,0 +1,22 @@
+{
+  "contentHash": "d4a77174d44252b564b086e4003b9e84c7a4f52859ea3b316c1242d813bbc5c4",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/benne/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ac0d61863f57c7a8"
+  ],
+  "id": "ev_d4a77174d44252b564b086e4",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.909Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/benne/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

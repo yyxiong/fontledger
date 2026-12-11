@@ -1,0 +1,22 @@
+{
+  "contentHash": "4e69611ba5017f1fde74c31d342f5c85604814b1b45387b9ab46205996dec38e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/astloch/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_90d68b3fe2c010b8"
+  ],
+  "id": "ev_4e69611ba5017f1fde74c31d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:53.884Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/astloch/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

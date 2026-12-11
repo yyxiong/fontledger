@@ -1,0 +1,22 @@
+{
+  "contentHash": "12353b96af2837abbe42f486d99c487836d8d9778b058c37d920ca2ec0cc83a3",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstaiviet/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_87b84cce0472c955"
+  ],
+  "id": "ev_12353b96af2837abbe42f486",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:40.375Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstaiviet/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

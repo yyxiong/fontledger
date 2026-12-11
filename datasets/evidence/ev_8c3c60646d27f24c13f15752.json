@@ -1,0 +1,22 @@
+{
+  "contentHash": "8c3c60646d27f24c13f1575262e422bc752d00419e4a7f1062784e6887cd8f1a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kedebideri/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_09278d79c905df68"
+  ],
+  "id": "ev_8c3c60646d27f24c13f15752",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.074Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kedebideri/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

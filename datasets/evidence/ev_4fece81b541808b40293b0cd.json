@@ -1,0 +1,22 @@
+{
+  "contentHash": "4fece81b541808b40293b0cd3f5b1990274e1100e1c20455dc2987cd96639d3f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/metamorphous/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_158612f28d365158"
+  ],
+  "id": "ev_4fece81b541808b40293b0cd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:29.168Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/metamorphous/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "746b384383888d9325ed2fa9c40d2456b458aa190dd2b8c515ed4f02a1075bb7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/magra/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8e9669067bf80192"
+  ],
+  "id": "ev_746b384383888d9325ed2fa9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:27.085Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/magra/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

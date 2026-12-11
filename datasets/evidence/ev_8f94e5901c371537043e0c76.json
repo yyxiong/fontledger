@@ -1,0 +1,22 @@
+{
+  "contentHash": "8f94e5901c371537043e0c762c827ce33963e7bd186fbea0abafc035ef7120a7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/emblemaone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_79ae046ae3e0a3ce"
+  ],
+  "id": "ev_8f94e5901c371537043e0c76",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:08.434Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/emblemaone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

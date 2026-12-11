@@ -1,0 +1,23 @@
+{
+  "contentHash": "9d96f445b6e9c701428811d0177f894874f8d6f07ecc30d568c506542368f3ff",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/share/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_08852a2d2b3358e4",
+    "ver_a6fa757e89808874"
+  ],
+  "id": "ev_9d96f445b6e9c701428811d0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:00.333Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/share/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

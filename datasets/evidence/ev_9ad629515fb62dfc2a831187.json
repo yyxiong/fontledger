@@ -1,0 +1,23 @@
+{
+  "contentHash": "9ad629515fb62dfc2a831187b260bb53b4fcae1494dd4cb94c2b30da2466da51",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/shipporiantique/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_41ea259113758f3f",
+    "ver_d262c192c1d8626d"
+  ],
+  "id": "ev_9ad629515fb62dfc2a831187",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:00.507Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/shipporiantique/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "1c95c4c9e705f165c9577063a49b5e86914e2f38d62db454143b261bfee674c1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansugaritic/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_21eec03200c2f603"
+  ],
+  "id": "ev_1c95c4c9e705f165c9577063",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:40.777Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansugaritic/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

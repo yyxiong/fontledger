@@ -1,0 +1,22 @@
+{
+  "contentHash": "992be51252f484e260e4f84356dc0e87c3e458619b16d098c76b26ef5c5ab0fb",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/afacadflux/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_c2fb15f6498926ab"
+  ],
+  "id": "ev_992be51252f484e260e4f843",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:48.659Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/afacadflux/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "455397ca15d39e9178bbbf4b485a29187751d60f7ceb7829980a521d5ab6848d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sofadione/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8ec657e42bbd58b3"
+  ],
+  "id": "ev_455397ca15d39e9178bbbf4b",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:01.913Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sofadione/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

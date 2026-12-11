@@ -82,6 +82,9 @@ export const CandidateRecord = z.object({
   foundry: z.string().optional(),
   licenseUrl: z.string().min(1),
   repositoryUrl: z.string().optional(),
+  officialUrl: z.string().optional(),
+  // deep = curated 样本（逐文件存储、人工审核语义）；catalog = 批量导入的 OFL 目录。
+  tier: z.enum(['deep', 'catalog']).optional(),
   // 字体自身版本未知时为 null；上游锚点放在 repositoryCommit。
   version: z.string().nullable().default(null),
   repositoryCommit: z.string().nullable().optional(),
@@ -136,6 +139,9 @@ export const FontFamilyRecord = z.object({
   repositoryUrl: z.string().optional(),
   aliases: z.array(z.string()).default([]),
   tags: z.array(z.string()).default([]),
+  tier: z.enum(['deep', 'catalog']).optional(),
+  // Google Fonts 目录排序位（1 最靠前）；非 GF 家族可为空。
+  popularity: z.number().int().positive().optional(),
   rights: Rights,
   createdAt: z.string().min(1),
   updatedAt: z.string().min(1),

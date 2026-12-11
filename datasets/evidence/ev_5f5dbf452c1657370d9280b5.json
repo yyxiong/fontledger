@@ -1,0 +1,22 @@
+{
+  "contentHash": "5f5dbf452c1657370d9280b50d647212a53c80acae6d78e0b5e8c2b26dc62b09",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/puritan/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_39dd6126ee7961d1"
+  ],
+  "id": "ev_5f5dbf452c1657370d9280b5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:53.664Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/puritan/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

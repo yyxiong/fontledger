@@ -1,0 +1,23 @@
+{
+  "contentHash": "c90ff15ade263a49148e35af34e9c177c6d56881e81260b29f10123e9e227eca",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoriya/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4aec14a842a2070a",
+    "ver_4cd9d6174693e972"
+  ],
+  "id": "ev_c90ff15ade263a49148e35af",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:38.845Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoriya/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

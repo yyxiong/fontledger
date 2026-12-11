@@ -5,11 +5,16 @@
   "id": "fam_cdcfbd04f8c0337e",
   "name": "Noto Sans TC",
   "normalizedName": "noto sans tc",
+  "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+TC",
+  "popularity": 45,
   "repositoryUrl": "https://github.com/notofonts/noto-cjk",
   "rights": "own-cc0",
   "tags": [
     "cjk",
-    "historical-version"
+    "historical-version",
+    "latin",
+    "sans-serif"
   ],
-  "updatedAt": "2026-12-03T08:35:33.683Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

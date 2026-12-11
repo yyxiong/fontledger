@@ -1,0 +1,22 @@
+{
+  "contentHash": "ceaa4ae98243879fda69a6a0a86fea1816cc52ee25a026d9054b603dabd0f63b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wittgenstein/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8175ebb6d0b97cc0"
+  ],
+  "id": "ev_ceaa4ae98243879fda69a6a0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:09.925Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wittgenstein/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

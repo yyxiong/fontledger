@@ -1,0 +1,22 @@
+{
+  "contentHash": "c9fe51b84ce71b4e8bd90eee48812942694c46f8b8c89207c0fc5579727d595e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/akayatelivigala/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f709da8df4b3e065"
+  ],
+  "id": "ev_c9fe51b84ce71b4e8bd90eee",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:48.992Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/akayatelivigala/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

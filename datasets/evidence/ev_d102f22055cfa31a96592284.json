@@ -1,0 +1,22 @@
+{
+  "contentHash": "d102f22055cfa31a9659228483de3c726010f0b3b416b78e3cbefcb54816e812",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/galdeano/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_49f6cfa7f11eec16"
+  ],
+  "id": "ev_d102f22055cfa31a96592284",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:12.110Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/galdeano/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

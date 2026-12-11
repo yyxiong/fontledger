@@ -1,0 +1,22 @@
+{
+  "contentHash": "0e246b748c637c88e8e0c34d5c1d27fe46bf477738653e46055df5c015c24ded",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansinscriptionalpahlavi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_734a04fee719b257"
+  ],
+  "id": "ev_0e246b748c637c88e8e0c34d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:36.230Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansinscriptionalpahlavi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

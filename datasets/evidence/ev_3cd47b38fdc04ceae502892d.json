@@ -1,0 +1,22 @@
+{
+  "contentHash": "3cd47b38fdc04ceae502892dfa59788e57a27b73a4cd2d521d660c76298b5853",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/moolahlah/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0813cd3419782dec"
+  ],
+  "id": "ev_3cd47b38fdc04ceae502892d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:31.205Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/moolahlah/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

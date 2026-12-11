@@ -1,0 +1,22 @@
+{
+  "contentHash": "d849309d514833fe3d7a610e10f6cd5d99b4f9552bfa304969acbf89c66e4422",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/smythe/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a4137215549a4b9b"
+  ],
+  "id": "ev_d849309d514833fe3d7a610e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:01.681Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/smythe/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

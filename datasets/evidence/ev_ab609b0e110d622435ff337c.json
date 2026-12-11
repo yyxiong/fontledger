@@ -1,0 +1,22 @@
+{
+  "contentHash": "ab609b0e110d622435ff337cdf233288556e011bbf9bd0550be98846c0630819",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/orbitron/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_bfa4715b346cc44f"
+  ],
+  "id": "ev_ab609b0e110d622435ff337c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:44.416Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/orbitron/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

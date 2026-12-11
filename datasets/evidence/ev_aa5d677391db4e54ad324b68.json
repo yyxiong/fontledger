@@ -1,0 +1,23 @@
+{
+  "contentHash": "aa5d677391db4e54ad324b6888792e533c5d800de7ab713302a2fc8bff2f4f6e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/miltonian/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a58470357e286859",
+    "ver_ce632479acebc851"
+  ],
+  "id": "ev_aa5d677391db4e54ad324b68",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:29.543Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/miltonian/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

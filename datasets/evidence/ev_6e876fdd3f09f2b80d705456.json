@@ -1,0 +1,22 @@
+{
+  "contentHash": "6e876fdd3f09f2b80d70545636e003a2d0acf844c787ed194b703a22455943c8",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifdivesakuru/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5e11f8846a09da3e"
+  ],
+  "id": "ev_6e876fdd3f09f2b80d705456",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:41.419Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifdivesakuru/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

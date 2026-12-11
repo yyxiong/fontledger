@@ -1,0 +1,23 @@
+{
+  "contentHash": "fedb204ccadda62524c5467136cef4968b6b67efdc6ca3e8752c1248d81e7f4e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/reemkufifun/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4b43f7f08fb9400e",
+    "ver_a45dea370a958d1d"
+  ],
+  "id": "ev_fedb204ccadda62524c54671",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:55.449Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/reemkufifun/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

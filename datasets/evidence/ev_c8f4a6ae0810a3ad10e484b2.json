@@ -1,0 +1,22 @@
+{
+  "contentHash": "c8f4a6ae0810a3ad10e484b29b6a6d4bb6c6e60d900266970789c54227713fe2",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/odibeesans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b9b3fa0676538b46"
+  ],
+  "id": "ev_c8f4a6ae0810a3ad10e484b2",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:43.696Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/odibeesans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

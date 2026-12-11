@@ -1,0 +1,31 @@
+{
+  "contentHash": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/halant/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_451787501171a236",
+    "ver_48fcdf25a07f05ff",
+    "ver_59c23e35f6b6283e",
+    "ver_621c43bf676a9d09",
+    "ver_681afe88bcdfc875",
+    "ver_7942c3a4766552e5",
+    "ver_7ee1452d0e68bf94",
+    "ver_c9bd743c561f9380",
+    "ver_cd2caadae5565f9d",
+    "ver_d31d43369be67128"
+  ],
+  "id": "ev_f62ef357d3a1c3d27edd35a6",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.411Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/halant/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

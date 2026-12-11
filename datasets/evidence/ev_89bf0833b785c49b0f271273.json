@@ -1,0 +1,22 @@
+{
+  "contentHash": "89bf0833b785c49b0f271273ab440bdc20c85bf0322537dc901df940bf1579da",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amarante/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_789f6d02e18f97e0"
+  ],
+  "id": "ev_89bf0833b785c49b0f271273",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:50.757Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amarante/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

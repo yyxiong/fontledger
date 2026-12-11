@@ -1,0 +1,22 @@
+{
+  "contentHash": "0417da48fc44780476e074f02f8400028ee704b3e222be5855fa6d960b9200ca",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/estedad/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b7788638ba04bbc5"
+  ],
+  "id": "ev_0417da48fc44780476e074f0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:09.111Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/estedad/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

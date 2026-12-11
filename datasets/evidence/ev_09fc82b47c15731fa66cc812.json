@@ -1,0 +1,22 @@
+{
+  "contentHash": "09fc82b47c15731fa66cc812d5110e00879c75209ab76d68bb813eff5ccc182d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cherish/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e936a2af6f8a1e9b"
+  ],
+  "id": "ev_09fc82b47c15731fa66cc812",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:02.907Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cherish/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

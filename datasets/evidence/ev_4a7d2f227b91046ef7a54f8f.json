@@ -1,0 +1,22 @@
+{
+  "contentHash": "4a7d2f227b91046ef7a54f8f735668d86e45f4fd4089268de292a6e9de108253",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bentham/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8af7cf310f9b43df"
+  ],
+  "id": "ev_4a7d2f227b91046ef7a54f8f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.910Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bentham/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

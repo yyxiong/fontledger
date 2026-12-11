@@ -1,0 +1,22 @@
+{
+  "contentHash": "3c6545e1923c7dbbe2103b93023e21514d005012ef6543f90ecf51ee45667a73",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inknutantiqua/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_052458ebad8ea8f1"
+  ],
+  "id": "ev_3c6545e1923c7dbbe2103b93",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:18.593Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inknutantiqua/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

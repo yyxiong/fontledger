@@ -1,0 +1,22 @@
+{
+  "contentHash": "2c3737ea83b48d48624068d1bbd1d9f8049eb7cf2e1f67435e420375c42e0686",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/spirax/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_601df56631b8be7d"
+  ],
+  "id": "ev_2c3737ea83b48d48624068d1",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:03.098Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/spirax/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

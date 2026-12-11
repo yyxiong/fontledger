@@ -1,0 +1,22 @@
+{
+  "contentHash": "93e68d5aa74b1d3194a26c3ad4003b14058aa488c4861416bad8125a96dcf1d9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/baskervville/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b02cdbcd6fdb0094"
+  ],
+  "id": "ev_93e68d5aa74b1d3194a26c3a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.183Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/baskervville/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

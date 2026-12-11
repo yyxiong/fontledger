@@ -1,0 +1,22 @@
+{
+  "contentHash": "a40c3a6d0c968d3a10b17a2614606de6f20178deccc2447305f31fb106a57fb0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fresca/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6a46f7ec58ea846f"
+  ],
+  "id": "ev_a40c3a6d0c968d3a10b17a26",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:11.612Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fresca/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

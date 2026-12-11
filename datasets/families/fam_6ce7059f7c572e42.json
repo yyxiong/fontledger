@@ -5,11 +5,15 @@
   "id": "fam_6ce7059f7c572e42",
   "name": "IBM Plex Sans",
   "normalizedName": "ibm plex sans",
+  "officialUrl": "https://fonts.google.com/specimen/IBM+Plex+Sans",
+  "popularity": 48,
   "repositoryUrl": "https://github.com/IBM/plex",
   "rights": "own-cc0",
   "tags": [
-    "sans-serif",
-    "custom-license"
+    "custom-license",
+    "latin",
+    "sans-serif"
   ],
-  "updatedAt": "2026-12-03T08:38:14.354Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

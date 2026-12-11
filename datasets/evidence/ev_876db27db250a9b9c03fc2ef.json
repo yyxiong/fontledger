@@ -1,0 +1,22 @@
+{
+  "contentHash": "876db27db250a9b9c03fc2ef30a5efe1f37c2ed2686d368c3779583bdf746912",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/balthazar/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5d1a28929c00b9e3"
+  ],
+  "id": "ev_876db27db250a9b9c03fc2ef",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:55.854Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/balthazar/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,23 @@
+{
+  "contentHash": "92938e2734b9280a9d4428c0fe4421b3e501641f78dafc7438fc19c0fc625c07",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bellota/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_28bcdf0aa2f492f1",
+    "ver_96f36d3426fb7f4b"
+  ],
+  "id": "ev_92938e2734b9280a9d4428c0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.701Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bellota/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

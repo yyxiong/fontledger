@@ -1,0 +1,22 @@
+{
+  "contentHash": "9fcb74e139ee491def8fd25fb9a651310594a0dd232616030fc8d304a7c9d0c0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanscaucasianalbanian/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0a7d81c056f3fcad"
+  ],
+  "id": "ev_9fcb74e139ee491def8fd25f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:34.825Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanscaucasianalbanian/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

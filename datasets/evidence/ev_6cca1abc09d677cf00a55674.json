@@ -1,0 +1,22 @@
+{
+  "contentHash": "6cca1abc09d677cf00a55674ce2775e0eeb6dc5c0137b0401816680b9e500f81",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/marvel/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ded68c531769b438"
+  ],
+  "id": "ev_6cca1abc09d677cf00a55674",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:28.144Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/marvel/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "aac8f0cda6159b7251d1034651bcb42e07611495bc8cd764c89d22f3123032f8",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/aladin/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_edb52884b859ac7b"
+  ],
+  "id": "ev_aac8f0cda6159b7251d10346",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:49.216Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/aladin/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

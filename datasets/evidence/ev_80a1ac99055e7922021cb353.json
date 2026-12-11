@@ -1,0 +1,22 @@
+{
+  "contentHash": "80a1ac99055e7922021cb353e9e8b9763c9ecd4769c1e75432e316e48ad2fa8d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/allkin/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_dc6913c4971d734b"
+  ],
+  "id": "ev_80a1ac99055e7922021cb353",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:50.360Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/allkin/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

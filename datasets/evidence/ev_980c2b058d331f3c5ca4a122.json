@@ -1,0 +1,22 @@
+{
+  "contentHash": "980c2b058d331f3c5ca4a1223e549511b71630e4f4a5533879d436d583cb5665",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arbutus/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_fd4cbb3f5c74f740"
+  ],
+  "id": "ev_980c2b058d331f3c5ca4a122",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:52.706Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arbutus/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

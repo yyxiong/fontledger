@@ -1,0 +1,22 @@
+{
+  "contentHash": "60fea3a0da19167a3efb9c3792a3a15dc9235405d01bbec1233fdf3e79c74296",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/freckleface/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5e18da90e51ceb5e"
+  ],
+  "id": "ev_60fea3a0da19167a3efb9c37",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:11.359Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/freckleface/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

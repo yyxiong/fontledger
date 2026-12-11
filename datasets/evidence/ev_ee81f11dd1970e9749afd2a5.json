@@ -1,0 +1,22 @@
+{
+  "contentHash": "ee81f11dd1970e9749afd2a572256f8eefce65532872762a4d7a3d5daa0812c8",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/shojumaru/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_75018ca91883a8f3"
+  ],
+  "id": "ev_ee81f11dd1970e9749afd2a5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:00.626Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/shojumaru/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

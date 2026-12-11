@@ -1,0 +1,23 @@
+{
+  "contentHash": "0fac78a235c98d640cb06332eb5362c211d86fa03c011df438c35005d22ad2c7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zenkakugothicantique/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_316d44ffb1cdff1e",
+    "ver_9c5b9d43094d923d"
+  ],
+  "id": "ev_0fac78a235c98d640cb06332",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:11.696Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zenkakugothicantique/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "d322b7d6b9be80a87ef7a8e49573a376390621952e3d4abee4662fc41976686a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/iosevkacharon/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5920ba14a3d384e1"
+  ],
+  "id": "ev_d322b7d6b9be80a87ef7a8e4",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:18.921Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/iosevkacharon/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

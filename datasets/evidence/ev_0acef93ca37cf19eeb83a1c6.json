@@ -1,0 +1,22 @@
+{
+  "contentHash": "0acef93ca37cf19eeb83a1c6a29b78b08377a211c8d80cd27626e210176828da",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kavivanar/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_70dd3ddb9f8117f5"
+  ],
+  "id": "ev_0acef93ca37cf19eeb83a1c6",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.073Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kavivanar/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

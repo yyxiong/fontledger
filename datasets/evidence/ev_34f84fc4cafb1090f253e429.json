@@ -1,0 +1,22 @@
+{
+  "contentHash": "34f84fc4cafb1090f253e429fcdd72e9adb059864edd5ba3ba19ff4f0586769e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/andadapro/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_fb8cf8b9342dcf60"
+  ],
+  "id": "ev_34f84fc4cafb1090f253e429",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:51.451Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/andadapro/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

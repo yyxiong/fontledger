@@ -1,0 +1,22 @@
+{
+  "contentHash": "55e13d77a4457aa9c60f10c5b97baea3343d3bac30960d49554a033cb9eaff7c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sail/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5efccd310ad9e7f4"
+  ],
+  "id": "ev_55e13d77a4457aa9c60f10c5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:58.514Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sail/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,25 @@
+{
+  "contentHash": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nanumbrushscript/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3c11358dfc4dca30",
+    "ver_8ad56525f391eece",
+    "ver_b0f265e5895a4b30",
+    "ver_e02bd0f176226fb9"
+  ],
+  "id": "ev_eeacf16032901d0ed0456876",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:32.687Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nanumbrushscript/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

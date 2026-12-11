@@ -1,0 +1,22 @@
+{
+  "contentHash": "965a8053ceb55292d06262810224e7e283015545a73bcb0e0c5931bdcc982aa7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansimperialaramaic/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ee82e8bbe73ce2d7"
+  ],
+  "id": "ev_965a8053ceb55292d0626281",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:36.173Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansimperialaramaic/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

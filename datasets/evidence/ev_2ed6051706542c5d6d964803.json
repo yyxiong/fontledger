@@ -1,0 +1,29 @@
+{
+  "contentHash": "2ed6051706542c5d6d96480318152b17900bb6d4dbadb11d7d5d6464d8b3e0dd",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tirobangla/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0e80d139584a9083",
+    "ver_55a9386019f1fc64",
+    "ver_69f00049d0285244",
+    "ver_9f0f7c1f1efa57c0",
+    "ver_dab2cc4ab9e64e78",
+    "ver_dc036bfbdea121e7",
+    "ver_f6991b8f23e8dd9a",
+    "ver_fd5ddea16c59a9cf"
+  ],
+  "id": "ev_2ed6051706542c5d6d964803",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:06.241Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tirobangla/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

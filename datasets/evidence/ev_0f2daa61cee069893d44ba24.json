@@ -1,0 +1,22 @@
+{
+  "contentHash": "0f2daa61cee069893d44ba24f3bdddbba18ac33b011fd8944e8682dbf347c61d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/moiraione/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_91167a6bc3df193a"
+  ],
+  "id": "ev_0f2daa61cee069893d44ba24",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.213Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/moiraione/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

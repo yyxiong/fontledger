@@ -1,0 +1,22 @@
+{
+  "contentHash": "b43e2530c7af69fe1800f180d210b6d2745915ed4e0e404495038c861bb6dbf7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hammersmithone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a98988f2e034d002"
+  ],
+  "id": "ev_b43e2530c7af69fe1800f180",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.472Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hammersmithone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

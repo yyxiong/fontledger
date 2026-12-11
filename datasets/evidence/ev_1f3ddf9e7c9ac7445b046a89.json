@@ -1,0 +1,22 @@
+{
+  "contentHash": "1f3ddf9e7c9ac7445b046a89d9b420fb4a3861f1d62091a85357179db73ebd12",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/msmadi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8b234a79c5dc8bc7"
+  ],
+  "id": "ev_1f3ddf9e7c9ac7445b046a89",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:32.396Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/msmadi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

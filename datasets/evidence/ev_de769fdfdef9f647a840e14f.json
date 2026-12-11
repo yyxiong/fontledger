@@ -1,0 +1,23 @@
+{
+  "contentHash": "de769fdfdef9f647a840e14f8f3a1d60eaeb05cf646388cf4178bf824a7e4630",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jacquardabastarda9/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_29d2f8886ac14ecf",
+    "ver_cb3a6ed8ed7d3e9d"
+  ],
+  "id": "ev_de769fdfdef9f647a840e14f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:19.408Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jacquardabastarda9/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

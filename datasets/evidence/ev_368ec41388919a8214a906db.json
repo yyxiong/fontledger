@@ -1,0 +1,22 @@
+{
+  "contentHash": "368ec41388919a8214a906db7ab1491a8b3588b81938d2c33225e607c8b5c564",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoldpermic/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_41e43485e7031a2e"
+  ],
+  "id": "ev_368ec41388919a8214a906db",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:38.607Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoldpermic/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

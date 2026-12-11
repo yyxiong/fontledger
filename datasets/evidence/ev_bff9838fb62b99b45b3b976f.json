@@ -1,0 +1,22 @@
+{
+  "contentHash": "bff9838fb62b99b45b3b976fdd842f5aa43b02b5f84bd28e949834096c5fffb7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/qwigley/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_858d513e82909437"
+  ],
+  "id": "ev_bff9838fb62b99b45b3b976f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:54.075Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/qwigley/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

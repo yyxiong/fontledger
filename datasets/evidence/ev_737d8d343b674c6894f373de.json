@@ -1,0 +1,22 @@
+{
+  "contentHash": "737d8d343b674c6894f373de71a044b6782c130f2aebf180933d63ddf7a3dc19",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/youngserif/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_477f8c24d90272a2"
+  ],
+  "id": "ev_737d8d343b674c6894f373de",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:10.637Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/youngserif/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

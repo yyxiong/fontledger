@@ -1,0 +1,22 @@
+{
+  "contentHash": "a525f5a38671cd1a5e0071968fe39c8a135b4f42d412a92ab9cf970923332430",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arizonia/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a1c8036ec7d6f23a"
+  ],
+  "id": "ev_a525f5a38671cd1a5e007196",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:53.366Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arizonia/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

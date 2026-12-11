@@ -1,0 +1,22 @@
+{
+  "contentHash": "b0c6f67b9ee530515e627d9909c8de84dfd30995a8c9802279beed28c740c4e9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/luxuriousroman/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_46bcd44b86dfc2e5"
+  ],
+  "id": "ev_b0c6f67b9ee530515e627d99",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:26.976Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/luxuriousroman/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

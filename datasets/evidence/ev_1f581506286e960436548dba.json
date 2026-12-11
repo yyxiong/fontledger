@@ -1,0 +1,23 @@
+{
+  "contentHash": "1f581506286e960436548dba0701aab278f7e67f2adc6bdae2958923867d1e64",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hanalei/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e272716d48e58a4c",
+    "ver_eea9155fbb924cd9"
+  ],
+  "id": "ev_1f581506286e960436548dba",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.571Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hanalei/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,24 @@
+{
+  "contentHash": "f9e9e63de5a83078dd630aff864065ca9fa8706d416e9e66bbe4574dcddfed2b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bbhbartle/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7ad1f126a19855de",
+    "ver_b9e50d7fceeed0d6",
+    "ver_cfa1a2dea2a264cd"
+  ],
+  "id": "ev_f9e9e63de5a83078dd630aff",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.329Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bbhbartle/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

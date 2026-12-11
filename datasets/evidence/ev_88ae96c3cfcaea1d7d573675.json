@@ -1,0 +1,22 @@
+{
+  "contentHash": "88ae96c3cfcaea1d7d573675d7513c25716a048fdfa21f16768142ef235f9136",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rammettoone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d61a52be58987e16"
+  ],
+  "id": "ev_88ae96c3cfcaea1d7d573675",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:54.709Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rammettoone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

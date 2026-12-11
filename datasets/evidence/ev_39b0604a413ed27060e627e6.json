@@ -1,0 +1,22 @@
+{
+  "contentHash": "39b0604a413ed27060e627e666cd9a8a7693f6d5b54c8348b3d2ccce28d5b71e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanspsalterpahlavi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2c9953a6a75ac9dc"
+  ],
+  "id": "ev_39b0604a413ed27060e627e6",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:39.170Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanspsalterpahlavi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

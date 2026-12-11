@@ -10,6 +10,8 @@
   },
   "scripts": {
     "discover": "tsx src/cli.ts discover",
+    "enrich": "tsx src/cli.ts enrich",
+    "promote": "tsx src/cli.ts promote",
     "fetch": "tsx src/cli.ts fetch",
     "normalize": "tsx src/cli.ts normalize",
     "validate": "tsx src/cli.ts validate",

@@ -1,0 +1,22 @@
+{
+  "contentHash": "74584d937293a9cacdcd2eb05851b71aa1527901c18b87961d2f877c77a1b486",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chonburi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d3a02ad11e1d9a8a"
+  ],
+  "id": "ev_74584d937293a9cacdcd2eb0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:03.356Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chonburi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "50265d2b41f8ad2dd350532d2286509aa694021b4aa0490b06f0068e4ed78c27",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/herrvonmuellerhoff/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d73a477bb4df5831"
+  ],
+  "id": "ev_50265d2b41f8ad2dd350532d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:16.133Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/herrvonmuellerhoff/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

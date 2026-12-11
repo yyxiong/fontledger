@@ -1,0 +1,22 @@
+{
+  "contentHash": "f2f87c78860447f0bba5f99a1ff7c7e53cc39ead09bc7f130432e58df66be8ff",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bakbakone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_78c970f05f80eeeb"
+  ],
+  "id": "ev_f2f87c78860447f0bba5f99a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:55.158Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bakbakone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

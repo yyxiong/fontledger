@@ -1,0 +1,22 @@
+{
+  "contentHash": "c0562e066174197902a4a10606673d189f067970ef89c6013943b9cf182aadbc",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/titilliumweb/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3f98ff520290ef2b"
+  ],
+  "id": "ev_c0562e066174197902a4a106",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:06.795Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/titilliumweb/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

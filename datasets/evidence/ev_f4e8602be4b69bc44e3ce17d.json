@@ -1,0 +1,23 @@
+{
+  "contentHash": "f4e8602be4b69bc44e3ce17d026622722b992a07b1aab0db23da48b0155b289e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/diplomata/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5daefc942580d3f9",
+    "ver_b84d223901474dac"
+  ],
+  "id": "ev_f4e8602be4b69bc44e3ce17d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:06.506Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/diplomata/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

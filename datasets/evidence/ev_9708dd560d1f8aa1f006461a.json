@@ -1,0 +1,22 @@
+{
+  "contentHash": "9708dd560d1f8aa1f006461aa447a31fda7b9aff662d152837654a388e0eb2ee",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/familjengrotesk/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_25e48bb05a4d0fd4"
+  ],
+  "id": "ev_9708dd560d1f8aa1f006461a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:09.613Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/familjengrotesk/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "07384f69fe8c6045a0e9f05a689a966a4e086e604987d902d5647a0802996f54",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lunasima/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7702ca5f0c4e3f31"
+  ],
+  "id": "ev_07384f69fe8c6045a0e9f05a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:26.729Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lunasima/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "631ba6504ec2454e472196173aea91c423295787d2128f3732e73fb07a9ea1e0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/texturina/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_84f8cf9b92a28f0a"
+  ],
+  "id": "ev_631ba6504ec2454e47219617",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:05.852Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/texturina/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

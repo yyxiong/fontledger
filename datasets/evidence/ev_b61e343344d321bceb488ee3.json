@@ -1,0 +1,22 @@
+{
+  "contentHash": "b61e343344d321bceb488ee3f8eaa6df0eab3b20b694ce5600cf59403256dff3",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tirra/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2d8809a17224df18"
+  ],
+  "id": "ev_b61e343344d321bceb488ee3",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:06.570Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tirra/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

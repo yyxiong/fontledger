@@ -1,0 +1,22 @@
+{
+  "contentHash": "640d65a09191a9c6b84fdc0a8bebdd807bcfb92ff9afd7a668ef2e984b2f251a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bonanovasc/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_bc1f024144267bb1"
+  ],
+  "id": "ev_640d65a09191a9c6b84fdc0a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:59.163Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bonanovasc/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

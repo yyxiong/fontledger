@@ -1,0 +1,22 @@
+{
+  "contentHash": "bd898c86fb555f060ee9e5d318d631bbdcd196b98ae8019e0077421f46da132f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/darumadropone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8f3ae4a3d776c22f"
+  ],
+  "id": "ev_bd898c86fb555f060ee9e5d3",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:05.821Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/darumadropone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

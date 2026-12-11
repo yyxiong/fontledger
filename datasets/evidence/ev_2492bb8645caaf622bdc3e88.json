@@ -1,0 +1,22 @@
+{
+  "contentHash": "2492bb8645caaf622bdc3e880cdc9b069921e7341346d7b193666c866a1935d0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/condiment/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2abdca90cad85d34"
+  ],
+  "id": "ev_2492bb8645caaf622bdc3e88",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:04.254Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/condiment/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

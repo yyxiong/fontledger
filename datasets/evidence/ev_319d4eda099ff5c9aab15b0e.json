@@ -1,0 +1,22 @@
+{
+  "contentHash": "319d4eda099ff5c9aab15b0e86af50c8f5bf5af3c27b2f2934ccb6d10f0583e1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/monda/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6a54e056b5e6e77f"
+  ],
+  "id": "ev_319d4eda099ff5c9aab15b0e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.593Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/monda/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

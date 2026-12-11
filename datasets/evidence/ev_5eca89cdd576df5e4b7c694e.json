@@ -1,0 +1,22 @@
+{
+  "contentHash": "5eca89cdd576df5e4b7c694e0425b126a9ca839aa067df85fab33904a8187076",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amaranth/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e5a8d2b0206c4da9"
+  ],
+  "id": "ev_5eca89cdd576df5e4b7c694e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:50.742Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amaranth/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

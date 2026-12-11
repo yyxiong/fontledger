@@ -1,0 +1,25 @@
+{
+  "contentHash": "6828e2435964f939c9276ba052ff55b4ccd155b5fbbae9a16c53b1691531fccf",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/protestguerrilla/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_276a322059fa3c1b",
+    "ver_6b9236e06a4ffda3",
+    "ver_8d1b028f529f27d0",
+    "ver_a030fd3bcda8b5e2"
+  ],
+  "id": "ev_6828e2435964f939c9276ba0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:52.937Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/protestguerrilla/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "5cd389912c5b7f1d1ae7c341968109343697a7bdabf69c0dabafb5b6b8cc5477",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssignwriting/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f7320dee534206eb"
+  ],
+  "id": "ev_5cd389912c5b7f1d1ae7c341",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:39.665Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssignwriting/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

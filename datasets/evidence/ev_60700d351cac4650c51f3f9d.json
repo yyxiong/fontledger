@@ -1,0 +1,26 @@
+{
+  "contentHash": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cormorant/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2ad0de543a8187d1",
+    "ver_46f542421236dd9e",
+    "ver_7acb7d53cd14bc67",
+    "ver_9000d04924f03ac8",
+    "ver_dc3133d2bc0e7032"
+  ],
+  "id": "ev_60700d351cac4650c51f3f9d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:04.587Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cormorant/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

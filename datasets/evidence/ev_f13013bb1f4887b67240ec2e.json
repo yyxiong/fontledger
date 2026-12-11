@@ -1,0 +1,22 @@
+{
+  "contentHash": "f13013bb1f4887b67240ec2ec5754ef968a3753ada1e538b598eae375cf74273",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/aleo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_07a7dacec256b68f"
+  ],
+  "id": "ev_f13013bb1f4887b67240ec2e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:49.696Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/aleo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

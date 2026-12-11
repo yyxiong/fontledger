@@ -1,0 +1,22 @@
+{
+  "contentHash": "f0be7437bbb8b91ad4a4f7a5f3d0020368e494a803d892df03e8886d51f2db3a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/candal/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9f509fad3b03f29d"
+  ],
+  "id": "ev_f0be7437bbb8b91ad4a4f7a5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:01.399Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/candal/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

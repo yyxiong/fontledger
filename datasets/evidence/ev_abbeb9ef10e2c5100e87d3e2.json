@@ -1,0 +1,22 @@
+{
+  "contentHash": "abbeb9ef10e2c5100e87d3e24b0eefbcd4c8e504634b675697214671d67e0782",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hiburmono/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_018a574472042682"
+  ],
+  "id": "ev_abbeb9ef10e2c5100e87d3e2",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:16.237Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hiburmono/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

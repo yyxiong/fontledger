@@ -1,0 +1,22 @@
+{
+  "contentHash": "ade15f17ac8ff3a726d08ef8708242c78312d946dcb834a8811706d281e45cad",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/langar/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0e5420c9395cb57f"
+  ],
+  "id": "ev_ade15f17ac8ff3a726d08ef8",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:23.899Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/langar/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

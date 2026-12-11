@@ -1,0 +1,22 @@
+{
+  "contentHash": "039b820470ad522dc92e98b3aeaea5d53f7e19a1e9d0248ff5df00b426868aa0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mohave/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_28ec2563d503c8ed"
+  ],
+  "id": "ev_039b820470ad522dc92e98b3",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.210Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mohave/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -3,10 +3,22 @@
   "finalUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/LICENSE.txt",
   "fontFileIds": [],
   "fontVersionIds": [
+    "ver_092aa1129b4f1ed2",
+    "ver_470c639457d957b8",
+    "ver_4de1644e4129692b",
+    "ver_54c26f24402b3e5b",
+    "ver_5804ece67086d0bf",
+    "ver_961a9721dc46e0c2",
+    "ver_bc9fcaf2e7f84bd4",
+    "ver_bd7009e42f364296",
+    "ver_d1206e4cc88c3685",
+    "ver_e29704097885ff3f",
+    "ver_e645986532a943ac",
     "ver_ee0d9be693f64fd4"
   ],
   "id": "ev_7e6b2818edbd8f6a01ae8064",
   "licenseIds": [
+    "lic_a0ed475e091f0916",
     "lic_afd589f3bff15eed"
   ],
   "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",

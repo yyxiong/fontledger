@@ -1,0 +1,22 @@
+{
+  "contentHash": "b0316f404a7b291e40921c605160181065791a5010a2d2d5691fc7e28cdbdff2",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/underdog/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_00ddeb61688f8156"
+  ],
+  "id": "ev_b0316f404a7b291e40921c60",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:07.626Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/underdog/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

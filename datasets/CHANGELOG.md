@@ -93,3 +93,15 @@ F1 样本扩充：从 2000 queued 候选提升 17 个家族（16 个 CJK + Ubunt
 - 误报：commit 漂移 29/29 属信息性（pin-drift 复核 21/21 google/fonts 来源 license 内容零变更），但 `monitor.yml` 每 6h 对同一 Issue 追加评论 → 告警疲劳。建议按 `(sourceId, latest)` 去重、仅在 license hash 变化时开 Issue，或降为每日摘要。
 - 漏报：`license-hashes.json` 7/29 来源 `knownHashes` 为空（如 `gf-noto-sans-sc`、`gf-notoserifsc`）；monitor 按 `evidence.sourceId === source.id` 取基线，而 OFL 文本按内容 hash 去重只归属首个抓取来源，共享来源失去基线 → `changed` 恒为 false。建议从候选 `evidenceIds` 聚合已知 hash。
 - 阈值调优：hash 变化连续 2 次不同值再开 PR（抗换行/空白扰动）；链接失效区分 404（立即）与 5xx/429（连续 2–3 次 + 指数退避）；release 只作信息性 Issue 并按 tag 去重；Actions 建 PR 失败当前只是 warning，需人工核查（见 T4 报告 F2）。
+
+## data-v0.3.0 (2026-12-11)
+
+Google Fonts OFL 目录扩容：引入 **catalog / deep 双层模型**，数据集从 42 增至 **1,906 families / 1,911 versions / 5 licenses / 1,455 evidence / 21,021 usage rules**；D1 来源可追溯 100%、D2 版本级绑定 100%。`discover → enrich → promote → fetch → normalize → validate` 重跑，`npm test`（71 项）、`npm run typecheck`、`npm run metrics`、`npm run release` 全绿。
+
+- 新命令 `enrich`：抓取 `https://fonts.google.com/metadata/fonts`，按「小写 + 去非字母数字」的目录 slug 建立索引，写入 `imports/gf-metadata.json`（1,903 个匹配家族 / 104 个未匹配键；0 碰撞）。记录官方显示名、specimen URL（Noto 使用 `/noto/specimen/`）、`defaultSort` 排序位与 category/latin/cjk tags；接口失败时复用缓存。
+- 新命令 `promote`（`--all` | `--batch N`）：仅提升 `queued + OFL-1.1 + ofl/<dir>/OFL.txt + 元数据匹配` 的候选，写 `imports/promotion-report.json`。本次提升 **1,864** 个 catalog 候选；18 个已由 deep curated 覆盖（Roboto、Open Sans、Noto 等）不重复导入；101 个旧版/未上架目录保持 queued。
+- `fetch` 加固：并发 8 的请求池、429/5xx 指数退避 3 次、按 `sourceUrl` 幂等跳过（`--force` 强制重抓）；catalog 候选抓取全失败自动退回 queued。本次 1,890 URL / 0 失败 / 1,419 条新 evidence（同文 OFL 按内容 hash 去重，1,455 条覆盖全部版本）。
+- 存储分层：deep 仍逐文件写 `datasets/{families,versions,usage-rules}/`；catalog 合并为 `datasets/catalog/{families,versions,usage-rules}.json`（按 id 排序），evidence 仍 append-only 逐条。release 合并两层输出，`dist/dataset.json` 协议不变。
+- normalize：catalog 使用元数据显示名、官方 URL、popularity 与 aliases（目录 slug 可搜索）；deep 保留既有名称/URL。新增 `FontFamily.tier`；`Candidate` 增加 `tier`/`officialUrl`。
+- validate 新门禁：bundle + 文件统一 schema/ID/可复现检查；`normalizedName` 全库唯一；catalog 必须有 `officialUrl`、`popularity` 与至少 1 个 version；每个 version 至少 1 条 evidence。
+- 当前规模：deep 42 families / catalog 1,864 families；101 个未匹配旧目录 + 18 个 deep 覆盖项保持 queued，待后续人工处理。

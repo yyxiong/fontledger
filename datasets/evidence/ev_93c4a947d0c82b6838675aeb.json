@@ -1,0 +1,22 @@
+{
+  "contentHash": "93c4a947d0c82b6838675aeb6090b7e9e7534b9655b2aeec1874149290a58bbf",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/corinthia/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_cfa692eed2bbe8be"
+  ],
+  "id": "ev_93c4a947d0c82b6838675aeb",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:04.592Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/corinthia/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

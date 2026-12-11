@@ -1,0 +1,23 @@
+{
+  "contentHash": "76be26178f13ef82866cf6a5c54272191bb583c203ad7035021c7681c9043558",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mochiypopone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_638e2fb2c81addd7",
+    "ver_6d228f2a706c4bdd"
+  ],
+  "id": "ev_76be26178f13ef82866cf6a5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:29.898Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mochiypopone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

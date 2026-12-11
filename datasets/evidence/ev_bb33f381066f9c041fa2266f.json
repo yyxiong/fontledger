@@ -1,0 +1,22 @@
+{
+  "contentHash": "bb33f381066f9c041fa2266fb634a00b64caedd8301ce80926ba361d9a481464",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/redrose/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1ca00aba311e45eb"
+  ],
+  "id": "ev_bb33f381066f9c041fa2266f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:55.403Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/redrose/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

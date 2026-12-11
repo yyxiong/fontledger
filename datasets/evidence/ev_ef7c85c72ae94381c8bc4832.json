@@ -1,0 +1,26 @@
+{
+  "contentHash": "ef7c85c72ae94381c8bc4832ae4e6fbabdeafa2bb8a31313cd75dce95a690256",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yujiboku/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1440325110c4cdc6",
+    "ver_1b817cb4d82de906",
+    "ver_21c701d24f0b534b",
+    "ver_6954f8e003648719",
+    "ver_cf9750c6ff336544"
+  ],
+  "id": "ev_ef7c85c72ae94381c8bc4832",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:10.999Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yujiboku/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

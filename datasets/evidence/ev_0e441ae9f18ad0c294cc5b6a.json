@@ -1,0 +1,40 @@
+{
+  "contentHash": "0e441ae9f18ad0c294cc5b6ae3974c2db1614cab220598578b1b58c4cc334485",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/annieuseyourtelescope/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_03eb213857fae749",
+    "ver_0864aebabd5a3c8f",
+    "ver_1266c27497da9099",
+    "ver_1c3bf8e342fa1812",
+    "ver_40616c959b4056d8",
+    "ver_41ade1dbf11475e5",
+    "ver_43deaa24c7bc549a",
+    "ver_8767b1849660a11e",
+    "ver_8ad05d5b5d985e00",
+    "ver_9532908c4c80ee45",
+    "ver_a10335088e627bc0",
+    "ver_a4a4882a64a0192b",
+    "ver_a937f753ab7eb1eb",
+    "ver_c3b14e7890cc237f",
+    "ver_caa7c5728151d6cd",
+    "ver_dbccf401b8e08ef4",
+    "ver_dd4241fde9598d83",
+    "ver_e103326727b49c1b",
+    "ver_e46c4951ee942699"
+  ],
+  "id": "ev_0e441ae9f18ad0c294cc5b6a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:52.389Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/annieuseyourtelescope/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

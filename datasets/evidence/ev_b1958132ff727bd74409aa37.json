@@ -1,0 +1,22 @@
+{
+  "contentHash": "b1958132ff727bd74409aa37ec0abbe4be13b1b379e1210e6fb77fc608c607d5",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kodchasan/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0c827d15e346510b"
+  ],
+  "id": "ev_b1958132ff727bd74409aa37",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.736Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kodchasan/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

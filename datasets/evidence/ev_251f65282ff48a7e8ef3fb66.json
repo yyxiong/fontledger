@@ -1,0 +1,22 @@
+{
+  "contentHash": "251f65282ff48a7e8ef3fb661fc99254d9b3b0c368427c98b1edbfe4ca66e888",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/katibeh/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_eef29f0cf3f88a4d"
+  ],
+  "id": "ev_251f65282ff48a7e8ef3fb66",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:21.844Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/katibeh/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

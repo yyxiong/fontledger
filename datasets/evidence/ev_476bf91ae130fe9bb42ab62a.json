@@ -1,0 +1,22 @@
+{
+  "contentHash": "476bf91ae130fe9bb42ab62a0ca5ba4667ab340bf5b9fe9d9a1cca4cadbe72f9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/momotrustsans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_34ae276a3a59539c"
+  ],
+  "id": "ev_476bf91ae130fe9bb42ab62a",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.592Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/momotrustsans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

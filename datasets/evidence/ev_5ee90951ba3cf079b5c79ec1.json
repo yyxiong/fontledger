@@ -1,0 +1,22 @@
+{
+  "contentHash": "5ee90951ba3cf079b5c79ec17029e073a72bea1ca08f03ee4b289773a5744ddd",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/licorice/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1e6775f89d42e339"
+  ],
+  "id": "ev_5ee90951ba3cf079b5c79ec1",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:25.673Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/licorice/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "518962c41d4a5e96b0016bd8d8acc965413ea1a0102467e4955931e702b14a0d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/iceland/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_c48b9255a3ce7525"
+  ],
+  "id": "ev_518962c41d4a5e96b0016bd8",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:17.518Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/iceland/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

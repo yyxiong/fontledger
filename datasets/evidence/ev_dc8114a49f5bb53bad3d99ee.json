@@ -1,0 +1,22 @@
+{
+  "contentHash": "dc8114a49f5bb53bad3d99ee52cbb245e98076438d59428a258720258494de68",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansegyptianhieroglyphs/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5dcdad4a6683e64a"
+  ],
+  "id": "ev_dc8114a49f5bb53bad3d99ee",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:35.462Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansegyptianhieroglyphs/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

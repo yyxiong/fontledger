@@ -1,0 +1,25 @@
+{
+  "contentHash": "1343b9162a2d24f685767766ea23a75a80b88ba13ba421244e65b72210578b78",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ysabeau/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_137a693e2248f94d",
+    "ver_8ec08c1e8e3cf40f",
+    "ver_90d5d6653d207ffb",
+    "ver_9576704a39c5a539"
+  ],
+  "id": "ev_1343b9162a2d24f685767766",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:10.963Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ysabeau/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

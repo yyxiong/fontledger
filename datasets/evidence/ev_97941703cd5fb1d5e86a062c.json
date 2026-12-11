@@ -1,0 +1,24 @@
+{
+  "contentHash": "97941703cd5fb1d5e86a062c9463ed12a613dbfbab9961c333699bdb2d277321",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tiltneon/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_26c421b47d3e39ea",
+    "ver_d186f9a04d175253",
+    "ver_dbde871c959429dd"
+  ],
+  "id": "ev_97941703cd5fb1d5e86a062c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:06.109Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tiltneon/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

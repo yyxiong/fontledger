@@ -1,0 +1,24 @@
+{
+  "contentHash": "543bbe3d066d7ee6b062b6911220355c72720dc16003e5086885d6f543a6f376",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/libertinusmath/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_bbdfdcb358472bc4",
+    "ver_c738069594405903",
+    "ver_eba290df36353ebf"
+  ],
+  "id": "ev_543bbe3d066d7ee6b062b691",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:24.846Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/libertinusmath/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

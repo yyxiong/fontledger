@@ -1,0 +1,25 @@
+{
+  "contentHash": "3e824d5099202de2c98cbd8e5ecba54da7d220c1ad851330726e65f3e60842d1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sofiasans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1852b6f423df00ec",
+    "ver_2f6a498361025f69",
+    "ver_4e3ae20740ad05c6",
+    "ver_759222fea73263a4"
+  ],
+  "id": "ev_3e824d5099202de2c98cbd8e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:02.049Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sofiasans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

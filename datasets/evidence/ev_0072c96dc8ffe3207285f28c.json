@@ -1,0 +1,22 @@
+{
+  "contentHash": "0072c96dc8ffe3207285f28cc622ecbd6938372e476bc232a2d03bd404250869",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jaro/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0341d11db3aae211"
+  ],
+  "id": "ev_0072c96dc8ffe3207285f28c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:19.601Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jaro/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

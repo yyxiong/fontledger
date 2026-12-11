@@ -1,0 +1,22 @@
+{
+  "contentHash": "b7057fc68425720a92830bbd18b39f070d784a4551de7b0b7e1ad3cc6747d3fc",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kumbhsans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b46acf5b81ebdf02"
+  ],
+  "id": "ev_b7057fc68425720a92830bbd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:23.581Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kumbhsans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

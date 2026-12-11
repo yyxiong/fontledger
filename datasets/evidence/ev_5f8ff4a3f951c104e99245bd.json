@@ -1,0 +1,22 @@
+{
+  "contentHash": "5f8ff4a3f951c104e99245bdb952be08c73369222048bbf19fa3bf7170d10949",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sanchez/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3aad93169ffa4448"
+  ],
+  "id": "ev_5f8ff4a3f951c104e99245bd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:58.908Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sanchez/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

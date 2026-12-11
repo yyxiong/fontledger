@@ -1,0 +1,22 @@
+{
+  "contentHash": "1431e4458b02d3fba371726627ce93269fc26440cebacdf0c4965ea4a3cb5cb3",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montecarlo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_312604cf2ba8adfa"
+  ],
+  "id": "ev_1431e4458b02d3fba3717266",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.938Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montecarlo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,26 @@
+{
+  "contentHash": "4b255eb44f613a8e426e195f0d0b7e10fcba1af7eb6047d9a7f4f3c449940e19",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hindguntur/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_51a7c1edb48797b5",
+    "ver_666d2890680e5083",
+    "ver_9fcc23d06f893590",
+    "ver_cd24e83fab0826a2",
+    "ver_d62ec8347d481605"
+  ],
+  "id": "ev_4b255eb44f613a8e426e195f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:16.244Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hindguntur/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

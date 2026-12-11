@@ -1,0 +1,22 @@
+{
+  "contentHash": "2cc926050c4c6ccd9a0288b7792e2fcf93e5629ee6269e35986f092275e5a1b9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sarina/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_90aa57d01b046175"
+  ],
+  "id": "ev_2cc926050c4c6ccd9a0288b7",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:59.230Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sarina/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

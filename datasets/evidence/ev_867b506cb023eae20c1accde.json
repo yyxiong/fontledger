@@ -1,0 +1,22 @@
+{
+  "contentHash": "867b506cb023eae20c1accde77b2e0abf7d8a9e2620da8dbebac9f7b1117ca0b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cantoraone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0972453010ca51f8"
+  ],
+  "id": "ev_867b506cb023eae20c1accde",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:01.428Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/cantoraone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

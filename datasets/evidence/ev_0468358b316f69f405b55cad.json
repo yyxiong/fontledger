@@ -1,0 +1,23 @@
+{
+  "contentHash": "0468358b316f69f405b55cadf8a8314e16e3610b8feaad96772bd5d968112d02",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansarmenian/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4f130767dd9785e4",
+    "ver_a3095329be6ca3ed"
+  ],
+  "id": "ev_0468358b316f69f405b55cad",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:34.401Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansarmenian/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "7083067602dd4356316ca27817cc965098456f1d11704993c5b9e158baf94f93",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/libertinuskeyboard/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d42963c355caff96"
+  ],
+  "id": "ev_7083067602dd4356316ca278",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:24.643Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/libertinuskeyboard/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

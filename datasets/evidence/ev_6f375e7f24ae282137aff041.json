@@ -1,0 +1,22 @@
+{
+  "contentHash": "6f375e7f24ae282137aff041b3aa4b8efd8234187f9448b91f436b958cd8edc7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/windsong/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1c992d058d2098ae"
+  ],
+  "id": "ev_6f375e7f24ae282137aff041",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:09.624Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/windsong/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

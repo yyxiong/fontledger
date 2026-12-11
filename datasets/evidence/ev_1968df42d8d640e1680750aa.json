@@ -1,0 +1,22 @@
+{
+  "contentHash": "1968df42d8d640e1680750aaea7e81ef3f45aaa514eff4df2ef0c9174a2e3fda",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kayphodu/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4f0587e2e048a068"
+  ],
+  "id": "ev_1968df42d8d640e1680750aa",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.073Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kayphodu/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

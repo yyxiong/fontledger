@@ -1,0 +1,23 @@
+{
+  "contentHash": "62fab0ba1d5593782cbf048da193f4b1edc16b817577a99d707827513ad80e9a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/overlock/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a7992b8c3c8e84f3",
+    "ver_d2565a1e046bd03d"
+  ],
+  "id": "ev_62fab0ba1d5593782cbf048d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:44.745Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/overlock/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

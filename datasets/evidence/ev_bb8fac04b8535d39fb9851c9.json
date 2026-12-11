@@ -1,0 +1,22 @@
+{
+  "contentHash": "bb8fac04b8535d39fb9851c9d886248d25bc0c82000066c92dd577c3369f512b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chenla/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_10928dc14f47f959"
+  ],
+  "id": "ev_bb8fac04b8535d39fb9851c9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:02.847Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chenla/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

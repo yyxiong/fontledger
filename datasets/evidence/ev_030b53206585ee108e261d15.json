@@ -1,0 +1,22 @@
+{
+  "contentHash": "030b53206585ee108e261d15e3674ea3f8969cd59bbeccbd0028027a0eb22d6a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstifinagh/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_63cd35d2f20089d4"
+  ],
+  "id": "ev_030b53206585ee108e261d15",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:40.703Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstifinagh/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

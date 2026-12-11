@@ -1,0 +1,22 @@
+{
+  "contentHash": "2d83a49d05906b5e23285168e72c0d019fc15e3ad110376f640feeeda34c27d1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hennypenny/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0cde828d15a16745"
+  ],
+  "id": "ev_2d83a49d05906b5e23285168",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.911Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hennypenny/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "a97ad9dd8228fbe25532616c7f12169501a5445ee33eaa233a5c69c595dfcc97",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/strait/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b3c26d3b27344c49"
+  ],
+  "id": "ev_a97ad9dd8228fbe25532616c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:04.149Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/strait/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

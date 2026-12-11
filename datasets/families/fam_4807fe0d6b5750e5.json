@@ -4,12 +4,17 @@
   "id": "fam_4807fe0d6b5750e5",
   "name": "Sawarabi Gothic",
   "normalizedName": "sawarabi gothic",
+  "officialUrl": "https://fonts.google.com/specimen/Sawarabi+Gothic",
+  "popularity": 354,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "latin",
+    "sans-serif"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

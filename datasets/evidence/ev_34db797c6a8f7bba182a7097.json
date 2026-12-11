@@ -1,0 +1,22 @@
+{
+  "contentHash": "34db797c6a8f7bba182a70971aa9191af6265864ec804339f7a4d2a05afed33e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansinscriptionalparthian/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_14ca7e1818638a23"
+  ],
+  "id": "ev_34db797c6a8f7bba182a7097",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:36.208Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansinscriptionalparthian/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

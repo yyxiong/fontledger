@@ -1,0 +1,22 @@
+{
+  "contentHash": "8e032df9af3acefbcf2c02d5a868ecaf2233005014bdb00caba05c14dd279be5",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/moondance/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6820f08b90c3a128"
+  ],
+  "id": "ev_8e032df9af3acefbcf2c02d5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:31.237Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/moondance/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

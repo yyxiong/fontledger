@@ -1,0 +1,22 @@
+{
+  "contentHash": "4db1c3aa73647bb9ad9b0137917e3e335ed1e7286c1764db707e3f5836a766d1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansmro/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_34ab8dd505ce374f"
+  ],
+  "id": "ev_4db1c3aa73647bb9ad9b0137",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:37.934Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansmro/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

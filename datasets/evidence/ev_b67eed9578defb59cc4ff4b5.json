@@ -1,0 +1,22 @@
+{
+  "contentHash": "b67eed9578defb59cc4ff4b58428fb816786e499e84cdeafca54723b055c169e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/viga/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_12b5bffcd3879b86"
+  ],
+  "id": "ev_b67eed9578defb59cc4ff4b5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:08.787Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/viga/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

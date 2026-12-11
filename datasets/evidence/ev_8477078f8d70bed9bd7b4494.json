@@ -1,0 +1,22 @@
+{
+  "contentHash": "8477078f8d70bed9bd7b4494a094ff5d1211dfce57ed548632a60dd87c2a171a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/valleysans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_116de84033bca38e"
+  ],
+  "id": "ev_8477078f8d70bed9bd7b4494",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:07.963Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/valleysans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

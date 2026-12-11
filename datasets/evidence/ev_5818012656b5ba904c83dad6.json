@@ -1,0 +1,22 @@
+{
+  "contentHash": "5818012656b5ba904c83dad6a0011bd25071d840231f83d69ba34eebd5e510e7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grapenuts/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b80ab99b3ec0e244"
+  ],
+  "id": "ev_5818012656b5ba904c83dad6",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:14.522Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grapenuts/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

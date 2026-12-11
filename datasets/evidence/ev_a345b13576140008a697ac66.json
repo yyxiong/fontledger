@@ -1,0 +1,22 @@
+{
+  "contentHash": "a345b13576140008a697ac66ca8c76cd63b1dd076712bc30a0f5e97dcc53cc83",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/markoone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8d69869a247aebd9"
+  ],
+  "id": "ev_a345b13576140008a697ac66",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:28.130Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/markoone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

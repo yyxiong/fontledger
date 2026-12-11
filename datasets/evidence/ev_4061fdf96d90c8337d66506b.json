@@ -1,0 +1,22 @@
+{
+  "contentHash": "4061fdf96d90c8337d66506bbc240e0e1b5a58132967842ab831f6c76e821a28",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifhentaigana/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_eda9e5062246847e"
+  ],
+  "id": "ev_4061fdf96d90c8337d66506b",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:41.860Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifhentaigana/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

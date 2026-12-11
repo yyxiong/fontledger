@@ -1,0 +1,22 @@
+{
+  "contentHash": "2937c7789b0e4fdeda6eafe93164a2ab36e20386704c4cb6f87b1deb620ec0da",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/leckerlione/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_47c5117a22418977"
+  ],
+  "id": "ev_2937c7789b0e4fdeda6eafe9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:24.299Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/leckerlione/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

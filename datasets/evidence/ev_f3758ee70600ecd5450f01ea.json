@@ -1,0 +1,22 @@
+{
+  "contentHash": "f3758ee70600ecd5450f01ea373204b202e048d0454c9db2d1175c5a5dd1e92f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/vesperlibre/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9056a289e8c7b9fa"
+  ],
+  "id": "ev_f3758ee70600ecd5450f01ea",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:08.343Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/vesperlibre/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

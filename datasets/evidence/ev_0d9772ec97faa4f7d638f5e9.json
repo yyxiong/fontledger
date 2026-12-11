@@ -1,0 +1,22 @@
+{
+  "contentHash": "0d9772ec97faa4f7d638f5e948d73122a1dccfc5fe6a1f5b930a4f4f74001baa",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/monomakh/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_fae16e38406c80e8"
+  ],
+  "id": "ev_0d9772ec97faa4f7d638f5e9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:30.592Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/monomakh/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

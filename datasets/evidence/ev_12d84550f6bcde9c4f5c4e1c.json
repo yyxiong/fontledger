@@ -1,0 +1,22 @@
+{
+  "contentHash": "12d84550f6bcde9c4f5c4e1c0adccc10ac50a9053ef328c3cbeffd0ff4effe4c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amarna/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0f9e52136f54d7bc"
+  ],
+  "id": "ev_12d84550f6bcde9c4f5c4e1c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:50.978Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amarna/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

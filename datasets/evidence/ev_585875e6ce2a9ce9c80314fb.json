@@ -1,0 +1,22 @@
+{
+  "contentHash": "585875e6ce2a9ce9c80314fb83c11bf48ff55b5910552987312c783bfcc5c9b6",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoldsogdian/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e0f03dc2a7c74a00"
+  ],
+  "id": "ev_585875e6ce2a9ce9c80314fb",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:38.638Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoldsogdian/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

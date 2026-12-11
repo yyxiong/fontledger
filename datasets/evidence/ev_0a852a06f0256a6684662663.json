@@ -1,0 +1,22 @@
+{
+  "contentHash": "0a852a06f0256a6684662663ccb1d8e08d131abd1f70cf8d972a344cf31aa381",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/scada/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_96c4a8f71cc65e00"
+  ],
+  "id": "ev_0a852a06f0256a6684662663",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:59.237Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/scada/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

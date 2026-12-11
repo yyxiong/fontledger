@@ -1,0 +1,22 @@
+{
+  "contentHash": "bddfe669338d0dbc24c15ccd31dbf5c101a213da38049c24baca9ccb7fde45a4",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wallpoet/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_280943bc4ecd398d"
+  ],
+  "id": "ev_bddfe669338d0dbc24c15ccd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:09.256Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wallpoet/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

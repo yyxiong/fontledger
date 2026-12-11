@@ -1,0 +1,22 @@
+{
+  "contentHash": "999d3ace5ea7f04761689794a9c877b0a5fc8b22a469518ffad78b4facb2e61b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nabla/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_680cca0dcad29985"
+  ],
+  "id": "ev_999d3ace5ea7f04761689794",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:32.557Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nabla/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

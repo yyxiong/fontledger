@@ -1,0 +1,22 @@
+{
+  "contentHash": "8636ef5e1d3912baff80863bdee75d056a3c148896ad0689c00aa72d11d83172",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssyriacwestern/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0bd44dad917013a6"
+  ],
+  "id": "ev_8636ef5e1d3912baff80863b",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:40.097Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssyriacwestern/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

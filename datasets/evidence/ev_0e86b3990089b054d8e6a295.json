@@ -1,0 +1,23 @@
+{
+  "contentHash": "0e86b3990089b054d8e6a29520589ac7ff3926738e2868e20d1b7f137d337d14",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansadlam/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_527b3452f36dfa66",
+    "ver_5f0cfeac9b0117c4"
+  ],
+  "id": "ev_0e86b3990089b054d8e6a295",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:34.097Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansadlam/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

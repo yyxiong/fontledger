@@ -1,0 +1,22 @@
+{
+  "contentHash": "01b7787451e430c45bfc2878b0726d37fb9d211fc21474f56f23e45efb8b7901",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/capriola/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a21839ddd732da6c"
+  ],
+  "id": "ev_01b7787451e430c45bfc2878",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:01.482Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/capriola/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

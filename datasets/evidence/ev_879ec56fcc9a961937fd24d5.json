@@ -1,0 +1,22 @@
+{
+  "contentHash": "879ec56fcc9a961937fd24d542b3b7b3f2b8cb3236b7351e62d16719e25de14c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/griffy/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_32e00c464b471953"
+  ],
+  "id": "ev_879ec56fcc9a961937fd24d5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:14.868Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/griffy/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

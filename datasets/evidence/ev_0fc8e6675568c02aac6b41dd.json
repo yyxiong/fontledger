@@ -1,0 +1,22 @@
+{
+  "contentHash": "0fc8e6675568c02aac6b41dd3cccaf2264fc5969601effe68e09b26635879b2c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ranchers/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ad134bac3e2072e3"
+  ],
+  "id": "ev_0fc8e6675568c02aac6b41dd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:54.735Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ranchers/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

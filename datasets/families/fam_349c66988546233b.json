@@ -4,12 +4,17 @@
   "id": "fam_349c66988546233b",
   "name": "Long Cang",
   "normalizedName": "long cang",
+  "officialUrl": "https://fonts.google.com/specimen/Long+Cang",
+  "popularity": 1139,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "handwriting",
+    "latin"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

@@ -1,0 +1,22 @@
+{
+  "contentHash": "7ce3bf8e8087bf7495a3e1ed2044e83439db990c778d61b128fd09b7876d0420",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/librebodoni/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f8b5bc7785ce5a09"
+  ],
+  "id": "ev_7ce3bf8e8087bf7495a3e1ed",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:25.346Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/librebodoni/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,25 @@
+{
+  "contentHash": "39de3de5f1873f89bca4af37823ab22e28e88d0d8f7fe2f07e82e9e6e9bf7b70",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/eastseadokdo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_08b0d7cedfa3b3ad",
+    "ver_14fcc0ead86f99af",
+    "ver_76b9ec0cbff81b6a",
+    "ver_e273086a60491e5f"
+  ],
+  "id": "ev_39de3de5f1873f89bca4af37",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:07.543Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/eastseadokdo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

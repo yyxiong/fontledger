@@ -1,0 +1,22 @@
+{
+  "contentHash": "0bf36cd835f0278ac3c6af042d4266f587ad34736db08d5e489c2e706f1ce502",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sixtyfourconvergence/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5bef57f77b27e6fb"
+  ],
+  "id": "ev_0bf36cd835f0278ac3c6af04",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:01.329Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sixtyfourconvergence/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

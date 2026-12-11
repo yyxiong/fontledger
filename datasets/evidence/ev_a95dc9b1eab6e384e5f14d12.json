@@ -1,0 +1,22 @@
+{
+  "contentHash": "a95dc9b1eab6e384e5f14d125074cddac6108c30a829190cfedc973d571a59cf",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssorasompeng/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_730dc670c469952b"
+  ],
+  "id": "ev_a95dc9b1eab6e384e5f14d12",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:39.707Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssorasompeng/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

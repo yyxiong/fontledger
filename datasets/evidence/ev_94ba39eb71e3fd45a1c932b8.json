@@ -1,0 +1,22 @@
+{
+  "contentHash": "94ba39eb71e3fd45a1c932b849cee3c51b5e7d8e810c1c56bfb9f99ac66064f5",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/isometra/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d6dd7ef27854edc9"
+  ],
+  "id": "ev_94ba39eb71e3fd45a1c932b8",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:18.929Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/isometra/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

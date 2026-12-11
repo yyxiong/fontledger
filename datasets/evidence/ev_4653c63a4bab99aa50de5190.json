@@ -1,0 +1,22 @@
+{
+  "contentHash": "4653c63a4bab99aa50de5190853fa21ea6c0a25d69d49f5a42cd51f0f67665e0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/boogaloo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_db617ba8e04834ef"
+  ],
+  "id": "ev_4653c63a4bab99aa50de5190",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:59.346Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/boogaloo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

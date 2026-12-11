@@ -1,0 +1,22 @@
+{
+  "contentHash": "7039124ec9c84f9d637637da9f80158f0d3681c82d4e6a811053467f7c33d587",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/prostoone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_743145e826401704"
+  ],
+  "id": "ev_7039124ec9c84f9d637637da",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:52.880Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/prostoone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

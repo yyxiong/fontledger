@@ -1,0 +1,22 @@
+{
+  "contentHash": "5e5e983d51d32974fa4ba6d1ed7e5ba75ce17575f49a2f06ba17e4ad5c5cf2fa",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gidole/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_46c7b28a448c8242"
+  ],
+  "id": "ev_5e5e983d51d32974fa4ba6d1",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:13.363Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gidole/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

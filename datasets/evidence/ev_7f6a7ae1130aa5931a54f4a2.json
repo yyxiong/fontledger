@@ -1,0 +1,22 @@
+{
+  "contentHash": "7f6a7ae1130aa5931a54f4a2bcfa63596178353391aaeae143a29d5f7101deaf",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifottomansiyaq/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a521230b61410601"
+  ],
+  "id": "ev_7f6a7ae1130aa5931a54f4a2",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:42.459Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifottomansiyaq/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

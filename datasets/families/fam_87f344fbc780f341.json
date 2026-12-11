@@ -4,12 +4,17 @@
   "id": "fam_87f344fbc780f341",
   "name": "Noto Serif HK",
   "normalizedName": "noto serif hk",
+  "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Serif+HK",
+  "popularity": 860,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "latin",
+    "serif"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

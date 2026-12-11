@@ -1,0 +1,22 @@
+{
+  "contentHash": "c5a77946a56488790364d060628385d51226da62a18f30d2be0181d82ee62b00",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/suranna/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e1cc34bb0a11c8de"
+  ],
+  "id": "ev_c5a77946a56488790364d060",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:04.480Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/suranna/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

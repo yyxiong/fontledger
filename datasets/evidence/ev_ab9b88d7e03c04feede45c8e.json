@@ -1,0 +1,23 @@
+{
+  "contentHash": "ab9b88d7e03c04feede45c8ee1b569ab3f26874d86b474a3b219ed3e3b59e5a4",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sedan/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0f61db4ee167c40d",
+    "ver_f42f5b3706b962da"
+  ],
+  "id": "ev_ab9b88d7e03c04feede45c8e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:59.651Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sedan/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

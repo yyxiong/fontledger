@@ -5,10 +5,14 @@
   "id": "fam_9590662df1b9bf17",
   "name": "Lato",
   "normalizedName": "lato",
+  "officialUrl": "https://fonts.google.com/specimen/Lato",
+  "popularity": 12,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
+    "latin",
     "sans-serif"
   ],
-  "updatedAt": "2026-12-03T08:44:18.856Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:29:15.164Z"
 }

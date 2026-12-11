@@ -1,0 +1,22 @@
+{
+  "contentHash": "aff3cea99bf300b4b29f4dc04867cf9b49d83de8c5ecaf991c446d506b56173e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wendyone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ed97adc417590a9e"
+  ],
+  "id": "ev_aff3cea99bf300b4b29f4dc0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:09.586Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wendyone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

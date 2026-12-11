@@ -1,0 +1,23 @@
+{
+  "contentHash": "0c3f4763f49c2cd37757a2856ad470aec6a416981ac6d6e3f900c1128be39de7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/elsie/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_040a61adaa22f7fa",
+    "ver_4577852b9a3a9d9d"
+  ],
+  "id": "ev_0c3f4763f49c2cd37757a285",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:08.238Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/elsie/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

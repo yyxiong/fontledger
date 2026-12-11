@@ -1,0 +1,22 @@
+{
+  "contentHash": "ee2c069b30f3e9a5aaf52357117ee3443ee27f17c29a2ec68861db283379905c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dynalight/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1f53233fca361c0e"
+  ],
+  "id": "ev_ee2c069b30f3e9a5aaf52357",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:07.389Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dynalight/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

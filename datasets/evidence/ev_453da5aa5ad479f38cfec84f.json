@@ -1,0 +1,22 @@
+{
+  "contentHash": "453da5aa5ad479f38cfec84f83ea03fa89106e728e286272db8a4198d681a9db",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rethinksans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_92ab2664c08c3195"
+  ],
+  "id": "ev_453da5aa5ad479f38cfec84f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:55.758Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rethinksans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

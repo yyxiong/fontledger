@@ -1,0 +1,22 @@
+{
+  "contentHash": "355326d5707ff94ffe27711c7ae26217b63e93de6d5b3413292174fda5f5f9d8",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/belleza/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6e1d304ff369d76e"
+  ],
+  "id": "ev_355326d5707ff94ffe27711c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.686Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/belleza/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

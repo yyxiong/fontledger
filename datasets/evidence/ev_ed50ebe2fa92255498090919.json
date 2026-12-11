@@ -1,0 +1,22 @@
+{
+  "contentHash": "ed50ebe2fa922554980909192526fe94966556626d6d440a462c8e7eaed74cdc",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sortsmillgoudy/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ddb500efcd95fd7e"
+  ],
+  "id": "ev_ed50ebe2fa92255498090919",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:02.396Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sortsmillgoudy/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

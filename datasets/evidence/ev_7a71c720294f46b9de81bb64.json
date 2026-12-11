@@ -1,0 +1,25 @@
+{
+  "contentHash": "7a71c720294f46b9de81bb649691930c7c340066385076fc643d5c4f82d510b4",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/betaniapatmos/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_181c272874f57d1e",
+    "ver_332ef03e1403dc97",
+    "ver_d8190c65b766ccaf",
+    "ver_f6b78e28cf641430"
+  ],
+  "id": "ev_7a71c720294f46b9de81bb64",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:57.032Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/betaniapatmos/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

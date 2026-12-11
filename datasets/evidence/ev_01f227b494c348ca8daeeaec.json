@@ -1,0 +1,22 @@
+{
+  "contentHash": "01f227b494c348ca8daeeaecbb1e08988b222673ca4bdad1681e49ba4cc8a592",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/davidlibre/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_303a9e6288123e36"
+  ],
+  "id": "ev_01f227b494c348ca8daeeaec",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:05.953Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/davidlibre/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "3c2f7990d23f5f5150ea8c8eab653a197ca191934cccbf09514afdae76b559b1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstagbanwa/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7ce0303cb4b058a3"
+  ],
+  "id": "ev_3c2f7990d23f5f5150ea8c8e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:40.235Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstagbanwa/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "3015cc23074c8f6e3fa8b3a09a9c4707bb6ba481e1f21138cb06e5ef539840a0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/libertinusserifdisplay/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3567b088bdbed27e"
+  ],
+  "id": "ev_3015cc23074c8f6e3fa8b3a0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:24.968Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/libertinusserifdisplay/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

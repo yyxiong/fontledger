@@ -1,0 +1,22 @@
+{
+  "contentHash": "d5e231771c466695f0aea212a3c18ae4e34ea2503f1fc0751f04b0c7610c6735",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/koulen/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f927de5fee2684bc"
+  ],
+  "id": "ev_d5e231771c466695f0aea212",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:23.117Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/koulen/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "d64c91b0306b53fabed08762068eea8b918d654fb0721c288f13cefa4aaf088c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/butterflykids/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_49e4f1aa9af38493"
+  ],
+  "id": "ev_d64c91b0306b53fabed08762",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:00.572Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/butterflykids/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

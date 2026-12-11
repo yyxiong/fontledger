@@ -1,0 +1,23 @@
+{
+  "contentHash": "225fa26a24e27536ac01342419a0aa812469f5f2eaf0d79693a5f92904e86571",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/signika/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1e8352501444b1a1",
+    "ver_2064f830c6334597"
+  ],
+  "id": "ev_225fa26a24e27536ac013424",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:01.000Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/signika/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "9279f4143833810493f74b4520c8b8fce2526d9df2da9564ffe897e065e1d461",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/diphylleia/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_580d7b4f33540a21"
+  ],
+  "id": "ev_9279f4143833810493f74b45",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:06.558Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/diphylleia/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

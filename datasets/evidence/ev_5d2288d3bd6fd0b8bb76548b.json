@@ -1,0 +1,22 @@
+{
+  "contentHash": "5d2288d3bd6fd0b8bb76548bfa8a00c390f25092a6a24831288bd2f40bf89931",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansmasaramgondi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3f877e54b76c3743"
+  ],
+  "id": "ev_5d2288d3bd6fd0b8bb76548b",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:37.414Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansmasaramgondi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "d336c098ea798bf14de111cd90dff7d6bc340852405246511345d0f8564fe76e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fingerpaint/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a90971f97a0b8df5"
+  ],
+  "id": "ev_d336c098ea798bf14de111cd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:10.321Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fingerpaint/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

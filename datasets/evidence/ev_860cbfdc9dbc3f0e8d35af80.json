@@ -1,0 +1,22 @@
+{
+  "contentHash": "860cbfdc9dbc3f0e8d35af80c31e8f20945bff393d4f483dfc157469e01d321c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gorditas/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_cbc1e89347dc204e"
+  ],
+  "id": "ev_860cbfdc9dbc3f0e8d35af80",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:14.163Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gorditas/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

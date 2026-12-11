@@ -5,12 +5,16 @@
   "id": "fam_2b7e42dea8f5cba3",
   "name": "Ubuntu",
   "normalizedName": "ubuntu",
+  "officialUrl": "https://fonts.google.com/specimen/Ubuntu",
+  "popularity": 37,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
-    "sans-serif",
     "custom-license",
+    "latin",
+    "sans-serif",
     "ufl"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

@@ -1,0 +1,31 @@
+{
+  "contentHash": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/baloo2/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_52f9bfaa67fb4e8e",
+    "ver_5f238e1247922a9e",
+    "ver_60d582a809d2a626",
+    "ver_776aafc2661b9514",
+    "ver_7c0cc50007d06cbc",
+    "ver_91aeb48bb3e28290",
+    "ver_a6a1f2367b0dab6f",
+    "ver_b6f203eaacd9e221",
+    "ver_c868d3f7a18a175c",
+    "ver_d9e2b626634b6cce"
+  ],
+  "id": "ev_ad09b05dc8bc678c9daf7c4c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:55.158Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/baloo2/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

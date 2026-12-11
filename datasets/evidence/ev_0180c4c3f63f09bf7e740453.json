@@ -1,0 +1,22 @@
+{
+  "contentHash": "0180c4c3f63f09bf7e740453bc1be09d40583f3884f2f4341facc8af2caf188e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/taprom/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_dc205209cf180e7a"
+  ],
+  "id": "ev_0180c4c3f63f09bf7e740453",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:05.197Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/taprom/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

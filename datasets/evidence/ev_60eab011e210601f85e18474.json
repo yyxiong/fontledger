@@ -1,0 +1,22 @@
+{
+  "contentHash": "60eab011e210601f85e18474c5a191838c95a9acce0cc6da1c646ac9e3683cd9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/darkergrotesque/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a0d703a6cd2bd4f6"
+  ],
+  "id": "ev_60eab011e210601f85e18474",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:05.804Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/darkergrotesque/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

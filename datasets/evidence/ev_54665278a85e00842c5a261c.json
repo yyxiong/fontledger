@@ -1,0 +1,24 @@
+{
+  "contentHash": "54665278a85e00842c5a261c2bc51c4735082f0164edcd95da27ed11e253e604",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/flowblock/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4cd907515376d5ce",
+    "ver_7f1fba3419eaa231",
+    "ver_ab55eacc0ad077f9"
+  ],
+  "id": "ev_54665278a85e00842c5a261c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:10.985Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/flowblock/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

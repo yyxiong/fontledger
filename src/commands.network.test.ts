@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { fetch, monitor } from './commands.js';
-import { getDataDir, setDataDir, writeJson } from './util.js';
+import { getDataDir, setDataDir, sha256, writeJson } from './util.js';
 
 const COMMIT = '9710da1eacb3be272583c3224dcb70f9da6eadbb';
 
@@ -96,6 +96,76 @@ describe('fetch command (mocked network)', () => {
     expect(errors).toHaveLength(1);
     expect(errors[0].sourceId).toBe('src-ok');
     expect(errors[0].error).toContain('404');
+  });
+
+  it('skips URLs that are already backed by evidence', async () => {
+    const hash = sha256('cached license');
+    const id = `ev_${hash.slice(0, 24)}`;
+    await writeJson(join(temp, 'evidence', `${id}.json`), {
+      id,
+      sourceId: 'src-ok',
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/ofl/oksans/OFL.txt',
+      contentHash: hash,
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_ok',
+        sourceId: 'src-ok',
+        name: 'Ok Sans',
+        licenseUrl: 'https://example.com/ofl/oksans/OFL.txt',
+        version: null,
+        repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+        status: 'confirmed',
+        tier: 'catalog',
+        evidenceIds: [id],
+      },
+    ]);
+    const spy = vi.fn(async () => new Response('should not be fetched', { status: 500 }));
+    vi.stubGlobal('fetch', spy);
+
+    await fetch();
+    expect(spy).not.toHaveBeenCalled();
+    const candidates = JSON.parse(
+      await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'),
+    ) as Array<{ status: string }>;
+    expect(candidates[0].status).toBe('confirmed');
+  });
+
+  it('demotes catalog candidates when no evidence can be fetched', async () => {
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand_ok',
+        sourceId: 'src-ok',
+        name: 'Ok Sans',
+        licenseUrl: 'https://example.com/ofl/oksans/OFL.txt',
+        version: null,
+        repositoryCommit: COMMIT,
+        expectedLicense: 'OFL-1.1',
+        tags: [],
+        discoveredAt: '2026-12-03T00:00:00.000Z',
+        tier: 'catalog',
+      },
+    ]);
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('nope', { status: 404 })));
+
+    await fetch();
+    const candidates = JSON.parse(
+      await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'),
+    ) as Array<{ status: string }>;
+    expect(candidates[0].status).toBe('queued');
+    const report = JSON.parse(
+      await readFile(join(temp, 'imports', 'fetch-report.json'), 'utf8'),
+    ) as { demoted: Array<{ name: string }> };
+    expect(report.demoted.map((item) => item.name)).toContain('Ok Sans');
   });
 });
 

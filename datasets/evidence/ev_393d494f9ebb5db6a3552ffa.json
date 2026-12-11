@@ -1,0 +1,22 @@
+{
+  "contentHash": "393d494f9ebb5db6a3552ffa03a4c6f3746c22808b40d011b391681da55ca3f6",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kellyslab/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_c6d56eb73241bc12"
+  ],
+  "id": "ev_393d494f9ebb5db6a3552ffa",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.197Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kellyslab/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

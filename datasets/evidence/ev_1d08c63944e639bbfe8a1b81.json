@@ -1,0 +1,27 @@
+{
+  "contentHash": "1d08c63944e639bbfe8a1b81e3c6a63836806c126b3573b9cda0db83fd27ffe9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/athiti/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_11ccb44e293b5b3a",
+    "ver_130815470ef48243",
+    "ver_80f778bf0c84b0ac",
+    "ver_bb3c2be768c9dfb0",
+    "ver_dc707a7ec86786d3",
+    "ver_dd9ff71fe934e608"
+  ],
+  "id": "ev_1d08c63944e639bbfe8a1b81",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:54.035Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/athiti/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

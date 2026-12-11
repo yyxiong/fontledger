@@ -1,0 +1,23 @@
+{
+  "contentHash": "27d2d3c15cded787be66c6f51c4b24bea99863f4f162961b5088e4521c2e2bd5",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rasa/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5782ed1c26e37c30",
+    "ver_6c0889359b5b518b"
+  ],
+  "id": "ev_27d2d3c15cded787be66c6f5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:54.751Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rasa/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

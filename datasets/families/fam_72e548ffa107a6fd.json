@@ -8,8 +8,9 @@
   "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
   "rights": "own-cc0",
   "tags": [
-    "sans-serif",
-    "custom-license"
+    "custom-license",
+    "sans-serif"
   ],
-  "updatedAt": "2026-12-03T08:38:14.354Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

@@ -1,0 +1,22 @@
+{
+  "contentHash": "9fa2d688009a1dad3a8938b5649a9955cae6baecdae25461a26a1c4703a99627",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/matangi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_115ade060854c78c"
+  ],
+  "id": "ev_9fa2d688009a1dad3a8938b5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:28.359Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/matangi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

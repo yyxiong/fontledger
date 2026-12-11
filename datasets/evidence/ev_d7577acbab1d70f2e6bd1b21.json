@@ -1,0 +1,22 @@
+{
+  "contentHash": "d7577acbab1d70f2e6bd1b21d8f61db189d6aabe6375bc2d96564b8d94031664",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/stalemate/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6c9626cbe985dda7"
+  ],
+  "id": "ev_d7577acbab1d70f2e6bd1b21",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:03.659Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/stalemate/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "e8697c6fe444e393a33ff5b9f929483db7a782b404f82453589782500298a22c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/islandmoments/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8b4e2fe6c298d17a"
+  ],
+  "id": "ev_e8697c6fe444e393a33ff5b9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:18.921Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/islandmoments/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

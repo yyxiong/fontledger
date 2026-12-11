@@ -1,0 +1,22 @@
+{
+  "contentHash": "eb54463ef24368895c812c9117e677a59bd2379f80da85515e19b473f310e4ed",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/piazzolla/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_58d8c4eb1fa58681"
+  ],
+  "id": "ev_eb54463ef24368895c812c91",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:46.563Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/piazzolla/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

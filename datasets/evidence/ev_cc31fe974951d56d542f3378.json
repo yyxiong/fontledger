@@ -1,0 +1,22 @@
+{
+  "contentHash": "cc31fe974951d56d542f33782d07b2d5577a4afdddba89744e6bd69bcbf3a853",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/karlatamilupright/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2004e721bd303f8a"
+  ],
+  "id": "ev_cc31fe974951d56d542f3378",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:21.710Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/karlatamilupright/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

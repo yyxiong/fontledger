@@ -1,0 +1,25 @@
+{
+  "contentHash": "dea0ea45c7835a51c20d24b9ef2ac03f5beec858995f5eda085540f1f7c713b7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jacquard12/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1975747aba7c5548",
+    "ver_548c9decd3e4666f",
+    "ver_937aa9423b21ff66",
+    "ver_a3d5daacd6ebb075"
+  ],
+  "id": "ev_dea0ea45c7835a51c20d24b9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:19.254Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jacquard12/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

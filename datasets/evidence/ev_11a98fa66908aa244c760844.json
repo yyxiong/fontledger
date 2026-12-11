@@ -1,0 +1,26 @@
+{
+  "contentHash": "11a98fa66908aa244c7608443d945dd50e2821d879bb25b5897ffc8f94712688",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/eduauvicwantarrows/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_00221983881a7a5a",
+    "ver_2370a815e823195a",
+    "ver_981ffbc15aa78ff8",
+    "ver_cd6da88f34db2bf8",
+    "ver_e87eafd13c20f052"
+  ],
+  "id": "ev_11a98fa66908aa244c760844",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:07.729Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/eduauvicwantarrows/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

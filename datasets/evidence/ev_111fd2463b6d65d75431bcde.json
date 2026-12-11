@@ -1,0 +1,25 @@
+{
+  "contentHash": "111fd2463b6d65d75431bcdee7b54e0a0b88d5d7deca2ca562ba54f45f9128ba",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yarndings12/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_20e54a2b4514baf4",
+    "ver_6cf5719118d4c33c",
+    "ver_fc05608051eb53d9",
+    "ver_ffd83bdf135684fe"
+  ],
+  "id": "ev_111fd2463b6d65d75431bcde",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:10.311Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yarndings12/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

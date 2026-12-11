@@ -9,7 +9,9 @@ Evidence-backed font license data. 这是 **数据仓**：独立自建字体授�
 - 不镜像字体文件，不导入任何现成第三方数据库。
 - 只记录可追溯的官方来源、版本/文件关系、License、Evidence 与用途规则。
 - `unknown` 与 `conflicting` 是一等状态，不默认推断为允许。
-- 首批目标：**20–50 个深度样本**（CJK + 版本差异 + 自定义 Foundry）。
+- 双层模型：
+  - **deep**：人工核对的深度样本（CJK + 版本差异 + 自定义 Foundry），逐文件存储。
+  - **catalog**：Google Fonts 当前在架的 OFL 目录（约 1,860 家族），自动导入、OFL 模板规则、`needs_review`，合并为 bundle 存储。
 
 ## 快速开始
 
@@ -24,8 +26,10 @@ npm run pipeline      # discover → fetch → normalize → validate
 
 ```sh
 npm run discover      # 读取 datasets/sources.json，生成候选（重复运行 discoveredAt 稳定）
-npm run fetch         # 条件请求抓取官方授权文本，计算 SHA256，写 evidence（内容寻址去重）
-npm run normalize     # 规范化为 schema，绑定版本与证据，生成用途规则（内容不变时时间戳稳定）
+npm run enrich        # 拉取 Google Fonts 元数据，建立候选 → 显示名/官方页/排序索引
+npm run promote -- --all              # 将匹配元数据的 OFL 排队候选提升为 catalog（--batch N 分批）
+npm run fetch         # 并发抓取官方授权文本（--force / --concurrency N），内容寻址去重
+npm run normalize     # 规范化为 schema，绑定版本与证据；deep 逐文件、catalog bundle
 npm run validate      # 结构 / 引用 / 规则 / 合规门禁 + Golden Dataset 回归
 npm run monitor       # 检查上游 commit / License hash / Release tag / 链接可用性
 npm run release       # 生成 dist/dataset.json 与 SHA256SUMS
@@ -52,7 +56,7 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 
 ## 质量门禁
 
-- **门禁（validate）**：schema / ID 唯一 / 引用一致性 / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条证据 / License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
+- **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条证据 / License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
 - **Golden Dataset**：`evaluation/cases/`（标准 OFL / 自定义授权 / 冲突 / 缺失 4 类），随 validate 每次回归。
 - **可复现**：normalize 对内容未变的记录保留时间戳；manifest 以 `datasetHash` 判定内容变化；CI 中第二次 normalize 必须产出与第一次完全一致的结果。
 
@@ -61,13 +65,14 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 ```
 src/                   Node.js/TS 实现（schema、工具函数、命令）
 datasets/              自建数据集（Git 版本化，evidence append-only）
-  families/            FontFamily 记录
-  versions/            FontVersion（version + repositoryCommit 分离）
+  families/            deep FontFamily 记录（逐文件）
+  versions/            deep FontVersion（version + repositoryCommit 分离）
   files/               FontFile（仅有真实字体元数据时生成）
   licenses/            标准 License（officialUrl 指向 SPDX 定义）
-  usage-rules/         11 维用途规则（绑定到版本）
+  usage-rules/         deep 11 维用途规则（绑定到版本）
+  catalog/             catalog 层合并 bundle：families/versions/usage-rules
   evidence/            append-only 证据（内容寻址，多对多关联实体）
-  imports/             采集工作区：candidates（discover 产物）+ fetch-errors（fetch 产物）
+  imports/             采集工作区：candidates、gf-metadata、promotion/fetch 报告
   changes/             monitor 检出的上游变更与 normalize 冲突记录
 docs/                  方法论与文档许可
 evaluation/cases/      Golden Dataset
@@ -77,7 +82,7 @@ fixtures/              测试字体（不提交生产字体）
 
 ## 数据模型
 
-`FontFamily → FontVersion → FontFile`；`License → UsageRule`；`Evidence` 通过 `fontVersionIds/fontFileIds/licenseIds` 多对多关联实体。`FontVersion.version` 是字体自身版本（nameID 5），上游锚点在 `repositoryCommit`。每条结论可追溯到官方 URL、hash、获取与核验时间。详见 `src/schema.ts` 与 `../docs/decisions/0006-usage-rule-version-binding.md`。
+`FontFamily → FontVersion → FontFile`；`License → UsageRule`；`Evidence` 通过 `fontVersionIds/fontFileIds/licenseIds` 多对多关联实体。`FontFamily.tier` 区分 `deep`（人工核对）与 `catalog`（GF 目录批量导入，规则 `needs_review`）。`FontVersion.version` 是字体自身版本（nameID 5），上游锚点在 `repositoryCommit`。每条结论可追溯到官方 URL、hash、获取与核验时间。详见 `src/schema.ts` 与 `../docs/decisions/0006-usage-rule-version-binding.md`。
 
 ## 许可
 

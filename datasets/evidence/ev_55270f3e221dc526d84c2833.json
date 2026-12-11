@@ -1,0 +1,22 @@
+{
+  "contentHash": "55270f3e221dc526d84c2833e512cc0f399bcd2b4b1746f63d532345b23fae56",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chokokutai/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d9a93e090a64e4ee"
+  ],
+  "id": "ev_55270f3e221dc526d84c2833",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:03.335Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chokokutai/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

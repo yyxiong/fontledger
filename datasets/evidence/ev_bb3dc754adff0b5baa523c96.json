@@ -1,0 +1,22 @@
+{
+  "contentHash": "bb3dc754adff0b5baa523c96e6ecc424df94b406b1f32ac19630905230ff0739",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanszanabazarsquare/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_80d1ec7a0b18a45e"
+  ],
+  "id": "ev_bb3dc754adff0b5baa523c96",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:41.077Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanszanabazarsquare/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

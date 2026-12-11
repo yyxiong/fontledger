@@ -1,0 +1,22 @@
+{
+  "contentHash": "82831e8f12ecb6deb2f4d9919a04049895b4619e0301fa6b699c861bd7311c54",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kavoon/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_931d85b7d2c3330e"
+  ],
+  "id": "ev_82831e8f12ecb6deb2f4d991",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.073Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kavoon/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

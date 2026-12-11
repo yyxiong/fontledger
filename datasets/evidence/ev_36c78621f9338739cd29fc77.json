@@ -1,0 +1,22 @@
+{
+  "contentHash": "36c78621f9338739cd29fc770253fbb867be8934d36d6a172afc6bd56da4c138",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansphagspa/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_cf27d7e2fcc0f311"
+  ],
+  "id": "ev_36c78621f9338739cd29fc77",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:38.982Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansphagspa/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "c0cd6d3807663a19c2d4a96f17b90a71a06e78bb329d45ad77c6798c89f761d9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fruktur/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_099f541b79d0fed6"
+  ],
+  "id": "ev_c0cd6d3807663a19c2d4a96f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:11.717Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fruktur/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

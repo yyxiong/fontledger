@@ -1,0 +1,23 @@
+{
+  "contentHash": "c0de2f095d2e43a90ddd7e18705b41e49e3536669cd2b7ed57bfeac5a2a988a9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hedvigletterssans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4f8cacac32064df4",
+    "ver_8c7ae4b8a2eff555"
+  ],
+  "id": "ev_c0de2f095d2e43a90ddd7e18",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.911Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hedvigletterssans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "3c1a085f9dbd44877f73b0e1e1917ab084eb79828328fba74323c3bcd4171c6a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/palettemosaic/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_789ad1704c69f68d"
+  ],
+  "id": "ev_3c1a085f9dbd44877f73b0e1",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:45.270Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/palettemosaic/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

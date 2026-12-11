@@ -4,11 +4,17 @@
   "id": "fam_76d0411632f5e9fa",
   "name": "LXGW WenKai TC",
   "normalizedName": "lxgw wenkai tc",
+  "officialUrl": "https://fonts.google.com/specimen/LXGW+WenKai+TC",
+  "popularity": 820,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
+    "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "handwriting",
+    "latin"
   ],
-  "updatedAt": "2026-12-04T01:24:53.273Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

@@ -1,0 +1,22 @@
+{
+  "contentHash": "9185cdf29ddad3ff97f5f07094345937c33f01ea232827a9ef9af9d88ae4b6a8",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/festive/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_c1b0c71e61a775a7"
+  ],
+  "id": "ev_9185cdf29ddad3ff97f5f070",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:10.200Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/festive/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

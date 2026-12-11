@@ -1,0 +1,22 @@
+{
+  "contentHash": "4398885e6b303830d81eea03444aae6fb08a44f41b6acd193c88a2f8cd17606e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/srisakdi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_bddcdad1c2fd02b4"
+  ],
+  "id": "ev_4398885e6b303830d81eea03",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:03.428Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/srisakdi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -5,11 +5,15 @@
   "id": "fam_bba6147401abc7bc",
   "name": "Inter",
   "normalizedName": "inter",
+  "officialUrl": "https://fonts.google.com/specimen/Inter",
+  "popularity": 8,
   "repositoryUrl": "https://github.com/rsms/inter",
   "rights": "own-cc0",
   "tags": [
+    "latin",
     "sans-serif",
     "upstream-foundry"
   ],
-  "updatedAt": "2026-12-03T08:35:33.683Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

@@ -1,0 +1,22 @@
+{
+  "contentHash": "b598b7fddfd578950aa1fe6e0e2607b779abfaa686b83af8ec65c860f646b2cd",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rumraisin/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_70ba23059e662ef6"
+  ],
+  "id": "ev_b598b7fddfd578950aa1fe6e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:58.183Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rumraisin/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

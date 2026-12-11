@@ -1,0 +1,22 @@
+{
+  "contentHash": "593f0bc55c75b673772b378eaee314f128283745c4bb1cfdb9b8012a3b6c46fe",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/skranji/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1cebe1f3160a38f1"
+  ],
+  "id": "ev_593f0bc55c75b673772b378e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:01.346Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/skranji/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "f679d25307d193d34ed36afedde50715c97f155a3c720d90d39e7e5d468e0092",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lavishlyyours/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3d390ee8bcdf6383"
+  ],
+  "id": "ev_f679d25307d193d34ed36afe",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:23.923Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lavishlyyours/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

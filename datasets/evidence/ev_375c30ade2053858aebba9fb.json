@@ -1,0 +1,22 @@
+{
+  "contentHash": "375c30ade2053858aebba9fbcb38bd642475d538b7758ad18a44cc0436aef3f5",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/annapurnasil/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1405ece2df621e19"
+  ],
+  "id": "ev_375c30ade2053858aebba9fb",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:51.823Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/annapurnasil/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

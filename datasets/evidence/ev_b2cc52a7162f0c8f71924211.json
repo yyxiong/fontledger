@@ -1,0 +1,22 @@
+{
+  "contentHash": "b2cc52a7162f0c8f71924211d040de37b19894f563a0190a75c017e2dc28d08a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gayathri/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_b98419c26b6312c0"
+  ],
+  "id": "ev_b2cc52a7162f0c8f71924211",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:12.409Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gayathri/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

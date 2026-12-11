@@ -1,0 +1,22 @@
+{
+  "contentHash": "f7516c3dde20383922ee27750d432cc2b95b4ba275204d374b7305ef95ed2d14",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chilanka/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8acfbe4812590085"
+  ],
+  "id": "ev_f7516c3dde20383922ee2775",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:02.993Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/chilanka/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

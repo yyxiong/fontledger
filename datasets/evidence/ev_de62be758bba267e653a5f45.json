@@ -1,0 +1,31 @@
+{
+  "contentHash": "de62be758bba267e653a5f457dfebb4680957e2c343eb3e7de15aff4746bed05",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/anekbangla/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_09d81e4a1d4992c2",
+    "ver_0b4b1ee18e70c35d",
+    "ver_2fc65f4a403334b1",
+    "ver_3ca5e54e99beebbc",
+    "ver_3f57a8a1158cf0da",
+    "ver_60cff460ef492cf0",
+    "ver_6a7516fe3c0bc4a7",
+    "ver_bb041c6fb6c47b49",
+    "ver_d9c53a5d92d2f0e2",
+    "ver_fdd931dbc1c24a93"
+  ],
+  "id": "ev_de62be758bba267e653a5f45",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:51.415Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/anekbangla/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

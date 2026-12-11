@@ -1,0 +1,22 @@
+{
+  "contentHash": "33e3a83e377c6a41149044bd919f50d9a971d801052d4e0c0a98cb417b42ae38",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/risque/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_3f809f8a0f68cb26"
+  ],
+  "id": "ev_33e3a83e377c6a41149044bd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:56.047Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/risque/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

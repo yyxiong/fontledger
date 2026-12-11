@@ -1,0 +1,22 @@
+{
+  "contentHash": "ef14426248ca0404eae1ae65e61802b1627b5ec33aab117fb36edf401a81636e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fragmentmono/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9c6b87d7e2da8693"
+  ],
+  "id": "ev_ef14426248ca0404eae1ae65",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:11.086Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fragmentmono/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

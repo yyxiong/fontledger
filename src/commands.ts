@@ -92,11 +92,121 @@ async function mkdirCompat(dir: string): Promise<void> {
   await mkdir(dir, { recursive: true });
 }
 
+// catalog 层记录数量大，按集合合并为单个数组文件；deep 层仍逐文件。
+const BUNDLED_COLLECTIONS = new Set<string>(['families', 'versions', 'usage-rules']);
+
+async function loadBundle<T>(name: string): Promise<T[]> {
+  if (!BUNDLED_COLLECTIONS.has(name)) return [];
+  try {
+    const parsed = await readJson<T[]>(join(getDataDir(), 'catalog', `${name}.json`));
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
 async function loadCollection<T>(name: (typeof COLLECTIONS)[number]): Promise<T[]> {
   const files = await listJson(join(getDataDir(), name));
   const out: T[] = [];
   for (const file of files) out.push(await readJson<T>(file));
+  out.push(...(await loadBundle<T>(name)));
   return out;
+}
+
+function normalizeKey(value: string): string {
+  return value.toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+
+/** 从 OFL 授权 URL 中取目录名（google/fonts 的 ofl/<dir>/OFL.txt）。 */
+function oflDir(licenseUrl: string): string | undefined {
+  return licenseUrl.match(/\/ofl\/([^/]+)\/OFL\.txt(?:[?#].*)?$/i)?.[1];
+}
+
+function candidateMetadataKey(candidate: Candidate): string {
+  return normalizeKey(oflDir(candidate.licenseUrl) ?? candidate.name);
+}
+
+export interface GfFamilyMeta {
+  name: string;
+  officialUrl: string;
+  popularity?: number;
+  tags: string[];
+}
+
+export interface GfMetadataIndex {
+  source: string;
+  fetchedAt: string;
+  families: Record<string, GfFamilyMeta>;
+  unmatched: string[];
+}
+
+const GF_METADATA_URL = 'https://fonts.google.com/metadata/fonts';
+const GF_METADATA_PATH = () => join(getDataDir(), 'imports', 'gf-metadata.json');
+
+async function loadGfMetadata(): Promise<GfMetadataIndex | null> {
+  try {
+    const parsed = await readJson<GfMetadataIndex>(GF_METADATA_PATH());
+    return parsed && typeof parsed.families === 'object' ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+// Google 元数据接口可能带 XSSI 前缀；成功响应为 familyMetadataList。
+function parseGfMetadata(text: string): Array<Record<string, unknown>> {
+  const parsed = JSON.parse(text.replace(/^\)\]\}'\s*/, '')) as {
+    familyMetadataList?: Array<Record<string, unknown>>;
+  };
+  if (!Array.isArray(parsed.familyMetadataList)) {
+    throw new Error('unexpected Google Fonts metadata payload (familyMetadataList missing)');
+  }
+  return parsed.familyMetadataList;
+}
+
+function gfTags(entry: Record<string, unknown>): string[] {
+  const tags = new Set<string>();
+  const category = typeof entry.category === 'string' ? entry.category : '';
+  const categoryTag = category.toLowerCase().replace(/\s+/g, '-');
+  if (categoryTag && categoryTag !== 'menu') tags.add(categoryTag);
+  const subsets = Array.isArray(entry.subsets)
+    ? entry.subsets.filter((item): item is string => typeof item === 'string')
+    : [];
+  if (subsets.includes('latin')) tags.add('latin');
+  if (
+    subsets.some((item) =>
+      ['chinese-simplified', 'chinese-traditional', 'japanese', 'korean'].includes(item),
+    )
+  ) {
+    tags.add('cjk');
+  }
+  return [...tags].sort();
+}
+
+function gfOfficialUrl(name: string, isNoto: boolean): string {
+  const specimen = isNoto ? 'noto/specimen' : 'specimen';
+  return `https://fonts.google.com/${specimen}/${encodeURIComponent(name).replace(/%20/g, '+')}`;
+}
+
+async function sleep(ms: number): Promise<void> {
+  await new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function mapLimit<T, R>(
+  items: readonly T[],
+  limit: number,
+  fn: (item: T, index: number) => Promise<R>,
+): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let next = 0;
+  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (true) {
+      const index = next++;
+      if (index >= items.length) return;
+      results[index] = await fn(items[index], index);
+    }
+  });
+  await Promise.all(workers);
+  return results;
 }
 
 export async function discover(): Promise<void> {
@@ -128,6 +238,7 @@ export async function discover(): Promise<void> {
       foundry: source.foundry,
       licenseUrl: source.licenseUrl,
       repositoryUrl: source.repositoryUrl,
+      officialUrl: source.officialUrl,
       version: source.version ?? null,
       repositoryCommit: source.pinnedCommit ?? null,
       expectedLicense: source.expectedLicense,
@@ -274,75 +385,351 @@ export async function discover(): Promise<void> {
   console.log(`discover: ${candidates.length} candidates → datasets/imports/candidates.json`);
 }
 
-export async function fetch(): Promise<void> {
+/**
+ * 拉取 Google Fonts 目录元数据，按标准化 slug 建立候选 → 显示名/官方页/排序位索引。
+ * 只写匹配到的候选；未匹配项记入 unmatched，不改变候选状态。
+ */
+export async function enrich(): Promise<void> {
+  const candidates = await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json'));
+  const metadataPath = GF_METADATA_PATH();
+
+  let entries: Array<Record<string, unknown>>;
+  try {
+    const result = await safeFetchText(GF_METADATA_URL, {
+      headers: { 'user-agent': 'fontledger/0.1 (+https://github.com/yyxiong/fontledger)' },
+      maxBytes: 20_000_000,
+      timeoutMs: 60_000,
+    });
+    entries = parseGfMetadata(result.text);
+  } catch (error) {
+    const cached = await loadGfMetadata();
+    if (!cached) throw error;
+    console.warn(
+      `enrich: metadata fetch failed (${error instanceof Error ? error.message : String(error)}); reusing cached index from ${cached.fetchedAt}`,
+    );
+    console.log(
+      `enrich: ${Object.keys(cached.families).length} cached families, ${cached.unmatched.length} unmatched`,
+    );
+    return;
+  }
+
+  const byKey = new Map<string, GfFamilyMeta>();
+  const collisions = new Set<string>();
+  for (const entry of entries) {
+    const name = typeof entry.family === 'string' ? entry.family : '';
+    const key = normalizeKey(name);
+    if (!key) continue;
+    if (byKey.has(key)) {
+      collisions.add(key);
+      continue;
+    }
+    const popularity =
+      typeof entry.defaultSort === 'number' && Number.isInteger(entry.defaultSort) && entry.defaultSort > 0
+        ? entry.defaultSort
+        : undefined;
+    byKey.set(key, {
+      name,
+      officialUrl: gfOfficialUrl(name, entry.isNoto === true),
+      ...(popularity ? { popularity } : {}),
+      tags: gfTags(entry),
+    });
+  }
+
+  const families: Record<string, GfFamilyMeta> = {};
+  const unmatched = new Set<string>();
+  for (const candidate of candidates) {
+    const key = candidateMetadataKey(candidate);
+    const meta = key ? byKey.get(key) : undefined;
+    if (meta) {
+      families[key] = meta;
+    } else {
+      unmatched.add(oflDir(candidate.licenseUrl) ?? candidate.name);
+    }
+  }
+
+  const sortedFamilies = Object.fromEntries(
+    Object.entries(families).sort(([a], [b]) => a.localeCompare(b)),
+  );
+  const index: GfMetadataIndex = {
+    source: GF_METADATA_URL,
+    fetchedAt: now(),
+    families: sortedFamilies,
+    unmatched: [...unmatched].sort(),
+  };
+  await writeJson(metadataPath, index);
+
+  if (collisions.size > 0) {
+    console.warn(`enrich: ${collisions.size} normalized name collision(s): ${[...collisions].sort().join(', ')}`);
+  }
+  console.log(
+    `enrich: ${Object.keys(sortedFamilies).length} matched families, ${index.unmatched.length} unmatched → datasets/imports/gf-metadata.json`,
+  );
+}
+
+/**
+ * 将能在当前 Google Fonts 元数据中匹配到的 OFL 排队候选提升为 catalog 层。
+ * 默认 --all；--batch N 仅提升按 popularity/名称排序后的前 N 个。
+ */
+export async function promote(args: string[] = []): Promise<void> {
+  let batch: number | null = null;
+  for (let index = 0; index < args.length; index++) {
+    const arg = args[index];
+    if (arg === '--all') {
+      batch = null;
+    } else if (arg === '--batch') {
+      const value = Number(args[++index]);
+      if (!Number.isInteger(value) || value <= 0) {
+        throw new Error('promote: --batch requires a positive integer');
+      }
+      batch = value;
+    } else {
+      throw new Error(`promote: unknown option ${arg} (use --all or --batch N)`);
+    }
+  }
+
+  const metadata = await loadGfMetadata();
+  if (!metadata) {
+    throw new Error('promote: datasets/imports/gf-metadata.json missing; run npm run enrich first');
+  }
+  const candidatesPath = join(getDataDir(), 'imports', 'candidates.json');
+  const candidates = await readJson<Candidate[]>(candidatesPath);
+
+  // 已 curated（deep）的家族不再以 catalog 重复导入：保留人工名称/URL/审核语义。
+  const deepKeys = new Set<string>();
+  const deepNames = new Set<string>();
+  for (const candidate of candidates) {
+    if ((candidate.status ?? 'confirmed') !== 'confirmed' || candidate.tier === 'catalog') continue;
+    deepKeys.add(candidateMetadataKey(candidate));
+    deepNames.add(normalizeKey(candidate.name));
+  }
+
+  const skipped = { notQueued: 0, notOfl: 0, noOflDirectory: 0, unmatched: 0, alreadyDeep: 0 };
+  const eligible: Candidate[] = [];
+  const unmatchedKeys = new Set<string>();
+  for (const candidate of candidates) {
+    if ((candidate.status ?? 'confirmed') !== 'queued') {
+      skipped.notQueued++;
+      continue;
+    }
+    if (candidate.expectedLicense !== 'OFL-1.1') {
+      skipped.notOfl++;
+      continue;
+    }
+    const dir = oflDir(candidate.licenseUrl);
+    if (!dir) {
+      skipped.noOflDirectory++;
+      continue;
+    }
+    const key = normalizeKey(dir);
+    const meta = metadata.families[key];
+    if (!meta) {
+      skipped.unmatched++;
+      unmatchedKeys.add(dir);
+      continue;
+    }
+    if (deepKeys.has(key) || deepNames.has(normalizeKey(meta.name))) {
+      skipped.alreadyDeep++;
+      continue;
+    }
+    eligible.push(candidate);
+  }
+
+  const popularity = (candidate: Candidate): number =>
+    metadata.families[normalizeKey(oflDir(candidate.licenseUrl)!)]?.popularity ??
+    Number.MAX_SAFE_INTEGER;
+  eligible.sort(
+    (a, b) => popularity(a) - popularity(b) || a.name.localeCompare(b.name),
+  );
+
+  const selected = batch === null ? eligible : eligible.slice(0, batch);
+  for (const candidate of selected) {
+    candidate.status = 'confirmed';
+    candidate.tier = 'catalog';
+  }
+
+  if (selected.length > 0) {
+    await writeJson(candidatesPath, candidates);
+  }
+
+  const report = {
+    generatedAt: now(),
+    batch: batch ?? 'all',
+    promoted: selected.length,
+    promotedIds: selected.map((item) => item.id),
+    eligible: eligible.length,
+    remainingQueued: candidates.filter((item) => (item.status ?? 'confirmed') === 'queued').length,
+    skipped,
+    unmatched: [...unmatchedKeys].sort(),
+  };
+  await writeJson(join(getDataDir(), 'imports', 'promotion-report.json'), report);
+
+  console.log(
+    `promote: ${selected.length} candidate(s) → confirmed/catalog (${eligible.length} eligible, ${report.remainingQueued} still queued)`,
+  );
+  if (Object.values(skipped).some((count) => count > 0)) {
+    console.log(
+      `promote: skipped ${skipped.notQueued} non-queued, ${skipped.notOfl} non-OFL, ${skipped.noOflDirectory} without OFL dir, ${skipped.unmatched} unmatched, ${skipped.alreadyDeep} already deep`,
+    );
+  }
+}
+
+type FetchOutcome =
+  | { ok: true; result: Awaited<ReturnType<typeof safeFetchText>> }
+  | { ok: false; error: string };
+
+async function fetchWithRetry(url: string): Promise<FetchOutcome> {
+  let lastError: unknown;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      return { ok: true, result: await safeFetchText(url) };
+    } catch (error) {
+      lastError = error;
+      const message = error instanceof Error ? error.message : String(error);
+      // 4xx（429 除外）是确定性失败，重试不会改变结果。
+      if (/HTTP 4\d\d/.test(message) && !/HTTP 429/.test(message)) break;
+      if (attempt < 3) await sleep(500 * 2 ** (attempt - 1));
+    }
+  }
+  return { ok: false, error: lastError instanceof Error ? lastError.message : String(lastError) };
+}
+
+export async function fetch(options: { force?: boolean; concurrency?: number } = {}): Promise<void> {
+  const concurrency = options.concurrency ?? 8;
+  if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 32) {
+    throw new Error('fetch: concurrency must be an integer between 1 and 32');
+  }
   const candidatesPath = join(getDataDir(), 'imports', 'candidates.json');
   const candidates = await readJson<Candidate[]>(candidatesPath);
   // queued（自动发现待审）/ dismissed（人工否决）不进入抓取；回写时保留原状态。
   const active = candidates.filter((item) => (item.status ?? 'confirmed') === 'confirmed');
-  const errors: Array<{ sourceId: string; url: string; error: string }> = [];
-  const seen = new Map<string, Evidence>();
+  const errors: Array<{
+    sourceId: string;
+    candidateId: string;
+    candidateName: string;
+    url: string;
+    error: string;
+  }> = [];
 
-  for (const candidate of active) {
+  // 预读被引用的 evidence：用于幂等跳过，避免每次全量重抓。
+  const referencedIds = [...new Set(active.flatMap((item) => item.evidenceIds ?? []))];
+  const evidenceCache = new Map<string, Evidence>();
+  await mapLimit(referencedIds, 16, async (id) => {
+    try {
+      evidenceCache.set(id, await readJson<Evidence>(join(getDataDir(), 'evidence', `${id}.json`)));
+    } catch {
+      // 关联指向的文件不存在（旧数据/手工编辑），按缺失处理。
+    }
+  });
+
+  const pending = active.map((candidate) => {
     // 当前 revision + 声明的历史 revision 都抓取；同一来源的多份 hash 会在 normalize 里生成 conflicting。
-    const urls = [candidate.licenseUrl, ...(candidate.licenseHistory ?? [])];
+    const urls = [...new Set([candidate.licenseUrl, ...(candidate.licenseHistory ?? [])])];
+    const todo = urls.filter((url) => {
+      if (options.force) return true;
+      return !(candidate.evidenceIds ?? []).some(
+        (id) => evidenceCache.get(id)?.sourceUrl === url,
+      );
+    });
+    return { candidate, urls, todo };
+  });
+
+  // 先按 URL 去重并发抓取，再按候选顺序落证据：共享 hash 的归属不随完成顺序漂移。
+  const uniqueUrls = [...new Set(pending.flatMap((item) => item.todo))].sort();
+  const fetched = new Map<string, FetchOutcome>();
+  let completed = 0;
+  await mapLimit(uniqueUrls, concurrency, async (url) => {
+    fetched.set(url, await fetchWithRetry(url));
+    completed++;
+    if (completed % 200 === 0) console.log(`fetch: ${completed}/${uniqueUrls.length} URLs`);
+  });
+
+  const created = new Map<string, Evidence>();
+  const demoted: Array<{ candidateId: string; name: string }> = [];
+  for (const { candidate, urls } of pending) {
     const evidenceIds = [...(candidate.evidenceIds ?? [])];
     for (const url of urls) {
+      const outcome = fetched.get(url);
+      if (!outcome) continue; // 幂等跳过：已有同 URL 证据
       const isHistory = url !== candidate.licenseUrl;
-      try {
-        const result = await safeFetchText(url);
-        const id = `ev_${result.sha256.slice(0, 24)}`;
-        let evidence = seen.get(id);
-        if (!evidence) {
-          const evidencePath = join(getDataDir(), 'evidence', `${id}.json`);
-          try {
-            evidence = await readJson<Evidence>(evidencePath);
-          } catch {
-            evidence = {
-              id,
-              sourceId: candidate.sourceId,
-              sourceType: 'license_file',
-              sourceUrl: url,
-              finalUrl: result.finalUrl,
-              sourceRevision: isHistory
-                ? rawRevisionFromUrl(url)
-                : candidate.repositoryCommit ?? rawRevisionFromUrl(url),
-              contentHash: result.sha256,
-              retrievedAt: result.fetchedAt,
-              verifiedAt: null,
-              verificationStatus: 'community_submitted',
-              textStorage: 'external_only',
-              notes: isHistory
-                ? `Historical license revision declared in source.licenseHistory (${result.contentType ?? 'unknown content-type'}); full text not stored by default.`
-                : `Fetched ${result.contentType ?? 'unknown content-type'}; full text not stored by default.`,
-              rights: 'third-party-original',
-              fontVersionIds: [],
-              fontFileIds: [],
-              licenseIds: [],
-            };
-          }
-          seen.set(id, evidence);
-        }
-        if (!evidenceIds.includes(id)) evidenceIds.push(id);
-        console.log(
-          `fetch: ${candidate.sourceId}${isHistory ? ' [history]' : ''} → ${result.sha256.slice(0, 12)}`,
-        );
-      } catch (error) {
-        const message = error instanceof Error ? error.message : String(error);
-        errors.push({ sourceId: candidate.sourceId, url, error: message });
-        console.warn(
-          `fetch FAILED ${candidate.sourceId}${isHistory ? ' [history]' : ''}: ${message}`,
-        );
+      if (!outcome.ok) {
+        errors.push({
+          sourceId: candidate.sourceId,
+          candidateId: candidate.id,
+          candidateName: candidate.name,
+          url,
+          error: outcome.error,
+        });
+        continue;
       }
+      const result = outcome.result;
+      const id = `ev_${result.sha256.slice(0, 24)}`;
+      let evidence = created.get(id) ?? evidenceCache.get(id);
+      if (!evidence) {
+        // 内容 hash 已存在但未被候选显式引用时，沿用 append-only 记录（含旧 provenance/时间）。
+        try {
+          evidence = await readJson<Evidence>(join(getDataDir(), 'evidence', `${id}.json`));
+          evidenceCache.set(id, evidence);
+        } catch {
+          // 首次见到该内容
+        }
+      }
+      if (!evidence) {
+        evidence = {
+          id,
+          sourceId: candidate.sourceId,
+          sourceType: 'license_file',
+          sourceUrl: url,
+          finalUrl: result.finalUrl,
+          sourceRevision: isHistory
+            ? rawRevisionFromUrl(url)
+            : candidate.repositoryCommit ?? rawRevisionFromUrl(url),
+          contentHash: result.sha256,
+          retrievedAt: result.fetchedAt,
+          verifiedAt: null,
+          verificationStatus: 'community_submitted',
+          textStorage: 'external_only',
+          notes: isHistory
+            ? `Historical license revision declared in source.licenseHistory (${result.contentType ?? 'unknown content-type'}); full text not stored by default.`
+            : `Fetched ${result.contentType ?? 'unknown content-type'}; full text not stored by default.`,
+          rights: 'third-party-original',
+          fontVersionIds: [],
+          fontFileIds: [],
+          licenseIds: [],
+        };
+        created.set(id, evidence);
+        evidenceCache.set(id, evidence);
+      }
+      if (!evidenceIds.includes(id)) evidenceIds.push(id);
     }
-    if (evidenceIds.length) candidate.evidenceIds = evidenceIds;
+    if (evidenceIds.length) {
+      candidate.evidenceIds = evidenceIds;
+    } else if (candidate.tier === 'catalog') {
+      // catalog 依赖证据生成 OFL 模板；抓取全失败时退回 queued，避免生成无证据的 unknown 规则。
+      candidate.status = 'queued';
+      demoted.push({ candidateId: candidate.id, name: candidate.name });
+    }
   }
 
-  for (const item of seen.values()) {
+  for (const item of created.values()) {
     await writeJson(join(getDataDir(), 'evidence', `${item.id}.json`), item);
   }
   await writeJson(candidatesPath, candidates);
   await writeJson(join(getDataDir(), 'imports', 'fetch-errors.json'), errors);
-  console.log(`fetch: ${seen.size} evidence, ${errors.length} errors`);
+  await writeJson(join(getDataDir(), 'imports', 'fetch-report.json'), {
+    generatedAt: now(),
+    requestedUrls: uniqueUrls.length,
+    fetchedUrls: [...fetched.values()].filter((item) => item.ok).length,
+    newEvidence: created.size,
+    skippedCandidates: pending.filter((item) => item.todo.length === 0).length,
+    demoted,
+    errors,
+  });
+  for (const item of demoted) {
+    console.warn(`fetch: catalog candidate ${item.name} demoted to queued (no evidence)`);
+  }
+  console.log(
+    `fetch: ${uniqueUrls.length} URLs (${options.force ? 'forced' : 'idempotent'}), ${created.size} new evidence, ${errors.length} errors, ${demoted.length} demoted`,
+  );
 }
 
 export async function normalize(): Promise<void> {
@@ -350,6 +737,7 @@ export async function normalize(): Promise<void> {
     // 只对进入流水线（confirmed，旧数据无 status 视为 confirmed）的候选建记录。
     .filter((item) => (item.status ?? 'confirmed') === 'confirmed');
   const evidence = await loadCollection<Evidence>('evidence');
+  const metadata = await loadGfMetadata();
 
   // 重建前读取现有记录：内容未变的记录保留时间戳，保证同输入同输出。
   const previousFamilies = new Map((await loadCollection<Family>('families')).map((r) => [r.id, r]));
@@ -368,6 +756,8 @@ export async function normalize(): Promise<void> {
   const licenses = new Map<string, License>();
   const rules: UsageRule[] = [];
   const conflicts: Array<{ sourceId: string; hashes: string[] }> = [];
+  const catalogFamilyIds = new Set<string>();
+  const catalogVersionIds = new Set<string>();
   const timestamp = now();
 
   // 内容未变时保留旧时间戳（createdAt/updatedAt 不参与比较）。
@@ -398,10 +788,18 @@ export async function normalize(): Promise<void> {
   }
 
   for (const candidate of candidates) {
+    const tier = candidate.tier ?? 'deep';
+    const meta = metadata?.families[candidateMetadataKey(candidate)];
+    const familyName = tier === 'catalog' ? meta?.name ?? candidate.name : candidate.name;
+    // id 始终由目录/curated slug 生成，保证 catalog 显示名变化不会改 URL。
     const familyId = stableId('fam', [candidate.name.toLowerCase()]);
     // commit 是上游锚点，不是字体版本；同一 commit 下同一版本只生成一条 Version。
     const versionKey = candidate.version ?? `commit:${candidate.repositoryCommit ?? candidate.licenseUrl}`;
     const versionId = stableId('ver', [familyId, versionKey]);
+    if (tier === 'catalog') {
+      catalogFamilyIds.add(familyId);
+      catalogVersionIds.add(versionId);
+    }
     const licenseName = candidate.expectedLicense ?? 'unknown';
     const spdxId = /^[A-Za-z0-9.-]+$/.test(licenseName) && licenseName !== 'unknown'
       ? licenseName
@@ -420,13 +818,18 @@ export async function normalize(): Promise<void> {
     families.set(familyId, withStableTimestamp(
       {
         id: familyId,
-        name: candidate.name,
-        normalizedName: candidate.name.toLowerCase(),
+        name: familyName,
+        normalizedName: familyName.toLowerCase(),
         foundry: candidate.foundry,
-        officialUrl: undefined,
+        officialUrl: candidate.officialUrl ?? meta?.officialUrl,
         repositoryUrl: candidate.repositoryUrl,
-        aliases: [],
-        tags: candidate.tags ?? [],
+        aliases:
+          tier === 'catalog' && meta && candidate.name !== meta.name
+            ? [candidate.name]
+            : [],
+        tags: [...new Set([...(candidate.tags ?? []), ...(meta?.tags ?? [])])].sort(),
+        tier,
+        ...(meta?.popularity ? { popularity: meta.popularity } : {}),
         rights: 'own-cc0',
         createdAt: timestamp,
         updatedAt: timestamp,
@@ -507,10 +910,29 @@ export async function normalize(): Promise<void> {
     await rm(join(getDataDir(), name), { recursive: true, force: true });
     await mkdirCompat(join(getDataDir(), name));
   }
-  for (const [id, item] of families) await writeJson(join(getDataDir(), 'families', `${id}.json`), item);
-  for (const [id, item] of versions) await writeJson(join(getDataDir(), 'versions', `${id}.json`), item);
+
+  const byId = <T extends { id: string }>(items: T[]): T[] =>
+    items.sort((a, b) => a.id.localeCompare(b.id));
+  const deepFamilies = byId([...families.values()].filter((item) => !catalogFamilyIds.has(item.id)));
+  const deepVersions = byId([...versions.values()].filter((item) => !catalogVersionIds.has(item.id)));
+  const deepRules = byId(rules.filter((item) => !catalogVersionIds.has(item.fontVersionId)));
+  const catalogFamilies = byId([...families.values()].filter((item) => catalogFamilyIds.has(item.id)));
+  const catalogVersions = byId([...versions.values()].filter((item) => catalogVersionIds.has(item.id)));
+  const catalogRules = byId(rules.filter((item) => catalogVersionIds.has(item.fontVersionId)));
+
+  for (const item of deepFamilies) await writeJson(join(getDataDir(), 'families', `${item.id}.json`), item);
+  for (const item of deepVersions) await writeJson(join(getDataDir(), 'versions', `${item.id}.json`), item);
   for (const [id, item] of licenses) await writeJson(join(getDataDir(), 'licenses', `${id}.json`), item);
-  for (const item of rules) await writeJson(join(getDataDir(), 'usage-rules', `${item.id}.json`), item);
+  for (const item of deepRules) await writeJson(join(getDataDir(), 'usage-rules', `${item.id}.json`), item);
+
+  const catalogDir = join(getDataDir(), 'catalog');
+  await rm(catalogDir, { recursive: true, force: true });
+  if (catalogFamilies.length || catalogVersions.length || catalogRules.length) {
+    await mkdirCompat(catalogDir);
+    await writeJson(join(catalogDir, 'families.json'), catalogFamilies);
+    await writeJson(join(catalogDir, 'versions.json'), catalogVersions);
+    await writeJson(join(catalogDir, 'usage-rules.json'), catalogRules);
+  }
   await writeJson(join(getDataDir(), 'changes', 'conflicts.json'), conflicts);
 
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
@@ -553,6 +975,23 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     const files = await listJson(join(getDataDir(), name));
     const seen = new Set<string>();
     collections[name] = [];
+    const checkRecord = (source: string, parsed: unknown, raw?: string): void => {
+      const schema = ALL_SCHEMAS[name];
+      const result = schema.safeParse(parsed);
+      if (!result.success) {
+        errors.push(`${source}: schema error: ${result.error.issues.map((i) => i.message).join('; ')}`);
+        return;
+      }
+      const id = (parsed as { id?: string }).id;
+      if (id) {
+        if (seen.has(id)) errors.push(`${name}: duplicate id ${id}`);
+        seen.add(id);
+      }
+      if (raw !== undefined && stableStringify(parsed) !== raw) {
+        errors.push(`${source}: not deterministic (run normalize to rewrite)`);
+      }
+      collections[name].push(parsed);
+    };
     for (const file of files) {
       const raw = await readFile(file, 'utf8');
       let parsed: unknown;
@@ -562,21 +1001,33 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
         errors.push(`${file}: invalid JSON (${String(error)})`);
         continue;
       }
-      const schema = ALL_SCHEMAS[name];
-      const result = schema.safeParse(parsed);
-      if (!result.success) {
-        errors.push(`${file}: schema error: ${result.error.issues.map((i) => i.message).join('; ')}`);
-        continue;
+      checkRecord(file, parsed, raw);
+    }
+    if (BUNDLED_COLLECTIONS.has(name)) {
+      const bundlePath = join(getDataDir(), 'catalog', `${name}.json`);
+      let raw: string | null = null;
+      try {
+        raw = await readFile(bundlePath, 'utf8');
+      } catch {
+        // 无 catalog bundle 时跳过（全 deep 数据集或首次迁移）
       }
-      const id = (parsed as { id?: string }).id;
-      if (id) {
-        if (seen.has(id)) errors.push(`${name}: duplicate id ${id}`);
-        seen.add(id);
+      if (raw !== null) {
+        let parsed: unknown;
+        try {
+          parsed = JSON.parse(raw);
+        } catch (error) {
+          errors.push(`${bundlePath}: invalid JSON (${String(error)})`);
+          continue;
+        }
+        if (!Array.isArray(parsed)) {
+          errors.push(`${bundlePath}: expected a JSON array`);
+        } else {
+          if (stableStringify(parsed) !== raw) {
+            errors.push(`${bundlePath}: not deterministic (run normalize to rewrite)`);
+          }
+          for (const record of parsed) checkRecord(bundlePath, record);
+        }
       }
-      if (stableStringify(parsed) !== raw) {
-        errors.push(`${file}: not deterministic (run normalize to rewrite)`);
-      }
-      collections[name].push(parsed);
     }
   }
 
@@ -590,9 +1041,32 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
   const licenseIds = new Set(licenses.map((item) => item.id));
   const evidenceIds = new Set(evidence.map((item) => item.id));
 
+  const normalizedNames = new Map<string, string>();
+  const versionsByFamily = new Set(versions.map((item) => item.fontFamilyId));
+  for (const family of families) {
+    const owner = normalizedNames.get(family.normalizedName);
+    if (owner) {
+      errors.push(
+        `family ${family.id}: duplicate normalizedName "${family.normalizedName}" (also ${owner})`,
+      );
+    } else {
+      normalizedNames.set(family.normalizedName, family.id);
+    }
+    if (!versionsByFamily.has(family.id)) {
+      errors.push(`family ${family.id}: requires at least 1 version`);
+    }
+    if (family.tier === 'catalog') {
+      if (!family.officialUrl) errors.push(`family ${family.id}: catalog requires officialUrl`);
+      if (!family.popularity) errors.push(`family ${family.id}: catalog requires popularity`);
+    }
+  }
+
   for (const version of versions) {
     if (!familyIds.has(version.fontFamilyId)) {
       errors.push(`version ${version.id}: missing family ${version.fontFamilyId}`);
+    }
+    if (version.evidenceIds.length === 0) {
+      errors.push(`version ${version.id}: requires at least 1 evidence record`);
     }
     for (const id of version.evidenceIds) {
       if (!evidenceIds.has(id)) errors.push(`version ${version.id}: missing evidence ${id}`);

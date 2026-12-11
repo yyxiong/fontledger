@@ -1,0 +1,22 @@
+{
+  "contentHash": "b7e7aaa1d798762d14374256ee62450bd6585f1ec9490a95368e90a90e425d7d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/battambang/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9931f656699553e0"
+  ],
+  "id": "ev_b7e7aaa1d798762d14374256",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:56.200Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/battambang/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

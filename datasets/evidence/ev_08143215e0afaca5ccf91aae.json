@@ -1,0 +1,22 @@
+{
+  "contentHash": "08143215e0afaca5ccf91aae3f575029f918b9177d5bc18e0c49dd838a5ba5f4",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansgunjalagondi/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e5848b3d97f0012e"
+  ],
+  "id": "ev_08143215e0afaca5ccf91aae",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:35.848Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansgunjalagondi/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

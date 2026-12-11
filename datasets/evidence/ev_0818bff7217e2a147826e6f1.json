@@ -1,0 +1,23 @@
+{
+  "contentHash": "0818bff7217e2a147826e6f18f6b4c5094f7415fcc61298883dde2fded9b4411",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/brunoace/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_13c5fa016b27406d",
+    "ver_2281435e4a494f9e"
+  ],
+  "id": "ev_0818bff7217e2a147826e6f1",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:59.781Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/brunoace/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

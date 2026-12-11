@@ -1,0 +1,22 @@
+{
+  "contentHash": "e913854957b9c1aca0c81b29fca565827185ddee0f5a039319e0e45e1b7b3079",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/georama/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5aa5673d6f089b05"
+  ],
+  "id": "ev_e913854957b9c1aca0c81b29",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:13.100Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/georama/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

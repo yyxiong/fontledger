@@ -1,0 +1,22 @@
+{
+  "contentHash": "f1ef4c3ef43322403f5c30e4fb46496969cb5c34a2a6e7247b507254b69caa6a",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/novaround/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_2dc443b9f3e2d710"
+  ],
+  "id": "ev_f1ef4c3ef43322403f5c30e4",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:43.323Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/novaround/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

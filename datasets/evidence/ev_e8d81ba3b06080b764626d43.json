@@ -1,0 +1,22 @@
+{
+  "contentHash": "e8d81ba3b06080b764626d4385f319344e102ddf2c08bb4209412ac22d695f69",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_72c83affac2badb1"
+  ],
+  "id": "ev_e8d81ba3b06080b764626d43",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:57.032Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

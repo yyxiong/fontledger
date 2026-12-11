@@ -1,0 +1,22 @@
+{
+  "contentHash": "3ae0ef4107cdb72d21f4076575487e7b1c76fdc2d62d451ef223633a3196cb20",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/blinker/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_52361e4c6b8aca80"
+  ],
+  "id": "ev_3ae0ef4107cdb72d21f40765",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:58.998Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/blinker/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

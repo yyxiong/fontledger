@@ -1,0 +1,22 @@
+{
+  "contentHash": "834b4eb01504f6dde1a3c3f9dfafaec172ad51255c08050abf14b701a829bfff",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tacone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_efc7b5277c7dfe29"
+  ],
+  "id": "ev_834b4eb01504f6dde1a3c3f9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:04.840Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tacone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

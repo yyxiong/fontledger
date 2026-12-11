@@ -1,0 +1,22 @@
+{
+  "contentHash": "58bbdbe5c48dd1d7cfd658425a455c29811181873d3a46a4932c29e5b0ec16e6",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/euphoriascript/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_82e6c84f83c474ae"
+  ],
+  "id": "ev_58bbdbe5c48dd1d7cfd65842",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:09.233Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/euphoriascript/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

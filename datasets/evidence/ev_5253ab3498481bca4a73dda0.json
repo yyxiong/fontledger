@@ -1,0 +1,22 @@
+{
+  "contentHash": "5253ab3498481bca4a73dda0c489848aa91770139ba0316eec3648a938e3c3a6",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/radiocanadabig/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_9005c4e7797d98ec"
+  ],
+  "id": "ev_5253ab3498481bca4a73dda0",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:54.210Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/radiocanadabig/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

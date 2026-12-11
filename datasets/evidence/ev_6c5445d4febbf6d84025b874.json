@@ -1,0 +1,25 @@
+{
+  "contentHash": "6c5445d4febbf6d84025b874a85c51e7e4bfa7495279eccdb4c317a6de857b46",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kaiseidecol/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a2d1747818eaca91",
+    "ver_c46e1bf73feb98af",
+    "ver_cf9ab26b0668c2a2",
+    "ver_efa9bff23a81695e"
+  ],
+  "id": "ev_6c5445d4febbf6d84025b874",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:21.022Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kaiseidecol/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

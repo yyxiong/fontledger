@@ -4,12 +4,17 @@
   "id": "fam_07c99107b8357526",
   "name": "LXGW Marker Gothic",
   "normalizedName": "lxgw marker gothic",
+  "officialUrl": "https://fonts.google.com/specimen/LXGW+Marker+Gothic",
+  "popularity": 1662,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "latin",
+    "sans-serif"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

@@ -1,0 +1,22 @@
+{
+  "contentHash": "2abc42812053bb5fd07d5f49c98311fef1471c2ff108c372abbbd44cdd4c7759",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ruwudu/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8f1fc006591141c2"
+  ],
+  "id": "ev_2abc42812053bb5fd07d5f49",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:58.186Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ruwudu/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

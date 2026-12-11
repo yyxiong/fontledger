@@ -1,0 +1,22 @@
+{
+  "contentHash": "8f2e5a9b52cf355023104413827e17dd7126c5a3656492d45eaa1ceb270aa4f1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yantramanav/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a0593e5a399bd81f"
+  ],
+  "id": "ev_8f2e5a9b52cf355023104413",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:10.310Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yantramanav/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

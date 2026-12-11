@@ -1,0 +1,29 @@
+{
+  "contentHash": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lexend/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_271f896554863197",
+    "ver_5779575b0202fa63",
+    "ver_862a441b40ebdf2e",
+    "ver_99f7f5a39d809859",
+    "ver_a089b1f35a589f03",
+    "ver_aaeb66d6c859b1a3",
+    "ver_d32569807a737cd3",
+    "ver_da019595e615343b"
+  ],
+  "id": "ev_5da8505887d0fa7fe963445f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:24.317Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lexend/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

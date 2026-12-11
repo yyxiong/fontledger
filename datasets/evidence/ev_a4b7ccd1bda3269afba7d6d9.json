@@ -1,0 +1,28 @@
+{
+  "contentHash": "a4b7ccd1bda3269afba7d6d9293a7161e699d2f4f1f280dd8a8535c569388de9",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/librebarcode128/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_17a853c4e748e95e",
+    "ver_5acd9bc60891d40a",
+    "ver_65b1aad8018a75ed",
+    "ver_67e8fcc765687a5e",
+    "ver_9eba95561e984f3e",
+    "ver_a70db518548d57b2",
+    "ver_da104ff24c3386e8"
+  ],
+  "id": "ev_a4b7ccd1bda3269afba7d6d9",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:24.967Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/librebarcode128/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

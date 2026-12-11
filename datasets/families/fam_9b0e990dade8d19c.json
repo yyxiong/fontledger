@@ -8,8 +8,9 @@
   "repositoryUrl": "https://github.com/google/material-design-icons",
   "rights": "own-cc0",
   "tags": [
-    "icon-font",
-    "apache-license"
+    "apache-license",
+    "icon-font"
   ],
-  "updatedAt": "2026-12-03T08:38:14.354Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

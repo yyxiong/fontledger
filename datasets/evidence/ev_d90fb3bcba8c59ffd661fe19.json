@@ -1,0 +1,22 @@
+{
+  "contentHash": "d90fb3bcba8c59ffd661fe1973eb4d39d9b70da666343bdd584d4b09e12e5204",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/barriecito/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_ff9f958f294cfc8d"
+  ],
+  "id": "ev_d90fb3bcba8c59ffd661fe19",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:55.985Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/barriecito/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

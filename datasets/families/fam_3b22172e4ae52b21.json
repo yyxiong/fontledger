@@ -5,11 +5,16 @@
   "id": "fam_3b22172e4ae52b21",
   "name": "Noto Sans SC",
   "normalizedName": "noto sans sc",
+  "officialUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
+  "popularity": 75,
   "repositoryUrl": "https://github.com/notofonts/noto-cjk",
   "rights": "own-cc0",
   "tags": [
     "cjk",
-    "historical-version"
+    "historical-version",
+    "latin",
+    "sans-serif"
   ],
-  "updatedAt": "2026-12-03T08:35:33.683Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

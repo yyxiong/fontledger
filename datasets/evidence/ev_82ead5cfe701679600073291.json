@@ -1,0 +1,23 @@
+{
+  "contentHash": "82ead5cfe70167960007329171dcffe99886373b3159619e596e84f08890234c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskhojki/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6f20dff2cf7a9d91",
+    "ver_fe366b78dd9fa4d6"
+  ],
+  "id": "ev_82ead5cfe701679600073291",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:36.746Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskhojki/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

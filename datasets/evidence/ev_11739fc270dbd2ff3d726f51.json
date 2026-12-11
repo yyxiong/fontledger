@@ -1,0 +1,22 @@
+{
+  "contentHash": "11739fc270dbd2ff3d726f5177d2402132fc1bb1455f886e4f084bc13eda665c",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/warnes/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d5269c9d8c837c0a"
+  ],
+  "id": "ev_11739fc270dbd2ff3d726f51",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:09.256Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/warnes/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

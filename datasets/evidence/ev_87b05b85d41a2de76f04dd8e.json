@@ -1,0 +1,22 @@
+{
+  "contentHash": "87b05b85d41a2de76f04dd8efd0f5781db8a498556a6c5d320478903e2329b32",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wireone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0610b7839119a26b"
+  ],
+  "id": "ev_87b05b85d41a2de76f04dd8e",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:09.925Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/wireone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

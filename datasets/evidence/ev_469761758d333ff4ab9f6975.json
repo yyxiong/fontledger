@@ -1,0 +1,22 @@
+{
+  "contentHash": "469761758d333ff4ab9f69759dbb8576d23077097862654c2e4d1fc6f19d090d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gwendolyn/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_6f01efe7cbb87021"
+  ],
+  "id": "ev_469761758d333ff4ab9f6975",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.203Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gwendolyn/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

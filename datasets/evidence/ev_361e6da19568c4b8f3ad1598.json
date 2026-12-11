@@ -1,0 +1,22 @@
+{
+  "contentHash": "361e6da19568c4b8f3ad1598fa836c7de12ccf15a1c91a66f3fd99b92cbb202d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sairastencil/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_240ceb9100ebe64b"
+  ],
+  "id": "ev_361e6da19568c4b8f3ad1598",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:58.553Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sairastencil/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

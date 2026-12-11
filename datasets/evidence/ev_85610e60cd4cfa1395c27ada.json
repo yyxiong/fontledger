@@ -1,0 +1,22 @@
+{
+  "contentHash": "85610e60cd4cfa1395c27ada1f15ac5ba10b7b9f1eb343a66532105682d2c830",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssiddham/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_a526849e8789fbc1"
+  ],
+  "id": "ev_85610e60cd4cfa1395c27ada",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:39.549Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssiddham/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

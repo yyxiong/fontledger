@@ -1,0 +1,22 @@
+{
+  "contentHash": "8625c5d464ebfe457d071266178fc8b699ccdb7bd58051d53046b3e06806f4e1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/harmattan/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_731b8a738b766e0c"
+  ],
+  "id": "ev_8625c5d464ebfe457d071266",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:15.816Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/harmattan/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

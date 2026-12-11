@@ -1,0 +1,22 @@
+{
+  "contentHash": "9465823369fbe1ae0b5a3065021d53ef8c56e113e664229455dc80b237fa6a07",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nobile/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_81d21018eca894ff"
+  ],
+  "id": "ev_9465823369fbe1ae0b5a3065",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:33.376Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nobile/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

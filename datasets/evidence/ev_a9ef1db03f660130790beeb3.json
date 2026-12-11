@@ -1,0 +1,22 @@
+{
+  "contentHash": "a9ef1db03f660130790beeb3b5d91b68536a44a98ec2db3097d02a1c5f91c599",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/buda/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_620b0a048e8e4688"
+  ],
+  "id": "ev_a9ef1db03f660130790beeb3",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:00.177Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/buda/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

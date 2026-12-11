@@ -4,12 +4,17 @@
   "id": "fam_4c85a3a70328872a",
   "name": "Zhi Mang Xing",
   "normalizedName": "zhi mang xing",
+  "officialUrl": "https://fonts.google.com/specimen/Zhi+Mang+Xing",
+  "popularity": 1061,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "handwriting",
+    "latin"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

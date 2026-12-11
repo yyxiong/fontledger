@@ -1,0 +1,22 @@
+{
+  "contentHash": "90bd333a5cf0ed09264fc3e559d44979373f6c3d983b0f65cc46e952b4eb61f0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/contrailone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f8e8f22cf287df28"
+  ],
+  "id": "ev_90bd333a5cf0ed09264fc3e5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:04.374Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/contrailone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

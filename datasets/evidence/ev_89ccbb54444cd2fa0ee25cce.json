@@ -1,0 +1,22 @@
+{
+  "contentHash": "89ccbb54444cd2fa0ee25cceb2e67d3453d56250a561bd176983b169cdaf47bf",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bilbo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_4bb7d3ad1d6f6ac9"
+  ],
+  "id": "ev_89ccbb54444cd2fa0ee25cce",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:57.618Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bilbo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

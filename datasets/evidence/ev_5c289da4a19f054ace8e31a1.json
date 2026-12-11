@@ -1,0 +1,22 @@
+{
+  "contentHash": "5c289da4a19f054ace8e31a144a6a254601898cd7faf9eaa301141afda0adbbe",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/coiny/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_0ec5b086c1152b2a"
+  ],
+  "id": "ev_5c289da4a19f054ace8e31a1",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:03.696Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/coiny/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

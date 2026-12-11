@@ -1,0 +1,22 @@
+{
+  "contentHash": "c635c0a4ed6dce0a7cd341c81cf99669c557298a45ae2443c56da8756cbaa14b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bjcree/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_725c0c98b8eb77c6"
+  ],
+  "id": "ev_c635c0a4ed6dce0a7cd341c8",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:58.694Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bjcree/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

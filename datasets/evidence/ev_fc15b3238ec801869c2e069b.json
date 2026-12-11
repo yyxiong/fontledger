@@ -1,0 +1,22 @@
+{
+  "contentHash": "fc15b3238ec801869c2e069bcb4fb3daf51e2ee33e36fbbcb698c1b86e471cfe",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoseriftodhri/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_313dc6462f105b34"
+  ],
+  "id": "ev_fc15b3238ec801869c2e069b",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:42.804Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoseriftodhri/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

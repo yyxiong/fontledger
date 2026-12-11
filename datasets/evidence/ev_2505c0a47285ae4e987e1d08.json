@@ -1,0 +1,22 @@
+{
+  "contentHash": "2505c0a47285ae4e987e1d08924025a562d13bc507e7a9daefdd0db09f9df842",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tagesschrift/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_27bacf4beb6c1720"
+  ],
+  "id": "ev_2505c0a47285ae4e987e1d08",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:05.060Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tagesschrift/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

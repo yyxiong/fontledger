@@ -1,0 +1,22 @@
+{
+  "contentHash": "e8a1cf20882d0cc27d95d7b5353fdca6a2a925a7de441e2ff0770881f8858b9d",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/anaheim/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_24e8fc00d8c301dd"
+  ],
+  "id": "ev_e8a1cf20882d0cc27d95d7b5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:51.113Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/anaheim/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

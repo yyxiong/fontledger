@@ -1,0 +1,22 @@
+{
+  "contentHash": "50f7b09af5ff677f611a96cdf5eb916307c59b29f2e8144942718cb432a9bf6f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/margarine/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_096285a21c48c5d3"
+  ],
+  "id": "ev_50f7b09af5ff677f611a96cd",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:27.804Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/margarine/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

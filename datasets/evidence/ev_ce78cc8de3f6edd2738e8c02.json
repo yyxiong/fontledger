@@ -1,0 +1,22 @@
+{
+  "contentHash": "ce78cc8de3f6edd2738e8c02f2079db7086c9a74314baa5854675f83c33954ff",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kenia/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_987b9839e12d9c92"
+  ],
+  "id": "ev_ce78cc8de3f6edd2738e8c02",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.404Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kenia/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

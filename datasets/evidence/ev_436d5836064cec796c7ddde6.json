@@ -1,0 +1,29 @@
+{
+  "contentHash": "436d5836064cec796c7ddde6fb4faeabdb6f2f17443a24a30d0c38b75d13f922",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jersey10/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_12e6e81f95c49fd2",
+    "ver_2de9e368f0410ad8",
+    "ver_5b7746e4a447b49c",
+    "ver_6335df5f1640054c",
+    "ver_6fbdefa94ed88d68",
+    "ver_b9542f093dd90d07",
+    "ver_b9a7b35781930f7a",
+    "ver_fb39dba60b8b8133"
+  ],
+  "id": "ev_436d5836064cec796c7ddde6",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:19.744Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jersey10/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

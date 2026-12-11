@@ -1,0 +1,22 @@
+{
+  "contentHash": "114bdcf16398874f1bd384ea93c4b24eaeced5e399fdd74794bbff279df4dedb",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/scoutiesans/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5e032bd9b2c98c60"
+  ],
+  "id": "ev_114bdcf16398874f1bd384ea",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:59.597Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/scoutiesans/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "1bd29b2ddae760a1f7014c59fedefb0b110f91110d25080615bcdadad83dbb87",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/greyqo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8b54537d3c1b93bf"
+  ],
+  "id": "ev_1bd29b2ddae760a1f7014c59",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:14.865Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/greyqo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

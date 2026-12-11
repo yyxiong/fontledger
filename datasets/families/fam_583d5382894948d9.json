@@ -4,12 +4,17 @@
   "id": "fam_583d5382894948d9",
   "name": "LXGW WenKai Mono TC",
   "normalizedName": "lxgw wenkai mono tc",
+  "officialUrl": "https://fonts.google.com/specimen/LXGW+WenKai+Mono+TC",
+  "popularity": 1424,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
+    "discovered",
     "google/fonts",
-    "discovered"
+    "latin",
+    "monospace"
   ],
-  "updatedAt": "2026-12-07T05:43:45.546Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

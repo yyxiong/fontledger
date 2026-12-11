@@ -1,0 +1,22 @@
+{
+  "contentHash": "2756c3dcd85ad997b742330f91332fb478afad302708d4149f7bcd4600543ce2",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/reggaeone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_fdf25f2e7f4f2b64"
+  ],
+  "id": "ev_2756c3dcd85ad997b742330f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:55.622Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/reggaeone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

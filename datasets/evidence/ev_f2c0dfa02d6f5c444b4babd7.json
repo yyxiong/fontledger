@@ -1,0 +1,22 @@
+{
+  "contentHash": "f2c0dfa02d6f5c444b4babd7bc0b43be77ea85706e8524342516bc41e43c2f01",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fahkwang/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_5d72b72d94309e13"
+  ],
+  "id": "ev_f2c0dfa02d6f5c444b4babd7",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:09.613Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fahkwang/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

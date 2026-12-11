@@ -1,0 +1,22 @@
+{
+  "contentHash": "6c181f5a0045e8f414e1c232c35972ab83ea084ac44825f517ba001628d97b21",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kronaone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_dacb63f66a31a1bd"
+  ],
+  "id": "ev_6c181f5a0045e8f414e1c232",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:23.127Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kronaone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

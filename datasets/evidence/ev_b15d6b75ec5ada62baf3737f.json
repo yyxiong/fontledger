@@ -1,0 +1,22 @@
+{
+  "contentHash": "b15d6b75ec5ada62baf3737ffcab2ca72d1126c3067b07001802f9c8df829caa",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ancizarserif/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8674b1fc99ecadb1"
+  ],
+  "id": "ev_b15d6b75ec5ada62baf3737f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:51.311Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ancizarserif/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

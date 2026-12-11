@@ -1,0 +1,22 @@
+{
+  "contentHash": "2b0ed87071361caf613d6362b46d7289037f1001af3b11ab747905692f87025e",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/alumnisanscollegiateone/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_379dbdd3c9091459"
+  ],
+  "id": "ev_2b0ed87071361caf613d6362",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:50.609Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/alumnisanscollegiateone/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

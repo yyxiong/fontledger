@@ -11,7 +11,9 @@ async function main(): Promise<void> {
           '',
           'Commands:',
           '  discover       读取 sources.json，生成候选',
-          '  fetch          抓取官方授权文本，写 evidence（不存全文）',
+          '  enrich         拉取 Google Fonts 元数据，建立候选 → 显示名/官方页索引',
+          '  promote        将匹配元数据的 OFL 排队候选提升为 catalog（--all | --batch N）',
+          '  fetch          抓取官方授权文本，写 evidence（--force | --concurrency N）',
           '  normalize      生成 families / versions / licenses / usage-rules',
           '  validate       schema / 引用 / 规则 / 合规门禁',
           '  monitor        检查上游 commit 变化',
@@ -27,9 +29,21 @@ async function main(): Promise<void> {
       const { discover } = await import('./commands.js');
       return discover();
     }
+    case 'enrich': {
+      const { enrich } = await import('./commands.js');
+      return enrich();
+    }
+    case 'promote': {
+      const { promote } = await import('./commands.js');
+      return promote(args);
+    }
     case 'fetch': {
       const { fetch } = await import('./commands.js');
-      return fetch();
+      const force = args.includes('--force');
+      const concurrencyIndex = args.indexOf('--concurrency');
+      const concurrency =
+        concurrencyIndex >= 0 ? Number(args[concurrencyIndex + 1]) : undefined;
+      return fetch({ force, concurrency });
     }
     case 'normalize': {
       const { normalize } = await import('./commands.js');

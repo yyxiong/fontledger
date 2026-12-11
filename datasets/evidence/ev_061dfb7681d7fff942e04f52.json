@@ -1,0 +1,30 @@
+{
+  "contentHash": "061dfb7681d7fff942e04f5217c40e05d2fe5a3cea6001222039fea4b0432254",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitcountgriddouble/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_23668bed77b33992",
+    "ver_401aa33f289e3bea",
+    "ver_8453b14d366b58b9",
+    "ver_910279323e9688d4",
+    "ver_91ea8eb492fa2469",
+    "ver_93546e655c91b71a",
+    "ver_a770ce9a827c16b2",
+    "ver_c58140eee8c8ecaa",
+    "ver_d8dada6919c40026"
+  ],
+  "id": "ev_061dfb7681d7fff942e04f52",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:26:57.978Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitcountgriddouble/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

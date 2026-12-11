@@ -1,0 +1,22 @@
+{
+  "contentHash": "b5077d717d6cd64f06e8e4500eb103b0cb51dd95965d562e2ba3a0684e6c966f",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssamaritan/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_50ecb70ee3a4fa12"
+  ],
+  "id": "ev_b5077d717d6cd64f06e8e450",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:39.409Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssamaritan/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

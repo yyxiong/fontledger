@@ -1,0 +1,22 @@
+{
+  "contentHash": "9b1cfccef4a7e19f90e2901f808f3aec4335d3cc81f978453ad0c8ded14447a0",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/novascript/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_967a20cc0c981864"
+  ],
+  "id": "ev_9b1cfccef4a7e19f90e2901f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:43.366Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/novascript/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

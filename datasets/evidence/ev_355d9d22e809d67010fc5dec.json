@@ -1,0 +1,22 @@
+{
+  "contentHash": "355d9d22e809d67010fc5decd3d9ea6ba201fa8ed410a0207977a329e456b1eb",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kdamthmorpro/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_e6dc302869a385f5"
+  ],
+  "id": "ev_355d9d22e809d67010fc5dec",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:22.073Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kdamthmorpro/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

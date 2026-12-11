@@ -1,0 +1,22 @@
+{
+  "contentHash": "a2c9113a30ba080cec4de37032f54c5fb761c0c73c7ecba96f38555b4e1037d4",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lumanosimo/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_252372d4441f8068"
+  ],
+  "id": "ev_a2c9113a30ba080cec4de370",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:26.754Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lumanosimo/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

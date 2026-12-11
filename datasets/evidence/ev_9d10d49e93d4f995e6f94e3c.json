@@ -1,0 +1,22 @@
+{
+  "contentHash": "9d10d49e93d4f995e6f94e3c879a82c81d3065d5f4d3a3dd2dc62c9ef38d9f13",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/finlandicaheadline/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_c96b02e1a8c0c659"
+  ],
+  "id": "ev_9d10d49e93d4f995e6f94e3c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:10.343Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/finlandicaheadline/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

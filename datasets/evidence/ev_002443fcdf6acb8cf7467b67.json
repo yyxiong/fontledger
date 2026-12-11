@@ -1,0 +1,22 @@
+{
+  "contentHash": "002443fcdf6acb8cf7467b678bfba924396bbd47c64522500a48ba86fdc295d3",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoldpersian/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_7b3a71f73d5756e4"
+  ],
+  "id": "ev_002443fcdf6acb8cf7467b67",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:38.607Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoldpersian/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "contentHash": "7076d4436e0908702b4dcd94974cdedb01770649b9cc4a13030ea8fb20889d0b",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/podkova/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1ed0135f15a2f40d"
+  ],
+  "id": "ev_7076d4436e0908702b4dcd94",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:51.805Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/podkova/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

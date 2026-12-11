@@ -1,0 +1,26 @@
+{
+  "contentHash": "9c50bb9d2dbfd864553688da113bf817a294f3721b7a35ac6569c63bb939a998",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/edunswactfoundation/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1d8756edf4479703",
+    "ver_1decc9c266598d4b",
+    "ver_6c7a9627b956474f",
+    "ver_8a8ba9e10dc3a76e",
+    "ver_b2188964350b7417"
+  ],
+  "id": "ev_9c50bb9d2dbfd864553688da",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:07.894Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/edunswactfoundation/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

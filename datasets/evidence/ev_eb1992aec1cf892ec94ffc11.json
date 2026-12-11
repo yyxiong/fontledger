@@ -1,0 +1,22 @@
+{
+  "contentHash": "eb1992aec1cf892ec94ffc116d79b62c7cb03dc108141b94a57a4195d210b514",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/meddon/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_1027e1d431c9cd67"
+  ],
+  "id": "ev_eb1992aec1cf892ec94ffc11",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:28.718Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/meddon/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

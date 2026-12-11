@@ -1,0 +1,22 @@
+{
+  "contentHash": "99d67fff016522688b8f913377f8ae9f6da6ffeae42cf67c0e5e87cfb0928d33",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unna/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_73cf782c96c4f0c5"
+  ],
+  "id": "ev_99d67fff016522688b8f9133",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:28:08.004Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unna/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

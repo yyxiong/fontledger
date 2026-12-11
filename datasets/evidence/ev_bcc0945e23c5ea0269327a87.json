@@ -1,0 +1,22 @@
+{
+  "contentHash": "bcc0945e23c5ea0269327a87b443443a15d2867f4bf6791f3c01c32245880849",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/meaculpa/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_877fbc3d6bb00441"
+  ],
+  "id": "ev_bcc0945e23c5ea0269327a87",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:28.494Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/meaculpa/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

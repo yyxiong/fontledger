@@ -1,0 +1,22 @@
+{
+  "contentHash": "c72eaa495a68969eb124218d20d3a6092e8f23ac1d25b9315d1014c5438f43e1",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gideonroman/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_704a8961ef6b17ca"
+  ],
+  "id": "ev_c72eaa495a68969eb124218d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:13.329Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gideonroman/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

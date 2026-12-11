@@ -5,11 +5,15 @@
   "id": "fam_6902c8bbcb2d4504",
   "name": "Ma Shan Zheng",
   "normalizedName": "ma shan zheng",
+  "officialUrl": "https://fonts.google.com/specimen/Ma+Shan+Zheng",
+  "popularity": 533,
   "repositoryUrl": "https://github.com/google/fonts",
   "rights": "own-cc0",
   "tags": [
     "cjk",
-    "handwriting"
+    "handwriting",
+    "latin"
   ],
-  "updatedAt": "2026-12-03T08:44:18.856Z"
+  "tier": "deep",
+  "updatedAt": "2026-12-11T03:28:17.344Z"
 }

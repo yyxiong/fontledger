@@ -1,0 +1,22 @@
+{
+  "contentHash": "6ea7a3ef1d07feb592693f3f22c26d0b09321ff81814292b49be99888d0da9d7",
+  "finalUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ponnala/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_19d218f2148500e1"
+  ],
+  "id": "ev_6ea7a3ef1d07feb592693f3f",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-11T03:27:52.119Z",
+  "rights": "third-party-original",
+  "sourceId": "tree-scan",
+  "sourceRevision": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ponnala/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}
