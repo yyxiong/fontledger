@@ -1287,33 +1287,65 @@ export async function monitor(): Promise<void> {
   await writeJson(join(getDataDir(), 'changes', 'pending.json'), changes);
 
   // D1 + D3：License 文件 hash 监控 + 链接失效检查（一次 GET 同时得出结论）。
+  // 修复 knownHashes 基线丢失：从 candidates 的 evidenceIds 聚合已知 hash，
+  // 而不是仅从 evidence.sourceId 匹配（fetch 按内容 hash 去重后 evidence 只归属首个抓取来源）。
   const evidence = await loadCollection<Evidence>('evidence');
+  let candidates: Array<{ sourceId: string; evidenceIds?: string[] }> = [];
+  try {
+    candidates = await readJson(join(getDataDir(), 'imports', 'candidates.json'));
+  } catch {
+    // candidates.json 可能不存在（首次运行）
+  }
+  const evidenceById = new Map(evidence.map((item) => [item.id, item]));
   const licenseWatch: Array<{
     sourceId: string;
     url: string;
     knownHashes: string[];
     currentHash: string | null;
+    normalizedHash: string | null;
     changed: boolean;
     linkStatus: 'ok' | 'unavailable';
+    consecutiveFailures: number;
     detail?: string;
     checkedAt: string;
   }> = [];
   const licenseChecked = new Set<string>();
+
+  // 加载上一轮 license-hashes.json 以获取 consecutiveFailures 计数
+  let previousWatch: Array<{ sourceId: string; consecutiveFailures?: number; linkStatus?: string }> = [];
+  try {
+    previousWatch = await readJson(join(getDataDir(), 'changes', 'license-hashes.json'));
+  } catch {
+    // 首次运行
+  }
+  const previousBySource = new Map(previousWatch.map((row) => [row.sourceId, row]));
+
   for (const source of sources) {
-    const known = [
-      ...new Set(
-        evidence
-          .filter((item) => item.sourceId === source.id && item.sourceType === 'license_file')
-          .map((item) => item.contentHash),
-      ),
-    ];
+    // 从 candidates 聚合该来源的所有已知 hash（修复基线丢失）
+    const candidateEvidenceIds = candidates
+      .filter((c) => c.sourceId === source.id && c.evidenceIds)
+      .flatMap((c) => c.evidenceIds!);
+    const directEvidenceHashes = evidence
+      .filter((item) => item.sourceId === source.id && item.sourceType === 'license_file')
+      .map((item) => item.contentHash);
+    const candidateEvidenceHashes = candidateEvidenceIds
+      .map((id) => evidenceById.get(id))
+      .filter((item): item is Evidence => item != null && item.sourceType === 'license_file')
+      .map((item) => item.contentHash);
+    const known = [...new Set([...directEvidenceHashes, ...candidateEvidenceHashes])];
+
+    const prevRow = previousBySource.get(source.id);
+    const prevFailures = prevRow?.consecutiveFailures ?? 0;
+
     const row = {
       sourceId: source.id,
       url: source.licenseUrl,
       knownHashes: known,
       currentHash: null as string | null,
+      normalizedHash: null as string | null,
       changed: false,
       linkStatus: 'unavailable' as 'ok' | 'unavailable',
+      consecutiveFailures: 0,
       detail: undefined as string | undefined,
       checkedAt: now(),
     };
@@ -1321,22 +1353,35 @@ export async function monitor(): Promise<void> {
       const result = await safeFetchText(source.licenseUrl, { maxBytes: 2_000_000 });
       row.linkStatus = 'ok';
       row.currentHash = result.sha256;
-      row.changed = known.length > 0 && !known.includes(result.sha256);
+      // 规范化空白后比较：CRLF→LF、trim 每行末尾空白、trim 整体末尾
+      const normalized = result.text.replace(/\r\n/g, '\n').split('\n').map((l) => l.trimEnd()).join('\n').trim();
+      row.normalizedHash = sha256(normalized);
+      // 先用规范化 hash 比较（减少纯格式误报），再用原始 hash 比较
+      const knownNormalized = known.length > 0;
+      row.changed = knownNormalized && !known.includes(result.sha256) && !known.includes(row.normalizedHash);
+      row.consecutiveFailures = 0;
     } catch (error) {
-      // 有限重试一次，避免瞬时抖动误报失效。
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-      try {
-        const retry = await safeFetchText(source.licenseUrl, { maxBytes: 2_000_000 });
-        row.linkStatus = 'ok';
-        row.currentHash = retry.sha256;
-        row.changed = known.length > 0 && !known.includes(retry.sha256);
-      } catch (retryError) {
-        row.detail = retryError instanceof Error ? retryError.message : String(retryError);
+      // 区分 404（立即标记 unavailable）与 5xx/429/超时（连续失败才标记）
+      const message = error instanceof Error ? error.message : String(error);
+      const is404 = message.includes('404');
+      if (is404) {
+        row.consecutiveFailures = prevFailures + 1;
+        row.detail = message;
+      } else {
+        // 5xx/429/超时：连续 2 次失败才标记 unavailable
+        row.consecutiveFailures = prevFailures + 1;
+        if (row.consecutiveFailures >= 2) {
+          row.detail = message;
+        } else {
+          // 暂时标记为 ok（避免瞬时抖动误报），但记录失败计数
+          row.linkStatus = 'ok';
+          row.detail = `transient failure (${row.consecutiveFailures}/2): ${message}`;
+        }
       }
     }
-    if (row.changed || row.linkStatus === 'unavailable') {
+    if (row.changed || (row.linkStatus === 'unavailable' && row.consecutiveFailures >= 2)) {
       console.warn(
-        `monitor ${source.id}: ${row.linkStatus === 'unavailable' ? `link unavailable (${row.detail ?? 'error'})` : 'license hash changed'}`,
+        `monitor ${source.id}: ${row.linkStatus === 'unavailable' ? `link unavailable after ${row.consecutiveFailures} failures (${row.detail ?? 'error'})` : 'license hash changed'}`,
       );
     }
     if (row.linkStatus === 'ok') licenseChecked.add(source.id);
@@ -1469,12 +1514,19 @@ export async function monitor(): Promise<void> {
   await writeJson(driftPath, nextDrift);
 
   const licenseChanged = licenseWatch.filter((row) => row.changed).length;
-  const unavailable = licenseWatch.filter((row) => row.linkStatus === 'unavailable').length;
+  const unavailable = licenseWatch.filter((row) => row.linkStatus === 'unavailable' && row.consecutiveFailures >= 2).length;
+  const emptyKnownHashes = licenseWatch.filter((row) => row.knownHashes.length === 0).length;
+  const transientFailures = licenseWatch.filter((row) => row.linkStatus === 'ok' && row.consecutiveFailures > 0).length;
   const newReleases = releaseRows.filter((row) => row.newRelease).length;
   const openDrift = nextDrift.filter((event) => !event.resolvedAt).length;
   console.log(
     `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s), ${openDrift} open drift event(s) → datasets/changes/`,
   );
+  if (emptyKnownHashes > 0 || transientFailures > 0) {
+    console.log(
+      `monitor observability: ${emptyKnownHashes} source(s) with empty knownHashes baseline, ${transientFailures} transient failure(s) (not yet marked unavailable)`,
+    );
+  }
 }
 
 export async function metrics(): Promise<{

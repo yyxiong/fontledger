@@ -13,8 +13,10 @@ interface LicenseWatchRow {
   url: string;
   knownHashes: string[];
   currentHash: string | null;
+  normalizedHash: string | null;
   changed: boolean;
   linkStatus: 'ok' | 'unavailable';
+  consecutiveFailures: number;
   detail?: string;
   checkedAt: string;
 }
@@ -115,7 +117,7 @@ describe('monitor license watch (D1/D3)', () => {
     expect(rows[0].linkStatus).toBe('ok');
   });
 
-  it('marks unavailable links and keeps evidence history intact', async () => {
+  it('marks 404 links unavailable immediately and tracks consecutive failures', async () => {
     routeFetch([
       { match: (u) => u.includes('/commits?path='), respond: () => jsonResponse([{ sha: COMMIT }]) },
       { match: (u) => u.includes('example.com/ofl/testsans/OFL.txt'), respond: () => new Response('gone', { status: 404 }) },
@@ -125,11 +127,51 @@ describe('monitor license watch (D1/D3)', () => {
     expect(rows[0].linkStatus).toBe('unavailable');
     expect(rows[0].changed).toBe(false);
     expect(rows[0].currentHash).toBeNull();
+    expect(rows[0].consecutiveFailures).toBe(1);
     // 历史保留：evidence 未被删除
     const evidence = JSON.parse(
       await readFile(join(temp, 'evidence', `ev_${sha256('old license').slice(0, 24)}.json`), 'utf8'),
     ) as Record<string, unknown>;
     expect(evidence.contentHash).toBe(sha256('old license'));
+  });
+
+  it('aggregates knownHashes from candidates evidenceIds (fixes baseline loss)', async () => {
+    // 添加一个 candidate，其 evidenceIds 指向一个不同 sourceId 的 evidence
+    // 模拟 fetch 去重后 evidence 只归属首个抓取来源的情况
+    const sharedEvidenceId = `ev_${sha256('shared license').slice(0, 24)}`;
+    await writeJson(join(temp, 'evidence', `${sharedEvidenceId}.json`), {
+      id: sharedEvidenceId,
+      sourceId: 'gf-other', // 不同 sourceId
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/ofl/other/OFL.txt',
+      contentHash: sha256('shared license'),
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      {
+        id: 'cand-test',
+        sourceId: 'gf-test', // 与 source 匹配
+        name: 'Test Sans',
+        licenseUrl: 'https://example.com/ofl/testsans/OFL.txt',
+        evidenceIds: [sharedEvidenceId], // 指向共享 evidence
+        status: 'confirmed',
+        discoveredAt: '2026-12-01T00:00:00.000Z',
+      },
+    ]);
+    routeFetch([
+      { match: (u) => u.includes('/commits?path='), respond: () => jsonResponse([{ sha: COMMIT }]) },
+      { match: (u) => u.includes('example.com/ofl/testsans/OFL.txt'), respond: () => new Response('shared license', { status: 200 }) },
+    ]);
+    await monitor();
+    const rows = await readWatch();
+    // knownHashes 应包含从 candidates 聚合的 hash
+    expect(rows[0].knownHashes).toContain(sha256('shared license'));
+    // 当前内容与已知 hash 匹配，不应报告变化
+    expect(rows[0].changed).toBe(false);
   });
 
   it('tracks drift events from detection through resolution (D9)', async () => {
@@ -271,7 +313,7 @@ describe('release freshness (DIF-07)', () => {
       { sourceId: 'gf-test', pinned: COMMIT, latest: 'f'.repeat(40), needsPin: false, detectedAt: '2026-12-02T00:00:00.000Z', url: '' },
     ]);
     await writeJson(join(temp, 'changes', 'license-hashes.json'), [
-      { sourceId: 'gf-test', url: '', knownHashes: [], currentHash: null, changed: true, linkStatus: 'ok', checkedAt: '2026-12-03T00:00:00.000Z' },
+      { sourceId: 'gf-test', url: '', knownHashes: [], currentHash: null, normalizedHash: null, changed: true, linkStatus: 'ok', consecutiveFailures: 0, checkedAt: '2026-12-03T00:00:00.000Z' },
     ]);
     await writeJson(join(temp, 'changes', 'releases.json'), [
       { sourceId: 'gf-test', repo: 'google/fonts', lastSeenTag: 'v1', latestTag: 'v1', newRelease: false, checkedAt: '2026-12-03T00:00:00.000Z' },
@@ -299,7 +341,7 @@ describe('release freshness (DIF-07)', () => {
     // 事件解决且上游无漂移后，家庭不再标记待复核；最后核验时间仍来自 evidence。
     await writeJson(join(temp, 'changes', 'pending.json'), []);
     await writeJson(join(temp, 'changes', 'license-hashes.json'), [
-      { sourceId: 'gf-test', url: '', knownHashes: [], currentHash: null, changed: false, linkStatus: 'ok', checkedAt: '2026-12-04T00:00:00.000Z' },
+      { sourceId: 'gf-test', url: '', knownHashes: [], currentHash: null, normalizedHash: null, changed: false, linkStatus: 'ok', consecutiveFailures: 0, checkedAt: '2026-12-04T00:00:00.000Z' },
     ]);
     await writeJson(join(temp, 'changes', 'drift-events.json'), [
       { sourceId: 'gf-test', kind: 'license_hash', firstDetectedAt: '2026-12-02T00:00:00.000Z', lastSeenAt: '2026-12-03T00:00:00.000Z', resolvedAt: '2026-12-04T00:00:00.000Z' },

@@ -39,18 +39,37 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          count=$(node -e "const c=require('./datasets/changes/pending.json'); console.log(c.length)")
-          if [ "$count" -eq 0 ]; then
-            echo "No upstream commit changes."
+          # 仅报告 license hash 也确实变化的 commit 漂移，或 knownHashes 为空无法验证的来源
+          # 避免纯 commit 指针漂移（license 文本未变）产生噪声
+          node -e "
+            const fs = require('fs');
+            const pending = require('./datasets/changes/pending.json');
+            const hashes = require('./datasets/changes/license-hashes.json');
+            const hashMap = new Map(hashes.map(h => [h.sourceId, h]));
+            const actionable = pending.filter(p => {
+              const h = hashMap.get(p.sourceId);
+              if (!h) return true;
+              if (h.knownHashes.length === 0) return true;
+              return h.changed;
+            });
+            if (actionable.length === 0) {
+              console.log('No actionable upstream commit changes (license text unchanged or verified stable).');
+              process.exit(0);
+            }
+            const body = 'New upstream detection:\n' + actionable.map(x => '- ' + x.sourceId + ': ' + x.pinned + ' → ' + x.latest).join('\n');
+            fs.writeFileSync('/tmp/monitor-body.txt', body);
+            process.exit(0);
+          "
+          if [ ! -f /tmp/monitor-body.txt ]; then
             exit 0
           fi
           existing=$(gh issue list --label upstream-change --state open --json number --jq '.[0].number')
-          body=$(node -e "const c=require('./datasets/changes/pending.json'); console.log(c.map(x=>'- '+x.sourceId+': '+x.pinned+' → '+x.latest).join('\n'))")
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --body "New upstream detection: $body"
+            gh issue comment "$existing" --body-file /tmp/monitor-body.txt
           else
-            gh issue create --label upstream-change --title "Upstream license source changed" --body "$body"
+            gh issue create --label upstream-change --title "Upstream license source changed" --body-file /tmp/monitor-body.txt
           fi
+          rm -f /tmp/monitor-body.txt
       - name: Report new upstream releases
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -86,11 +105,11 @@ jobs:
           ")
           unavailable=$(node -e "
             const w=require('./datasets/changes/license-hashes.json');
-            console.log(w.filter(x=>x.linkStatus==='unavailable').length);
+            console.log(w.filter(x=>x.linkStatus==='unavailable' && x.consecutiveFailures>=2).length);
             process.exit(0);
           ")
-          if [ -n "$unavailable" ] && [ "$unavailable" -gt 0 ]; then
-            echo "::warning::$unavailable license link(s) unavailable — evidence history kept, no deletion."
+          if [ "$unavailable" -gt 0 ]; then
+            echo "::warning::$unavailable license link(s) unavailable (2+ consecutive failures) — evidence history kept, no deletion."
           fi
           if [ -z "$changed" ]; then
             echo "No license content changes."
@@ -112,13 +131,14 @@ jobs:
           fi
           git commit -s -m "data: license watch evidence update (needs_review) for $(echo "$changed" | tr '\n' ',')"
           git push -f origin data-bot/license-watch
-          body="License file content changed for: $changed. New evidence is append-only; affected versions are marked conflicting pending human review."
+          printf 'License file content changed for: %s. New evidence is append-only; affected versions are marked conflicting pending human review.' "$changed" > /tmp/pr-body.txt
           if gh pr view data-bot/license-watch >/dev/null 2>&1; then
             gh pr edit data-bot/license-watch --add-label needs_review \
-              --body "$body"
+              --body-file /tmp/pr-body.txt
           elif ! gh pr create --base main --head data-bot/license-watch \
             --label needs_review \
             --title "data: license watch — needs_review" \
-            --body "$body"; then
+            --body-file /tmp/pr-body.txt; then
             echo "::warning::Could not create PR; branch data-bot/license-watch was pushed. Create it manually."
           fi
+          rm -f /tmp/pr-body.txt
