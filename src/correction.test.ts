@@ -412,6 +412,76 @@ describe('applyCorrection', () => {
     await expect(readdir(join(temp, 'corrections'))).rejects.toThrow();
   });
 
+  it('rejects localhost', async () => {
+    const issueFile = await writeIssue(issueBody({ source: 'https://localhost/OFL.txt' }));
+    const result = await applyCorrection({ issueFile });
+    expect(result.status).toBe('rejected');
+    expect(result.reason).toMatch(/private host/);
+    await expect(readdir(join(temp, 'corrections'))).rejects.toThrow();
+  });
+
+  it('warns but does not reject when the current evidence URL is unreachable', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (input: string | URL) => {
+        const url = String(input);
+        if (url === OLD_URL) return new Response('not found', { status: 404 });
+        if (url === NEW_URL) {
+          return new Response(NEW_TEXT, {
+            status: 200,
+            headers: { 'content-type': 'text/plain; charset=utf-8' },
+          });
+        }
+        return new Response('not found', { status: 404 });
+      }),
+    );
+    const issueFile = await writeIssue(
+      issueBody({
+        conflictType: 'Same license, different revision',
+        conflictNote: 'Copyright holder changed; OFL body unchanged.',
+      }),
+    );
+    const result = await applyCorrection({ issueFile });
+    expect(result.status).toBe('applied');
+    expect(result.warnings.join('\n')).toMatch(/current evidence URL is not reachable/);
+    expect(await candidateEvidenceIds()).toContain(result.evidenceId);
+  });
+
+  it('warns when the current evidence content hash changed', async () => {
+    const changedText = 'OFL-1.1 changed license text';
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (input: string | URL) => {
+        const url = String(input);
+        if (url === OLD_URL) {
+          return new Response(changedText, {
+            status: 200,
+            headers: { 'content-type': 'text/plain; charset=utf-8' },
+          });
+        }
+        if (url === NEW_URL) {
+          return new Response(NEW_TEXT, {
+            status: 200,
+            headers: { 'content-type': 'text/plain; charset=utf-8' },
+          });
+        }
+        return new Response('not found', { status: 404 });
+      }),
+    );
+    const issueFile = await writeIssue(
+      issueBody({
+        conflictType: 'Same license, different revision',
+        conflictNote: 'Copyright holder changed; OFL body unchanged.',
+      }),
+    );
+    const result = await applyCorrection({ issueFile });
+    expect(result.status).toBe('applied');
+    expect(result.warnings.join('\n')).toMatch(/current evidence content hash changed/);
+    const oldEvidence = await readJson<Evidence>(join(temp, 'evidence', `${OLD_ID}.json`));
+    expect(oldEvidence.contentHash).toBe(OLD_HASH);
+    expect(await candidateEvidenceIds()).toContain(result.evidenceId);
+  });
+
   it('resolves the candidate by version id when the family has multiple versions', async () => {
     const [candidate] = await readJson<Candidate[]>(join(temp, 'imports', 'candidates.json'));
     const other = baseCandidate({ id: 'cand_other', repositoryCommit: 'a'.repeat(40) });
