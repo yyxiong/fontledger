@@ -18,6 +18,8 @@ const OLD_URL = `https://raw.githubusercontent.com/example/fonts/${COMMIT}/OFL.t
 const NEW_URL = `https://raw.githubusercontent.com/example/fonts/${COMMIT}/OFL-v2.txt`;
 const THIRD_TEXT = 'OFL-1.1 third license text';
 const THIRD_URL = `https://raw.githubusercontent.com/example/fonts/${COMMIT}/OFL-v3.txt`;
+const THIRD_HASH = sha256(THIRD_TEXT);
+const THIRD_ID = `ev_${THIRD_HASH.slice(0, 24)}`;
 
 function baseCandidate(overrides: Partial<Candidate> = {}): Candidate {
   const base: Candidate = {
@@ -407,10 +409,102 @@ describe('applyCorrection', () => {
     expect(JSON.stringify(allRules)).not.toContain('newer');
   });
 
+  it('preserves existing conflict metadata without new conflict fields', async () => {
+    const candidate = baseCandidate({
+      conflict: { type: 'license_revision', note: 'Existing recorded conflict.' },
+    });
+    await writeJson(join(temp, 'imports', 'candidates.json'), [candidate]);
+    const issueFile = await writeIssue(issueBody());
+    const result = await applyCorrection({ issueFile });
+    expect(result.status).toBe('applied');
+    expect(result.conflictAdded).toBe(false);
+    expect(result.conflict).toEqual(candidate.conflict);
+    const [updatedCandidate] = await readJson<Candidate[]>(
+      join(temp, 'imports', 'candidates.json'),
+    );
+    expect(updatedCandidate.conflict).toEqual(candidate.conflict);
+    expect(updatedCandidate.evidenceIds).toContain(result.evidenceId);
+    const correction = await readJson<Record<string, unknown>>(
+      join(temp, 'corrections', 'corr_42.json'),
+    );
+    expect(correction.conflictAdded).toBe(false);
+    expect(correction.conflict).toEqual(candidate.conflict);
+
+    await normalize();
+    const validation = await validate();
+    expect(validation.errors).toEqual([]);
+    const versionId = candidateVersionId(baseCandidate());
+    const version = await readJson<Record<string, unknown>>(
+      join(temp, 'versions', `${versionId}.json`),
+    );
+    expect(version.verificationStatus).toBe('conflicting');
+  });
+
+  it('resolves the candidate by current evidence URL across versions', async () => {
+    const otherCandidate = baseCandidate({
+      id: 'cand_other',
+      repositoryCommit: 'a'.repeat(40),
+      licenseUrl: THIRD_URL,
+      evidenceIds: [THIRD_ID],
+    });
+    await writeJson(join(temp, 'imports', 'candidates.json'), [
+      baseCandidate(),
+      otherCandidate,
+    ]);
+    const otherEvidence: Evidence = {
+      id: THIRD_ID,
+      sourceId: 'gf-other',
+      sourceType: 'license_file',
+      sourceUrl: THIRD_URL,
+      contentHash: THIRD_HASH,
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+      fontVersionIds: [],
+      fontFileIds: [],
+      licenseIds: [],
+    };
+    await writeJson(join(temp, 'evidence', `${THIRD_ID}.json`), otherEvidence);
+
+    const issueFile = await writeIssue(
+      issueBody({
+        versionId: '',
+        conflictType: 'Same license, different revision',
+        conflictNote: 'Revision differs.',
+      }),
+    );
+    const result = await applyCorrection({ issueFile });
+    expect(result.status).toBe('applied');
+    expect(result.candidateId).toBe('cand_test');
+    expect(result.evidenceId).toBe(`ev_${NEW_HASH.slice(0, 24)}`);
+    const candidates = await readJson<Candidate[]>(
+      join(temp, 'imports', 'candidates.json'),
+    );
+    expect(candidates.find((item) => item.id === 'cand_test')?.evidenceIds).toContain(
+      result.evidenceId,
+    );
+    expect(candidates.find((item) => item.id === otherCandidate.id)?.evidenceIds).toEqual([
+      THIRD_ID,
+    ]);
+  });
+
   it('treats already-linked identical content as duplicate', async () => {
     const issueFile = await writeIssue(issueBody({ source: OLD_URL }));
     const result = await applyCorrection({ issueFile });
     expect(result.status).toBe('duplicate');
+    await expect(readdir(join(temp, 'corrections'))).rejects.toThrow();
+  });
+
+  it('falls back to sourceId evidence when legacy candidates omit evidenceIds', async () => {
+    const candidate = baseCandidate();
+    delete (candidate as Partial<Candidate>).evidenceIds;
+    await writeJson(join(temp, 'imports', 'candidates.json'), [candidate]);
+    const issueFile = await writeIssue(issueBody({ source: OLD_URL }));
+    const result = await applyCorrection({ issueFile });
+    expect(result.status).toBe('duplicate');
+    expect(result.reason).toMatch(/already linked/);
     await expect(readdir(join(temp, 'corrections'))).rejects.toThrow();
   });
 
