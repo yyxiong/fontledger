@@ -1,0 +1,55 @@
+name: release-tag
+
+on:
+  push:
+    tags: ['data-v*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Validate
+        run: npm run validate
+
+      - name: Build release assets
+        run: npm run release
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: npm run release:data
+
+      - name: Trigger site rebuild
+        env:
+          LICENYA_DEPLOY_HOOK: ${{ secrets.LICENYA_DEPLOY_HOOK }}
+        run: |
+          set -euo pipefail
+          if [ -z "${LICENYA_DEPLOY_HOOK:-}" ]; then
+            echo "::warning::LICENYA_DEPLOY_HOOK is not configured; dataset was released but the site will not rebuild automatically."
+            exit 0
+          fi
+          curl -fsS -X POST "$LICENYA_DEPLOY_HOOK"
+          echo "Site rebuild triggered."

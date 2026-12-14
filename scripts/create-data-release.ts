@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
-import { nextDataTag } from '../src/release-tag.js';
+import { resolveDataTag } from '../src/release-tag.js';
 
 const ROOT = resolve(process.cwd());
 const dryRun = process.argv.includes('--dry-run');
@@ -23,8 +23,21 @@ function readJson(path: string): Record<string, unknown> {
 }
 
 const tags = lines(git(['tag', '--list', 'data-v*']));
-const tag = nextDataTag(tags);
-if (tags.includes(tag)) throw new Error(`release tag already exists: ${tag}`);
+const tagFlag = process.argv.find((arg) => arg.startsWith('--tag='))?.slice('--tag='.length);
+const explicitTag = process.env.RELEASE_TAG ?? tagFlag;
+const tag = resolveDataTag(tags, explicitTag);
+const tagExists = tags.includes(tag);
+
+function releaseExists(value: string): boolean {
+  try {
+    execFileSync('gh', ['release', 'view', value], { cwd: ROOT, stdio: 'ignore' });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+if (!dryRun && releaseExists(tag)) throw new Error(`GitHub release already exists: ${tag}`);
 
 const sha = process.env.GITHUB_SHA || git(['rev-parse', 'HEAD']);
 const manifest = readJson(join(ROOT, 'datasets', 'manifest.json'));
@@ -101,11 +114,10 @@ if (dryRun) {
   process.exit(0);
 }
 
-execFileSync(
-  'gh',
-  ['release', 'create', tag, '--target', sha, '--title', tag, '--notes-file', notesPath],
-  { cwd: ROOT, stdio: 'inherit' },
-);
+const createArgs = ['release', 'create', tag, '--title', tag, '--notes-file', notesPath];
+if (tagExists) createArgs.push('--verify-tag');
+else createArgs.push('--target', sha);
+execFileSync('gh', createArgs, { cwd: ROOT, stdio: 'inherit' });
 execFileSync(
   'gh',
   [
