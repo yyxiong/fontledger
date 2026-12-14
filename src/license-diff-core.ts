@@ -778,6 +778,61 @@ function classifyClause(
   };
 }
 
+export interface LicenseClauseFacts {
+  restrictionCount: number;
+  obligationCount: number;
+  permissionCount: number;
+  copyright: boolean;
+  attribution: boolean;
+  reservedFontName: boolean;
+  redistribution: boolean;
+  modification: boolean;
+  commercialUse: boolean;
+  embedding: boolean;
+  termination: boolean;
+  warrantyLiability: boolean;
+  patentTrademark: boolean;
+  definitions: boolean;
+}
+
+export interface LicenseClauseAnalysis {
+  facts: LicenseClauseFacts;
+  changeTypes: LicenseChangeTypeValue[];
+  affectedDimensions: Dimension[];
+  signals: string[];
+}
+
+// 只提取“条款文本里出现了哪些信号”，供快照索引和版本 diff 复用；不做可/不可判断。
+export function extractLicenseClauseFacts(text: string): LicenseClauseFacts {
+  return {
+    restrictionCount: countMatches(RESTRICTION_RE, text),
+    obligationCount: countObligations(text),
+    permissionCount: countPermissions(text),
+    copyright: COPYRIGHT_RE.test(text),
+    attribution: ATTRIBUTION_RE.test(text),
+    reservedFontName: RFN_RE.test(text),
+    redistribution: REDISTRIBUTION_RE.test(text),
+    modification: MODIFICATION_RE.test(text),
+    commercialUse: COMMERCIAL_RE.test(text),
+    embedding: EMBEDDING_RE.test(dimensionCleanText(text)),
+    termination: TERMINATION_RE.test(text),
+    warrantyLiability: WARRANTY_RE.test(text),
+    patentTrademark: PATENT_TRADEMARK_RE.test(text),
+    definitions: DEFINITIONS_RE.test(text),
+  };
+}
+
+export function analyzeLicenseClause(text: string): LicenseClauseAnalysis {
+  const facts = extractLicenseClauseFacts(text);
+  const classified = classifyClause('added', null, text);
+  return {
+    facts,
+    changeTypes: classified.changeTypes,
+    affectedDimensions: classified.affectedDimensions,
+    signals: classified.signals,
+  };
+}
+
 function makeSentenceDiff(
   entry: { kind: 'unchanged' | 'added' | 'removed' | 'modified'; oldIndex: number | null; newIndex: number | null },
   oldTexts: string[],

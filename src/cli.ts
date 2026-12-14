@@ -24,6 +24,7 @@ async function main(): Promise<void> {
           '  inspect-font   本地字体元数据（需要文件路径）',
           '  lockfile       生成 / 对比 font-license.lock.json（generate | drift）',
           '  license-diff   条款级 License 文本 diff、复核队列与回测（diff | source | backtest）',
+          '  license-snapshot 抓取并核验许可证正文摘录快照索引（capture | verify）',
           '',
           'Usage: npm run <command> 或 tsx src/cli.ts <command> [args]',
         ].join('\n'),
@@ -120,6 +121,12 @@ async function main(): Promise<void> {
     case 'license-diff': {
       const { licenseDiffCommand } = await import('./license-diff.js');
       const code = await licenseDiffCommand(args);
+      if (code !== 0) process.exitCode = code;
+      return;
+    }
+    case 'license-snapshot': {
+      const { licenseSnapshotCommand } = await import('./license-snapshots.js');
+      const code = await licenseSnapshotCommand(args);
       if (code !== 0) process.exitCode = code;
       return;
     }

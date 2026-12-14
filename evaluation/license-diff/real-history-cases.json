@@ -1,0 +1,713 @@
+[
+  {
+    "id": "real-01-roboto-copyright",
+    "kind": "real_history",
+    "description": "Roboto OFL attribution URL changed between google/roboto and googlefonts/roboto-classic",
+    "source": {
+      "versionId": "ver_30ce7c9121bd7806",
+      "beforeEvidenceId": "ev_9fb77dcb5cfef0de20f4b1ba",
+      "afterEvidenceId": "ev_061402327a96aadb0bfb694a",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/113bac0943d5b85dcc6c2c01b48fae88d4b5c52a/ofl/roboto/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/OFL.txt",
+      "beforeContentHash": "9fb77dcb5cfef0de20f4b1ba296e3127320bcd7cc408ded5f61cd884f7bbb4dc",
+      "afterContentHash": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    },
+    "before": {
+      "text": "Copyright 2011 The Roboto Project Authors (https://github.com/google/roboto)",
+      "excerptHash": "f312f71b27037798e9ed52f312455a033e24ab498c80714a9743f49b90ff3cc9"
+    },
+    "after": {
+      "text": "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)",
+      "excerptHash": "dac90e7e198635bd974bb4bf5a3419863b1f311377afb5a112f7df58d098a7af"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-02-inter-source-copyright",
+    "kind": "real_history",
+    "description": "Inter upstream LICENSE copyright year differs from Google Fonts OFL.txt",
+    "source": {
+      "versionId": "ver_20787a41ea708b34",
+      "beforeEvidenceId": "ev_262481e844521b326f5ecd05",
+      "afterEvidenceId": "ev_5b9321a4298cfeb6b3435416",
+      "beforeUrl": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt",
+      "beforeContentHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "afterContentHash": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    "before": {
+      "text": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "excerptHash": "5fa50fa347352b0a83d52bebf6cebc85f8c3abb268d50a26fd3cde1980e00cd6"
+    },
+    "after": {
+      "text": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+      "excerptHash": "dee986745eb4183ff98460d23ecbf159ce129d416a69c96d430b55b2b52220db"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-03-inter-revision-copyright",
+    "kind": "real_history",
+    "description": "Inter upstream revision changed copyright holder from Inter Project Authors to Interface Project Authors",
+    "source": {
+      "versionId": "ver_9c3cfa73ea934d75",
+      "beforeEvidenceId": "ev_262481e844521b326f5ecd05",
+      "afterEvidenceId": "ev_36be9f15bdccfc1992e35f56",
+      "beforeUrl": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+      "afterUrl": "https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt",
+      "beforeContentHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "afterContentHash": "36be9f15bdccfc1992e35f56123723652e8a31e753b8d8caafab97a8d53e8693"
+    },
+    "before": {
+      "text": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "excerptHash": "5fa50fa347352b0a83d52bebf6cebc85f8c3abb268d50a26fd3cde1980e00cd6"
+    },
+    "after": {
+      "text": "Copyright (c) 2017 The Interface Project Authors (me@rsms.me)",
+      "excerptHash": "dd492f6904a4491822971dcf291eda6895a38f297bb3e75df74a58e97334ccf6"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-04-fira-code-copyright",
+    "kind": "real_history",
+    "description": "Fira Code OFL copyright attribution changed from Mozilla/Telefonica to Fira Code Project Authors",
+    "source": {
+      "versionId": "ver_4f6502889b081bd6",
+      "beforeEvidenceId": "ev_8f24842e9174beda18a556c2",
+      "afterEvidenceId": "ev_926041dac670e6922505e35a",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firasans/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firacode/OFL.txt",
+      "beforeContentHash": "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd",
+      "afterContentHash": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369"
+    },
+    "before": {
+      "text": "Copyright (c) 2012-2015, The Mozilla Foundation and Telefonica S.A.",
+      "excerptHash": "1302955dd815550d03945ecc4f45434f549994650640ece4668951044fa38223"
+    },
+    "after": {
+      "text": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
+      "excerptHash": "8ac538c190b1f971a8de607753e002b3ecb393569b9a1dd07676093316d1bc7c"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-05-montserrat-copyright-rfn",
+    "kind": "real_history",
+    "description": "Montserrat OFL copyright line changed and Reserved Font Names declaration differs",
+    "source": {
+      "versionId": "ver_970d810a49c0acf6",
+      "beforeEvidenceId": "ev_c54957d55e7c9e66c28e474c",
+      "afterEvidenceId": "ev_8b7141c03fa4f8d44e6345d5",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt",
+      "beforeContentHash": "c54957d55e7c9e66c28e474cd39de75dc044e8f69056788cae44eb78841ceef1",
+      "afterContentHash": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    },
+    "before": {
+      "text": "Copyright (c) 2011-2012, Julieta Ulanovsky (julieta.ulanovsky@gmail.com), with Reserved Font Names 'Montserrat'",
+      "excerptHash": "456b012bc4e5accbb250c83ab8d7095becdca72264c3532c617b0c7115772925"
+    },
+    "after": {
+      "text": "Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)",
+      "excerptHash": "d6cee45e5ad364b8206477abfb3af7f2a92b1d117af172e8da08a33de99b0aeb"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-06-noto-thai-copyright",
+    "kind": "real_history",
+    "description": "Noto Sans Thai OFL copyright changed from Google 2012 to Noto Project Authors 2022",
+    "source": {
+      "versionId": "ver_990cbf06a4fa7390",
+      "beforeEvidenceId": "ev_5e0da210fb04058a8c008798",
+      "afterEvidenceId": "ev_2e98fd23a52d253db8612cd5",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthai/OFL.txt",
+      "beforeContentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "afterContentHash": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0"
+    },
+    "before": {
+      "text": "Copyright 2012 Google Inc.",
+      "excerptHash": "4d9377ef22a289113fc113e99aa8c47cc90f7cc38b814b1ea9a3febbcbf9c874"
+    },
+    "after": {
+      "text": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)",
+      "excerptHash": "7e31f270008fac9d85bb422c269a10c10ef7409bbf7255f3c70f28da13eb9cfe"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-07-playfair-copyright-rfn",
+    "kind": "real_history",
+    "description": "Playfair Display OFL copyright and Reserved Font Name declaration changed",
+    "source": {
+      "versionId": "ver_a3f945c3393a706b",
+      "beforeEvidenceId": "ev_04121cc1103e6000878792da",
+      "afterEvidenceId": "ev_566be814f8e96e93dfa16101",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt",
+      "beforeContentHash": "04121cc1103e6000878792da201584fc564f02442b74a77aafe4e8b543910960",
+      "afterContentHash": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+    },
+    "before": {
+      "text": "Copyright (c) 2010-2013 by Claus Eggers Sørensen (es@forthehearts.net), with Reserved Font Name 'Playfair'",
+      "excerptHash": "e0b826fca6a4275e6f6a0ac05bf36bfefc6888a10081652ae11342b4cfa9ea3d"
+    },
+    "after": {
+      "text": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+      "excerptHash": "84df45a951433c68b0b1f077319f77ea2d7591b848c3b740fa34b197d670be7a"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "affectedDimensions": [
+        "modification"
+      ]
+    }
+  },
+  {
+    "id": "real-08-noto-adobe-rfn-removed",
+    "kind": "real_history",
+    "description": "Adobe Reserved Font Name Source line present in Google Fonts OFL is absent from notofonts/noto-cjk LICENSE",
+    "source": {
+      "versionId": "ver_3642b45242b2ea49",
+      "beforeEvidenceId": "ev_1c05c68c34f9708415aada51",
+      "afterEvidenceId": "ev_6a73f9541c2de74158c0e7cf",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+      "beforeContentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "afterContentHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    "before": {
+      "text": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+      "excerptHash": "10c414793b5b63e10a8a1ff0f637a96bf3d76ddf436d989eedf7b6f3fe5589cf"
+    },
+    "after": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "affectedDimensions": [
+        "modification"
+      ]
+    }
+  },
+  {
+    "id": "real-09-noto-revision-copyright-added",
+    "kind": "real_history",
+    "description": "Noto revision added Google Inc. 2012 copyright notice alongside older attribution",
+    "source": {
+      "versionId": "ver_37a1ad13760f6322",
+      "beforeEvidenceId": "ev_1c05c68c34f9708415aada51",
+      "afterEvidenceId": "ev_5e0da210fb04058a8c008798",
+      "beforeUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt",
+      "afterUrl": "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt",
+      "beforeContentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "afterContentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "Copyright 2012 Google Inc.",
+      "excerptHash": "4d9377ef22a289113fc113e99aa8c47cc90f7cc38b814b1ea9a3febbcbf9c874"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-10-dejavu-6",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: trademark notice for Bitstream Vera",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "Bitstream Vera is a trademark of Bitstream, Inc.",
+      "excerptHash": "deb6e33868c3c7724f83b52470a0a2601d97fc9c42f665f84d9b73305ae15cfd"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "patent_trademark_changed"
+      ],
+      "affectedDimensions": [
+        "logo_branding"
+      ]
+    }
+  },
+  {
+    "id": "real-11-dejavu-7",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: permission grant to reproduce and distribute Bitstream Vera fonts",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (“Fonts”) and associated documentation files (the “Font Software”), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:",
+      "excerptHash": "46ae021930f906c4fd54afe18adc57621971fc4fa5a0124989da45a85a63fac8"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "redistribution_changed",
+        "commercial_use_changed"
+      ],
+      "affectedDimensions": [
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-12-dejavu-8",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: notice retention requirement for Bitstream Vera copies",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.",
+      "excerptHash": "7bf74726bf7ad0f9204170898d036e9c66a5da06fd854c962c15b56d3950ab61"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "attribution_changed",
+        "redistribution_changed",
+        "patent_trademark_changed"
+      ],
+      "affectedDimensions": [
+        "logo_branding",
+        "redistribution"
+      ]
+    }
+  },
+  {
+    "id": "real-13-dejavu-9",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: modified Bitstream Vera fonts must be renamed",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words “Bitstream” or the word “Vera”.",
+      "excerptHash": "033b716521a351893c8b6f33ff1d1798cffa73ceccdaafd55c0e8e3799f3eab8"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "restriction_added",
+        "scope_expanded",
+        "modification_changed"
+      ],
+      "affectedDimensions": [
+        "modification"
+      ]
+    }
+  },
+  {
+    "id": "real-14-dejavu-10",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: Bitstream Vera license terminates when modified fonts use reserved names",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the “Bitstream Vera” names.",
+      "excerptHash": "925f012d8357feded7616d00028ec6923e23417b9e3a766431a3663ea5b40c23"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "redistribution_changed",
+        "modification_changed"
+      ],
+      "affectedDimensions": [
+        "modification",
+        "redistribution"
+      ]
+    }
+  },
+  {
+    "id": "real-15-dejavu-11",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: sale as part of larger software package but not by itself",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.",
+      "excerptHash": "4b70cf31f63191af7ffae4e0cb347c469046c72da58ab008865b5a4dda28d4f9"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "scope_expanded",
+        "redistribution_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "affectedDimensions": [
+        "desktop_software",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-16-dejavu-13",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: Bitstream/GNOME liability disclaimer added",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+      "excerptHash": "bda47eed6e577508590f4128743f377fb3fb602a79237c63cb687614b6258451"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "obligation_added",
+        "warranty_liability_changed"
+      ],
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "real-17-dejavu-17",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: PostScript Type 1 AMSFonts free distribution statement",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "The PostScript Type 1 implementation of the AMSFonts produced by and previously distributed by Blue Sky Research and Y&Y, Inc. are now freely available for general use.",
+      "excerptHash": "f47e8ebdafd29197298229e352df5d6aa2fca8a521b9be6ca028cebda2e1d5b4"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "redistribution_changed"
+      ],
+      "affectedDimensions": [
+        "redistribution"
+      ]
+    }
+  },
+  {
+    "id": "real-18-dejavu-22",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: AMS statement on legitimate document embedding and redistribution",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "This is not meant to restrict in any way the legitimate use of the fonts, such as (but not limited to) electronic distribution of documents containing these fonts, inclusion of these fonts into other public domain or commercial font collections or computer applications, use of the outline data to create derivative fonts and/or faces, etc.",
+      "excerptHash": "6ffce255036f6b71bb537bff0358281c74001c1c04a8b8863960921594012155"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "restriction_added",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "affectedDimensions": [
+        "desktop_software",
+        "print",
+        "modification",
+        "redistribution"
+      ]
+    }
+  },
+  {
+    "id": "real-19-dejavu-23",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: AMS copyright notice removal requirement for modified versions",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "However, the AMS does require that the AMS copyright notice be removed from any derivative versions of the fonts which have been altered in any way.",
+      "excerptHash": "c804d910074755526cf2e1c3fbbb8065bfeab8e37a3a85c33394ad5796fb7819"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "obligation_added",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "affectedDimensions": [
+        "modification"
+      ]
+    }
+  },
+  {
+    "id": "real-20-dejavu-24",
+    "kind": "real_history",
+    "description": "DejaVu adds component terms: Metric-change notice request for altered Computer Modern fonts",
+    "source": {
+      "versionId": "ver_28fdfd09115a3ab1",
+      "beforeEvidenceId": "ev_6b07a2a6b192d39baeca18f3",
+      "afterEvidenceId": "ev_7a083b136e64d064794c3419",
+      "beforeUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "afterUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "beforeContentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+      "afterContentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+    },
+    "before": {
+      "text": "",
+      "excerptHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "after": {
+      "text": "In addition, to ensure the fidelity of TeX documents using Computer Modern fonts, Professor Donald Knuth, creator of the Computer Modern faces, has requested that any alterations which yield different font metrics be given a different name.",
+      "excerptHash": "ba9dae678f8e18452e8bb8de9270eb34626df0bd02894d14b77414a0f2fe2618"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": [
+        "embedding_changed"
+      ],
+      "affectedDimensions": [
+        "desktop_software",
+        "print"
+      ]
+    }
+  }
+]

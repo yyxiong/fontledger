@@ -25,6 +25,7 @@
     "lockfile": "tsx src/cli.ts lockfile",
     "lockfile:schema": "tsx scripts/write-lockfile-schema.ts",
     "license-diff": "tsx src/cli.ts license-diff",
+    "license-snapshot": "tsx src/cli.ts license-snapshot",
     "pipeline": "npm run discover && npm run fetch && npm run normalize && npm run metrics && npm run validate",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"

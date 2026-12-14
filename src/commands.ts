@@ -15,6 +15,12 @@ import {
   type LicenseDiffReviewQueueItem,
 } from './license-diff-schema.js';
 import { applyLicenseDiffSummaries, readReviewQueue } from './license-diff.js';
+import {
+  LICENSE_SNAPSHOT_INDEX_FILE,
+  LICENSE_SNAPSHOTS_DIR,
+  LicenseSnapshotIndexSchema,
+} from './license-snapshot-schema.js';
+import { loadLicenseSnapshots, validateLicenseSnapshot } from './license-snapshots.js';
 import type {
   Candidate,
   Conflict,
@@ -1601,6 +1607,62 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
   }
 
   {
+    const indexPath = join(getDataDir(), LICENSE_SNAPSHOTS_DIR, LICENSE_SNAPSHOT_INDEX_FILE);
+    let raw: string | null = null;
+    try {
+      raw = await readFile(indexPath, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: ${String(error)}`);
+      }
+    }
+    if (raw !== null) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(
+          `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: invalid JSON (${String(error)})`,
+        );
+      }
+      if (parsed !== undefined) {
+        if (stableStringify(parsed) !== raw) {
+          errors.push(
+            `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: not deterministic (run license-snapshot capture to rewrite)`,
+          );
+        }
+        const result = parseWithSchema(LicenseSnapshotIndexSchema, parsed);
+        if (!result.success) {
+          errors.push(
+            `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+          );
+        } else {
+          const evidenceById = new Map(evidence.map((item) => [item.id, item]));
+          const evidenceHashSet = new Set(evidence.map((item) => item.contentHash));
+          const seenSnapshotIds = new Set<string>();
+          for (const snapshot of result.data as Array<{ id: string }>) {
+            if (seenSnapshotIds.has(snapshot.id)) {
+              errors.push(
+                `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: duplicate snapshot id ${snapshot.id}`,
+              );
+            }
+            seenSnapshotIds.add(snapshot.id);
+            for (const issue of validateLicenseSnapshot(snapshot, {
+              evidenceIds,
+              evidenceHashes: evidenceHashSet,
+              evidenceById,
+            })) {
+              errors.push(
+                `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: ${snapshot.id}: ${issue}`,
+              );
+            }
+          }
+        }
+      }
+    }
+  }
+
+  {
     const reviewFiles = await listJson(join(getDataDir(), REVIEW_HISTORY_DIR));
     const seenReviewIds = new Set<string>();
     for (const file of reviewFiles) {
@@ -2675,6 +2737,7 @@ export async function release(): Promise<void> {
     corrections,
   });
   const reviewHistory = (await listReviewEvents()).sort((a, b) => a.id.localeCompare(b.id));
+  const licenseSnapshots = (await loadLicenseSnapshots()).sort((a, b) => a.id.localeCompare(b.id));
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   const bundle = {
     schemaVersion: manifest.schemaVersion,
@@ -2687,6 +2750,7 @@ export async function release(): Promise<void> {
     evidence,
     usageRules: rules,
     reviewHistory,
+    licenseSnapshots,
   };
   const text = stableStringify(bundle);
   const freshnessText = stableStringify(
