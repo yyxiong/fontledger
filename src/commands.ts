@@ -24,6 +24,7 @@ import type {
   FontFile,
   License,
   Manifest,
+  ReviewEvent,
   Source,
   UsageRule,
   Version,
@@ -36,9 +37,17 @@ import {
   stableId,
   stableStringify,
   writeJson,
+  readJsonSafe,
   licenseDefinitionUrl,
 } from './util.js';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
+import {
+  REVIEW_HISTORY_DIR,
+  buildReviewEvents,
+  listReviewEvents,
+  validateReviewEvent,
+  type ReviewHistoryInput,
+} from './review-history.js';
 
 const COLLECTIONS = [
   'candidates',
@@ -129,6 +138,51 @@ export async function loadCollection<T>(name: (typeof COLLECTIONS)[number]): Pro
   for (const file of files) out.push(await readJson<T>(file));
   out.push(...(await loadBundle<T>(name)));
   return out;
+}
+
+async function loadReviewHistoryInput(partial: Partial<ReviewHistoryInput> = {}): Promise<ReviewHistoryInput> {
+  const [families, versions, evidence, corrections, pending, conflicts, driftEvents, releases, candidates] =
+    await Promise.all([
+      partial.families ? Promise.resolve(partial.families) : loadCollection<Family>('families'),
+      partial.versions ? Promise.resolve(partial.versions) : loadCollection<Version>('versions'),
+      partial.evidence ? Promise.resolve(partial.evidence) : loadCollection<Evidence>('evidence'),
+      partial.corrections ? Promise.resolve(partial.corrections) : loadCollection<Correction>('corrections'),
+      partial.pending
+        ? Promise.resolve(partial.pending)
+        : readJsonSafe<ReviewHistoryInput['pending']>(join(getDataDir(), 'changes', 'pending.json')),
+      partial.conflicts
+        ? Promise.resolve(partial.conflicts)
+        : readJsonSafe<ReviewHistoryInput['conflicts']>(join(getDataDir(), 'changes', 'conflicts.json')),
+      partial.driftEvents
+        ? Promise.resolve(partial.driftEvents)
+        : readJsonSafe<ReviewHistoryInput['driftEvents']>(join(getDataDir(), 'changes', 'drift-events.json')),
+      partial.releases
+        ? Promise.resolve(partial.releases)
+        : readJsonSafe<ReviewHistoryInput['releases']>(join(getDataDir(), 'changes', 'releases.json')),
+      partial.candidates
+        ? Promise.resolve(partial.candidates)
+        : readJsonSafe<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')),
+    ]);
+  return {
+    families,
+    versions,
+    evidence,
+    corrections,
+    pending: Array.isArray(pending) ? pending : [],
+    conflicts: Array.isArray(conflicts) ? conflicts : [],
+    driftEvents: Array.isArray(driftEvents) ? driftEvents : [],
+    releases: Array.isArray(releases) ? releases : [],
+    candidates: Array.isArray(candidates) ? candidates : [],
+  };
+}
+
+async function syncReviewHistory(partial: Partial<ReviewHistoryInput> = {}): Promise<ReviewEvent[]> {
+  const input = await loadReviewHistoryInput(partial);
+  const events = buildReviewEvents(input);
+  for (const event of events) {
+    await writeJson(join(getDataDir(), REVIEW_HISTORY_DIR, `${event.id}.json`), event);
+  }
+  return events;
 }
 
 function normalizeKey(value: string): string {
@@ -1020,6 +1074,13 @@ export async function normalize(): Promise<void> {
   const reviewQueue = await readReviewQueue(getDataDir());
   const conflictsWithDiff = applyLicenseDiffSummaries(conflicts, reviewQueue);
   await writeJson(join(getDataDir(), 'changes', 'conflicts.json'), conflictsWithDiff);
+  await syncReviewHistory({
+    families: [...families.values()],
+    versions: [...versions.values()],
+    candidates,
+    evidence,
+    conflicts: conflictsWithDiff as ReviewHistoryInput['conflicts'],
+  });
 
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   const datasetHash = sha256(
@@ -1539,6 +1600,34 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     }
   }
 
+  {
+    const reviewFiles = await listJson(join(getDataDir(), REVIEW_HISTORY_DIR));
+    const seenReviewIds = new Set<string>();
+    for (const file of reviewFiles) {
+      const raw = await readFile(file, 'utf8');
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`${file}: invalid JSON (${String(error)})`);
+        continue;
+      }
+      const issues = validateReviewEvent(parsed, { familyIds, versionIds, evidenceIds });
+      for (const issue of issues) errors.push(`${file}: ${issue}`);
+      if (issues.length > 0) continue;
+      const event = parsed as ReviewEvent;
+      const fileName = file.split('/').pop();
+      if (fileName !== `${event.id}.json`) {
+        errors.push(`${file}: filename does not match review event id ${event.id}`);
+      }
+      if (seenReviewIds.has(event.id)) errors.push(`history/reviews: duplicate id ${event.id}`);
+      seenReviewIds.add(event.id);
+      if (stableStringify(parsed) !== raw) {
+        errors.push(`${file}: not deterministic (run normalize to rewrite)`);
+      }
+    }
+  }
+
   const normalizedNames = new Map<string, string>();
   const versionsByFamily = new Set(versions.map((item) => item.fontFamilyId));
   for (const family of families) {
@@ -2007,6 +2096,7 @@ export async function monitor(): Promise<void> {
       transientFailures,
     });
   }
+  await syncReviewHistory();
   console.log(
     `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s), ${openDrift} open drift event(s) → datasets/changes/ + history/monitor/`,
   );
@@ -2569,14 +2659,22 @@ export async function buildFreshness(
 }
 
 export async function release(): Promise<void> {
-  const [families, versions, files, licenses, evidence, rules] = await Promise.all([
+  const [families, versions, files, licenses, evidence, rules, corrections] = await Promise.all([
     loadCollection<Family>('families'),
     loadCollection<Version>('versions'),
     loadCollection<FontFile>('files'),
     loadCollection<License>('licenses'),
     loadCollection<Evidence>('evidence'),
     loadCollection<UsageRule>('usage-rules'),
+    loadCollection<Correction>('corrections'),
   ]);
+  await syncReviewHistory({
+    families,
+    versions,
+    evidence,
+    corrections,
+  });
+  const reviewHistory = (await listReviewEvents()).sort((a, b) => a.id.localeCompare(b.id));
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   const bundle = {
     schemaVersion: manifest.schemaVersion,
@@ -2588,6 +2686,7 @@ export async function release(): Promise<void> {
     licenses,
     evidence,
     usageRules: rules,
+    reviewHistory,
   };
   const text = stableStringify(bundle);
   const freshnessText = stableStringify(

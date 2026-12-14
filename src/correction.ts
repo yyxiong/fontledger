@@ -11,6 +11,7 @@ import type {
   Version,
 } from './types.js';
 import { getDataDir, readJson, safeFetchText, sha256, writeJson } from './util.js';
+import { buildCorrectionOutcomeEvent, recordReviewEvent } from './review-history.js';
 
 export type CorrectionType = 'evidence_link' | 'license_text' | 'metadata' | 'usage_rule';
 export type CorrectionStatus = 'applied' | 'duplicate' | 'rejected' | 'manual_review';
@@ -306,6 +307,23 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
     return result;
   }
 
+  let knownFamilyId: string | null = null;
+  let knownVersionId: string | null = null;
+  const recordOutcome = async (result: CorrectionResult): Promise<void> => {
+    if (options.dryRun) return;
+    if (result.status !== 'rejected' && result.status !== 'manual_review' && result.status !== 'duplicate') return;
+    const event = buildCorrectionOutcomeEvent({
+      status: result.status,
+      issueNumber: result.issueNumber,
+      issueUrl: result.issueUrl,
+      familyId: knownFamilyId,
+      versionId: knownVersionId,
+      submittedAt: parsed.submittedAt,
+      reason: result.reason ?? (result.warnings.length ? result.warnings.join('; ') : null),
+    });
+    await recordReviewEvent(event);
+  };
+
   const rejected = async (reason: string, warnings: string[] = []): Promise<CorrectionResult> => {
     const result: CorrectionResult = {
       status: 'rejected',
@@ -316,6 +334,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
       warnings,
       reason,
     };
+    await recordOutcome(result);
     await appendResult(result, options.reportPath);
     return result;
   };
@@ -330,6 +349,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
       warnings: [],
       reason: `correction-type ${parsed.correctionType} is not auto-applied`,
     };
+    await recordOutcome(result);
     await appendResult(result, options.reportPath);
     return result;
   }
@@ -343,6 +363,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
   ]);
   const family = families.find((item) => item.id === parsed.familyId);
   if (!family) return rejected(`family ${parsed.familyId} not found`);
+  knownFamilyId = family.id;
 
   const candidates = await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json'));
   const familyCandidates = candidates.filter(
@@ -370,6 +391,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
     if (!versions.some((item) => item.id === parsed.versionId)) {
       return rejected(`version ${parsed.versionId} not found`);
     }
+    knownVersionId = parsed.versionId;
     matches = matches.filter((candidate) => candidateVersionId(candidate) === parsed.versionId);
     if (matches.length === 0) {
       return rejected(`version ${parsed.versionId} does not belong to family ${parsed.familyId}`);
@@ -517,6 +539,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
 
   if (!applied) {
     result.reason = 'evidence content is already linked to this candidate';
+    await recordOutcome(result);
     await appendResult(result, options.reportPath);
     return result;
   }

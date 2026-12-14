@@ -430,6 +430,29 @@ export const IMPORT_SCHEMAS = {
   'promotion-report': PromotionReportRecord,
 } as const;
 
+export const ReviewEventRecord = z.object({
+  id: z.string().regex(/^rev_[a-f0-9]{16}$/),
+  familyId: z.string().min(1).nullable(),
+  versionId: z.string().min(1).nullable(),
+  date: z.string().min(1),
+  source: z.enum(['upstream', 'community', 'maintainer']),
+  kind: z.enum([
+    'version_record',
+    'conflict',
+    'pending_change',
+    'drift',
+    'release',
+    'correction',
+  ]),
+  summary: z.string().min(1),
+  status: z.enum(['pending', 'accepted', 'rejected']),
+  evidenceIds: z.array(z.string().min(1)).default([]),
+  issueUrl: z.string().regex(/^https:\/\/[^\s]+$/).nullable(),
+  pullRequestUrl: z.string().regex(/^https:\/\/[^\s]+$/).nullable(),
+  reviewer: z.string().min(1).nullable(),
+  reason: z.string().min(1).nullable(),
+});
+
 export const HistoryMonitorSnapshotRecord = z.object({
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   generatedAt: z.string().min(1),

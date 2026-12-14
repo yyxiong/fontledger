@@ -56,6 +56,14 @@ export async function readJson<T = unknown>(path: string): Promise<T> {
   return JSON.parse(await readFile(path, 'utf8')) as T;
 }
 
+export async function readJsonSafe<T = unknown>(path: string): Promise<T | null> {
+  try {
+    return JSON.parse(await readFile(path, 'utf8')) as T;
+  } catch {
+    return null;
+  }
+}
+
 const PRIVATE_HOSTS = new Set([
   'localhost',
   '127.0.0.1',

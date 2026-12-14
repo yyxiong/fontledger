@@ -9,6 +9,7 @@ import type {
   FontVersionRecord,
   LicenseRecord,
   ManifestRecord,
+  ReviewEventRecord,
   SourceRecord,
   UsageRuleRecord,
 } from './schema.js';
@@ -24,3 +25,4 @@ export type FontFile = z.infer<typeof FontFileRecord>;
 export type License = z.infer<typeof LicenseRecord>;
 export type UsageRule = z.infer<typeof UsageRuleRecord>;
 export type Manifest = z.infer<typeof ManifestRecord>;
+export type ReviewEvent = z.infer<typeof ReviewEventRecord>;
