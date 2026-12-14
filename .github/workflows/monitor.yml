@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
       - name: Setup Node.js
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
@@ -23,10 +25,27 @@ jobs:
           cache: npm
       - name: Install
         run: npm ci
+      - name: Hydrate monitor state from rolling branch
+        run: |
+          set -euo pipefail
+          if ! git fetch origin data-bot/monitor:refs/remotes/origin/data-bot/monitor 2>/dev/null; then
+            echo "No existing data-bot/monitor branch; starting from main state."
+            exit 0
+          fi
+          # 未合并的滚动 PR 也保留 monitor 状态，避免连续 6 小时运行丢失漂移/发布历史。
+          git checkout origin/data-bot/monitor -- datasets/changes 2>/dev/null || true
+          if git cat-file -e origin/data-bot/monitor:datasets/history 2>/dev/null; then
+            git checkout origin/data-bot/monitor -- datasets/history
+          fi
+          git reset HEAD -- datasets/changes datasets/history >/dev/null 2>&1 || true
       - name: Detect upstream changes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run monitor
+      - name: Refresh metrics
+        run: npm run metrics
+      - name: Validate monitor state
+        run: npm run validate
       - name: Ensure labels exist
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -97,6 +116,7 @@ jobs:
               --body "New release(s) detected. Associated evidence must be re-parsed after re-pinning: $new"
           fi
       - name: Open PR for license changes (needs_review)
+        id: license_pr
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -115,14 +135,17 @@ jobs:
             echo "::warning::$unavailable license link(s) unavailable (2+ consecutive failures) — evidence history kept, no deletion."
           fi
           if [ -z "$changed" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
             echo "No license content changes."
             exit 0
           fi
+          echo "has_changes=true" >> "$GITHUB_OUTPUT"
           echo "License content changed for: $changed"
           # 抓取新文本生成 append-only evidence，normalize 将受影响版本标为 conflicting，
           # 人工复核后在 PR 中确认/重 pin。
           npm run fetch
           npm run normalize
+          npm run metrics
           npm run validate
           git config user.name "fontledger-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -145,3 +168,39 @@ jobs:
             echo "::warning::Could not create PR; branch data-bot/license-watch was pushed. Create it manually."
           fi
           rm -f /tmp/pr-body.txt
+
+      - name: Persist monitor state and history
+        if: steps.license_pr.outputs.has_changes != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "fontledger-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B data-bot/monitor
+          git add datasets/changes datasets/history datasets/manifest.json
+          if git diff --cached --quiet; then
+            echo "No monitor state changes to persist."
+            exit 0
+          fi
+          git commit -s -m "data: monitor state and history snapshot $(date -u +%Y-%m-%d)"
+          git push -f origin data-bot/monitor
+          cat > /tmp/monitor-pr-body.txt <<'EOF'
+          Automated monitor state/history snapshot. Requires human review before merge.
+
+          - `datasets/changes/*`: current drift, license-hash, release and conflict watch state
+          - `datasets/history/monitor/<YYYY-MM-DD>.json`: append-only daily snapshot (first run of each UTC day)
+          - `datasets/manifest.json`: refreshed metrics when monitor state changes D9
+
+          The rolling branch/PR is updated in place on each monitor run; no new PR is opened every 6 hours.
+          EOF
+          if gh pr view data-bot/monitor >/dev/null 2>&1; then
+            gh pr edit data-bot/monitor \
+              --title "data: monitor state and history snapshot" \
+              --body-file /tmp/monitor-pr-body.txt
+          elif ! gh pr create --base main --head data-bot/monitor \
+            --title "data: monitor state and history snapshot" \
+            --body-file /tmp/monitor-pr-body.txt; then
+            echo "::warning::Could not create PR; branch data-bot/monitor was pushed. Create it manually."
+          fi
+          rm -f /tmp/monitor-pr-body.txt

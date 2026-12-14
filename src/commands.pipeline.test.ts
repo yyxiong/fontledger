@@ -553,6 +553,15 @@ describe('A4 validate gates', () => {
       sourcesPinned: 0,
       records: {},
     });
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'src-g',
+        name: 'Gate Sans',
+        type: 'official_repository',
+        licenseUrl: 'https://example.com/OFL.txt',
+        tags: [],
+      },
+    ]);
     await writeJson(join(temp, 'imports', 'candidates.json'), [
       {
         id: 'cand_g',
@@ -580,6 +589,7 @@ describe('A4 validate gates', () => {
       rights: 'third-party-original',
     });
     await normalize();
+    await metrics();
   });
 
   afterEach(async () => {
@@ -676,5 +686,91 @@ describe('A4 validate gates', () => {
     const result = await validate();
     expect(result.ok).toBe(false);
     expect(result.errors.join('\n')).toContain('restricted');
+  });
+
+  it('rejects invalid sources.json records', async () => {
+    await writeJson(join(temp, 'sources.json'), [
+      { id: 'src-g', name: 'Gate Sans', type: 'official_repository' },
+    ]);
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('sources.json: schema error');
+  });
+
+  it('rejects changes rows with unknown sources or invalid schema', async () => {
+    await writeJson(join(temp, 'changes', 'pending.json'), [
+      {
+        sourceId: 'missing-src',
+        pinned: null,
+        latest: null,
+        needsPin: true,
+        detectedAt: '2026-12-14T00:00:00.000Z',
+        url: '',
+      },
+    ]);
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('unknown sourceId missing-src');
+  });
+
+  it('rejects changes/conflicts with unknown references', async () => {
+    await writeJson(join(temp, 'changes', 'conflicts.json'), [
+      {
+        sourceId: 'src-g',
+        versionId: 'ver_missing',
+        familyId: 'fam_missing',
+        familyName: 'Missing',
+        type: 'source_mismatch',
+        note: 'Conflict note.',
+        evidenceIds: ['ev_missing'],
+        hashes: [sha256('gate')],
+      },
+    ]);
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    const output = result.errors.join('\n');
+    expect(output).toContain('unknown versionId ver_missing');
+    expect(output).toContain('unknown familyId fam_missing');
+    expect(output).toContain('missing evidence ev_missing');
+  });
+
+  it('validates history monitor snapshots and rejects filename/date mismatches', async () => {
+    const snapshot = {
+      date: '2026-12-14',
+      generatedAt: '2026-12-14T00:00:00.000Z',
+      sourcesChecked: 0,
+      pendingSources: 0,
+      licenseChanges: 0,
+      unavailableLinks: 0,
+      newReleases: 0,
+      openDriftEvents: 0,
+      resolvedDriftEvents: 0,
+      emptyKnownHashes: 0,
+      transientFailures: 0,
+    };
+    await writeJson(join(temp, 'history', 'monitor', '2026-12-14.json'), snapshot);
+    let result = await validate();
+    expect(result.ok).toBe(true);
+    await writeJson(join(temp, 'history', 'monitor', '2026-12-15.json'), snapshot);
+    result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('filename does not match snapshot date 2026-12-14');
+  });
+
+  it('rejects manifest metrics that are stale or missing', async () => {
+    const manifest = JSON.parse(
+      await readFile(join(temp, 'manifest.json'), 'utf8'),
+    ) as { metrics?: { d2VersionBinding: number } };
+    manifest.metrics!.d2VersionBinding = 0.5;
+    await writeJson(join(temp, 'manifest.json'), manifest);
+    let result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('metrics are stale (run npm run metrics)');
+
+    delete manifest.metrics;
+    await writeJson(join(temp, 'manifest.json'), manifest);
+    result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('metrics missing (run npm run metrics)');
   });
 });

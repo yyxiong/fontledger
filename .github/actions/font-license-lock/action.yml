@@ -1,0 +1,145 @@
+name: FontLedger Font License Lockfile
+description: Generate or drift-check font-license.lock.json against an explicitly pinned FontLedger dataset release. Does not replace full SCA and never auto-fixes licenses.
+inputs:
+  mode:
+    description: "generate (scan the project and write a lockfile) or drift (compare a lockfile with the current dataset)"
+    required: true
+  release:
+    description: "Explicit FontLedger dataset release tag to pin or compare against (data-vX.Y.Z). latest is rejected."
+    required: true
+  project-dir:
+    description: Project directory to scan in generate mode.
+    required: false
+    default: "."
+  lockfile:
+    description: Path to font-license.lock.json.
+    required: false
+    default: "font-license.lock.json"
+  dataset:
+    description: Optional local dataset.json path. If empty, dataset.json and SHA256SUMS are downloaded from the pinned release.
+    required: false
+    default: ""
+  dataset-repo:
+    description: GitHub repository that publishes FontLedger dataset releases.
+    required: false
+    default: "yyxiong/fontledger"
+  dimensions:
+    description: Comma-separated usage dimensions to lock in generate mode.
+    required: false
+    default: "commercial_website"
+  block-on:
+    description: Comma-separated rule statuses that block in generate mode.
+    required: false
+    default: "unknown,conflicting,restricted"
+  fail-on:
+    description: Drift mode failure threshold (error or warning).
+    required: false
+    default: "error"
+  json-report:
+    description: Optional path for the drift JSON report.
+    required: false
+    default: ""
+  sarif:
+    description: Optional path for the drift SARIF 2.1.0 report.
+    required: false
+    default: ""
+  token:
+    description: Optional token with access to the dataset repository (defaults to github.token).
+    required: false
+    default: ""
+outputs:
+  exit-code:
+    description: "0 = pass, 1 = blocking lock/drift finding, 2 = invalid input or configuration"
+    value: ${{ steps.run.outputs.exit-code }}
+  lockfile:
+    description: Path to the generated or checked lockfile.
+    value: ${{ inputs.lockfile }}
+  report-json:
+    description: Path to the JSON drift report when json-report was provided.
+    value: ${{ steps.run.outputs.json-report }}
+  report-sarif:
+    description: Path to the SARIF drift report when sarif was provided.
+    value: ${{ steps.run.outputs.sarif }}
+runs:
+  using: composite
+  steps:
+    - name: Prepare FontLedger CLI
+      shell: bash
+      env:
+        TOOL_DIR: ${{ github.action_path }}/../../..
+      run: |
+        set -euo pipefail
+        TOOL_DIR="$(cd "$TOOL_DIR" && pwd)"
+        if [ ! -d "$TOOL_DIR/node_modules" ]; then
+          (cd "$TOOL_DIR" && npm ci --no-audit --no-fund)
+        fi
+
+    - name: Resolve pinned dataset
+      id: dataset
+      shell: bash
+      env:
+        DATASET_PATH: ${{ inputs.dataset }}
+        DATASET_REPO: ${{ inputs.dataset-repo }}
+        RELEASE: ${{ inputs.release }}
+        GH_TOKEN: ${{ inputs.token || github.token }}
+      run: |
+        set -euo pipefail
+        if [[ ! "$RELEASE" =~ ^data-v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+          echo "::error::release must be an explicit data-vX.Y.Z tag; latest is not allowed"
+          exit 2
+        fi
+        if [ -n "$DATASET_PATH" ]; then
+          echo "path=$(realpath "$DATASET_PATH")" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        dir="$RUNNER_TEMP/fontledger-lock/$RELEASE"
+        mkdir -p "$dir"
+        if [ ! -f "$dir/dataset.json" ]; then
+          gh release download "$RELEASE" \
+            --repo "$DATASET_REPO" \
+            --pattern dataset.json \
+            --pattern SHA256SUMS \
+            --dir "$dir" \
+            --clobber
+          (cd "$dir" && grep -E '[[:space:]]+dataset\.json$' SHA256SUMS > SHA256SUMS.dataset && sha256sum -c SHA256SUMS.dataset)
+        fi
+        echo "path=$dir/dataset.json" >> "$GITHUB_OUTPUT"
+
+    - name: Run FontLedger lockfile
+      id: run
+      shell: bash
+      env:
+        TOOL_DIR: ${{ github.action_path }}/../../..
+        MODE: ${{ inputs.mode }}
+        PROJECT_DIR: ${{ inputs.project-dir }}
+        DATASET: ${{ steps.dataset.outputs.path }}
+        RELEASE: ${{ inputs.release }}
+        LOCKFILE: ${{ inputs.lockfile }}
+        DIMENSIONS: ${{ inputs.dimensions }}
+        BLOCK_ON: ${{ inputs.block-on }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        JSON_REPORT: ${{ inputs.json-report }}
+        SARIF: ${{ inputs.sarif }}
+      run: |
+        set -euo pipefail
+        TOOL_DIR="$(cd "$TOOL_DIR" && pwd)"
+        TSX="$TOOL_DIR/node_modules/.bin/tsx"
+        CLI="$TOOL_DIR/src/cli.ts"
+        if [ "$MODE" = "generate" ]; then
+          args=(lockfile generate --project "$PROJECT_DIR" --dataset "$DATASET" --release "$RELEASE" --out "$LOCKFILE" --dimensions "$DIMENSIONS" --block-on "$BLOCK_ON")
+        elif [ "$MODE" = "drift" ]; then
+          args=(lockfile drift --lock "$LOCKFILE" --dataset "$DATASET" --release "$RELEASE" --fail-on "$FAIL_ON")
+          if [ -n "$JSON_REPORT" ]; then args+=(--json "$JSON_REPORT"); fi
+          if [ -n "$SARIF" ]; then args+=(--sarif "$SARIF"); fi
+        else
+          echo "::error::mode must be generate or drift"
+          exit 2
+        fi
+        set +e
+        "$TSX" "$CLI" "${args[@]}"
+        code=$?
+        set -e
+        echo "exit-code=$code" >> "$GITHUB_OUTPUT"
+        echo "json-report=$JSON_REPORT" >> "$GITHUB_OUTPUT"
+        echo "sarif=$SARIF" >> "$GITHUB_OUTPUT"
+        exit "$code"

@@ -35,6 +35,10 @@ npm run validate      # 结构 / 引用 / 规则 / 合规门禁 + Golden Dataset
 npm run monitor       # 检查上游 commit / License hash / Release tag / 链接可用性（写入漂移事件历史）
 npm run release       # 生成 dist/dataset.json、dist/freshness.json 与 SHA256SUMS
 npm run inspect-font -- path/to/font.ttf   # 本地字体元数据（fontkit）
+npm run lockfile -- generate --project ../my-app --dataset dist/dataset.json --release data-v0.5.0
+npm run lockfile -- drift --lock ../my-app/font-license.lock.json --dataset dist/dataset.json --release data-v0.5.0 --json report.json --sarif report.sarif
+npm run license-diff -- source --source gf-inter --json artifacts/license-diff.json --rss artifacts/license-diff.xml
+npm run license-diff -- backtest --cases evaluation/license-diff/cases.json --json artifacts/license-diff-backtest.json
 ```
 
 discover 上游扫描需要 `GITHUB_TOKEN`（匿名 API 限流 60 次/小时，共享出口 IP 很容易耗尽）：
@@ -89,6 +93,20 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 - **内容寻址去重**：相同内容的不同 URL 会复用已有 evidence，原始 evidence 的 `sourceUrl` 不被覆盖；新 URL 保留在 correction 审计记录中。
 - **旧 issue 兼容**：缺少 `correction-type` 时按 `evidence_link` 处理；若新内容导致冲突但未提供 `conflict-type`/`conflict-note`，则拒绝并转人工。
 
+## Font License Lockfile + Drift Bot（EXT-01）
+
+- `font-license.lock.json` 固定 dataset release、家族/版本、字体文件 SHA256、使用维度、规则与证据；schema 见 `schema/font-license.lock.schema.json`，说明与接入见 [`docs/lockfile.md`](docs/lockfile.md)。
+- 扫描 `package.json` 的 `@fontsource*`、CSS `@font-face` 与本地字体目录；文件哈希优先匹配；多版本无法唯一定位、未匹配输入与 `rule_missing` 均保持 `unknown` 并阻断。
+- `lockfile drift` 对比锁文件与当前数据集，输出 JSON / SARIF 与 CI 退出码（0 通过、1 阻断、2 输入错误）；`unknown` / `conflicting` / `restricted` 默认阻断，release 必须显式 `data-vX.Y.Z`，禁止静默跟随 latest。
+- GitHub Action：`.github/actions/font-license-lock/action.yml`。**不替代完整 SCA，不自动修复许可证**；外部 gate（真实仓库回放、试点、接入统计）尚未完成。
+
+## 条款级 License Diff（EXT-02）
+
+- 对同一许可证两个版本/两次抓取做段落与句子级 diff，标注变化类型并映射 11 个使用维度；支持本地文件、`https://` URL、`evidence:<id>` 与 `source`（`licenseHistory[0]` → `licenseUrl`）。
+- 输出确定性 JSON / RSS 2.0；`--queue` 写入 `datasets/license-diffs/review-queue.json` 与记录并回填 DIF-02 冲突记录的 `licenseDiff` 摘要（`normalize` 自动保留回填），`--issue-dir` 生成 DIF-12 人工复核 issue 草稿。`validate` 校验记录/队列与冲突引用。
+- 默认只展示“条款文本变化 + 涉及维度”，`wordingGate.status = pending_legal_review`、`externalExplanatoryCopy = null`，**不自动生成可以做/不可以做结论**；对外解释性文案与法律审查 gate 尚未通过。
+- 回测：`npm run license-diff -- backtest --cases evaluation/license-diff/cases.json`。本地 12 个回归 fixture 全通过、0 误报、0 法律结论泄漏；20 个真实变更历史与人工复核 gate 尚未完成。详见 [`docs/license-diff.md`](docs/license-diff.md)。
+
 ## 质量门禁
 
 - **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条 evidence 且 ≥2 个不同 `contentHash`、带 conditions 与 curated `conflict` 元数据（见 `datasets/imports/conflict-taxonomy.md`）/ License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
@@ -110,9 +128,13 @@ datasets/              自建数据集（Git 版本化，evidence append-only）
   imports/             采集工作区：candidates、gf-metadata、promotion/fetch 报告
   corrections/         社区证据修正审计记录（append-only，按 issue 编号）
   changes/             monitor 检出的上游变更与 normalize 冲突记录
+  license-diffs/       条款级 diff 人工复核队列与报告记录（可选）
 docs/                  方法论与文档许可
 evaluation/cases/      Golden Dataset
+evaluation/license-diff/ License Diff 回归 fixture 与回测案例
 fixtures/              测试字体（不提交生产字体）
+schema/                对外 JSON Schema（font-license.lock.schema.json）
+.github/actions/       可复用 composite GitHub Actions
 .github/workflows/     CI / 清洗 / 监控 / 发布
 ```
 

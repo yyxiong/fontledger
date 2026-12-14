@@ -27,15 +27,19 @@ jobs:
       - name: Reproducibility check (second pipeline run must be identical)
         run: |
           set -euo pipefail
-          git status --porcelain datasets > /tmp/first-run.txt || true
+          dataset_hash() {
+            find datasets -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -d' ' -f1
+          }
+          first=$(dataset_hash)
           npm run normalize
-          git status --porcelain datasets > /tmp/second-run.txt || true
-          if ! diff /tmp/first-run.txt /tmp/second-run.txt > /dev/null; then
-            echo "::error::Pipeline output is not deterministic (second normalize run changed datasets/)"
-            diff /tmp/first-run.txt /tmp/second-run.txt || true
+          npm run metrics
+          second=$(dataset_hash)
+          if [ "$first" != "$second" ]; then
+            echo "::error::Pipeline output is not deterministic (second run changed datasets content: $first != $second)"
+            git status --porcelain datasets || true
             exit 1
           fi
-          echo "Reproducibility check passed."
+          echo "Reproducibility check passed ($first)."
       - name: Open PR with cleaned data
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

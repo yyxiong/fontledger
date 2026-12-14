@@ -1,6 +1,20 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
-import { ALL_SCHEMAS } from './schema.js';
+import {
+  ALL_SCHEMAS,
+  CHANGE_SCHEMAS,
+  HistoryMonitorSnapshotRecord,
+  IMPORT_SCHEMAS,
+} from './schema.js';
+import {
+  LICENSE_DIFFS_DIR,
+  LICENSE_DIFF_QUEUE_FILE,
+  LICENSE_DIFF_RECORDS_DIR,
+  LicenseDiffReportSchema,
+  LicenseDiffReviewQueueSchema,
+  type LicenseDiffReviewQueueItem,
+} from './license-diff-schema.js';
+import { applyLicenseDiffSummaries, readReviewQueue } from './license-diff.js';
 import type {
   Candidate,
   Conflict,
@@ -1002,7 +1016,10 @@ export async function normalize(): Promise<void> {
   conflicts.sort(
     (a, b) => a.versionId.localeCompare(b.versionId) || a.sourceId.localeCompare(b.sourceId),
   );
-  await writeJson(join(getDataDir(), 'changes', 'conflicts.json'), conflicts);
+  // 变更队列中的条款 diff 事实回填到冲突记录；没有队列文件时保持原样。
+  const reviewQueue = await readReviewQueue(getDataDir());
+  const conflictsWithDiff = applyLicenseDiffSummaries(conflicts, reviewQueue);
+  await writeJson(join(getDataDir(), 'changes', 'conflicts.json'), conflictsWithDiff);
 
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   const datasetHash = sha256(
@@ -1114,6 +1131,413 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
   const evidenceIds = new Set(evidence.map((item) => item.id));
   const evidenceHashes = new Map(evidence.map((item) => [item.id, item.contentHash]));
   const filesById = new Map(fontFiles.map((item) => [item.id, item]));
+
+  const parseWithSchema = (
+    schema: {
+      safeParse(value: unknown): {
+        success: boolean;
+        data?: unknown;
+        error?: { issues: Array<{ message: string }> };
+      };
+    },
+    value: unknown,
+  ) => schema.safeParse(value);
+
+  const sourceIds = new Set<string>();
+  {
+    const path = join(getDataDir(), 'sources.json');
+    let raw: string | null = null;
+    try {
+      raw = await readFile(path, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT') {
+        errors.push('sources.json: missing');
+      } else {
+        errors.push(`sources.json: ${String(error)}`);
+      }
+    }
+    if (raw !== null) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`sources.json: invalid JSON (${String(error)})`);
+        parsed = undefined;
+      }
+      if (parsed !== undefined) {
+        if (!Array.isArray(parsed)) {
+          errors.push('sources.json: expected a JSON array');
+        } else {
+          for (const record of parsed) {
+            const result = parseWithSchema(ALL_SCHEMAS.sources, record);
+            if (!result.success) {
+              errors.push(
+                `sources.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+              );
+              continue;
+            }
+            const source = result.data as { id: string };
+            if (sourceIds.has(source.id)) errors.push(`sources: duplicate id ${source.id}`);
+            sourceIds.add(source.id);
+          }
+        }
+      }
+    }
+  }
+
+  {
+    const path = join(getDataDir(), 'imports', 'candidates.json');
+    let raw: string | null = null;
+    try {
+      raw = await readFile(path, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`imports/candidates.json: ${String(error)}`);
+      }
+    }
+    if (raw !== null) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`imports/candidates.json: invalid JSON (${String(error)})`);
+        parsed = undefined;
+      }
+      if (parsed !== undefined) {
+        if (!Array.isArray(parsed)) {
+          errors.push('imports/candidates.json: expected a JSON array');
+        } else {
+          if (stableStringify(parsed) !== raw) {
+            errors.push('imports/candidates.json: not deterministic (run normalize to rewrite)');
+          }
+          const seen = new Set<string>();
+          for (const record of parsed) {
+            const result = parseWithSchema(ALL_SCHEMAS.candidates, record);
+            if (!result.success) {
+              errors.push(
+                `imports/candidates.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+              );
+              continue;
+            }
+            const candidate = result.data as {
+              id: string;
+              sourceId: string;
+              evidenceIds?: string[];
+            };
+            if (seen.has(candidate.id)) errors.push(`candidates: duplicate id ${candidate.id}`);
+            seen.add(candidate.id);
+            if (
+              candidate.sourceId !== 'tree-scan' &&
+              sourceIds.size > 0 &&
+              !sourceIds.has(candidate.sourceId)
+            ) {
+              errors.push(`candidate ${candidate.id}: missing source ${candidate.sourceId}`);
+            }
+            for (const id of candidate.evidenceIds ?? []) {
+              if (!evidenceIds.has(id)) {
+                errors.push(`candidate ${candidate.id}: missing evidence ${id}`);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  const importSpecs = [
+    ['discover-cache', IMPORT_SCHEMAS['discover-cache']],
+    ['fetch-errors', IMPORT_SCHEMAS['fetch-errors']],
+    ['fetch-report', IMPORT_SCHEMAS['fetch-report']],
+    ['file-import-report', IMPORT_SCHEMAS['file-import-report']],
+    ['gf-metadata', IMPORT_SCHEMAS['gf-metadata']],
+    ['promotion-report', IMPORT_SCHEMAS['promotion-report']],
+  ] as const;
+  for (const [name, schema] of importSpecs) {
+    const path = join(getDataDir(), 'imports', `${name}.json`);
+    let raw: string | null = null;
+    try {
+      raw = await readFile(path, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`imports/${name}.json: ${String(error)}`);
+      }
+    }
+    if (raw === null) continue;
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(raw);
+    } catch (error) {
+      errors.push(`imports/${name}.json: invalid JSON (${String(error)})`);
+      continue;
+    }
+    if (stableStringify(parsed) !== raw) {
+      errors.push(`imports/${name}.json: not deterministic (run normalize to rewrite)`);
+    }
+    const result = parseWithSchema(schema, parsed);
+    if (!result.success) {
+      errors.push(
+        `imports/${name}.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+      );
+    }
+  }
+
+  const changeSpecs = [
+    ['pending', CHANGE_SCHEMAS.pending],
+    ['license-hashes', CHANGE_SCHEMAS['license-hashes']],
+    ['releases', CHANGE_SCHEMAS.releases],
+    ['drift-events', CHANGE_SCHEMAS['drift-events']],
+    ['conflicts', CHANGE_SCHEMAS.conflicts],
+  ] as const;
+  type ChangeName = (typeof changeSpecs)[number][0];
+  const changeRows: Partial<Record<ChangeName, Array<Record<string, unknown>>>> = {};
+  for (const [name, schema] of changeSpecs) {
+    const path = join(getDataDir(), 'changes', `${name}.json`);
+    let raw: string | null = null;
+    try {
+      raw = await readFile(path, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`changes/${name}.json: ${String(error)}`);
+      }
+    }
+    if (raw === null) continue;
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(raw);
+    } catch (error) {
+      errors.push(`changes/${name}.json: invalid JSON (${String(error)})`);
+      continue;
+    }
+    if (!Array.isArray(parsed)) {
+      errors.push(`changes/${name}.json: expected a JSON array`);
+      continue;
+    }
+    if (stableStringify(parsed) !== raw) {
+      errors.push(`changes/${name}.json: not deterministic (run normalize to rewrite)`);
+    }
+    const rows: Array<Record<string, unknown>> = [];
+    const seen = new Set<string>();
+    for (const record of parsed) {
+      const result = parseWithSchema(schema, record);
+      if (!result.success) {
+        errors.push(
+          `changes/${name}.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+        );
+        continue;
+      }
+      const row = result.data as Record<string, unknown>;
+      const sourceId = String(row.sourceId);
+      if (sourceIds.size > 0 && !sourceIds.has(sourceId)) {
+        errors.push(`changes/${name}.json: unknown sourceId ${sourceId}`);
+      }
+      const key =
+        name === 'drift-events'
+          ? `${sourceId}:${String(row.kind)}`
+          : name === 'conflicts'
+            ? `${String(row.versionId)}:${sourceId}`
+            : sourceId;
+      if (seen.has(key)) errors.push(`changes/${name}.json: duplicate record ${key}`);
+      seen.add(key);
+      rows.push(row);
+    }
+    changeRows[name] = rows;
+  }
+
+  const diffReports = new Map<
+    string,
+    { queueItemId: string; beforeHash: string; afterHash: string }
+  >();
+  const diffQueueItems = new Map<string, { diffId: string }>();
+  {
+    const recordsDir = join(getDataDir(), LICENSE_DIFFS_DIR, LICENSE_DIFF_RECORDS_DIR);
+    const files = await listJson(recordsDir);
+    for (const file of files) {
+      const raw = await readFile(file, 'utf8');
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`${file}: invalid JSON (${String(error)})`);
+        continue;
+      }
+      if (stableStringify(parsed) !== raw) {
+        errors.push(`${file}: not deterministic (run license-diff to rewrite)`);
+      }
+      const result = parseWithSchema(LicenseDiffReportSchema, parsed);
+      if (!result.success) {
+        errors.push(
+          `${file}: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+        );
+        continue;
+      }
+      const report = result.data as {
+        id: string;
+        before: { contentHash: string };
+        after: { contentHash: string };
+        review: { queueItemId: string };
+      };
+      if (file.split('/').pop() !== `${report.id}.json`) {
+        errors.push(`${file}: filename does not match license diff id ${report.id}`);
+      }
+      if (diffReports.has(report.id)) {
+        errors.push(`${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_RECORDS_DIR}: duplicate id ${report.id}`);
+      }
+      diffReports.set(report.id, {
+        queueItemId: report.review.queueItemId,
+        beforeHash: report.before.contentHash,
+        afterHash: report.after.contentHash,
+      });
+    }
+    const queuePath = join(getDataDir(), LICENSE_DIFFS_DIR, LICENSE_DIFF_QUEUE_FILE);
+    let rawQueue: string | null = null;
+    try {
+      rawQueue = await readFile(queuePath, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: ${String(error)}`);
+      }
+    }
+    if (rawQueue !== null) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(rawQueue);
+      } catch (error) {
+        errors.push(`${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: invalid JSON (${String(error)})`);
+      }
+      if (parsed !== undefined) {
+        if (stableStringify(parsed) !== rawQueue) {
+          errors.push(
+            `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: not deterministic (run license-diff to rewrite)`,
+          );
+        }
+        const result = parseWithSchema(LicenseDiffReviewQueueSchema, parsed);
+        if (!result.success) {
+          errors.push(
+            `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+          );
+        } else {
+          for (const item of result.data as LicenseDiffReviewQueueItem[]) {
+            if (diffQueueItems.has(item.id)) {
+              errors.push(
+                `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: duplicate item id ${item.id}`,
+              );
+            }
+            diffQueueItems.set(item.id, { diffId: item.diffId });
+            const report = diffReports.get(item.diffId);
+            if (!report) {
+              errors.push(
+                `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: unknown diffId ${item.diffId}`,
+              );
+            } else {
+              if (report.queueItemId !== item.id) {
+                errors.push(
+                  `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: queue item ${item.id} does not match report queueItemId ${report.queueItemId}`,
+                );
+              }
+              if (report.beforeHash !== item.beforeHash || report.afterHash !== item.afterHash) {
+                errors.push(
+                  `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: queue item ${item.id} hashes do not match diff record`,
+                );
+              }
+            }
+            if (item.sourceId && sourceIds.size > 0 && !sourceIds.has(item.sourceId)) {
+              errors.push(
+                `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: unknown sourceId ${item.sourceId}`,
+              );
+            }
+            if (item.familyId && !familyIds.has(item.familyId)) {
+              errors.push(
+                `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: unknown familyId ${item.familyId}`,
+              );
+            }
+            if (item.versionId && !versionIds.has(item.versionId)) {
+              errors.push(
+                `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: unknown versionId ${item.versionId}`,
+              );
+            }
+          }
+        }
+      }
+    }
+  }
+
+  for (const row of changeRows.conflicts ?? []) {
+    const versionId = String(row.versionId);
+    const familyId = String(row.familyId);
+    if (!versionIds.has(versionId)) {
+      errors.push(`changes/conflicts.json: unknown versionId ${versionId}`);
+    }
+    if (!familyIds.has(familyId)) {
+      errors.push(`changes/conflicts.json: unknown familyId ${familyId}`);
+    }
+    for (const id of row.evidenceIds as string[]) {
+      if (!evidenceIds.has(id)) {
+        errors.push(`changes/conflicts.json: missing evidence ${id}`);
+      }
+    }
+    const licenseDiff = row.licenseDiff as
+      | { queueItemId: string; diffId: string }
+      | undefined;
+    if (licenseDiff) {
+      const report = diffReports.get(licenseDiff.diffId);
+      if (!report) {
+        errors.push(
+          `changes/conflicts.json: licenseDiff references unknown diff ${licenseDiff.diffId}`,
+        );
+      } else {
+        if (report.queueItemId !== licenseDiff.queueItemId) {
+          errors.push(
+            `changes/conflicts.json: licenseDiff queueItemId ${licenseDiff.queueItemId} does not match diff ${licenseDiff.diffId}`,
+          );
+        }
+        const queueItem = diffQueueItems.get(licenseDiff.queueItemId);
+        if (!queueItem) {
+          errors.push(
+            `changes/conflicts.json: licenseDiff references unknown queue item ${licenseDiff.queueItemId}`,
+          );
+        } else if (queueItem.diffId !== licenseDiff.diffId) {
+          errors.push(
+            `changes/conflicts.json: licenseDiff queue item ${licenseDiff.queueItemId} references diff ${queueItem.diffId}`,
+          );
+        }
+        const hashes = new Set((row.hashes as string[]) ?? []);
+        if (!hashes.has(report.beforeHash) || !hashes.has(report.afterHash)) {
+          errors.push(
+            `changes/conflicts.json: licenseDiff ${licenseDiff.diffId} hashes do not match conflict hashes`,
+          );
+        }
+      }
+    }
+  }
+
+  {
+    const historyFiles = await listJson(join(getDataDir(), 'history', 'monitor'));
+    for (const file of historyFiles) {
+      const raw = await readFile(file, 'utf8');
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`${file}: invalid JSON (${String(error)})`);
+        continue;
+      }
+      const result = parseWithSchema(HistoryMonitorSnapshotRecord, parsed);
+      if (!result.success) {
+        errors.push(
+          `${file}: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+        );
+        continue;
+      }
+      const snapshot = result.data as { date: string };
+      const fileName = file.split('/').pop();
+      if (fileName !== `${snapshot.date}.json`) {
+        errors.push(`${file}: filename does not match snapshot date ${snapshot.date}`);
+      }
+      if (stableStringify(parsed) !== raw) {
+        errors.push(`${file}: not deterministic`);
+      }
+    }
+  }
 
   const normalizedNames = new Map<string, string>();
   const versionsByFamily = new Set(versions.map((item) => item.fontFamilyId));
@@ -1246,6 +1670,31 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     }
   }
   await walk(getDataDir());
+
+  try {
+    const raw = await readFile(join(getDataDir(), 'manifest.json'), 'utf8');
+    const parsed = JSON.parse(raw);
+    const manifestResult = parseWithSchema(ALL_SCHEMAS.manifest, parsed);
+    if (!manifestResult.success) {
+      errors.push(
+        `manifest.json: schema error: ${manifestResult.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+      );
+    } else {
+      const manifest = manifestResult.data as { metrics?: unknown };
+      if (manifest.metrics === undefined) {
+        errors.push('manifest.json: metrics missing (run npm run metrics)');
+      } else {
+        const computed = await computeMetrics();
+        if (stableStringify(manifest.metrics) !== stableStringify(computed)) {
+          errors.push('manifest.json: metrics are stale (run npm run metrics)');
+        }
+      }
+    }
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+      errors.push(`manifest.json: ${String(error)}`);
+    }
+  }
 
   const ok = errors.length === 0;
   if (ok) {
@@ -1534,8 +1983,32 @@ export async function monitor(): Promise<void> {
   const transientFailures = licenseWatch.filter((row) => row.linkStatus === 'ok' && row.consecutiveFailures > 0).length;
   const newReleases = releaseRows.filter((row) => row.newRelease).length;
   const openDrift = nextDrift.filter((event) => !event.resolvedAt).length;
+  const snapshotDate = driftRunAt.slice(0, 10);
+  const historyPath = join(getDataDir(), 'history', 'monitor', `${snapshotDate}.json`);
+  let historyExists = true;
+  try {
+    await readFile(historyPath, 'utf8');
+  } catch {
+    historyExists = false;
+  }
+  // 按日归档，每轮只保留当天首份快照，避免 6 小时一次运行制造冗余历史文件。
+  if (!historyExists) {
+    await writeJson(historyPath, {
+      date: snapshotDate,
+      generatedAt: driftRunAt,
+      sourcesChecked: commitChecked.size,
+      pendingSources: changes.length,
+      licenseChanges: licenseChanged,
+      unavailableLinks: unavailable,
+      newReleases,
+      openDriftEvents: openDrift,
+      resolvedDriftEvents: nextDrift.filter((event) => event.resolvedAt !== null).length,
+      emptyKnownHashes,
+      transientFailures,
+    });
+  }
   console.log(
-    `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s), ${openDrift} open drift event(s) → datasets/changes/`,
+    `monitor: ${changes.length} commit change(s), ${licenseChanged} license hash change(s), ${unavailable} unavailable link(s), ${newReleases} new release(s), ${openDrift} open drift event(s) → datasets/changes/ + history/monitor/`,
   );
   if (emptyKnownHashes > 0 || transientFailures > 0) {
     console.log(
@@ -1544,11 +2017,16 @@ export async function monitor(): Promise<void> {
   }
 }
 
-export async function metrics(): Promise<{
+export interface MetricsSnapshot {
   d1SourceTraceability: number;
   d2VersionBinding: number;
   d2bFileBinding: number;
-}> {
+  d9DriftResolutionDays: number | null;
+  d9ResolvedDriftEvents: number;
+  d9OpenDriftEvents: number;
+}
+
+export async function computeMetrics(): Promise<MetricsSnapshot> {
   const [families, evidence, versions, rules, files] = await Promise.all([
     loadCollection<Family>('families'),
     loadCollection<Evidence>('evidence'),
@@ -1624,7 +2102,7 @@ export async function metrics(): Promise<{
       )
     : null;
 
-  const next = {
+  return {
     d1SourceTraceability: round4(d1),
     d2VersionBinding: round4(d2),
     d2bFileBinding: round4(d2b),
@@ -1632,6 +2110,10 @@ export async function metrics(): Promise<{
     d9ResolvedDriftEvents: resolvedDays.length,
     d9OpenDriftEvents: driftEvents.filter((event) => !event.resolvedAt).length,
   };
+}
+
+export async function metrics(): Promise<MetricsSnapshot> {
+  const next = await computeMetrics();
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
   // 数值不变时不写 manifest：重跑输出保持稳定（可复现门禁）。
   if (stableStringify(manifest.metrics ?? null) !== stableStringify(next)) {
@@ -1639,7 +2121,7 @@ export async function metrics(): Promise<{
     await writeJson(join(getDataDir(), 'manifest.json'), manifest);
   }
   console.log(
-    `metrics: D1 source traceability ${(d1 * 100).toFixed(2)}%, D2 version binding ${(d2 * 100).toFixed(2)}%, D2b file binding ${(d2b * 100).toFixed(2)}%, D9 drift resolution ${medianDays === null ? 'n/a' : `${medianDays.toFixed(2)}d`} (${resolvedDays.length} resolved / ${next.d9OpenDriftEvents} open) → manifest.json`,
+    `metrics: D1 source traceability ${(next.d1SourceTraceability * 100).toFixed(2)}%, D2 version binding ${(next.d2VersionBinding * 100).toFixed(2)}%, D2b file binding ${(next.d2bFileBinding * 100).toFixed(2)}%, D9 drift resolution ${next.d9DriftResolutionDays === null ? 'n/a' : `${next.d9DriftResolutionDays.toFixed(2)}d`} (${next.d9ResolvedDriftEvents} resolved / ${next.d9OpenDriftEvents} open) → manifest.json`,
   );
   return next;
 }

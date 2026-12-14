@@ -2,7 +2,7 @@ import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { normalize, validate } from './commands.js';
+import { metrics, normalize, validate } from './commands.js';
 import { applyCorrection, parseCorrectionIssue } from './correction.js';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
 import type { Candidate, Evidence } from './types.js';
@@ -232,6 +232,15 @@ describe('applyCorrection', () => {
       sourcesPinned: 1,
       records: {},
     });
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'gf-test',
+        name: 'Test Font',
+        type: 'official_repository',
+        licenseUrl: OLD_URL,
+        tags: [],
+      },
+    ]);
     await writeJson(join(temp, 'imports', 'candidates.json'), [candidate]);
     await writeJson(join(temp, 'families', `${familyId}.json`), {
       id: familyId,
@@ -386,8 +395,10 @@ describe('applyCorrection', () => {
     expect(oldEvidence.sourceUrl).toBe(OLD_URL);
 
     await normalize();
+    await metrics();
     const firstFingerprint = await datasetFingerprint(temp);
     await normalize();
+    await metrics();
     expect(await datasetFingerprint(temp)).toBe(firstFingerprint);
     const validation = await validate();
     expect(validation.errors).toEqual([]);
@@ -431,6 +442,7 @@ describe('applyCorrection', () => {
     expect(correction.conflict).toEqual(candidate.conflict);
 
     await normalize();
+    await metrics();
     const validation = await validate();
     expect(validation.errors).toEqual([]);
     const versionId = candidateVersionId(baseCandidate());

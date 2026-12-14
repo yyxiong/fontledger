@@ -281,6 +281,169 @@ export const ManifestRecord = z.object({
   notes: z.string().optional(),
 });
 
+const Sha256Hex = z.string().regex(/^[a-f0-9]{64}$/);
+
+export const PendingChangeRecord = z.object({
+  sourceId: z.string().min(1),
+  pinned: z.string().nullable(),
+  latest: z.string().nullable(),
+  needsPin: z.boolean(),
+  detectedAt: z.string().min(1),
+  url: z.string(),
+});
+
+export const LicenseHashWatchRecord = z.object({
+  sourceId: z.string().min(1),
+  url: z.string(),
+  knownHashes: z.array(Sha256Hex),
+  currentHash: Sha256Hex.nullable(),
+  normalizedHash: Sha256Hex.nullable(),
+  changed: z.boolean(),
+  linkStatus: z.enum(['ok', 'unavailable']),
+  consecutiveFailures: z.number().int().nonnegative(),
+  detail: z.string().optional(),
+  checkedAt: z.string().min(1),
+});
+
+export const ReleaseWatchRecord = z.object({
+  sourceId: z.string().min(1),
+  repo: z.string().min(1),
+  lastSeenTag: z.string().nullable(),
+  latestTag: z.string().nullable(),
+  newRelease: z.boolean(),
+  checkedAt: z.string().min(1),
+});
+
+export const DriftEventRecord = z.object({
+  sourceId: z.string().min(1),
+  kind: z.enum(['commit', 'license_hash']),
+  firstDetectedAt: z.string().min(1),
+  lastSeenAt: z.string().min(1),
+  resolvedAt: z.string().min(1).nullable(),
+  detail: z.string().optional(),
+});
+
+export const ConflictLicenseDiffSummary = z.object({
+  queueItemId: z.string().regex(/^ldq_[a-f0-9]{16}$/),
+  diffId: z.string().regex(/^diff_[a-f0-9]{16}$/),
+  changeTypes: z.array(z.string().min(1)).min(1),
+  affectedDimensions: z.array(z.string().min(1)),
+  changedClauses: z.number().int().nonnegative(),
+  textSimilarity: z.number().min(0).max(1),
+  formattingOnly: z.boolean(),
+  wordingGate: z.literal('pending_legal_review'),
+});
+
+export const ConflictChangeRecord = z.object({
+  sourceId: z.string().min(1),
+  versionId: z.string().min(1),
+  familyId: z.string().min(1),
+  familyName: z.string().min(1),
+  type: ConflictType,
+  note: z.string().min(1),
+  evidenceIds: z.array(z.string().min(1)),
+  hashes: z.array(Sha256Hex),
+  // EXT-02：条款级 diff 回流到冲突记录的摘要（仅事实性文本变化与涉及维度）。
+  licenseDiff: ConflictLicenseDiffSummary.optional(),
+});
+
+export const CHANGE_SCHEMAS = {
+  pending: PendingChangeRecord,
+  'license-hashes': LicenseHashWatchRecord,
+  releases: ReleaseWatchRecord,
+  'drift-events': DriftEventRecord,
+  conflicts: ConflictChangeRecord,
+} as const;
+
+export const DiscoverCacheRecord = z.object({
+  commit: z.string().min(1),
+  etag: z.string().nullable(),
+  paths: z.array(z.string().min(1)),
+  scannedAt: z.string().min(1),
+});
+
+export const GfFamilyMetaRecord = z.object({
+  name: z.string().min(1),
+  officialUrl: z.string().min(1),
+  popularity: z.number().int().nonnegative().optional(),
+  tags: z.array(z.string()),
+});
+
+export const GfMetadataRecord = z.object({
+  source: z.string().min(1),
+  fetchedAt: z.string().min(1),
+  families: z.record(z.string(), GfFamilyMetaRecord),
+  unmatched: z.array(z.string()),
+});
+
+export const FetchErrorRecord = z.object({
+  sourceId: z.string().min(1),
+  candidateId: z.string().min(1),
+  candidateName: z.string().min(1),
+  url: z.string().min(1),
+  error: z.string(),
+});
+
+export const FetchReportRecord = z.object({
+  generatedAt: z.string().min(1),
+  requestedUrls: z.number().int().nonnegative(),
+  fetchedUrls: z.number().int().nonnegative(),
+  newEvidence: z.number().int().nonnegative(),
+  skippedCandidates: z.number().int().nonnegative(),
+  demoted: z.array(z.object({ candidateId: z.string().min(1), name: z.string().min(1) })),
+  errors: z.array(FetchErrorRecord),
+});
+
+export const FileImportFailureRecord = z.object({
+  versionId: z.string(),
+  family: z.string().min(1),
+  reason: z.string().min(1),
+});
+
+export const FileImportReportRecord = z.object({
+  generatedAt: z.string().min(1),
+  versionsProcessed: z.number().int().nonnegative(),
+  skipped: z.number().int().nonnegative(),
+  recordsWritten: z.number().int().nonnegative(),
+  recordsTotal: z.number().int().nonnegative(),
+  totalBytes: z.number().int().nonnegative(),
+  failures: z.array(FileImportFailureRecord),
+});
+
+export const PromotionReportRecord = z.object({
+  generatedAt: z.string().min(1),
+  batch: z.union([z.string(), z.number()]),
+  promoted: z.number().int().nonnegative(),
+  promotedIds: z.array(z.string().min(1)),
+  eligible: z.number().int().nonnegative(),
+  remainingQueued: z.number().int().nonnegative(),
+  skipped: z.record(z.string(), z.number().int().nonnegative()),
+  unmatched: z.array(z.string()),
+});
+
+export const IMPORT_SCHEMAS = {
+  'discover-cache': DiscoverCacheRecord,
+  'fetch-errors': z.array(FetchErrorRecord),
+  'fetch-report': FetchReportRecord,
+  'file-import-report': FileImportReportRecord,
+  'gf-metadata': GfMetadataRecord,
+  'promotion-report': PromotionReportRecord,
+} as const;
+
+export const HistoryMonitorSnapshotRecord = z.object({
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  generatedAt: z.string().min(1),
+  sourcesChecked: z.number().int().nonnegative(),
+  pendingSources: z.number().int().nonnegative(),
+  licenseChanges: z.number().int().nonnegative(),
+  unavailableLinks: z.number().int().nonnegative(),
+  newReleases: z.number().int().nonnegative(),
+  openDriftEvents: z.number().int().nonnegative(),
+  resolvedDriftEvents: z.number().int().nonnegative(),
+  emptyKnownHashes: z.number().int().nonnegative(),
+  transientFailures: z.number().int().nonnegative(),
+});
+
 export const ALL_SCHEMAS = {
   sources: SourceRecord,
   candidates: CandidateRecord,

@@ -1,4 +1,4 @@
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -104,6 +104,31 @@ describe('monitor license watch (D1/D3)', () => {
     expect(rows[0].linkStatus).toBe('ok');
     expect(rows[0].knownHashes).toEqual([sha256('old license')]);
     expect(rows[0].currentHash).toBe(sha256('new license text'));
+  });
+
+  it('archives one monitor snapshot per day under history/monitor', async () => {
+    routeFetch([
+      { match: (u) => u.includes('/commits?path='), respond: () => jsonResponse([{ sha: COMMIT }]) },
+      { match: (u) => u.includes('example.com/ofl/testsans/OFL.txt'), respond: () => new Response('new license text', { status: 200 }) },
+    ]);
+    await monitor();
+    const historyDir = join(temp, 'history', 'monitor');
+    const files = await readdir(historyDir);
+    expect(files).toHaveLength(1);
+    const raw = await readFile(join(historyDir, files[0]), 'utf8');
+    const snapshot = JSON.parse(raw) as {
+      date: string;
+      sourcesChecked: number;
+      licenseChanges: number;
+      pendingSources: number;
+    };
+    expect(files[0]).toBe(`${snapshot.date}.json`);
+    expect(snapshot.sourcesChecked).toBe(1);
+    expect(snapshot.licenseChanges).toBe(1);
+    expect(snapshot.pendingSources).toBe(0);
+    await monitor();
+    expect(await readdir(historyDir)).toEqual([files[0]]);
+    expect(await readFile(join(historyDir, files[0]), 'utf8')).toBe(raw);
   });
 
   it('reports no change when the hash still matches', async () => {

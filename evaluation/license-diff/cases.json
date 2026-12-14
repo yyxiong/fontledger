@@ -1,0 +1,200 @@
+[
+  {
+    "id": "identical-license",
+    "kind": "control",
+    "description": "Identical text produces no changes and no dimension impact.",
+    "before": { "text": "Copyright 2024 Example Foundry\n\nThe font may be used for websites.\n" },
+    "after": { "text": "Copyright 2024 Example Foundry\n\nThe font may be used for websites.\n" },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": false,
+      "changeTypes": [],
+      "affectedDimensions": []
+    }
+  },
+  {
+    "id": "formatting-whitespace",
+    "kind": "control",
+    "description": "Whitespace and line-wrapping differences are formatting-only.",
+    "before": { "text": "Permission is granted to use the font.\n" },
+    "after": { "text": "Permission   is granted\nto use the font.\r\n" },
+    "expected": {
+      "formattingOnly": true,
+      "substantive": false,
+      "changeTypes": [],
+      "affectedDimensions": []
+    }
+  },
+  {
+    "id": "formatting-quotes-dashes",
+    "kind": "control",
+    "description": "Typographic quotes and dashes folding is formatting-only.",
+    "before": { "text": "Don’t sell the font — standalone.\n" },
+    "after": { "text": "Don't sell the font - standalone.\n" },
+    "expected": {
+      "formattingOnly": true,
+      "substantive": false,
+      "changeTypes": [],
+      "affectedDimensions": []
+    }
+  },
+  {
+    "id": "mobile-embedding-restriction-added",
+    "kind": "license_change",
+    "description": "New sentence forbids embedding in mobile apps.",
+    "before": { "text": "Permission is granted to use the font.\n" },
+    "after": {
+      "text": "Permission is granted to use the font.\nThe font may not be embedded in mobile apps.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["restriction_added", "embedding_changed"],
+      "affectedDimensions": ["mobile_app", "redistribution"]
+    }
+  },
+  {
+    "id": "logo-trademark-restriction-added",
+    "kind": "license_change",
+    "description": "New restriction applies to logos and trademarks.",
+    "before": { "text": "Permission is granted to use the font.\n" },
+    "after": {
+      "text": "Permission is granted to use the font.\nThe font may not be used in logos or trademarks.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["restriction_added", "patent_trademark_changed"],
+      "affectedDimensions": ["logo_branding"]
+    }
+  },
+  {
+    "id": "standalone-resale-restriction-removed",
+    "kind": "license_change",
+    "description": "Removed standalone resale restriction.",
+    "before": {
+      "text": "Permission is granted to use the font.\nThe font may not be sold by itself.\n"
+    },
+    "after": { "text": "Permission is granted to use the font.\n" },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["restriction_removed", "commercial_use_changed"],
+      "affectedDimensions": ["standalone_resale"]
+    }
+  },
+  {
+    "id": "attribution-obligation-added",
+    "kind": "license_change",
+    "description": "Added attribution requirement for redistribution.",
+    "before": { "text": "Permission is granted to use the font.\n" },
+    "after": {
+      "text": "Permission is granted to use the font.\nAny redistribution must include the copyright notice and this license.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["obligation_added", "attribution_changed", "redistribution_changed"],
+      "affectedDimensions": ["redistribution"]
+    }
+  },
+  {
+    "id": "print-to-merchandise-scope-expanded",
+    "kind": "license_change",
+    "description": "Added permission for merchandise use.",
+    "before": { "text": "The font may be used for print publications.\n" },
+    "after": {
+      "text": "The font may be used for print publications. You may also use the font on merchandise.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["scope_expanded"],
+      "affectedDimensions": ["merchandise"]
+    }
+  },
+  {
+    "id": "redistribution-condition-changed",
+    "kind": "license_change",
+    "description": "Changed redistribution condition text.",
+    "before": { "text": "Redistribution must include the license.\n" },
+    "after": {
+      "text": "Redistribution must include the license and a link to the official repository.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["attribution_changed", "redistribution_changed"],
+      "affectedDimensions": ["redistribution"]
+    }
+  },
+  {
+    "id": "mit-to-apache-license-replaced",
+    "kind": "license_change",
+    "description": "License family marker changes from MIT to Apache-2.0.",
+    "before": {
+      "text": "MIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software.\n"
+    },
+    "after": {
+      "text": "Apache License\n\nLicensed under the Apache License, Version 2.0. You may obtain a copy of the License.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["license_replaced"],
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  },
+  {
+    "id": "copyright-notice-changed",
+    "kind": "license_change",
+    "description": "Copyright notice year and holder changed.",
+    "before": { "text": "Copyright 2020 Example Foundry.\n" },
+    "after": { "text": "Copyright 2025 Example Foundry.\n" },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["copyright_notice_changed", "attribution_changed"],
+      "affectedDimensions": ["template", "modification", "redistribution", "standalone_resale"]
+    }
+  },
+  {
+    "id": "warranty-liability-changed",
+    "kind": "license_change",
+    "description": "Liability disclaimer wording changed; broad review required.",
+    "before": { "text": "The font is provided as is without warranty.\n" },
+    "after": {
+      "text": "The font is provided as is without warranty, and the licensor shall not be liable for damages.\n"
+    },
+    "expected": {
+      "formattingOnly": false,
+      "substantive": true,
+      "changeTypes": ["restriction_added", "warranty_liability_changed"],
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ]
+    }
+  }
+]

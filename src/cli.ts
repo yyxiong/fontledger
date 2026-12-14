@@ -22,6 +22,8 @@ async function main(): Promise<void> {
           '  correction     应用社区修正 issue（--issue-file <path> [--dry-run] [--report <path>]）',
           '  release        生成 dist/dataset.json、freshness.json 与 SHA256SUMS',
           '  inspect-font   本地字体元数据（需要文件路径）',
+          '  lockfile       生成 / 对比 font-license.lock.json（generate | drift）',
+          '  license-diff   条款级 License 文本 diff、复核队列与回测（diff | source | backtest）',
           '',
           'Usage: npm run <command> 或 tsx src/cli.ts <command> [args]',
         ].join('\n'),
@@ -109,6 +111,18 @@ async function main(): Promise<void> {
       console.log(JSON.stringify(await inspectFont(args[0]), null, 2));
       return;
     }
+    case 'lockfile': {
+      const { lockfileCommand } = await import('./lockfile.js');
+      const code = await lockfileCommand(args);
+      if (code !== 0) process.exitCode = code;
+      return;
+    }
+    case 'license-diff': {
+      const { licenseDiffCommand } = await import('./license-diff.js');
+      const code = await licenseDiffCommand(args);
+      if (code !== 0) process.exitCode = code;
+      return;
+    }
     default:
       throw new Error(`Unknown command: ${command} (try "help")`);
   }
@@ -116,5 +130,9 @@ async function main(): Promise<void> {
 
 main().catch((error) => {
   console.error(error instanceof Error ? error.message : error);
-  process.exitCode = 1;
+  const exitCode =
+    error && typeof error === 'object' && 'exitCode' in error && typeof error.exitCode === 'number'
+      ? error.exitCode
+      : 1;
+  process.exitCode = exitCode;
 });

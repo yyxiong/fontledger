@@ -2,7 +2,7 @@ import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { enrich, normalize, promote, validate } from './commands.js';
+import { enrich, metrics, normalize, promote, validate } from './commands.js';
 import { getDataDir, setDataDir, sha256, writeJson } from './util.js';
 
 const COMMIT = '9710da1eacb3be272583c3224dcb70f9da6eadbb';
@@ -205,6 +205,22 @@ describe('catalog bundle storage', () => {
       sourcesPinned: 0,
       records: {},
     });
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'deep-src',
+        name: 'Deep Sans',
+        type: 'official_repository',
+        licenseUrl: 'https://example.com/deep/OFL.txt',
+        tags: [],
+      },
+      {
+        id: 'tree-scan',
+        name: 'Google Fonts',
+        type: 'package',
+        licenseUrl: 'https://example.com/OFL.txt',
+        tags: [],
+      },
+    ]);
     await writeJson(join(temp, 'imports', 'gf-metadata.json'), {
       source: 'https://fonts.google.com/metadata/fonts',
       fetchedAt: '2026-12-01T00:00:00.000Z',
@@ -297,6 +313,7 @@ describe('catalog bundle storage', () => {
     expect((await readdir(join(temp, 'versions'))).length).toBe(1);
     expect((await readdir(join(temp, 'usage-rules'))).length).toBe(11);
 
+    await metrics();
     const result = await validate();
     expect(result.errors).toEqual([]);
     expect(result.ok).toBe(true);
@@ -370,6 +387,7 @@ describe('catalog bundle storage', () => {
       rights: 'third-party-original',
     });
     await normalize();
+    await metrics();
     const result = await validate();
     expect(result.ok).toBe(false);
     expect(result.errors.join('\n')).toContain('duplicate normalizedName');
@@ -399,6 +417,7 @@ describe('catalog bundle storage', () => {
       rights: 'third-party-original',
     });
     await normalize();
+    await metrics();
     const result = await validate();
     expect(result.ok).toBe(false);
     expect(result.errors.join('\n')).toContain('catalog requires officialUrl');
