@@ -34,6 +34,9 @@ jobs:
           gh label create upstream-change --color d93f0b --force 2>/dev/null || true
           gh label create upstream-release --color 1d76db --force 2>/dev/null || true
           gh label create needs_review --color e99695 --force 2>/dev/null || true
+          # correction issue 模板依赖该标签；monitor 定期兜底创建，避免首次启用时模板无法打标。
+          gh label create correction --color 0e8a16 --force 2>/dev/null || true
+          gh label create correction-hold --color fbca04 --force 2>/dev/null || true
       - name: Report pending changes (commit drift)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

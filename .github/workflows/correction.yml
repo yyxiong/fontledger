@@ -1,0 +1,205 @@
+name: correction
+
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: correction-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  apply:
+    if: >-
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'correction') &&
+      !contains(github.event.issue.labels.*.name, 'correction-hold') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'correction')
+    runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Ensure labels exist
+        run: |
+          gh label create correction --color 0e8a16 --force 2>/dev/null || true
+          gh label create correction-hold --color fbca04 --force 2>/dev/null || true
+          gh label create needs_review --color e99695 --force 2>/dev/null || true
+
+      - name: Read issue
+        run: gh issue view "$ISSUE_NUMBER" --json number,url,title,body,author,createdAt,state,labels > /tmp/issue.json
+
+      - name: Validate and apply correction
+        id: correction
+        continue-on-error: true
+        run: npm run correction -- --issue-file /tmp/issue.json --report /tmp/correction-report.json
+
+      - name: Handle result
+        id: result
+        run: |
+          set -euo pipefail
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = '/tmp/correction-report.json';
+          if (!fs.existsSync(path)) {
+            console.error('::error::correction report was not written');
+            process.exit(1);
+          }
+          const report = JSON.parse(fs.readFileSync(path, 'utf8'));
+          const issue = String(report.issueNumber || process.env.ISSUE_NUMBER || '');
+          const reason = report.reason ? String(report.reason) : '';
+          const warnings = Array.isArray(report.warnings) ? report.warnings : [];
+          const lines = [];
+          lines.push(`<!-- correction-bot:${issue} -->`);
+          lines.push(`Correction check for #${issue}: **${report.status}**`);
+          if (reason) lines.push('', `Reason: ${reason}`);
+          if (warnings.length) lines.push('', 'Warnings:', ...warnings.map((w) => `- ${w}`));
+          if (report.evidenceId) {
+            lines.push(
+              '',
+              `Evidence: \`${report.evidenceId}\``,
+              `Content SHA256: \`${report.contentHash}\``,
+            );
+          }
+          if (report.status === 'manual_review') {
+            lines.push('', 'This correction type needs a maintainer. It will not be auto-applied.');
+          } else if (report.status === 'rejected') {
+            lines.push('', 'No dataset files were changed. Fix the issue fields and edit the issue to retry.');
+          } else if (report.status === 'duplicate') {
+            lines.push('', 'The proposed evidence is already recorded; no dataset change is needed.');
+          } else if (report.status === 'applied') {
+            lines.push('', 'A review PR is being prepared from the validated evidence.');
+          }
+          fs.writeFileSync('/tmp/issue-comment.md', lines.join('\n') + '\n');
+
+          const out = [];
+          out.push(`status=${report.status}`);
+          for (const key of ['evidenceId', 'contentHash', 'familyName', 'familyId', 'versionId']) {
+            const value = report[key];
+            out.push(`${key}=${value == null ? '' : String(value)}`);
+          }
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, out.join('\n') + '\n');
+
+          if (report.status === 'applied') {
+            let correction = {};
+            try {
+              correction = JSON.parse(
+                fs.readFileSync(`datasets/corrections/corr_${issue}.json`, 'utf8'),
+              );
+            } catch {}
+            const conflict = report.conflict
+              ? `${report.conflict.type}: ${report.conflict.note}`
+              : 'none';
+            const body = [
+              `Automated community correction for #${issue}.`,
+              '',
+              `- Issue: ${report.issueUrl}`,
+              `- Family: ${report.familyName || '(unknown)'} (\`${report.familyId}\`)`,
+              `- Version: ${report.versionId ? `\`${report.versionId}\`` : 'family-level'}`,
+              `- Evidence: \`${report.evidenceId}\``,
+              `- Source: ${correction.sourceUrl || '(see correction record)'}`,
+              `- Content SHA256: \`${report.contentHash}\``,
+              `- Declared SHA256: ${correction.expectedSha256 || 'not provided'}`,
+              `- Conflict added: ${report.conflictAdded ? 'yes' : 'no'} (${conflict})`,
+              `- Submitted by: @${correction.submittedBy || 'unknown'}`,
+              '',
+              'Warnings:',
+              ...(warnings.length ? warnings.map((w) => `- ${w}`) : ['- none']),
+              '',
+              'The evidence is community-submitted and not independently verified. The free-text',
+              '`expected` field is retained only for review and is not applied automatically.',
+              'Merging requires human review; this workflow never auto-merges.',
+              '',
+              `Closes #${issue}`,
+              '',
+            ].join('\n');
+            fs.writeFileSync('/tmp/pr-body.md', body);
+            const label = String(report.familyName || report.familyId || 'unknown').replace(/\s+/g, ' ').trim();
+            const title = `data: correction #${issue} - ${label}`;
+            fs.writeFileSync('/tmp/pr-title.txt', title);
+            fs.writeFileSync('/tmp/commit-message.txt', `${title}\n\n${body}`);
+          }
+          console.log(`correction #${issue}: ${report.status}${reason ? ` (${reason})` : ''}`);
+          NODE
+          cat /tmp/issue-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/issue-comment.md
+          status=$(grep '^status=' "$GITHUB_OUTPUT" | tail -n1 | cut -d= -f2-)
+          if [ "$status" = "manual_review" ]; then
+            gh issue edit "$ISSUE_NUMBER" --add-label needs_review
+          fi
+          if [ "$status" = "rejected" ]; then
+            exit 1
+          fi
+
+      - name: Normalize and validate
+        if: steps.result.outputs.status == 'applied'
+        run: |
+          set -euo pipefail
+          dataset_hash() {
+            find datasets -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -d' ' -f1
+          }
+          npm run normalize
+          npm run validate
+          first=$(dataset_hash)
+          npm run normalize
+          second=$(dataset_hash)
+          if [ "$first" != "$second" ]; then
+            echo "::error::normalize is not deterministic for this correction ($first != $second)"
+            git status --porcelain datasets || true
+            exit 1
+          fi
+
+      - name: Open correction PR
+        if: steps.result.outputs.status == 'applied'
+        run: |
+          set -euo pipefail
+          branch="data-bot/correction-${ISSUE_NUMBER}"
+          git config user.name "fontledger-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add datasets
+          if git diff --cached --quiet; then
+            echo "No dataset changes after correction."
+            exit 0
+          fi
+          git commit -s -F /tmp/commit-message.txt
+          git push -f origin "$branch"
+          if gh pr view "$branch" >/dev/null 2>&1; then
+            gh pr edit "$branch" --add-label correction --add-label needs_review --body-file /tmp/pr-body.md
+          elif ! gh pr create --base main --head "$branch" \
+            --label correction --label needs_review \
+            --title "$(cat /tmp/pr-title.txt)" \
+            --body-file /tmp/pr-body.md; then
+            echo "::warning::Could not create PR (enable 'Allow GitHub Actions to create and approve pull requests'). Branch $branch was pushed."
+            exit 1
+          fi
+          pr_url=$(gh pr view "$branch" --json url --jq .url)
+          printf 'Validated correction PR: %s\n\nReview the source and merge only after checking the evidence.\n' "$pr_url" > /tmp/pr-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/pr-comment.md
+
+      - name: Comment unexpected failure
+        if: failure() && steps.result.outputs.status != 'rejected'
+        run: |
+          {
+            echo "Correction automation failed before a result could be applied."
+            echo ""
+            echo "No partial dataset changes were pushed. See the workflow log for details."
+          } > /tmp/failure-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/failure-comment.md || true

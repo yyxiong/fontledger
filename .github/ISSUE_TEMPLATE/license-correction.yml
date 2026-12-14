@@ -9,6 +9,20 @@ body:
       value: |
         Thanks for helping keep the font license dataset accurate. Please include a public source we can verify.
         Do not paste confidential contracts or personal data.
+
+        Automated checks apply public **evidence/link** corrections only. Rule or metadata changes are routed to manual review.
+  - type: dropdown
+    id: correction-type
+    attributes:
+      label: Correction type
+      description: Evidence/link corrections can be verified automatically; rule or metadata changes need maintainer review.
+      options:
+        - Evidence link or public license text (automated)
+        - License text interpretation (manual review)
+        - Family metadata (manual review)
+        - Usage rule or status (manual review)
+    validations:
+      required: true
   - type: input
     id: family-id
     attributes:
@@ -21,18 +35,19 @@ body:
     id: version-id
     attributes:
       label: Version ID (optional)
+      description: Required when the family has multiple recorded versions.
       placeholder: ver_30ce7c9121bd7806
   - type: input
     id: evidence-url
     attributes:
       label: Current evidence URL
-      description: The source currently cited by the record.
+      description: The source currently cited by the record. Used to locate the exact record.
       placeholder: https://raw.githubusercontent.com/...
   - type: textarea
     id: expected
     attributes:
       label: Expected value and rationale
-      description: What should the record say, and why?
+      description: What should the record say, and why? This text is recorded for review; it is not parsed automatically.
       placeholder: The modification rule should be "conditional" because...
     validations:
       required: true
@@ -40,10 +55,33 @@ body:
     id: source
     attributes:
       label: Public source
-      description: Official license page, repository file, or release note supporting the correction.
+      description: Official license page, repository file, or release note supporting the correction. Must be a public HTTPS URL.
       placeholder: https://...
     validations:
       required: true
+  - type: input
+    id: source-sha256
+    attributes:
+      label: Source SHA256 (optional)
+      description: Lowercase SHA256 of the exact source text, if you have it. The automated check will reject a mismatch.
+      placeholder: 64 hexadecimal characters
+  - type: dropdown
+    id: conflict-type
+    attributes:
+      label: Conflict type (only when sources differ)
+      description: Required when the new source content hash differs from the recorded evidence and the record has no conflict metadata yet.
+      options:
+        - Sources disagree
+        - Same license, different revision
+        - License changed between versions
+        - Additional terms
+        - File-level term
+  - type: input
+    id: conflict-note
+    attributes:
+      label: Conflict note (only when sources differ)
+      description: Short factual description of the difference. Required with conflict type.
+      placeholder: Copyright holder differs; OFL body is unchanged.
   - type: checkboxes
     id: confirm
     attributes:

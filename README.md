@@ -65,6 +65,30 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 - **SLA**：已发现的 commit / License hash 漂移在 **7 天内**完成复核；无法复核的链接保持 `unavailable` 并在发布说明中保留。漂移标记不改变既有授权结论。
 - **D9 指标**：`npm run metrics` 计算"漂移首次检测 → 事件解决"的日中位天数（`d9DriftResolutionDays`），同时输出已解决/未解决事件数；无已解决事件时为 `null`。事件未变化时重跑输出与 manifest 均保持稳定。
 
+## 社区证据修正闭环
+
+站点记录页的“报告修正”会打开预填的 `license-correction.yml` issue。自动流程只处理**公开证据/链接追加**：
+
+1. `correction.yml` 在 issue 带 `correction` label 时运行，`gh issue view` 读取结构化字段。
+2. `npm run correction -- --issue-file <json> --report <path>` 解析 family/version/candidate，校验 HTTPS 来源、可选 SHA256、文本类型；抓取并计算内容 hash。
+3. 只向 `candidates.json` 追加 `evidenceIds` 并新建 append-only `evidence/ev_<hash>.json`，写 `corrections/corr_<issue>.json` 审计记录；不覆盖旧 evidence。
+4. 新 hash 与已有证据不同且 candidate 尚无 `conflict` 时，issue 必须提供 `conflict-type` + `conflict-note`，否则拒绝；不会猜测冲突类型，也不会把冲突版本标成已核验。
+5. 校验通过后跑 `normalize` + `validate`，在 `data-bot/correction-<N>` 分支签名提交并创建带 `correction`、`needs_review` 的 PR，评论 issue。**不自动合并。**
+6. 合并后 `publish.yml` 检测到 `datasets/corrections/` 变更，在 `AUTO_DATASET_RELEASE=true` 时创建 `data-vX.Y.Z`（patch 递增）、上传资产并在同一 job 触发站点重建。
+
+自动流程不会修改 `UsageRule.status` / `conditions` / `reviewedAt`、许可证结论或 `licenseUrl`，也不会解析 issue 的 `expected` 自由文本（仅保留在审计记录与 PR 中供人审阅）。`metadata` / `usage_rule` / `license_text` 类型直接转 `needs_review`。
+
+操作要点：
+
+- **标签**：`correction` 触发；`correction-hold` 暂停处理；`needs_review` 表示等待人工。`monitor` 每 6 小时会兜底创建这些标签；首次启用可手动运行一次 `monitor`（或先手动创建 `correction`），否则模板打标时标签还不存在。
+- **权限**：workflow 需要 `contents` / `issues` / `pull-requests: write`；仓库需开启 “Allow GitHub Actions to create and approve pull requests”，否则分支保留、需手动建 PR。
+- **开关**：`AUTO_DATASET_RELEASE` 仓库变量默认未设置（关闭）；`LICENYA_DEPLOY_HOOK` secret 未配置时只发 warning。pilot 先用 preview deploy hook。
+- **版本策略**：自动发布只递增 patch；minor/feature 版本仍人工发布。人工 `release: published` 事件继续上传资产并触发站点。
+- **审核清单**：确认 issue 来源与 PR 中 `sourceUrl`/`contentHash` 一致；社区证据为 `community_submitted`、`verifiedAt: null`；冲突 PR 的 `conflict` 元数据与 issue 说明一致；确认 `git diff` 仅涉及 `datasets/`；确认 DCO 签名与 `validate`/Golden Dataset 全绿。
+- **本地演练**：`npm run correction -- --issue-file /tmp/issue.json --dry-run` 可完成解析、抓取与冲突判断而不写文件。
+- **内容寻址去重**：相同内容的不同 URL 会复用已有 evidence，原始 evidence 的 `sourceUrl` 不被覆盖；新 URL 保留在 correction 审计记录中。
+- **旧 issue 兼容**：缺少 `correction-type` 时按 `evidence_link` 处理；若新内容导致冲突但未提供 `conflict-type`/`conflict-note`，则拒绝并转人工。
+
 ## 质量门禁
 
 - **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条 evidence 且 ≥2 个不同 `contentHash`、带 conditions 与 curated `conflict` 元数据（见 `datasets/imports/conflict-taxonomy.md`）/ License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
@@ -84,6 +108,7 @@ datasets/              自建数据集（Git 版本化，evidence append-only）
   catalog/             catalog 层合并 bundle：families/versions/usage-rules
   evidence/            append-only 证据（内容寻址，多对多关联实体）
   imports/             采集工作区：candidates、gf-metadata、promotion/fetch 报告
+  corrections/         社区证据修正审计记录（append-only，按 issue 编号）
   changes/             monitor 检出的上游变更与 normalize 冲突记录
 docs/                  方法论与文档许可
 evaluation/cases/      Golden Dataset

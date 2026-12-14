@@ -19,6 +19,7 @@ async function main(): Promise<void> {
           '  validate       schema / 引用 / 规则 / 合规门禁',
           '  monitor        检查上游 commit 变化',
           '  metrics        计算 D1/D2/D2b/D9 指标写入 manifest',
+          '  correction     应用社区修正 issue（--issue-file <path> [--dry-run] [--report <path>]）',
           '  release        生成 dist/dataset.json、freshness.json 与 SHA256SUMS',
           '  inspect-font   本地字体元数据（需要文件路径）',
           '',
@@ -80,6 +81,22 @@ async function main(): Promise<void> {
     case 'metrics': {
       const { metrics } = await import('./commands.js');
       await metrics();
+      return;
+    }
+    case 'correction': {
+      const { applyCorrection } = await import('./correction.js');
+      const issueIndex = args.indexOf('--issue-file');
+      if (issueIndex < 0 || !args[issueIndex + 1]) {
+        throw new Error('correction requires --issue-file <path>');
+      }
+      const reportIndex = args.indexOf('--report');
+      const result = await applyCorrection({
+        issueFile: args[issueIndex + 1],
+        dryRun: args.includes('--dry-run'),
+        reportPath: reportIndex >= 0 ? args[reportIndex + 1] : undefined,
+      });
+      console.log(JSON.stringify(result, null, 2));
+      if (result.status === 'rejected') process.exitCode = 1;
       return;
     }
     case 'release': {

@@ -234,6 +234,29 @@ export const UsageRuleRecord = z.object({
   reviewedAt: z.string().nullable(),
 });
 
+export const CorrectionRecord = z.object({
+  id: z.string().regex(/^corr_\d+$/),
+  issueNumber: z.number().int().positive(),
+  issueUrl: z.string().regex(/^https:\/\/[^\s]+$/),
+  submittedBy: z.string().min(1),
+  submittedAt: z.string().min(1),
+  familyId: z.string().min(1),
+  versionId: z.string().min(1).nullable(),
+  candidateId: z.string().min(1),
+  correctionType: z.literal('evidence_link'),
+  currentEvidenceUrl: z.string().regex(/^https:\/\/[^\s]+$/).nullable(),
+  sourceUrl: z.string().regex(/^https:\/\/[^\s]+$/),
+  contentHash: z.string().regex(/^[a-f0-9]{64}$/),
+  expectedSha256: z.string().regex(/^[a-f0-9]{64}$/).nullable(),
+  evidenceId: z.string().min(1),
+  status: z.enum(['applied', 'duplicate']),
+  conflictAdded: z.boolean(),
+  conflict: ConflictMeta.nullable(),
+  expectedText: z.string().nullable(),
+  note: z.string().nullable(),
+  appliedAt: z.string().min(1),
+});
+
 export const ManifestRecord = z.object({
   schemaVersion: z.string().min(1),
   pipelineVersion: z.string().min(1),
@@ -267,5 +290,6 @@ export const ALL_SCHEMAS = {
   files: FontFileRecord,
   licenses: LicenseRecord,
   'usage-rules': UsageRuleRecord,
+  corrections: CorrectionRecord,
   manifest: ManifestRecord,
 } as const;

@@ -19,6 +19,8 @@
     "monitor": "tsx src/cli.ts monitor",
     "metrics": "tsx src/cli.ts metrics",
     "release": "tsx src/cli.ts release",
+    "release:data": "tsx scripts/create-data-release.ts",
+    "correction": "tsx src/cli.ts correction",
     "inspect-font": "tsx src/cli.ts inspect-font",
     "pipeline": "npm run discover && npm run fetch && npm run normalize && npm run validate",
     "test": "vitest run",

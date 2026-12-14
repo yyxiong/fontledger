@@ -24,6 +24,17 @@
 `npm run monitor` 检查上游 commit 变化并写入 `datasets/changes/pending.json`，由 GitHub Actions 开 Issue。
 `npm run release` 生成 `dist/dataset.json` 与 `dist/SHA256SUMS`。
 
+## 社区证据修正
+
+外部用户通过 `license-correction.yml` 提交结构化 issue。自动流程仅追加公开证据：
+
+1. 解析 issue 中的 family/version/current evidence URL，定位唯一 confirmed candidate。
+2. 用 `safeFetchText` 抓取新来源（仅 HTTPS、拒绝私有 host、限制重定向/大小/超时），校验文本类型与可选 SHA256。
+3. 新证据按内容寻址写入，`verificationStatus: community_submitted`、`verifiedAt: null`；旧证据不修改、不删除。
+4. 新 hash 与既有证据不同时，必须有 issue 提供的 `conflict-type` + `conflict-note` 才写入 `candidate.conflict`；否则拒绝，交给维护者。
+5. 重新 `normalize` 后，冲突版本仍为 `conflicting`、`reviewedAt: null`；`expected` 自由文本只作审计，不自动应用。
+6. 通过 `validate` 与确定性检查后创建 `needs_review` PR；合并后由 `publish.yml` 按 patch 发布 `data-vX.Y.Z`，并在配置 deploy hook 时触发站点重建。
+
 ## 已知边界
 
 - cmap 覆盖不证明 shaping 正确，也不证明地区字形符合目标地区。

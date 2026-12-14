@@ -4,6 +4,7 @@ import { ALL_SCHEMAS } from './schema.js';
 import type {
   Candidate,
   Conflict,
+  Correction,
   Evidence,
   Family,
   FontFile,
@@ -23,6 +24,7 @@ import {
   writeJson,
   licenseDefinitionUrl,
 } from './util.js';
+import { candidateFamilyId, candidateVersionId } from './identity.js';
 
 const COLLECTIONS = [
   'candidates',
@@ -32,6 +34,7 @@ const COLLECTIONS = [
   'files',
   'licenses',
   'usage-rules',
+  'corrections',
 ] as const;
 
 const now = (): string => new Date().toISOString();
@@ -106,7 +109,7 @@ async function loadBundle<T>(name: string): Promise<T[]> {
   }
 }
 
-async function loadCollection<T>(name: (typeof COLLECTIONS)[number]): Promise<T[]> {
+export async function loadCollection<T>(name: (typeof COLLECTIONS)[number]): Promise<T[]> {
   const files = await listJson(join(getDataDir(), name));
   const out: T[] = [];
   for (const file of files) out.push(await readJson<T>(file));
@@ -829,10 +832,9 @@ export async function normalize(): Promise<void> {
     const meta = metadata?.families[candidateMetadataKey(candidate)];
     const familyName = tier === 'catalog' ? meta?.name ?? candidate.name : candidate.name;
     // id 始终由目录/curated slug 生成，保证 catalog 显示名变化不会改 URL。
-    const familyId = stableId('fam', [candidate.name.toLowerCase()]);
+    const familyId = candidateFamilyId(candidate);
     // commit 是上游锚点，不是字体版本；同一 commit 下同一版本只生成一条 Version。
-    const versionKey = candidate.version ?? `commit:${candidate.repositoryCommit ?? candidate.licenseUrl}`;
-    const versionId = stableId('ver', [familyId, versionKey]);
+    const versionId = candidateVersionId(candidate);
     if (tier === 'catalog') {
       catalogFamilyIds.add(familyId);
       catalogVersionIds.add(versionId);
@@ -1105,6 +1107,7 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
   const licenses = collections.licenses as License[];
   const evidence = collections.evidence as Evidence[];
   const rules = collections['usage-rules'] as UsageRule[];
+  const corrections = collections.corrections as Correction[];
   const familyIds = new Set(families.map((item) => item.id));
   const versionIds = new Set(versions.map((item) => item.id));
   const licenseIds = new Set(licenses.map((item) => item.id));
@@ -1209,6 +1212,18 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     }
     if (license.spdxId && license.licenseRef) {
       errors.push(`license ${license.id}: spdxId and licenseRef are mutually exclusive`);
+    }
+  }
+
+  for (const correction of corrections) {
+    if (!familyIds.has(correction.familyId)) {
+      errors.push(`correction ${correction.id}: missing family ${correction.familyId}`);
+    }
+    if (correction.versionId && !versionIds.has(correction.versionId)) {
+      errors.push(`correction ${correction.id}: missing version ${correction.versionId}`);
+    }
+    if (!evidenceIds.has(correction.evidenceId)) {
+      errors.push(`correction ${correction.id}: missing evidence ${correction.evidenceId}`);
     }
   }
 
@@ -1852,9 +1867,7 @@ export async function importFiles(options: ImportFilesOptions = {}): Promise<voi
       unparsable.push({ family: candidate.name, reason: `unsupported license URL: ${candidate.licenseUrl}` });
       continue;
     }
-    const familyId = stableId('fam', [candidate.name.toLowerCase()]);
-    const versionKey = candidate.version ?? `commit:${candidate.repositoryCommit ?? candidate.licenseUrl}`;
-    const versionId = stableId('ver', [familyId, versionKey]);
+    const versionId = candidateVersionId(candidate);
     if (!versionsById.has(versionId)) continue;
     const licenseDir = ref.path.split('/').slice(0, -1).join('/');
     tasks.set(versionId, { versionId, familyName: candidate.name, ref, licenseDir });
