@@ -1,13 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { runLicenseDiffBacktest } from './license-diff.js';
-import { LicenseSnapshotIndexSchema } from './license-snapshot-schema.js';
+import {
+  LicenseSnapshotIndexSchema,
+  LicenseSnapshotParagraphsSchema,
+} from './license-snapshot-schema.js';
 import { sha256 } from './util.js';
 import { isPublicReviewUrl } from './review-history.js';
 import { validateLicenseSnapshot } from './license-snapshots.js';
 
 const REAL_CASES_URL = new URL('../evaluation/license-diff/real-history-cases.json', import.meta.url);
 const SNAPSHOT_INDEX_URL = new URL('../datasets/license-snapshots/index.json', import.meta.url);
+const SNAPSHOT_PARAGRAPHS_URL = new URL('../datasets/license-snapshots/paragraphs.json', import.meta.url);
 const EVIDENCE_DIR_URL = new URL('../datasets/evidence/', import.meta.url);
 
 interface RealCase {
@@ -76,7 +80,11 @@ describe('EXT-08 real history backtest and excerpt hash verification', () => {
     const parsed = LicenseSnapshotIndexSchema.parse(
       JSON.parse(readFileSync(SNAPSHOT_INDEX_URL, 'utf8')),
     );
+    const sidecar = LicenseSnapshotParagraphsSchema.parse(
+      JSON.parse(readFileSync(SNAPSHOT_PARAGRAPHS_URL, 'utf8')),
+    );
     expect(parsed.length).toBeGreaterThanOrEqual(1400);
+    expect(Object.keys(sidecar.paragraphs).length).toBeGreaterThanOrEqual(2900);
     const evidenceIds = new Set<string>();
     const evidenceHashes = new Set<string>();
     const evidenceById = new Map<string, { contentHash?: string | null; sourceUrl?: string | null }>();
@@ -99,7 +107,12 @@ describe('EXT-08 real history backtest and excerpt hash verification', () => {
         expect(clause.paragraphHash, `${snapshot.id}:${clause.anchor}`).toMatch(/^[a-f0-9]{64}$/);
       }
       expect(
-        validateLicenseSnapshot(snapshot, { evidenceIds, evidenceHashes, evidenceById }),
+        validateLicenseSnapshot(snapshot, {
+          evidenceIds,
+          evidenceHashes,
+          evidenceById,
+          paragraphs: sidecar.paragraphs,
+        }),
         snapshot.id,
       ).toEqual([]);
     }

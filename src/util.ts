@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
+import { isPublicHttpsUrl } from './public-url.js';
 
 export const ROOT = resolve(process.cwd());
 
@@ -64,24 +65,6 @@ export async function readJsonSafe<T = unknown>(path: string): Promise<T | null>
   }
 }
 
-const PRIVATE_HOSTS = new Set([
-  'localhost',
-  '127.0.0.1',
-  '::1',
-  '0.0.0.0',
-]);
-
-function isPrivateHost(hostname: string): boolean {
-  const host = hostname.toLowerCase().replace(/^\[|\]$/g, '');
-  if (PRIVATE_HOSTS.has(host)) return true;
-  if (/^10\./.test(host)) return true;
-  if (/^192\.168\./.test(host)) return true;
-  if (/^172\.(1[6-9]|2\d|3[01])\./.test(host)) return true;
-  if (/^169\.254\./.test(host)) return true;
-  if (/^(fc|fd|fe[89ab])[0-9a-f]:/i.test(host)) return true;
-  return false;
-}
-
 export interface FetchResult {
   text: string;
   finalUrl: string;
@@ -114,7 +97,7 @@ export async function safeFetchText(
     if (parsed.protocol !== 'https:') {
       throw new Error(`Refusing non-https URL: ${url}`);
     }
-    if (isPrivateHost(parsed.hostname)) {
+    if (!isPublicHttpsUrl(url)) {
       throw new Error(`Refusing private host: ${parsed.hostname}`);
     }
 

@@ -1,4 +1,4 @@
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -13,11 +13,15 @@ import {
 import {
   LicenseSnapshotError,
   buildLicenseSnapshot,
+  buildSnapshotParagraphs,
   captureEvidenceSnapshots,
   captureSnapshotForEvidence,
   licenseSnapshotCommand,
   loadLicenseSnapshots,
+  loadSnapshotParagraphs,
+  saveSnapshotParagraphs,
   snapshotIndexPath,
+  snapshotParagraphsPath,
   validateLicenseSnapshot,
 } from './license-snapshots.js';
 import { getDataDir, readJson, setDataDir, sha256, stableStringify, writeJson } from './util.js';
@@ -98,6 +102,79 @@ describe('license snapshot index (EXT-08)', () => {
       expect(clause.textHash).toBe(sha256(clause.text));
       if (clause.text.endsWith('…')) expect(clause.truncated).toBe(true);
     }
+    const paragraphs = buildSnapshotParagraphs(snapshot, long);
+    expect(Object.keys(paragraphs).length).toBeGreaterThan(0);
+    expect(validateLicenseSnapshot(snapshot).some((issue) => issue.includes('sidecar'))).toBe(true);
+    expect(validateLicenseSnapshot(snapshot, { paragraphs })).toEqual([]);
+
+    const clone = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
+    const truncatedClause = snapshot.clauses.find((clause) => clause.truncated)!;
+    expect(truncatedClause).toBeTruthy();
+    const key = `${snapshot.contentHash}:${truncatedClause.anchor}`;
+
+    const forged = clone(snapshot);
+    const target = forged.clauses.find((clause) => clause.anchor === truncatedClause.anchor)!;
+    target.paragraphHash = 'd'.repeat(64);
+    target.facts.copyright = !target.facts.copyright;
+    target.changeTypes = target.changeTypes.includes('license_replaced')
+      ? ['other_text_change']
+      : ['license_replaced'];
+    target.affectedDimensions = target.affectedDimensions.length ? [] : ['template'];
+    const forgedIssues = validateLicenseSnapshot(forged, { paragraphs });
+    expect(forgedIssues.some((issue) => issue.includes('paragraphHash does not match sidecar'))).toBe(true);
+    expect(forgedIssues.some((issue) => issue.includes('facts do not match sidecar'))).toBe(true);
+    expect(forgedIssues.some((issue) => issue.includes('changeTypes do not match sidecar'))).toBe(true);
+    expect(forgedIssues.some((issue) => issue.includes('affectedDimensions do not match sidecar'))).toBe(true);
+
+    const tamperedParagraphs = { ...paragraphs, [key]: `X${paragraphs[key]}` };
+    const tamperedIssues = validateLicenseSnapshot(snapshot, { paragraphs: tamperedParagraphs });
+    expect(tamperedIssues.some((issue) => issue.includes('excerpt does not match sidecar'))).toBe(true);
+    expect(tamperedIssues.some((issue) => issue.includes('paragraphHash does not match sidecar'))).toBe(true);
+  });
+
+  it('rejects a forged truncated clause with an invalid sidecar paragraph', () => {
+    const snapshot = buildLicenseSnapshot(SAMPLE_TEXT, {
+      source: 'evidence',
+      evidenceId: 'ev_sample',
+      sourceUrl: SAMPLE_URL,
+      retrievedAt: '2026-12-01T00:00:00.000Z',
+    });
+    const clone = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
+    const forged = clone(snapshot);
+    const clause = forged.clauses[0];
+    const originalFullParagraph = clause.text;
+    clause.truncated = true;
+    clause.text = `${clause.text.slice(0, 10)}…`;
+    clause.textHash = sha256(clause.text);
+    clause.paragraphHash = 'd'.repeat(64);
+    expect(validateLicenseSnapshot(forged).some((issue) => issue.includes('requires full paragraph in sidecar'))).toBe(true);
+    const paragraphs = {
+      [`${forged.contentHash}:${clause.anchor}`]: originalFullParagraph,
+    };
+    const issues = validateLicenseSnapshot(forged, { paragraphs });
+    expect(issues.some((issue) => issue.includes('excerpt does not match sidecar'))).toBe(true);
+    expect(issues.some((issue) => issue.includes('paragraphHash does not match sidecar'))).toBe(true);
+  });
+
+  it('rejects forged changeTypes and dimensions on untruncated clauses', () => {
+    const snapshot = buildLicenseSnapshot(SAMPLE_TEXT, {
+      source: 'evidence',
+      evidenceId: 'ev_sample',
+      sourceUrl: SAMPLE_URL,
+      retrievedAt: '2026-12-01T00:00:00.000Z',
+    });
+    const clone = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
+    const forged = clone(snapshot);
+    const clause = forged.clauses[0];
+    clause.changeTypes = clause.changeTypes.includes('license_replaced')
+      ? ['other_text_change']
+      : ['license_replaced'];
+    clause.affectedDimensions = clause.affectedDimensions.length ? [] : ['template'];
+    clause.paragraphHash = 'd'.repeat(64);
+    const issues = validateLicenseSnapshot(forged);
+    expect(issues.some((issue) => issue.includes('paragraphHash does not match'))).toBe(true);
+    expect(issues.some((issue) => issue.includes('changeTypes do not match excerpt text'))).toBe(true);
+    expect(issues.some((issue) => issue.includes('affectedDimensions do not match excerpt text'))).toBe(true);
   });
 
   it('flags tampered excerpt hashes, facts, ids, unsafe URLs and unknown evidence', () => {
@@ -265,6 +342,90 @@ describe('license snapshot index (EXT-08)', () => {
       await writeJson(snapshotIndexPath(temp), stored);
       const invalid = await validate();
       expect(invalid.errors.some((error) => error.includes('textHash does not match'))).toBe(true);
+    } finally {
+      setDataDir(original);
+      await rm(temp, { recursive: true, force: true });
+    }
+  });
+
+  it('captures full paragraphs for truncated clauses and validates them', async () => {
+    const temp = await mkdtemp(join(tmpdir(), 'fontledger-snap-sidecar-'));
+    const original = getDataDir();
+    setDataDir(temp);
+    try {
+      const long = `Copyright 2024 Example Foundry\n\n${'You may not sell the Font Software by itself. '.repeat(20)}`;
+      const longHash = sha256(long);
+      await writeJson(join(temp, 'evidence', 'ev_long.json'), {
+        id: 'ev_long',
+        sourceId: 'src_test',
+        sourceType: 'license_file',
+        sourceUrl: SAMPLE_URL,
+        contentHash: longHash,
+        retrievedAt: '2026-12-01T00:00:00.000Z',
+        verifiedAt: null,
+        verificationStatus: 'community_submitted',
+        textStorage: 'external_only',
+        rights: 'third-party-original',
+      });
+      const captured = await captureSnapshotForEvidence('ev_long', {
+        dataDir: temp,
+        fetchText: async () => ({
+          text: long,
+          finalUrl: SAMPLE_URL,
+          sha256: longHash,
+          fetchedAt: '2026-12-11T00:00:00.000Z',
+        }),
+      });
+      const paragraphs = await loadSnapshotParagraphs(temp);
+      const truncated = captured.snapshot.clauses.filter((clause) => clause.truncated);
+      expect(truncated.length).toBeGreaterThan(0);
+      for (const clause of truncated) {
+        expect(paragraphs[`${captured.snapshot.contentHash}:${clause.anchor}`]).toBeTruthy();
+        expect(paragraphs[`${captured.snapshot.contentHash}:${clause.anchor}`].length).toBeGreaterThan(
+          LICENSE_SNAPSHOT_CLAUSE_MAX_CHARS,
+        );
+      }
+      expect(validateLicenseSnapshot(captured.snapshot, { paragraphs })).toEqual([]);
+      expect(await licenseSnapshotCommand(['verify'])).toBe(0);
+    } finally {
+      setDataDir(original);
+      await rm(temp, { recursive: true, force: true });
+    }
+  });
+
+  it('fails verify closed for missing or malformed evidence and sidecar files', async () => {
+    const temp = await mkdtemp(join(tmpdir(), 'fontledger-snap-verify-'));
+    const original = getDataDir();
+    setDataDir(temp);
+    try {
+      const snapshot = buildLicenseSnapshot(SAMPLE_TEXT, {
+        source: 'evidence',
+        evidenceId: 'ev_sample',
+        sourceUrl: SAMPLE_URL,
+        retrievedAt: '2026-12-01T00:00:00.000Z',
+      });
+      await writeJson(snapshotIndexPath(temp), [snapshot]);
+      expect(await licenseSnapshotCommand(['verify'])).toBe(1);
+
+      await mkdir(join(temp, 'evidence'), { recursive: true });
+      const badEvidence = join(temp, 'evidence', 'ev_bad.json');
+      await writeFile(badEvidence, '{not json', 'utf8');
+      expect(await licenseSnapshotCommand(['verify'])).toBe(1);
+      await rm(badEvidence, { force: true });
+
+      await writeJson(join(temp, 'evidence', 'ev_sample.json'), {
+        id: 'ev_sample',
+        contentHash: SAMPLE_HASH,
+        sourceUrl: SAMPLE_URL,
+      });
+      await writeFile(snapshotParagraphsPath(temp), '{not json', 'utf8');
+      expect(await licenseSnapshotCommand(['verify'])).toBe(1);
+
+      await saveSnapshotParagraphs({}, temp);
+      expect(await licenseSnapshotCommand(['verify'])).toBe(0);
+
+      await writeJson(join(temp, 'evidence', 'ev_sample.json'), { id: 'ev_sample' });
+      expect(await licenseSnapshotCommand(['verify'])).toBe(1);
     } finally {
       setDataDir(original);
       await rm(temp, { recursive: true, force: true });

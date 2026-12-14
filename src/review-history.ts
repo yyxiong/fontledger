@@ -1,7 +1,8 @@
 import { join } from 'node:path';
 import type { z } from 'zod';
-import { readdir } from 'node:fs/promises';
+import { readdir, unlink } from 'node:fs/promises';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
+import { isPublicHttpsUrl } from './public-url.js';
 import { ReviewEventRecord, type ConflictChangeRecord, type DriftEventRecord, type PendingChangeRecord, type ReleaseWatchRecord } from './schema.js';
 import type {
   Candidate,
@@ -16,7 +17,6 @@ import { getDataDir, readJsonSafe, stableId, writeJson } from './util.js';
 export const REVIEW_HISTORY_DIR = 'history/reviews';
 
 const EMAIL_RE = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;
-const PRIVATE_HOSTS = new Set(['localhost', '127.0.0.1', '::1', '0.0.0.0']);
 
 export function redactPii(value: string): string {
   return value.replace(EMAIL_RE, '[redacted-email]');
@@ -35,22 +35,7 @@ export function containsPii(value: unknown): boolean {
 }
 
 export function isPublicReviewUrl(value: unknown): value is string {
-  if (typeof value !== 'string' || !value.trim()) return false;
-  let url: URL;
-  try {
-    url = new URL(value.trim());
-  } catch {
-    return false;
-  }
-  if (url.protocol !== 'https:' || url.username || url.password) return false;
-  const host = url.hostname.toLowerCase().replace(/^\[|\]$/g, '');
-  if (!host) return false;
-  if (PRIVATE_HOSTS.has(host) || host.endsWith('.local') || host.endsWith('.internal')) return false;
-  if (/^127\./.test(host) || /^10\./.test(host) || /^192\.168\./.test(host) || /^169\.254\./.test(host)) {
-    return false;
-  }
-  if (/^172\.(1[6-9]|2\d|3[01])\./.test(host)) return false;
-  return true;
+  return isPublicHttpsUrl(value);
 }
 
 export function extractIssueUrl(text: string | null | undefined): string | null {
@@ -102,6 +87,7 @@ export function sanitizeReviewEvent(event: ReviewEvent): ReviewEvent {
     pullRequestUrl: safeUrl(event.pullRequestUrl),
     reviewer: reviewerValue(event.reviewer),
     reason: event.reason ? clip(event.reason) : null,
+    ...(event.origin ? { origin: event.origin } : {}),
   };
   return base;
 }
@@ -171,7 +157,7 @@ export function buildSourceMappings(input: ReviewHistoryInput): Map<string, Sour
     merge(
       candidate.sourceId,
       version?.fontFamilyId ?? familyId,
-      version?.id ?? versionId,
+      version ? version.id : null,
       candidateEvidence,
     );
   }
@@ -207,7 +193,7 @@ export function buildReviewEvents(input: ReviewHistoryInput): ReviewEvent[] {
   const events = new Map<string, ReviewEvent>();
 
   const add = (event: ReviewEvent) => {
-    const clean = sanitizeReviewEvent(event);
+    const clean = sanitizeReviewEvent({ ...event, origin: 'generated' });
     events.set(clean.id, clean);
   };
 
@@ -399,13 +385,49 @@ export function buildCorrectionOutcomeEvent(input: {
     pullRequestUrl: null,
     reviewer: null,
     reason: input.reason ? clip(input.reason) : 'No public reason recorded.',
+    origin: 'recorded',
   });
 }
 
 export async function recordReviewEvent(event: ReviewEvent | null): Promise<void> {
   if (!event) return;
-  const clean = sanitizeReviewEvent(event);
+  const clean = sanitizeReviewEvent({ ...event, origin: 'recorded' });
   await writeJson(join(getDataDir(), REVIEW_HISTORY_DIR, `${clean.id}.json`), clean);
+}
+
+export function isRecordedReviewEvent(event: ReviewEvent): boolean {
+  if (event.origin === 'recorded') return true;
+  if (event.origin === 'generated') return false;
+  return (
+    event.source === 'community' &&
+    event.kind === 'correction' &&
+    /^Community correction #\d+ (?:requires manual review|closed as duplicate|rejected)$/.test(event.summary)
+  );
+}
+
+export async function reconcileReviewHistory(generated: ReviewEvent[]): Promise<void> {
+  const dir = join(getDataDir(), REVIEW_HISTORY_DIR);
+  const generatedIds = new Set(generated.map((event) => event.id));
+  for (const event of generated) {
+    await writeJson(join(dir, `${event.id}.json`), event);
+  }
+  let names: string[];
+  try {
+    names = (await readdir(dir)).filter((name) => name.endsWith('.json')).sort();
+  } catch {
+    return;
+  }
+  for (const name of names) {
+    const path = join(dir, name);
+    const parsed = await readJsonSafe<unknown>(path);
+    if (parsed === null) continue;
+    const result = ReviewEventRecord.safeParse(parsed);
+    if (!result.success) continue;
+    const event = result.data as ReviewEvent;
+    if (isRecordedReviewEvent(event)) continue;
+    if (name === `${event.id}.json` && generatedIds.has(event.id)) continue;
+    await unlink(path);
+  }
 }
 
 export async function listReviewEvents(): Promise<ReviewEvent[]> {

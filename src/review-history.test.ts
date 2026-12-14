@@ -1,15 +1,18 @@
-import { mkdtemp, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { normalize } from './commands.js';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
 import {
+  REVIEW_HISTORY_DIR,
   buildCorrectionOutcomeEvent,
   buildReviewEvents,
+  buildSourceMappings,
   containsPii,
   isPublicReviewUrl,
   listReviewEvents,
+  reconcileReviewHistory,
   recordReviewEvent,
   redactPii,
   validateReviewEvent,
@@ -98,6 +101,124 @@ describe('review history helpers', () => {
     expect(isPublicReviewUrl('https://user:pass@github.com/yyxiong/fontledger/issues/42')).toBe(false);
     expect(isPublicReviewUrl('https://127.0.0.1/issue')).toBe(false);
     expect(isPublicReviewUrl('javascript:alert(1)')).toBe(false);
+    for (const url of [
+      'https://localhost./issue',
+      'https://sub.localhost/issue',
+      'https://service.internal/issue',
+      'https://printer.local/issue',
+      'https://0.0.0.0/issue',
+      'https://10.0.0.1/issue',
+      'https://100.64.0.1/issue',
+      'https://169.254.169.254/issue',
+      'https://172.16.0.1/issue',
+      'https://192.168.1.1/issue',
+      'https://192.0.2.1/issue',
+      'https://198.18.0.1/issue',
+      'https://224.0.0.1/issue',
+      'https://[::1]/issue',
+      'https://[::]/issue',
+      'https://[::ffff:127.0.0.1]/issue',
+      'https://[fc00::1]/issue',
+      'https://[fe80::1]/issue',
+      'https://[2001:db8::1]/issue',
+      'https://[ff02::1]/issue',
+    ]) {
+      expect(isPublicReviewUrl(url), url).toBe(false);
+    }
+    expect(isPublicReviewUrl('https://github.com./yyxiong/fontledger/issues/42')).toBe(true);
+    expect(isPublicReviewUrl('https://[2606:4700:4700::1111]/issue')).toBe(true);
+  });
+
+  it('does not invent a synthetic version binding when no Version record exists', () => {
+    const family = baseFamily();
+    const candidate = baseCandidate();
+    const input = {
+      families: [family],
+      versions: [],
+      candidates: [candidate],
+      evidence: [baseEvidence({ fontVersionIds: [] })],
+      pending: [
+        {
+          sourceId: candidate.sourceId,
+          pinned: COMMIT,
+          latest: 'b'.repeat(40),
+          needsPin: false,
+          detectedAt: '2026-01-06T00:00:00.000Z',
+          url: 'https://api.github.com/repos/example/fonts/commits',
+        },
+      ],
+    };
+    expect(buildSourceMappings(input).get(candidate.sourceId)?.versionId).toBeNull();
+    const pending = buildReviewEvents(input).find((event) => event.kind === 'pending_change');
+    expect(pending?.versionId).toBeNull();
+    expect(
+      validateReviewEvent(pending, {
+        familyIds: new Set([family.id]),
+        versionIds: new Set(),
+        evidenceIds: new Set(['ev_a']),
+      }),
+    ).toEqual([]);
+  });
+
+  it('reconciles generated events without deleting recorded outcomes or malformed files', async () => {
+    const temp = await mkdtemp(join(tmpdir(), 'fontledger-rev-'));
+    const original = getDataDir();
+    setDataDir(temp);
+    try {
+      const family = baseFamily();
+      const version = baseVersion(family.id);
+      const fresh = buildReviewEvents({
+        families: [family],
+        versions: [version],
+        candidates: [baseCandidate()],
+        evidence: [baseEvidence(), baseEvidence({ id: 'ev_b', contentHash: HASH_B })],
+      });
+      expect(fresh.every((event) => event.origin === 'generated')).toBe(true);
+      const stale = {
+        ...fresh[0],
+        id: 'rev_1111111111111111',
+        versionId: 'ver_removed',
+        summary: 'Upstream version v0.1 recorded',
+      };
+      const legacyGenerated = {
+        ...fresh[0],
+        id: 'rev_2222222222222222',
+        versionId: 'ver_removed',
+        summary: 'Upstream version v0.2 recorded',
+        origin: undefined,
+      };
+      const recorded = buildCorrectionOutcomeEvent({
+        status: 'duplicate',
+        issueNumber: 7,
+        issueUrl,
+        reason: 'already recorded',
+      })!;
+      const legacyRecorded = {
+        ...recorded,
+        id: 'rev_3333333333333333',
+        summary: 'Community correction #8 closed as duplicate',
+        origin: undefined,
+      };
+      const dir = join(temp, REVIEW_HISTORY_DIR);
+      await writeJson(join(dir, `${stale.id}.json`), stale);
+      await writeJson(join(dir, `${legacyGenerated.id}.json`), legacyGenerated);
+      await writeJson(join(dir, `${recorded.id}.json`), recorded);
+      await writeJson(join(dir, `${legacyRecorded.id}.json`), legacyRecorded);
+      const malformedPath = join(dir, 'rev_broken.json');
+      await writeFile(malformedPath, '{not json', 'utf8');
+
+      await reconcileReviewHistory(fresh);
+      const names = (await readdir(dir)).sort();
+      expect(names).toContain(`${fresh[0].id}.json`);
+      expect(names).not.toContain(`${stale.id}.json`);
+      expect(names).not.toContain(`${legacyGenerated.id}.json`);
+      expect(names).toContain(`${recorded.id}.json`);
+      expect(names).toContain(`${legacyRecorded.id}.json`);
+      expect(names).toContain('rev_broken.json');
+    } finally {
+      setDataDir(original);
+      await rm(temp, { recursive: true, force: true });
+    }
   });
 
   it('builds append-only events from versions, conflicts, pending, drift, releases and corrections', () => {

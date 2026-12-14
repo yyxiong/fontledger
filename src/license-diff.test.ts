@@ -220,6 +220,81 @@ describe('license diff IO, queue and correction linkage', () => {
     ]);
   }
 
+  it('resolves evidence specs from the provided dataDir instead of the global one', async () => {
+    const other = await mkdtemp(join(tmpdir(), 'fontledger-ld-other-'));
+    try {
+      await writeJson(join(other, 'evidence', 'ev_other.json'), {
+        id: 'ev_other',
+        sourceId: 'src_other',
+        sourceType: 'license_file',
+        sourceUrl: 'https://example.com/other/OFL.txt',
+        contentHash: BEFORE_HASH,
+        retrievedAt: '2026-12-01T00:00:00.000Z',
+        verifiedAt: null,
+        verificationStatus: 'community_submitted',
+        textStorage: 'external_only',
+        rights: 'third-party-original',
+      });
+      const fetchText = async (url: string) => ({
+        text: BEFORE_TEXT,
+        finalUrl: url,
+        sha256: BEFORE_HASH,
+        fetchedAt: '2026-12-02T00:00:00.000Z',
+      });
+      const loaded = await loadLicenseInputFromSpec('evidence:ev_other', {
+        dataDir: other,
+        fetchText,
+      });
+      expect(loaded.summary.evidenceId).toBe('ev_other');
+      const currentPath = join(temp, 'current.txt');
+      await writeFile(currentPath, AFTER_TEXT, 'utf8');
+      const diff = await diffLicenseSpecs('evidence:ev_other', currentPath, {
+        dataDir: other,
+        fetchText,
+      });
+      expect(diff.report.before.evidenceId).toBe('ev_other');
+    } finally {
+      await rm(other, { recursive: true, force: true });
+    }
+  });
+
+  it('builds correction drafts only from public after/before URLs', () => {
+    const makeReport = (beforeUrl: string | null, afterUrl: string | null) =>
+      buildLicenseDiffReport({
+        before: inputSummary('before', BEFORE_TEXT, beforeUrl),
+        after: inputSummary('after', AFTER_TEXT, afterUrl),
+        beforeText: BEFORE_TEXT,
+        afterText: AFTER_TEXT,
+        source: {
+          id: 'src_test',
+          name: 'Test Sans',
+          familyId: 'fam_abc123',
+          familyName: 'Test Sans',
+          versionId: 'ver_def456',
+        },
+      });
+    const noAfter = buildReviewQueueItem(makeReport('https://example.com/archive/OFL.txt', null));
+    expect(noAfter.correctionDraft).toBeNull();
+    const privateAfter = buildReviewQueueItem(
+      makeReport('https://example.com/archive/OFL.txt', 'https://127.0.0.1/OFL.txt'),
+    );
+    expect(privateAfter.correctionDraft).toBeNull();
+    const both = buildReviewQueueItem(
+      makeReport('https://example.com/archive/OFL.txt', 'https://example.com/current/OFL.txt'),
+    );
+    expect(both.correctionDraft).toMatchObject({
+      sourceUrl: 'https://example.com/current/OFL.txt',
+      currentEvidenceUrl: 'https://example.com/archive/OFL.txt',
+      expectedSha256: sha256(AFTER_TEXT),
+    });
+    const noBefore = buildReviewQueueItem(makeReport(null, 'https://example.com/current/OFL.txt'));
+    expect(noBefore.correctionDraft).toMatchObject({
+      sourceUrl: 'https://example.com/current/OFL.txt',
+      currentEvidenceUrl: null,
+      expectedSha256: sha256(AFTER_TEXT),
+    });
+  });
+
   it('loads file, URL and evidence inputs and rejects invalid specs', async () => {
     const filePath = join(temp, 'OFL.txt');
     await writeFile(filePath, BEFORE_TEXT, 'utf8');
@@ -634,5 +709,20 @@ describe('license diff CLI and backtest', () => {
     expect(failing.falsePositiveRate).toBe(1);
     const failCode = await licenseDiffCommand(['backtest', '--cases', failingPath]);
     expect(failCode).toBe(1);
+
+    const unexpectedPath = join(temp, 'unexpected-change-type.json');
+    await writeJson(unexpectedPath, [
+      {
+        id: 'unexpected-change-type',
+        before: { text: 'Permission is granted to use the font.\n' },
+        after: {
+          text: 'Permission is granted to use the font.\nThe font may not be embedded in mobile apps.\n',
+        },
+        expected: { changeTypes: ['restriction_added'] },
+      },
+    ]);
+    const unexpected = await runLicenseDiffBacktest({ casesPath: unexpectedPath });
+    expect(unexpected.failed).toBe(1);
+    expect(unexpected.results[0].errors).toContain('unexpected changeType embedding_changed');
   });
 });

@@ -2,7 +2,6 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import {
   analyzeLicenseClause,
-  extractLicenseClauseFacts,
   normalizeLicenseText,
   splitLicenseParagraphs,
   type LicenseClauseAnalysis,
@@ -12,13 +11,16 @@ import {
   LICENSE_SNAPSHOT_CLAUSE_MAX_CHARS,
   LICENSE_SNAPSHOT_INDEX_FILE,
   LICENSE_SNAPSHOT_MAX_CLAUSES,
+  LICENSE_SNAPSHOT_PARAGRAPHS_FILE,
   LICENSE_SNAPSHOTS_DIR,
   LicenseSnapshotIndexSchema,
+  LicenseSnapshotParagraphsSchema,
   LicenseSnapshotSchema,
   type LicenseSnapshotClause,
+  type LicenseSnapshotParagraphMap,
   type LicenseSnapshotRecord,
 } from './license-snapshot-schema.js';
-import { isPublicReviewUrl } from './review-history.js';
+import { isPublicHttpsUrl } from './public-url.js';
 import type { Evidence } from './types.js';
 import { getDataDir, readJson, safeFetchText, sha256, stableId, writeJson } from './util.js';
 
@@ -164,10 +166,32 @@ function sameFacts(a: LicenseClauseFacts, b: LicenseClauseFacts): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
 }
 
+function sameStrings(a: readonly string[], b: readonly string[]): boolean {
+  return a.length === b.length && a.every((value, index) => value === b[index]);
+}
+
+export function buildSnapshotParagraphs(
+  snapshot: LicenseSnapshotRecord,
+  rawText: string,
+): LicenseSnapshotParagraphMap {
+  const paragraphs = splitLicenseParagraphs(rawText);
+  const entries: LicenseSnapshotParagraphMap = {};
+  for (const clause of snapshot.clauses) {
+    if (!clause.truncated) continue;
+    const full = paragraphs[clause.paragraphIndex];
+    if (typeof full !== 'string') {
+      snapshotError(`clause ${clause.anchor}: paragraphIndex ${clause.paragraphIndex} not found in source text`);
+    }
+    entries[`${snapshot.contentHash}:${clause.anchor}`] = full;
+  }
+  return entries;
+}
+
 export interface ValidateSnapshotOptions {
   evidenceIds?: Set<string>;
   evidenceHashes?: Set<string>;
   evidenceById?: Map<string, { contentHash?: string | null; sourceUrl?: string | null }>;
+  paragraphs?: LicenseSnapshotParagraphMap;
 }
 
 export function validateLicenseSnapshot(
@@ -183,7 +207,7 @@ export function validateLicenseSnapshot(
   if (snapshot.id !== stableId('lsnap', [snapshot.contentHash])) {
     issues.push(`id ${snapshot.id} does not match contentHash ${snapshot.contentHash}`);
   }
-  if (!isPublicReviewUrl(snapshot.sourceUrl)) {
+  if (!isPublicHttpsUrl(snapshot.sourceUrl)) {
     issues.push('sourceUrl must be a public https URL');
   }
   if (snapshot.source === 'evidence') {
@@ -227,13 +251,51 @@ export function validateLicenseSnapshot(
     if (clause.text.length > LICENSE_SNAPSHOT_CLAUSE_MAX_CHARS) {
       issues.push(`${label}: excerpt exceeds ${LICENSE_SNAPSHOT_CLAUSE_MAX_CHARS} chars`);
     }
+    if (clause.text.length > MAX_EXCERPT_CHARS) {
+      issues.push(`${label}: excerpt exceeds ${MAX_EXCERPT_CHARS} chars`);
+    }
     if (clause.textHash !== sha256(clause.text)) {
       issues.push(`${label}: textHash does not match excerpt text`);
     }
-    if (!clause.truncated) {
-      const expectedFacts = extractLicenseClauseFacts(clause.text);
-      if (!sameFacts(clause.facts, expectedFacts)) {
+    if (clause.truncated) {
+      if (!clause.text.endsWith('…')) {
+        issues.push(`${label}: truncated excerpt must end with an ellipsis`);
+      }
+      const full = options.paragraphs?.[`${snapshot.contentHash}:${clause.anchor}`];
+      if (!full) {
+        issues.push(`${label}: truncated clause requires full paragraph in sidecar`);
+      } else {
+        const expectedExcerpt = excerptText(full);
+        if (!expectedExcerpt.truncated || expectedExcerpt.text !== clause.text) {
+          issues.push(`${label}: excerpt does not match sidecar paragraph`);
+        }
+        if (clause.paragraphHash !== sha256(full)) {
+          issues.push(`${label}: paragraphHash does not match sidecar paragraph`);
+        }
+        const analysis = analyzeLicenseClause(full);
+        if (!sameFacts(clause.facts, analysis.facts)) {
+          issues.push(`${label}: facts do not match sidecar paragraph analysis`);
+        }
+        if (!sameStrings(clause.changeTypes, analysis.changeTypes)) {
+          issues.push(`${label}: changeTypes do not match sidecar paragraph analysis`);
+        }
+        if (!sameStrings(clause.affectedDimensions, analysis.affectedDimensions)) {
+          issues.push(`${label}: affectedDimensions do not match sidecar paragraph analysis`);
+        }
+      }
+    } else {
+      if (clause.paragraphHash !== sha256(clause.text)) {
+        issues.push(`${label}: paragraphHash does not match excerpt text`);
+      }
+      const analysis = analyzeLicenseClause(clause.text);
+      if (!sameFacts(clause.facts, analysis.facts)) {
         issues.push(`${label}: facts do not match excerpt text`);
+      }
+      if (!sameStrings(clause.changeTypes, analysis.changeTypes)) {
+        issues.push(`${label}: changeTypes do not match excerpt text analysis`);
+      }
+      if (!sameStrings(clause.affectedDimensions, analysis.affectedDimensions)) {
+        issues.push(`${label}: affectedDimensions do not match excerpt text analysis`);
       }
     }
   }
@@ -242,6 +304,59 @@ export function validateLicenseSnapshot(
 
 export function snapshotIndexPath(dataDir = getDataDir()): string {
   return join(dataDir, LICENSE_SNAPSHOTS_DIR, LICENSE_SNAPSHOT_INDEX_FILE);
+}
+
+export function snapshotParagraphsPath(dataDir = getDataDir()): string {
+  return join(dataDir, LICENSE_SNAPSHOTS_DIR, LICENSE_SNAPSHOT_PARAGRAPHS_FILE);
+}
+
+export async function loadSnapshotParagraphs(
+  dataDir = getDataDir(),
+): Promise<LicenseSnapshotParagraphMap> {
+  let raw: string;
+  try {
+    raw = await readFile(snapshotParagraphsPath(dataDir), 'utf8');
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return {};
+    throw error;
+  }
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (error) {
+    snapshotError(`license snapshot paragraph sidecar is invalid JSON: ${String(error)}`);
+  }
+  const result = LicenseSnapshotParagraphsSchema.safeParse(parsed);
+  if (!result.success) {
+    snapshotError(
+      `license snapshot paragraph sidecar schema error: ${result.error.issues
+        .map((issue) => `${issue.path.join('.') || '(root)'}: ${issue.message}`)
+        .join('; ')}`,
+    );
+  }
+  return result.data.paragraphs;
+}
+
+export async function saveSnapshotParagraphs(
+  paragraphs: LicenseSnapshotParagraphMap,
+  dataDir = getDataDir(),
+): Promise<void> {
+  const sorted = Object.fromEntries(
+    Object.entries(paragraphs).sort(([a], [b]) => a.localeCompare(b)),
+  );
+  const result = LicenseSnapshotParagraphsSchema.safeParse({
+    schemaVersion: '1.0',
+    tool: 'fontledger-license-snapshot-paragraphs',
+    paragraphs: sorted,
+  });
+  if (!result.success) {
+    snapshotError(
+      `refusing to write invalid paragraph sidecar: ${result.error.issues
+        .map((issue) => `${issue.path.join('.') || '(root)'}: ${issue.message}`)
+        .join('; ')}`,
+    );
+  }
+  await writeJson(snapshotParagraphsPath(dataDir), result.data);
 }
 
 export async function loadLicenseSnapshots(dataDir = getDataDir()): Promise<LicenseSnapshotRecord[]> {
@@ -288,6 +403,7 @@ export async function saveLicenseSnapshots(
 export async function upsertLicenseSnapshot(
   snapshot: LicenseSnapshotRecord,
   dataDir = getDataDir(),
+  paragraphs?: LicenseSnapshotParagraphMap,
 ): Promise<{ added: boolean }> {
   const snapshots = await loadLicenseSnapshots(dataDir);
   const index = snapshots.findIndex((item) => item.id === snapshot.id);
@@ -295,6 +411,15 @@ export async function upsertLicenseSnapshot(
   if (added) snapshots.push(snapshot);
   else snapshots[index] = snapshot;
   await saveLicenseSnapshots(snapshots, dataDir);
+  if (paragraphs !== undefined) {
+    const existing = await loadSnapshotParagraphs(dataDir);
+    const prefix = `${snapshot.contentHash}:`;
+    for (const key of Object.keys(existing)) {
+      if (key.startsWith(prefix)) delete existing[key];
+    }
+    Object.assign(existing, paragraphs);
+    await saveSnapshotParagraphs(existing, dataDir);
+  }
   return { added };
 }
 
@@ -311,7 +436,7 @@ export async function captureSnapshotForEvidence(
   } catch {
     snapshotError(`evidence not found: ${evidenceId}`);
   }
-  if (!isPublicReviewUrl(evidence.sourceUrl)) {
+  if (!isPublicHttpsUrl(evidence.sourceUrl)) {
     snapshotError(`evidence ${evidenceId} has no public https sourceUrl`);
   }
   const fetched = await fetchText(evidence.sourceUrl);
@@ -327,7 +452,8 @@ export async function captureSnapshotForEvidence(
     retrievedAt: evidence.retrievedAt ?? fetched.fetchedAt,
     contentHash: fetched.sha256,
   });
-  const { added } = await upsertLicenseSnapshot(snapshot, dataDir);
+  const paragraphs = buildSnapshotParagraphs(snapshot, fetched.text);
+  const { added } = await upsertLicenseSnapshot(snapshot, dataDir, paragraphs);
   return { snapshot, added };
 }
 
@@ -372,6 +498,8 @@ export async function captureEvidenceSnapshots(options: {
   const concurrency = Math.max(1, Math.min(32, options.concurrency ?? 8));
   const pending = evidenceIds.slice();
   const result: BulkCaptureResult = { captured: 0, skipped: 0, failed: [], snapshots: [] };
+  const capturedParagraphs: LicenseSnapshotParagraphMap = {};
+  const refreshedHashes = new Set<string>();
 
   const worker = async (): Promise<void> => {
     for (;;) {
@@ -390,7 +518,7 @@ export async function captureEvidenceSnapshots(options: {
           result.snapshots.push(byHash.get(evidence.contentHash)!);
           continue;
         }
-        if (!isPublicReviewUrl(evidence.sourceUrl)) {
+        if (!isPublicHttpsUrl(evidence.sourceUrl)) {
           snapshotError(`evidence ${evidenceId} has no public https sourceUrl`);
         }
         const fetched = await fetchText(evidence.sourceUrl);
@@ -406,6 +534,8 @@ export async function captureEvidenceSnapshots(options: {
           retrievedAt: evidence.retrievedAt ?? fetched.fetchedAt,
           contentHash: fetched.sha256,
         });
+        Object.assign(capturedParagraphs, buildSnapshotParagraphs(snapshot, fetched.text));
+        refreshedHashes.add(snapshot.contentHash);
         collected.set(snapshot.id, snapshot);
         byHash.set(snapshot.contentHash, snapshot);
         result.captured += 1;
@@ -421,6 +551,13 @@ export async function captureEvidenceSnapshots(options: {
 
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
   await saveLicenseSnapshots([...collected.values()], dataDir);
+  const paragraphs = await loadSnapshotParagraphs(dataDir);
+  for (const key of Object.keys(paragraphs)) {
+    const hash = key.slice(0, 64);
+    if (refreshedHashes.has(hash)) delete paragraphs[key];
+  }
+  Object.assign(paragraphs, capturedParagraphs);
+  await saveSnapshotParagraphs(paragraphs, dataDir);
   return result;
 }
 
@@ -469,6 +606,16 @@ export async function licenseSnapshotCommand(args: string[]): Promise<number> {
   }
   if (subcommand === 'verify') {
     const snapshots = await loadLicenseSnapshots();
+    let paragraphs: LicenseSnapshotParagraphMap;
+    try {
+      paragraphs = await loadSnapshotParagraphs();
+    } catch (error) {
+      console.error(
+        `license-snapshot verify: ${error instanceof Error ? error.message : String(error)}`,
+      );
+      return 1;
+    }
+    const issues: string[] = [];
     let evidenceIds: Set<string> | undefined;
     let evidenceHashes: Set<string> | undefined;
     let evidenceById: Map<string, { contentHash?: string | null; sourceUrl?: string | null }> | undefined;
@@ -478,7 +625,22 @@ export async function licenseSnapshotCommand(args: string[]): Promise<number> {
       evidenceHashes = new Set();
       evidenceById = new Map();
       for (const entry of entries.filter((item) => item.isFile() && item.name.endsWith('.json'))) {
-        const evidence = await readJson<Evidence>(join(getDataDir(), 'evidence', entry.name));
+        let evidence: Evidence;
+        try {
+          evidence = await readJson<Evidence>(join(getDataDir(), 'evidence', entry.name));
+        } catch (error) {
+          issues.push(`evidence/${entry.name}: invalid JSON (${String(error)})`);
+          continue;
+        }
+        if (
+          !evidence ||
+          typeof evidence.id !== 'string' ||
+          typeof evidence.contentHash !== 'string' ||
+          typeof evidence.sourceUrl !== 'string'
+        ) {
+          issues.push(`evidence/${entry.name}: malformed evidence record`);
+          continue;
+        }
         evidenceIds.add(evidence.id);
         evidenceHashes.add(evidence.contentHash);
         evidenceById.set(evidence.id, {
@@ -486,10 +648,11 @@ export async function licenseSnapshotCommand(args: string[]): Promise<number> {
           sourceUrl: evidence.sourceUrl,
         });
       }
-    } catch {
-      // 无 evidence 目录时仍校验快照内部哈希
+    } catch (error) {
+      issues.push(
+        `evidence directory unavailable: ${error instanceof Error ? error.message : String(error)}`,
+      );
     }
-    const issues: string[] = [];
     const seen = new Set<string>();
     for (const snapshot of snapshots) {
       if (seen.has(snapshot.id)) issues.push(`${snapshot.id}: duplicate id`);
@@ -498,6 +661,7 @@ export async function licenseSnapshotCommand(args: string[]): Promise<number> {
         evidenceIds,
         evidenceHashes,
         evidenceById,
+        paragraphs,
       })) {
         issues.push(`${snapshot.id}: ${issue}`);
       }

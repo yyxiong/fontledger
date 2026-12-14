@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { metrics, normalize, validate } from './commands.js';
 import { applyCorrection, parseCorrectionIssue } from './correction.js';
+import { listReviewEvents } from './review-history.js';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
 import type { Candidate, Evidence } from './types.js';
 import { getDataDir, readJson, setDataDir, sha256, writeJson } from './util.js';
@@ -707,6 +708,15 @@ describe('applyCorrection', () => {
       ),
     });
     expect(repeat.status).toBe('duplicate');
+    const duplicateEvents = (await listReviewEvents()).filter(
+      (event) => event.summary === `Community correction #${repeat.issueNumber} closed as duplicate`,
+    );
+    expect(duplicateEvents).toHaveLength(1);
+    expect(duplicateEvents[0]).toMatchObject({
+      status: 'rejected',
+      origin: 'recorded',
+      source: 'community',
+    });
     const edited = await applyCorrection({
       issueFile: await writeIssue(
         issueBody({

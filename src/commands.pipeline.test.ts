@@ -1,4 +1,4 @@
-import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -535,6 +535,62 @@ describe('normalize A0 behavior', () => {
     const versions = await readCollection<{ id: string; evidenceIds: string[] }>('versions');
     expect(versions).toHaveLength(2);
     for (const version of versions) expect(version.evidenceIds).toHaveLength(1);
+  });
+
+  it('prunes stale generated review events during normalize while keeping recorded outcomes', async () => {
+    await seedCandidate();
+    await normalize();
+    const families = await readCollection<{ id: string }>('families');
+    const versions = await readCollection<{ id: string; evidenceIds: string[] }>('versions');
+    const reviewDir = join(temp, 'history', 'reviews');
+    const stale = {
+      id: `rev_${'a'.repeat(16)}`,
+      familyId: families[0].id,
+      versionId: 'ver_removed',
+      date: '2026-01-01T00:00:00.000Z',
+      source: 'upstream',
+      kind: 'version_record',
+      summary: 'Upstream version v0.0 recorded',
+      status: 'accepted',
+      evidenceIds: [versions[0].evidenceIds[0]],
+      issueUrl: null,
+      pullRequestUrl: null,
+      reviewer: null,
+      reason: null,
+      origin: 'generated',
+    };
+    const recorded = {
+      id: `rev_${'b'.repeat(16)}`,
+      familyId: families[0].id,
+      versionId: versions[0].id,
+      date: '2026-01-02T00:00:00.000Z',
+      source: 'community',
+      kind: 'correction',
+      summary: 'Community correction #9 rejected',
+      status: 'rejected',
+      evidenceIds: [],
+      issueUrl: 'https://github.com/yyxiong/fontledger/issues/9',
+      pullRequestUrl: null,
+      reviewer: null,
+      reason: 'not reproducible',
+      origin: 'recorded',
+    };
+    await writeJson(join(reviewDir, `${stale.id}.json`), stale);
+    await writeJson(join(reviewDir, `${recorded.id}.json`), recorded);
+    const malformedPath = join(reviewDir, 'rev_broken.json');
+    await writeFile(malformedPath, '{not json', 'utf8');
+
+    await normalize();
+    const names = (await readdir(reviewDir)).sort();
+    expect(names).not.toContain(`${stale.id}.json`);
+    expect(names).toContain(`${recorded.id}.json`);
+    expect(names).toContain('rev_broken.json');
+
+    await rm(malformedPath, { force: true });
+    const historyErrors = (await validate()).errors.filter((error) =>
+      error.includes('history/reviews'),
+    );
+    expect(historyErrors).toEqual([]);
   });
 });
 

@@ -491,6 +491,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
       warnings,
       reason: 'correction already recorded',
     };
+    await recordOutcome(duplicate);
     await appendResult(duplicate, options.reportPath);
     return duplicate;
   } catch {

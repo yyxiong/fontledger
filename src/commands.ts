@@ -17,8 +17,10 @@ import {
 import { applyLicenseDiffSummaries, readReviewQueue } from './license-diff.js';
 import {
   LICENSE_SNAPSHOT_INDEX_FILE,
+  LICENSE_SNAPSHOT_PARAGRAPHS_FILE,
   LICENSE_SNAPSHOTS_DIR,
   LicenseSnapshotIndexSchema,
+  LicenseSnapshotParagraphsSchema,
 } from './license-snapshot-schema.js';
 import { loadLicenseSnapshots, validateLicenseSnapshot } from './license-snapshots.js';
 import type {
@@ -51,6 +53,7 @@ import {
   REVIEW_HISTORY_DIR,
   buildReviewEvents,
   listReviewEvents,
+  reconcileReviewHistory,
   validateReviewEvent,
   type ReviewHistoryInput,
 } from './review-history.js';
@@ -185,9 +188,7 @@ async function loadReviewHistoryInput(partial: Partial<ReviewHistoryInput> = {})
 async function syncReviewHistory(partial: Partial<ReviewHistoryInput> = {}): Promise<ReviewEvent[]> {
   const input = await loadReviewHistoryInput(partial);
   const events = buildReviewEvents(input);
-  for (const event of events) {
-    await writeJson(join(getDataDir(), REVIEW_HISTORY_DIR, `${event.id}.json`), event);
-  }
+  await reconcileReviewHistory(events);
   return events;
 }
 
@@ -1616,6 +1617,45 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
         errors.push(`${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: ${String(error)}`);
       }
     }
+    let paragraphs: Record<string, string> | undefined;
+    const paragraphsPath = join(
+      getDataDir(),
+      LICENSE_SNAPSHOTS_DIR,
+      LICENSE_SNAPSHOT_PARAGRAPHS_FILE,
+    );
+    let paragraphsRaw: string | null = null;
+    try {
+      paragraphsRaw = await readFile(paragraphsPath, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_PARAGRAPHS_FILE}: ${String(error)}`);
+      }
+    }
+    if (paragraphsRaw !== null) {
+      let parsedParagraphs: unknown;
+      try {
+        parsedParagraphs = JSON.parse(paragraphsRaw);
+      } catch (error) {
+        errors.push(
+          `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_PARAGRAPHS_FILE}: invalid JSON (${String(error)})`,
+        );
+      }
+      if (parsedParagraphs !== undefined) {
+        if (stableStringify(parsedParagraphs) !== paragraphsRaw) {
+          errors.push(
+            `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_PARAGRAPHS_FILE}: not deterministic (run license-snapshot capture to rewrite)`,
+          );
+        }
+        const sidecarResult = parseWithSchema(LicenseSnapshotParagraphsSchema, parsedParagraphs);
+        if (!sidecarResult.success) {
+          errors.push(
+            `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_PARAGRAPHS_FILE}: schema error: ${sidecarResult.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+          );
+        } else {
+          paragraphs = (sidecarResult.data as { paragraphs: Record<string, string> }).paragraphs;
+        }
+      }
+    }
     if (raw !== null) {
       let parsed: unknown;
       try {
@@ -1651,6 +1691,7 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
               evidenceIds,
               evidenceHashes: evidenceHashSet,
               evidenceById,
+              paragraphs,
             })) {
               errors.push(
                 `${LICENSE_SNAPSHOTS_DIR}/${LICENSE_SNAPSHOT_INDEX_FILE}: ${snapshot.id}: ${issue}`,

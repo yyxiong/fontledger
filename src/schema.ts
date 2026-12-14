@@ -451,6 +451,7 @@ export const ReviewEventRecord = z.object({
   pullRequestUrl: z.string().regex(/^https:\/\/[^\s]+$/).nullable(),
   reviewer: z.string().min(1).nullable(),
   reason: z.string().min(1).nullable(),
+  origin: z.enum(['generated', 'recorded']).optional(),
 });
 
 export const HistoryMonitorSnapshotRecord = z.object({

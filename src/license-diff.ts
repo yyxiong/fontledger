@@ -16,11 +16,11 @@ import {
   LicenseDiffReportSchema,
   LicenseDiffReviewQueueItemSchema,
   LicenseDiffReviewQueueSchema,
-  type LicenseChangeTypeValue,
   type LicenseDiffReport,
   type LicenseDiffReviewQueueItem,
 } from './license-diff-schema.js';
 import type { Candidate, Conflict, Evidence, Source } from './types.js';
+import { isPublicHttpsUrl } from './public-url.js';
 import { getDataDir, readJson, safeFetchText, sha256, writeJson } from './util.js';
 
 export class LicenseDiffInputError extends Error {
@@ -78,20 +78,12 @@ function buildLoadedInput(
   };
 }
 
-function isHttpsUrl(value: string): boolean {
-  try {
-    const url = new URL(value);
-    return url.protocol === 'https:';
-  } catch {
-    return false;
-  }
-}
-
 export async function loadLicenseInputFromSpec(
   spec: string,
-  options: { fetchText?: FetchTextFn } = {},
+  options: { fetchText?: FetchTextFn; dataDir?: string } = {},
 ): Promise<LoadedLicenseInput> {
   const fetchText = options.fetchText ?? defaultFetchText;
+  const dataDir = options.dataDir ?? getDataDir();
   const value = spec.trim();
   if (!value) inputError('license input must not be empty');
 
@@ -100,11 +92,11 @@ export async function loadLicenseInputFromSpec(
     if (!/^ev_[A-Za-z0-9]+$/.test(evidenceId)) inputError(`invalid evidence id: ${evidenceId}`);
     let evidence: Evidence;
     try {
-      evidence = await readJson<Evidence>(join(getDataDir(), 'evidence', `${evidenceId}.json`));
+      evidence = await readJson<Evidence>(join(dataDir, 'evidence', `${evidenceId}.json`));
     } catch {
       inputError(`evidence not found: ${evidenceId}`);
     }
-    if (!isHttpsUrl(evidence.sourceUrl)) inputError(`evidence ${evidenceId} has no https source URL`);
+    if (!isPublicHttpsUrl(evidence.sourceUrl)) inputError(`evidence ${evidenceId} has no public https source URL`);
     const fetched = await fetchText(evidence.sourceUrl);
     const warnings: string[] = [];
     if (fetched.sha256 !== evidence.contentHash) {
@@ -128,8 +120,8 @@ export async function loadLicenseInputFromSpec(
     );
   }
 
-  if (/^https:\/\//i.test(value)) {
-    if (!isHttpsUrl(value)) inputError(`refusing non-https URL: ${value}`);
+  if (/^https?:\/\//i.test(value)) {
+    if (!isPublicHttpsUrl(value)) inputError(`refusing non-public URL: ${value}`);
     const fetched = await fetchText(value);
     let label = 'license';
     try {
@@ -301,8 +293,8 @@ export async function diffLicenseSpecs(
 ): Promise<LicenseDiffResult> {
   const dataDir = options.dataDir ?? getDataDir();
   const [before, after] = await Promise.all([
-    loadLicenseInputFromSpec(beforeSpec, { fetchText: options.fetchText }),
-    loadLicenseInputFromSpec(afterSpec, { fetchText: options.fetchText }),
+    loadLicenseInputFromSpec(beforeSpec, { fetchText: options.fetchText, dataDir }),
+    loadLicenseInputFromSpec(afterSpec, { fetchText: options.fetchText, dataDir }),
   ]);
   const warnings = [...before.warnings, ...after.warnings];
   let source: ReportSourceMeta | null = null;
@@ -339,7 +331,7 @@ export async function diffLicenseSource(
   if (!historyUrl) {
     inputError(`source ${sourceId} has no licenseHistory URL to diff against`);
   }
-  if (!isHttpsUrl(historyUrl) || !isHttpsUrl(source.licenseUrl)) {
+  if (!isPublicHttpsUrl(historyUrl) || !isPublicHttpsUrl(source.licenseUrl)) {
     inputError(`source ${sourceId} license URLs must use https`);
   }
   const [beforeFetched, afterFetched] = await Promise.all([
@@ -456,19 +448,18 @@ export function buildReviewQueueItem(
   const familyId = options.familyId ?? report.source?.familyId ?? conflictRef?.familyId ?? null;
   const familyName = options.familyName ?? report.source?.familyName ?? conflictRef?.familyName ?? null;
   const versionId = options.versionId ?? report.source?.versionId ?? conflictRef?.versionId ?? null;
-  const afterUrl = report.after.url;
-  const beforeUrl = report.before.url;
-  const publicUrl = afterUrl ?? beforeUrl;
+  const afterUrl = isPublicHttpsUrl(report.after.url) ? report.after.url : null;
+  const beforeUrl = isPublicHttpsUrl(report.before.url) ? report.before.url : null;
 
   let correctionDraft: LicenseDiffReviewQueueItem['correctionDraft'] = null;
-  if (familyId && publicUrl) {
+  if (familyId && afterUrl) {
     const expectedText = `License texts differ: ${report.summary.changedClauses} changed clause(s) (types: ${report.changeTypes.join(', ')}); affected dimensions: ${report.affectedDimensions.join(', ') || 'none'}. Review required; text changes only, no legal conclusion.`;
     correctionDraft = {
       correctionType: 'license_text',
       familyId,
       versionId,
-      currentEvidenceUrl: publicUrl,
-      sourceUrl: publicUrl,
+      currentEvidenceUrl: beforeUrl,
+      sourceUrl: afterUrl,
       expectedSha256: report.after.contentHash,
       expectedText: expectedText.slice(0, 4000),
       conflictType: conflictRef?.type ?? null,
@@ -831,9 +822,14 @@ export async function runLicenseDiffBacktest(options: {
         `substantiveChanges: expected ${expected.substantive}, got ${report.summary.substantiveChanges}`,
       );
     }
-    for (const type of expected.changeTypes ?? []) {
-      if (!report.changeTypes.includes(type as LicenseChangeTypeValue)) {
-        errors.push(`missing changeType ${type}`);
+    if (expected.changeTypes) {
+      const expectedTypes = new Set<string>(expected.changeTypes);
+      const actualTypes = new Set<string>(report.changeTypes);
+      for (const type of expectedTypes) {
+        if (!actualTypes.has(type)) errors.push(`missing changeType ${type}`);
+      }
+      for (const type of actualTypes) {
+        if (!expectedTypes.has(type)) errors.push(`unexpected changeType ${type}`);
       }
     }
     let hasUnexpectedDimension = false;

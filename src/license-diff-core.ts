@@ -1130,10 +1130,12 @@ export function diffLicenseTexts(beforeRaw: string, afterRaw: string): LicenseTe
     changedClauses: changes.length,
   };
 
-  const changeTypes = sortChangeTypes([
-    ...(licenseReplaced ? (['license_replaced'] as ChangeType[]) : []),
-    ...changes.flatMap((change) => change.changeTypes),
-  ]);
+  // 整体许可证被替换时只报告 license_replaced，避免两个不同许可证的句子级分类互相矛盾。
+  const changeTypes = sortChangeTypes(
+    licenseReplaced
+      ? (['license_replaced'] as ChangeType[])
+      : changes.flatMap((change) => change.changeTypes),
+  );
   const affectedDimensions = sortDimensions([
     ...(licenseReplaced ? ALL_DIMENSIONS : []),
     ...changes.flatMap((change) => change.affectedDimensions),

@@ -7,6 +7,7 @@ const NonNegativeInt = z.number().int().nonnegative();
 
 export const LICENSE_SNAPSHOTS_DIR = 'license-snapshots';
 export const LICENSE_SNAPSHOT_INDEX_FILE = 'index.json';
+export const LICENSE_SNAPSHOT_PARAGRAPHS_FILE = 'paragraphs.json';
 export const LICENSE_SNAPSHOT_MAX_CLAUSES = 5;
 export const LICENSE_SNAPSHOT_CLAUSE_MAX_CHARS = 300;
 
@@ -56,6 +57,14 @@ export const LicenseSnapshotSchema = z.object({
 });
 
 export const LicenseSnapshotIndexSchema = z.array(LicenseSnapshotSchema);
+
+export const LicenseSnapshotParagraphsSchema = z.object({
+  schemaVersion: z.literal('1.0'),
+  tool: z.literal('fontledger-license-snapshot-paragraphs'),
+  paragraphs: z.record(z.string().regex(/^[a-f0-9]{64}:p-\d{2,3}$/), z.string().min(1)),
+});
+
+export type LicenseSnapshotParagraphMap = z.infer<typeof LicenseSnapshotParagraphsSchema>['paragraphs'];
 
 export type LicenseSnapshotClauseFacts = z.infer<typeof LicenseSnapshotClauseFactsSchema>;
 export type LicenseSnapshotClause = z.infer<typeof LicenseSnapshotClauseSchema>;
