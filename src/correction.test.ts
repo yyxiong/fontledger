@@ -158,6 +158,58 @@ describe('parseCorrectionIssue', () => {
       ).conflictType,
     ).toBe('file_level');
   });
+
+  it('normalizes empty responses, wrappers and webhook authors', () => {
+    const parsed = parseCorrectionIssue(
+      issuePayload(
+        issueBody({
+          versionId: '_No response_',
+          currentEvidenceUrl: `\`${OLD_URL}\``,
+          source: `<${NEW_URL}>`,
+          sourceSha: 'A'.repeat(64),
+          conflictType: '_No response_',
+          conflictNote: '_No response_',
+        }),
+      ),
+    );
+    expect(parsed.versionId).toBeNull();
+    expect(parsed.currentEvidenceUrl).toBe(OLD_URL);
+    expect(parsed.sourceUrl).toBe(NEW_URL);
+    expect(parsed.expectedSha256).toBe('a'.repeat(64));
+    expect(parsed.conflictType).toBeNull();
+    expect(parsed.conflictNote).toBeNull();
+
+    const webhook = {
+      ...issuePayload(issueBody()),
+      author: undefined,
+      user: { login: 'bob' },
+    };
+    expect(parseCorrectionIssue(webhook).submittedBy).toBe('bob');
+  });
+
+  it('rejects oversized body, expected text, conflict note and URL', () => {
+    expect(() =>
+      parseCorrectionIssue(issuePayload(`${issueBody()}\n${'x'.repeat(65 * 1024)}`)),
+    ).toThrow(/too large/);
+    expect(() =>
+      parseCorrectionIssue(issuePayload(issueBody({ expected: 'x'.repeat(4001) }))),
+    ).toThrow(/too long/);
+    expect(() =>
+      parseCorrectionIssue(
+        issuePayload(
+          issueBody({
+            conflictType: 'Sources disagree',
+            conflictNote: 'x'.repeat(501),
+          }),
+        ),
+      ),
+    ).toThrow(/too long/);
+    expect(() =>
+      parseCorrectionIssue(
+        issuePayload(issueBody({ source: `https://example.com/${'a'.repeat(2048)}` })),
+      ),
+    ).toThrow(/too long/);
+  });
 });
 
 describe('applyCorrection', () => {
@@ -367,6 +419,11 @@ describe('applyCorrection', () => {
     const result = await applyCorrection({ issueFile });
     expect(result.status).toBe('rejected');
     expect(result.reason).toMatch(/SHA256 mismatch/);
+    expect(await candidateEvidenceIds()).toEqual([OLD_ID]);
+    await expect(readdir(join(temp, 'corrections'))).rejects.toThrow();
+    await expect(
+      readFile(join(temp, 'evidence', `ev_${NEW_HASH.slice(0, 24)}.json`), 'utf8'),
+    ).rejects.toThrow();
   });
 
   it('rejects non-text content types', async () => {
