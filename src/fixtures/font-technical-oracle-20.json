@@ -1,0 +1,2189 @@
+{
+  "generatedWith": "fontTools (temporary venv)",
+  "files": [
+    {
+      "id": "file_735957e9a82cc0c7",
+      "filename": "NotoSansHebrew[wdth,wght].ttf",
+      "format": "ttf",
+      "sha256": "7ef36a2c3593758cdb622e1bdef4f84523e92fbc3ccc667438dd80ff54c2de88",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 470,
+        "xHeight": 536,
+        "capHeight": 714,
+        "ascender": 1068,
+        "descender": -292,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "ccmp",
+          "dlig",
+          "kern",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn"
+        ],
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 62.5,
+            "default": 100,
+            "max": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 100,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black",
+            "coordinates": {
+              "wght": 900,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "ExtraBold",
+            "coordinates": {
+              "wght": 800,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Thin",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_c8f7d3198c429fa5",
+      "filename": "SourceCodePro-Italic[wght].ttf",
+      "format": "ttf",
+      "sha256": "6db77d25aa7b30eff449305b5c998e475694c74d398421127ea5a60f536413cd",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1271,
+        "xHeight": 478,
+        "capHeight": 660,
+        "ascender": 984,
+        "descender": -273,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "BASE",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv06",
+          "cv12",
+          "cv14",
+          "cv15",
+          "cv16",
+          "cv17",
+          "dnom",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "salt",
+          "sinf",
+          "size",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss05",
+          "ss06",
+          "ss07",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "default": 200,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black Italic",
+            "coordinates": {
+              "wght": 900
+            }
+          },
+          {
+            "name": "Bold Italic",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold Italic",
+            "coordinates": {
+              "wght": 800
+            }
+          },
+          {
+            "name": "ExtraLight Italic",
+            "coordinates": {
+              "wght": 200
+            }
+          },
+          {
+            "name": "Italic",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "Light Italic",
+            "coordinates": {
+              "wght": 300
+            }
+          },
+          {
+            "name": "Medium Italic",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "SemiBold Italic",
+            "coordinates": {
+              "wght": 600
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_a6c924ad573703c3",
+      "filename": "JetBrainsMono[wght].ttf",
+      "format": "ttf",
+      "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1179,
+        "xHeight": 550,
+        "capHeight": 730,
+        "ascender": 1020,
+        "descender": -300,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "frac",
+          "locl",
+          "mark",
+          "ordn",
+          "sinf",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 800
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold",
+            "coordinates": {
+              "wght": 800
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "wght": 200
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "Thin",
+            "coordinates": {
+              "wght": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_14d790ffe1f6485b",
+      "filename": "JetBrainsMono-Italic[wght].ttf",
+      "format": "ttf",
+      "sha256": "85ae2a5cd3f56baf1ce1c21a851322c58e3d8fbe8e8ad4a4d090a820dd7fe558",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1179,
+        "xHeight": 550,
+        "capHeight": 730,
+        "ascender": 1020,
+        "descender": -300,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "frac",
+          "locl",
+          "mark",
+          "ordn",
+          "sinf",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 800
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Bold Italic",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold Italic",
+            "coordinates": {
+              "wght": 800
+            }
+          },
+          {
+            "name": "ExtraLight Italic",
+            "coordinates": {
+              "wght": 200
+            }
+          },
+          {
+            "name": "Italic",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "Light Italic",
+            "coordinates": {
+              "wght": 300
+            }
+          },
+          {
+            "name": "Medium Italic",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "Thin Italic",
+            "coordinates": {
+              "wght": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_2491a12a6edb0b97",
+      "filename": "SourceCodePro[wght].ttf",
+      "format": "ttf",
+      "sha256": "b400fc584e10aff25d0e775ce181b4fc1c5ea1b5dc37b81aeb2084375b945790",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1568,
+        "xHeight": 478,
+        "capHeight": 660,
+        "ascender": 984,
+        "descender": -273,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "BASE",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "case",
+          "ccmp",
+          "cv01",
+          "cv02",
+          "cv04",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv14",
+          "cv15",
+          "cv16",
+          "cv17",
+          "dnom",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "salt",
+          "sinf",
+          "size",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "default": 200,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black",
+            "coordinates": {
+              "wght": 900
+            }
+          },
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold",
+            "coordinates": {
+              "wght": 800
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "wght": 200
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_b80ec359611cbbcf",
+      "filename": "NotoSansThai[wdth,wght].ttf",
+      "format": "ttf",
+      "sha256": "5a1c559bb539583c8a1fd99d1c5b9491e5e14478c9cd2bd0970d5c3096cc9ef8",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 467,
+        "xHeight": 556,
+        "capHeight": 714,
+        "ascender": 1061,
+        "descender": -450,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "ccmp",
+          "dist",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "ss01"
+        ],
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 62.5,
+            "default": 100,
+            "max": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black",
+            "coordinates": {
+              "wght": 900,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "ExtraBold",
+            "coordinates": {
+              "wght": 800,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Thin",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_825644f938cbb17b",
+      "filename": "FiraCode[wght].ttf",
+      "format": "ttf",
+      "sha256": "9335b082b3c7850d98a64b584f3417f65355f3471278bb5eeb8c6c0e8657aeeb",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 2000,
+        "glyphCount": 1857,
+        "xHeight": 1050,
+        "capHeight": 1374,
+        "ascender": 1980,
+        "descender": -644,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "cpsp",
+          "dnom",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "default": 300,
+            "max": 700
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "Retina",
+            "coordinates": {
+              "wght": 450
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_aabb601b02857bf7",
+      "filename": "PlayfairDisplay-Italic[wght].ttf",
+      "format": "ttf",
+      "sha256": "a5e26dc5e2e77fb2803a0bf02fd4f81ee136ec8dea863ccdb0c59a263b21378b",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1101,
+        "xHeight": 514,
+        "capHeight": 708,
+        "ascender": 1082,
+        "descender": -251,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "c2sc",
+          "calt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "rlig",
+          "sinf",
+          "smcp",
+          "subs",
+          "sups"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "default": 400,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black Italic",
+            "coordinates": {
+              "wght": 900
+            }
+          },
+          {
+            "name": "Bold Italic",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold Italic",
+            "coordinates": {
+              "wght": 800
+            }
+          },
+          {
+            "name": "Italic",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "Medium Italic",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "SemiBold Italic",
+            "coordinates": {
+              "wght": 600
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_537a53ff302308ef",
+      "filename": "PlayfairDisplay[wght].ttf",
+      "format": "ttf",
+      "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1103,
+        "xHeight": 514,
+        "capHeight": 708,
+        "ascender": 1082,
+        "descender": -251,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "c2sc",
+          "calt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "rlig",
+          "sinf",
+          "smcp",
+          "subs",
+          "sups"
+        ],
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "default": 400,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black",
+            "coordinates": {
+              "wght": 900
+            }
+          },
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold",
+            "coordinates": {
+              "wght": 800
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_515e5b2de7571535",
+      "filename": "Ubuntu-Bold.ttf",
+      "format": "ttf",
+      "sha256": "679b5c1e09cab3156bb8ef529735f9382bf31ca7ac737382ab959297f8d82ad4",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1264,
+        "xHeight": 526,
+        "capHeight": 693,
+        "ascender": 932,
+        "descender": -189,
+        "lineGap": 28,
+        "fsType": 0,
+        "tables": [
+          "DSIG",
+          "GPOS",
+          "GSUB",
+          "LTSH",
+          "OS/2",
+          "VDMX",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "hdmx",
+          "head",
+          "hhea",
+          "hmtx",
+          "kern",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "case",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "subs",
+          "sups",
+          "tnum"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_c1259b9b9899a01a",
+      "filename": "MaterialIconsSharp-Regular.otf",
+      "format": "otf",
+      "sha256": "095a95043a8574c90770ecdc0af53f8b8b5043a816320107e55e2d237d8ff9de",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 512,
+        "glyphCount": 2188,
+        "xHeight": 0,
+        "capHeight": 0,
+        "ascender": 512,
+        "descender": 0,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "CFF ",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "rlig"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_758c492381fb4632",
+      "filename": "MaterialIconsOutlined-Regular.otf",
+      "format": "otf",
+      "sha256": "b63fa9edd75e3c20328e04ad31dcc38ce76411f3f9ea1a1ff87f49e5ba874b05",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 512,
+        "glyphCount": 2183,
+        "xHeight": 0,
+        "capHeight": 0,
+        "ascender": 512,
+        "descender": 0,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "CFF ",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "rlig"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_fd237bc927f0bedb",
+      "filename": "MaterialIconsRound-Regular.otf",
+      "format": "otf",
+      "sha256": "bad85e5454b6288104ce03806c37323bcd8f145e3094e727860173ac8c91062e",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 512,
+        "glyphCount": 2188,
+        "xHeight": 0,
+        "capHeight": 0,
+        "ascender": 512,
+        "descender": 0,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "CFF ",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "rlig"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_607ddae47ee7e6c6",
+      "filename": "MaterialIconsTwoTone-Regular.otf",
+      "format": "otf",
+      "sha256": "03ccf13774af5b5cbbad641dfa33038d4e9f4b7979eedc2c0a15f06bf9eb33cd",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 512,
+        "glyphCount": 5011,
+        "xHeight": 0,
+        "capHeight": 0,
+        "ascender": 512,
+        "descender": 0,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "CFF ",
+          "COLR",
+          "CPAL",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "rlig"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_a87b19a3b00d9fd3",
+      "filename": "Inter-Regular.woff2",
+      "format": "woff2",
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 2048,
+        "glyphCount": 2937,
+        "xHeight": 1118,
+        "capHeight": 1490,
+        "ascender": 1984,
+        "descender": -494,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_6eb00b1b51f6596a",
+      "filename": "Inter-Black.woff2",
+      "format": "woff2",
+      "sha256": "12ed0eed6749099b46c7b2e8198dc30c2d7e0f2a4e5fb1d12f0b6ae2c4f33cc4",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 2048,
+        "glyphCount": 2937,
+        "xHeight": 1118,
+        "capHeight": 1490,
+        "ascender": 1984,
+        "descender": -494,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "axes": [],
+        "namedInstances": []
+      }
+    },
+    {
+      "id": "file_61ecca8ac15deafb",
+      "filename": "IBM Plex Sans Var-Roman.woff2",
+      "format": "woff2",
+      "sha256": "2bca9a6879201c0ced8c83adb1160a19052594b172fbfe1c6337d6ab9cdf9039",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1082,
+        "xHeight": 516,
+        "capHeight": 698,
+        "ascender": 1025,
+        "descender": -275,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "cvar",
+          "cvt ",
+          "fpgm",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "ccmp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "numr",
+          "onum",
+          "ordn",
+          "rvrn",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 85,
+            "default": 100,
+            "max": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 700
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Bold Condensed",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Condensed",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "ExtraLight Condensed",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Light Condensed",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Medium Condensed",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold Condensed",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Text",
+            "coordinates": {
+              "wght": 450,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Text Condensed",
+            "coordinates": {
+              "wght": 450,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Thin",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Thin Condensed",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 85
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_0f9d803d04f6ebba",
+      "filename": "InterVariable.woff2",
+      "format": "woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 2048,
+        "glyphCount": 2937,
+        "xHeight": 1118,
+        "capHeight": 1490,
+        "ascender": 1984,
+        "descender": -494,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "cv01",
+          "cv02",
+          "cv03",
+          "cv04",
+          "cv05",
+          "cv06",
+          "cv07",
+          "cv08",
+          "cv09",
+          "cv10",
+          "cv11",
+          "cv12",
+          "cv13",
+          "cv14",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "default": 14,
+            "max": 32
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 900
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Black",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 900
+            }
+          },
+          {
+            "name": "Bold",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 700
+            }
+          },
+          {
+            "name": "ExtraBold",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 800
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 200
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 300
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 500
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 400
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 600
+            }
+          },
+          {
+            "name": "Thin",
+            "coordinates": {
+              "opsz": 14,
+              "wght": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_76821305e2e280ac",
+      "filename": "IBM Plex Sans Var-Roman.woff",
+      "format": "woff",
+      "sha256": "73144a239aacaff020b398e5452d7b90947576fb70d320437e1e38db7bbf84bc",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1082,
+        "xHeight": 516,
+        "capHeight": 698,
+        "ascender": 1025,
+        "descender": -275,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "cvar",
+          "cvt ",
+          "fpgm",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "ccmp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "numr",
+          "onum",
+          "ordn",
+          "rvrn",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 85,
+            "default": 100,
+            "max": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 700
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Bold",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Bold Condensed",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Condensed",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "ExtraLight",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "ExtraLight Condensed",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Light",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Light Condensed",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Medium",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Medium Condensed",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Regular",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold Condensed",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Text",
+            "coordinates": {
+              "wght": 450,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Text Condensed",
+            "coordinates": {
+              "wght": 450,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Thin",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Thin Condensed",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 85
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "file_78a8349e1f3e58e7",
+      "filename": "IBM Plex Sans Var-Italic.woff",
+      "format": "woff",
+      "sha256": "a9367ca65e6616fac94f7a2c8a8dbdb446da4e07fa062efed134db2c8aec15ed",
+      "oracle": {
+        "status": "parsed",
+        "unitsPerEm": 1000,
+        "glyphCount": 1074,
+        "xHeight": 516,
+        "capHeight": 698,
+        "ascender": 1025,
+        "descender": -275,
+        "lineGap": 0,
+        "fsType": 0,
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "MVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "cvar",
+          "cvt ",
+          "fpgm",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "features": [
+          "aalt",
+          "ccmp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "numr",
+          "onum",
+          "ordn",
+          "rvrn",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 85,
+            "default": 100,
+            "max": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "default": 400,
+            "max": 700
+          }
+        ],
+        "namedInstances": [
+          {
+            "name": "Bold Condensed Italic",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Bold Italic",
+            "coordinates": {
+              "wght": 700,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Condensed Italic",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "ExtraLight Condensed Italic",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "ExtraLight Italic",
+            "coordinates": {
+              "wght": 200,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Italic",
+            "coordinates": {
+              "wght": 400,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Light Condensed Italic",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Light Italic",
+            "coordinates": {
+              "wght": 300,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Medium Condensed Italic",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Medium Italic",
+            "coordinates": {
+              "wght": 500,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "SemiBold Condensed Italic",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "SemiBold Italic",
+            "coordinates": {
+              "wght": 600,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Text Condensed Italic",
+            "coordinates": {
+              "wght": 450,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Text Italic",
+            "coordinates": {
+              "wght": 450,
+              "wdth": 100
+            }
+          },
+          {
+            "name": "Thin Condensed Italic",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 85
+            }
+          },
+          {
+            "name": "Thin Italic",
+            "coordinates": {
+              "wght": 100,
+              "wdth": 100
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -9,7 +9,8 @@ declare module 'fontkit' {
   }
 
   export function openSync(path: string): Font;
+  export function create(buffer: Uint8Array | Buffer): Font;
 
-  const fontkit: { openSync: typeof openSync };
+  const fontkit: { openSync: typeof openSync; create: typeof create };
   export default fontkit;
 }

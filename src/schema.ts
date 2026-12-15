@@ -203,6 +203,78 @@ export const FontVersionRecord = z.object({
   createdAt: z.string().min(1),
 });
 
+export const FontTechnicalAxis = z.object({
+  tag: z.string().min(1),
+  min: z.number().finite(),
+  default: z.number().finite(),
+  max: z.number().finite(),
+});
+
+export const FontTechnicalNamedInstance = z.object({
+  name: z.string().min(1),
+  coordinates: z.record(z.string(), z.number().finite()),
+});
+
+export const FontTechnicalProfile = z
+  .object({
+    schemaVersion: z.literal(1),
+    parser: z.string().min(1),
+    status: z.enum(['parsed', 'failed']),
+    unitsPerEm: z.number().int().positive().nullable(),
+    glyphCount: z.number().int().nonnegative().nullable(),
+    xHeight: z.number().finite().nullable(),
+    capHeight: z.number().finite().nullable(),
+    ascender: z.number().finite().nullable(),
+    descender: z.number().finite().nullable(),
+    lineGap: z.number().finite().nullable(),
+    fsType: z.number().int().min(0).max(0xffff).nullable(),
+    tables: z.array(z.string()).nullable(),
+    features: z.array(z.string()).nullable(),
+    axes: z.array(FontTechnicalAxis).nullable(),
+    namedInstances: z.array(FontTechnicalNamedInstance).nullable(),
+    error: z.string().min(1).nullable(),
+  })
+  .superRefine((value, ctx) => {
+    if (value.status === 'failed') {
+      if (!value.error) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['error'],
+          message: 'failed technical profile requires error',
+        });
+      }
+      const nullFields = [
+        'unitsPerEm',
+        'glyphCount',
+        'xHeight',
+        'capHeight',
+        'ascender',
+        'descender',
+        'lineGap',
+        'fsType',
+        'tables',
+        'features',
+        'axes',
+        'namedInstances',
+      ] as const;
+      for (const field of nullFields) {
+        if (value[field] !== null) {
+          ctx.addIssue({
+            code: 'custom',
+            path: [field],
+            message: `failed technical profile requires ${field} to be null`,
+          });
+        }
+      }
+    } else if (value.error !== null) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['error'],
+        message: 'parsed technical profile requires error to be null',
+      });
+    }
+  });
+
 export const FontFileRecord = z.object({
   id: z.string().min(1),
   fontVersionId: z.string().min(1),
@@ -211,6 +283,7 @@ export const FontFileRecord = z.object({
   sourceUrl: z.string().optional(),
   sha256: z.string().regex(/^[a-f0-9]{64}$/).nullable(),
   fileSize: z.number().int().nonnegative().nullable(),
+  technical: FontTechnicalProfile,
 });
 
 export const LicenseRecord = z.object({

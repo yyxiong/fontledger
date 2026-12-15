@@ -5,5 +5,141 @@
   "format": "ttf",
   "id": "file_2491a12a6edb0b97",
   "sha256": "b400fc584e10aff25d0e775ce181b4fc1c5ea1b5dc37b81aeb2084375b945790",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/SourceCodePro%5Bwght%5D.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/SourceCodePro%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 984,
+    "axes": [
+      {
+        "default": 200,
+        "max": 900,
+        "min": 200,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 660,
+    "descender": -273,
+    "error": null,
+    "features": [
+      "case",
+      "ccmp",
+      "cv01",
+      "cv02",
+      "cv04",
+      "cv06",
+      "cv07",
+      "cv08",
+      "cv09",
+      "cv10",
+      "cv11",
+      "cv12",
+      "cv14",
+      "cv15",
+      "cv16",
+      "cv17",
+      "dnom",
+      "frac",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "salt",
+      "sinf",
+      "size",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "ss06",
+      "ss07",
+      "subs",
+      "sups",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1568,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "BASE",
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 478
+  }
 }

@@ -5,5 +5,52 @@
   "format": "ttf",
   "id": "file_e0ca185e514ec4dd",
   "sha256": "b61aa17e05c027cb8ce3768516795ef92a3363f8f537f385797dba7045bc453c",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwwenkaimonotc/LXGWWenKaiMonoTC-Light.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwwenkaimonotc/LXGWWenKaiMonoTC-Light.ttf",
+  "technical": {
+    "ascender": 928,
+    "axes": [],
+    "capHeight": 695,
+    "descender": -241,
+    "error": null,
+    "features": [
+      "afrc",
+      "calt",
+      "dlig",
+      "frac",
+      "liga",
+      "salt",
+      "subs",
+      "sups",
+      "vert"
+    ],
+    "fsType": 0,
+    "glyphCount": 22495,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "BASE",
+      "GDEF",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "meta",
+      "name",
+      "post",
+      "prep",
+      "vhea",
+      "vmtx"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 468
+  }
 }

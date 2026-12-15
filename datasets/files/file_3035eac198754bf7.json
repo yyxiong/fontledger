@@ -5,5 +5,135 @@
   "format": "ttf",
   "id": "file_3035eac198754bf7",
   "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/Montserrat%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 968,
+    "axes": [
+      {
+        "default": 100,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 700,
+    "descender": -251,
+    "error": null,
+    "features": [
+      "aalt",
+      "c2sc",
+      "case",
+      "ccmp",
+      "dlig",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "rvrn",
+      "sinf",
+      "smcp",
+      "ss01",
+      "subs",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 2747,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "cvar",
+      "cvt ",
+      "fpgm",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 517
+  }
 }

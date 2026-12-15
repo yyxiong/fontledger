@@ -5,5 +5,116 @@
   "format": "otf",
   "id": "file_9aaad72702493b30",
   "sha256": "d13ed01ec8aa45d6178999b648e96fb92150683e9f8e2a581f2acf208dcbe44b",
-  "sourceUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/Variable/OTF/Subset/NotoSansSC-VF.otf"
+  "sourceUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/Variable/OTF/Subset/NotoSansSC-VF.otf",
+  "technical": {
+    "ascender": 1160,
+    "axes": [
+      {
+        "default": 100,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 733,
+    "descender": -288,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dlig",
+      "fwid",
+      "halt",
+      "hist",
+      "hwid",
+      "kern",
+      "liga",
+      "locl",
+      "mark",
+      "palt",
+      "pwid",
+      "ruby",
+      "vert",
+      "vhal",
+      "vkrn",
+      "vpal",
+      "vrt2"
+    ],
+    "fsType": 0,
+    "glyphCount": 31036,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 350
+        },
+        "name": "DemiLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "BASE",
+      "CFF2",
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "VORG",
+      "VVAR",
+      "avar",
+      "cmap",
+      "fvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post",
+      "vhea",
+      "vmtx"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 543
+  }
 }

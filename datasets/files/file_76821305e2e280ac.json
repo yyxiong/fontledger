@@ -5,5 +5,199 @@
   "format": "woff",
   "id": "file_76821305e2e280ac",
   "sha256": "73144a239aacaff020b398e5452d7b90947576fb70d320437e1e38db7bbf84bc",
-  "sourceUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-variable/fonts/complete/woff/IBM%20Plex%20Sans%20Var-Roman.woff"
+  "sourceUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-variable/fonts/complete/woff/IBM%20Plex%20Sans%20Var-Roman.woff",
+  "technical": {
+    "ascender": 1025,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 85,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 700,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 698,
+    "descender": -275,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "numr",
+      "onum",
+      "ordn",
+      "rvrn",
+      "salt",
+      "sinf",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "ss06",
+      "subs",
+      "sups",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1082,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 700
+        },
+        "name": "Bold Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 400
+        },
+        "name": "Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 200
+        },
+        "name": "ExtraLight Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 300
+        },
+        "name": "Light Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 500
+        },
+        "name": "Medium Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 600
+        },
+        "name": "SemiBold Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 450
+        },
+        "name": "Text"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 450
+        },
+        "name": "Text Condensed"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 100
+        },
+        "name": "Thin"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 100
+        },
+        "name": "Thin Condensed"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "cvar",
+      "cvt ",
+      "fpgm",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 516
+  }
 }

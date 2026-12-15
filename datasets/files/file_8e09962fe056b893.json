@@ -5,5 +5,38 @@
   "format": "ttf",
   "id": "file_8e09962fe056b893",
   "sha256": "cab396b91a5b7c0b4005a35891180d06e6751f5ac261fe680aec65c1ae209033",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/liujianmaocao/LiuJianMaoCao-Regular.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/liujianmaocao/LiuJianMaoCao-Regular.ttf",
+  "technical": {
+    "ascender": 880,
+    "axes": [],
+    "capHeight": 600,
+    "descender": -120,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 7018,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 420
+  }
 }

@@ -5,5 +5,155 @@
   "format": "ttf",
   "id": "file_5ee1b8b8fb7e1554",
   "sha256": "fe269381e992f32e135801740998544d6235061e37c93ec067ad2be3edd5b17b",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OpenSans-Italic%5Bwdth%2Cwght%5D.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OpenSans-Italic%5Bwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 2189,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 75,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 800,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1462,
+    "descender": -600,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dnom",
+      "frac",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "salt",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1162,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 700
+        },
+        "name": "Condensed Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 800
+        },
+        "name": "Condensed ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 400
+        },
+        "name": "Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 300
+        },
+        "name": "Condensed Light Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 600
+        },
+        "name": "Condensed SemiBold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "cvar",
+      "cvt ",
+      "fpgm",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1096
+  }
 }

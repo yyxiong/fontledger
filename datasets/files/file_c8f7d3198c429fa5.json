@@ -5,5 +5,134 @@
   "format": "ttf",
   "id": "file_c8f7d3198c429fa5",
   "sha256": "6db77d25aa7b30eff449305b5c998e475694c74d398421127ea5a60f536413cd",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/SourceCodePro-Italic%5Bwght%5D.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/SourceCodePro-Italic%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 984,
+    "axes": [
+      {
+        "default": 200,
+        "max": 900,
+        "min": 200,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 660,
+    "descender": -273,
+    "error": null,
+    "features": [
+      "case",
+      "ccmp",
+      "cv01",
+      "cv02",
+      "cv06",
+      "cv12",
+      "cv14",
+      "cv15",
+      "cv16",
+      "cv17",
+      "dnom",
+      "frac",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "salt",
+      "sinf",
+      "size",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss05",
+      "ss06",
+      "ss07",
+      "subs",
+      "sups",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1271,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "BASE",
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 478
+  }
 }

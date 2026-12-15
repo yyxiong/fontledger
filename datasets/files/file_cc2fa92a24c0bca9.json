@@ -5,5 +5,95 @@
   "format": "otf",
   "id": "file_cc2fa92a24c0bca9",
   "sha256": "df8088946472bb0809d08eab6bbe1dc84d1a79ff6965dd18b1a9b265245e19f9",
-  "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/Variable/OTF/HW/SourceHanSansHWHC-VF.otf"
+  "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/Variable/OTF/HW/SourceHanSansHWHC-VF.otf",
+  "technical": {
+    "ascender": 1160,
+    "axes": [
+      {
+        "default": 400,
+        "max": 700,
+        "min": 400,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 733,
+    "descender": -288,
+    "error": null,
+    "features": [
+      "aalt",
+      "calt",
+      "ccmp",
+      "dlig",
+      "fwid",
+      "halt",
+      "hist",
+      "hwid",
+      "kern",
+      "liga",
+      "ljmo",
+      "locl",
+      "mark",
+      "palt",
+      "pwid",
+      "ruby",
+      "tjmo",
+      "vert",
+      "vhal",
+      "vjmo",
+      "vkrn",
+      "vpal",
+      "vrt2"
+    ],
+    "fsType": 0,
+    "glyphCount": 65535,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "BASE",
+      "CFF2",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "VORG",
+      "VVAR",
+      "avar",
+      "cmap",
+      "fvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post",
+      "vhea",
+      "vmtx"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 543
+  }
 }

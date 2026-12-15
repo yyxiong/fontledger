@@ -5,5 +5,36 @@
   "format": "otf",
   "id": "file_c1259b9b9899a01a",
   "sha256": "095a95043a8574c90770ecdc0af53f8b8b5043a816320107e55e2d237d8ff9de",
-  "sourceUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/font/MaterialIconsSharp-Regular.otf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/font/MaterialIconsSharp-Regular.otf",
+  "technical": {
+    "ascender": 512,
+    "axes": [],
+    "capHeight": 0,
+    "descender": 0,
+    "error": null,
+    "features": [
+      "rlig"
+    ],
+    "fsType": 0,
+    "glyphCount": 2188,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 0
+  }
 }

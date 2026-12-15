@@ -14,6 +14,7 @@
     "promote": "tsx src/cli.ts promote",
     "fetch": "tsx src/cli.ts fetch",
     "import-files": "tsx src/cli.ts import-files",
+    "inspect-files": "tsx src/cli.ts inspect-files",
     "normalize": "tsx src/cli.ts normalize",
     "validate": "tsx src/cli.ts validate",
     "monitor": "tsx src/cli.ts monitor",
@@ -28,7 +29,8 @@
     "license-snapshot": "tsx src/cli.ts license-snapshot",
     "pipeline": "npm run discover && npm run fetch && npm run normalize && npm run metrics && npm run validate",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "verify:font-parity": "tsx scripts/verify-font-technical-parity.ts"
   },
   "dependencies": {
     "fontkit": "^3.0.0",

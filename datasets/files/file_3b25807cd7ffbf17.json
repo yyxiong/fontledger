@@ -5,5 +5,213 @@
   "format": "ttf",
   "id": "file_3b25807cd7ffbf17",
   "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/Roboto%5Bwdth%2Cwght%5D.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/Roboto%5Bwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 1900,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 75,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1456,
+    "descender": -500,
+    "error": null,
+    "features": [
+      "c2sc",
+      "ccmp",
+      "cpsp",
+      "dlig",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "pnum",
+      "smcp",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "ss06",
+      "ss07",
+      "subs",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 1326,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 900
+        },
+        "name": "Condensed Black"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 700
+        },
+        "name": "Condensed Bold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 800
+        },
+        "name": "Condensed ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 200
+        },
+        "name": "Condensed ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 300
+        },
+        "name": "Condensed Light"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 500
+        },
+        "name": "Condensed Medium"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 400
+        },
+        "name": "Condensed Regular"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 600
+        },
+        "name": "Condensed SemiBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 100
+        },
+        "name": "Condensed Thin"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1082
+  }
 }

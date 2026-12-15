@@ -5,5 +5,52 @@
   "format": "ttf",
   "id": "file_c19c604a0afbb110",
   "sha256": "5c9feadfd928f3ae3860e7d001ad3d0d0c55b0157fff08cd4d51b51aca677f23",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwwenkaitc/LXGWWenKaiTC-Bold.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lxgwwenkaitc/LXGWWenKaiTC-Bold.ttf",
+  "technical": {
+    "ascender": 1032,
+    "axes": [],
+    "capHeight": 695,
+    "descender": -285,
+    "error": null,
+    "features": [
+      "afrc",
+      "calt",
+      "dlig",
+      "frac",
+      "liga",
+      "salt",
+      "subs",
+      "sups",
+      "vert"
+    ],
+    "fsType": 0,
+    "glyphCount": 22467,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "BASE",
+      "GDEF",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "meta",
+      "name",
+      "post",
+      "prep",
+      "vhea",
+      "vmtx"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 468
+  }
 }

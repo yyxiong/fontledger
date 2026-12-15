@@ -5,5 +5,35 @@
   "format": "ttf",
   "id": "file_c68a9c124766f257",
   "sha256": "04f2f9111bb69cb8d3706c27b44879c2c0fac593a11edf5cfe8cec1efc92c789",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sawarabigothic/SawarabiGothic-Regular.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sawarabigothic/SawarabiGothic-Regular.ttf",
+  "technical": {
+    "ascender": 1110,
+    "axes": [],
+    "capHeight": 725,
+    "descender": -272,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 6945,
+    "lineGap": 90,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "OS/2",
+      "cmap",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 524
+  }
 }

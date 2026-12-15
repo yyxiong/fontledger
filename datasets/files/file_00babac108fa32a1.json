@@ -5,5 +5,155 @@
   "format": "ttf",
   "id": "file_00babac108fa32a1",
   "sha256": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OpenSans%5Bwdth%2Cwght%5D.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OpenSans%5Bwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 2189,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 75,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 800,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1462,
+    "descender": -600,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dnom",
+      "frac",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "salt",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1150,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 700
+        },
+        "name": "Condensed Bold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 800
+        },
+        "name": "Condensed ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 300
+        },
+        "name": "Condensed Light"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 400
+        },
+        "name": "Condensed Regular"
+      },
+      {
+        "coordinates": {
+          "wdth": 75,
+          "wght": 600
+        },
+        "name": "Condensed SemiBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "cvar",
+      "cvt ",
+      "fpgm",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1096
+  }
 }

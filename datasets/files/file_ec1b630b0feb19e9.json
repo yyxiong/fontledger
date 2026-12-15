@@ -5,5 +5,199 @@
   "format": "woff2",
   "id": "file_ec1b630b0feb19e9",
   "sha256": "ae7d05d7be8b63387df2de5596137e919e904ca7827a3567c2a0b801fc57b7cf",
-  "sourceUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-variable/fonts/complete/woff2/IBM%20Plex%20Sans%20Var-Italic.woff2"
+  "sourceUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-variable/fonts/complete/woff2/IBM%20Plex%20Sans%20Var-Italic.woff2",
+  "technical": {
+    "ascender": 1025,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 85,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 700,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 698,
+    "descender": -275,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "numr",
+      "onum",
+      "ordn",
+      "rvrn",
+      "salt",
+      "sinf",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "ss06",
+      "subs",
+      "sups",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1074,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 700
+        },
+        "name": "Bold Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 400
+        },
+        "name": "Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 200
+        },
+        "name": "ExtraLight Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 200
+        },
+        "name": "ExtraLight Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 300
+        },
+        "name": "Light Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 500
+        },
+        "name": "Medium Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 600
+        },
+        "name": "SemiBold Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 450
+        },
+        "name": "Text Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 450
+        },
+        "name": "Text Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 85,
+          "wght": 100
+        },
+        "name": "Thin Condensed Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 100
+        },
+        "name": "Thin Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "cvar",
+      "cvt ",
+      "fpgm",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 516
+  }
 }

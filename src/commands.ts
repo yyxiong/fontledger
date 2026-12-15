@@ -50,6 +50,11 @@ import {
 } from './util.js';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
 import {
+  emptyTechnicalProfile,
+  extractTechnicalProfile,
+  type FontTechnicalProfile,
+} from './font-technical.js';
+import {
   REVIEW_HISTORY_DIR,
   buildReviewEvents,
   listReviewEvents,
@@ -2524,16 +2529,17 @@ function pickFontEntries(entries: GitHubEntry[], familyName: string): GitHubEntr
   return selected;
 }
 
-async function downloadFontFile(ref: GitHubRawRef, path: string): Promise<{ sha256: string; size: number }> {
-  const url = rawGitHubUrl(ref, path);
+async function downloadBytes(
+  url: string,
+  userAgent = 'fontledger-import-files',
+): Promise<Buffer> {
   let lastError: unknown;
   for (let attempt = 0; attempt < 3; attempt += 1) {
     let retry = true;
     try {
-      const response = await globalThis.fetch(url, { headers: { 'user-agent': 'fontledger-import-files' } });
+      const response = await globalThis.fetch(url, { headers: { 'user-agent': userAgent } });
       if (response.ok) {
-        const bytes = Buffer.from(await response.arrayBuffer());
-        return { sha256: sha256(bytes), size: bytes.byteLength };
+        return Buffer.from(await response.arrayBuffer());
       }
       lastError = new Error(`raw ${response.status} ${url}`);
       retry = response.status === 429 || response.status >= 500;
@@ -2544,6 +2550,18 @@ async function downloadFontFile(ref: GitHubRawRef, path: string): Promise<{ sha2
     await sleep(500 * (attempt + 1));
   }
   throw lastError instanceof Error ? lastError : new Error(String(lastError));
+}
+
+async function downloadFontFile(
+  ref: GitHubRawRef,
+  path: string,
+): Promise<{ sha256: string; size: number; technical: FontTechnicalProfile }> {
+  const bytes = await downloadBytes(rawGitHubUrl(ref, path));
+  return {
+    sha256: sha256(bytes),
+    size: bytes.byteLength,
+    technical: extractTechnicalProfile(bytes),
+  };
 }
 
 export interface ImportFilesOptions {
@@ -2636,6 +2654,7 @@ export async function importFiles(options: ImportFilesOptions = {}): Promise<voi
           sourceUrl: rawGitHubUrl(task.ref, entry.path),
           sha256: hash.sha256,
           fileSize: hash.size,
+          technical: hash.technical,
         });
         totalBytes += hash.size;
       }
@@ -2673,6 +2692,120 @@ export async function importFiles(options: ImportFilesOptions = {}): Promise<voi
   );
   for (const failure of failures) {
     console.warn(`import-files ${failure.family}: ${failure.reason}`);
+  }
+}
+
+export interface InspectFilesOptions {
+  family?: string;
+  id?: string;
+  concurrency?: number;
+  force?: boolean;
+}
+
+export async function inspectFiles(options: InspectFilesOptions = {}): Promise<void> {
+  const concurrency = options.concurrency ?? 4;
+  if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 32) {
+    throw new Error('inspect-files: concurrency must be an integer between 1 and 32');
+  }
+  const files = await loadCollection<FontFile>('files');
+  const familyFilter = options.family?.trim().toLowerCase();
+  let allowedVersionIds: Set<string> | null = null;
+  if (familyFilter) {
+    const [families, versions] = await Promise.all([
+      loadCollection<Family>('families'),
+      loadCollection<Version>('versions'),
+    ]);
+    const matchingFamilyIds = new Set(
+      families
+        .filter(
+          (family) =>
+            family.id.toLowerCase() === familyFilter ||
+            family.name.toLowerCase() === familyFilter ||
+            family.normalizedName.toLowerCase() === familyFilter,
+        )
+        .map((family) => family.id),
+    );
+    allowedVersionIds = new Set(
+      versions
+        .filter((version) => matchingFamilyIds.has(version.fontFamilyId))
+        .map((version) => version.id),
+    );
+  }
+
+  const tasks: FontFile[] = [];
+  let skipped = 0;
+  for (const file of files) {
+    if (options.id && file.id !== options.id) continue;
+    if (allowedVersionIds && !allowedVersionIds.has(file.fontVersionId)) continue;
+    if (!options.force && file.technical?.status === 'parsed') {
+      skipped += 1;
+      continue;
+    }
+    tasks.push(file);
+  }
+
+  const mismatches: string[] = [];
+  const failures: Array<{ fileId: string; filename: string; reason: string }> = [];
+  const updates = await mapLimit(tasks, concurrency, async (file) => {
+    if (!file.sourceUrl) {
+      return {
+        file,
+        technical: emptyTechnicalProfile('failed', 'Missing sourceUrl for technical profile'),
+      };
+    }
+    try {
+      const bytes = await downloadBytes(file.sourceUrl, 'fontledger-inspect-files');
+      const actualHash = sha256(bytes);
+      if (file.sha256 && actualHash !== file.sha256) {
+        mismatches.push(
+          `${file.id} (${file.filename}): expected ${file.sha256}, downloaded ${actualHash}`,
+        );
+        return null;
+      }
+      return { file, technical: extractTechnicalProfile(bytes) };
+    } catch (error) {
+      failures.push({
+        fileId: file.id,
+        filename: file.filename,
+        reason: error instanceof Error ? error.message : String(error),
+      });
+      return null;
+    }
+  });
+
+  if (mismatches.length > 0) {
+    throw new Error(
+      `inspect-files: SHA-256 mismatch; no records were updated:\n${mismatches.join('\n')}`,
+    );
+  }
+
+  const completed = updates.filter(
+    (item): item is { file: FontFile; technical: FontTechnicalProfile } => item !== null,
+  );
+  let parsed = 0;
+  let failed = 0;
+  const filesDir = join(getDataDir(), 'files');
+  for (const { file, technical } of completed) {
+    if (technical.status === 'parsed') parsed += 1;
+    else failed += 1;
+    await writeJson(join(filesDir, `${file.id}.json`), { ...file, technical });
+  }
+
+  await writeJson(join(getDataDir(), 'imports', 'file-inspect-report.json'), {
+    generatedAt: now(),
+    selected: tasks.length,
+    skipped,
+    updated: completed.length,
+    parsed,
+    failed,
+    downloadFailures: failures,
+  });
+
+  console.log(
+    `inspect-files: ${tasks.length} selected (${skipped} skipped), ${completed.length} updated (${parsed} parsed, ${failed} failed), ${failures.length} download failed`,
+  );
+  for (const failure of failures) {
+    console.warn(`inspect-files ${failure.fileId} (${failure.filename}): ${failure.reason}`);
   }
 }
 

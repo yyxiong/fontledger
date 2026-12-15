@@ -15,6 +15,7 @@ async function main(): Promise<void> {
           '  promote        将匹配元数据的 OFL 排队候选提升为 catalog（--all | --batch N）',
           '  fetch          抓取官方授权文本，写 evidence（--force | --concurrency N）',
           '  import-files   从 pinned commit 下载字体二进制，记录 sha256/size 元数据（--force | --family X | --concurrency N）',
+          '  inspect-files  下载官方字体文件并写入技术档案（--force | --family X | --id file_X | --concurrency N）',
           '  normalize      生成 families / versions / licenses / usage-rules',
           '  validate       schema / 引用 / 规则 / 合规门禁',
           '  monitor        检查上游 commit 变化',
@@ -58,6 +59,17 @@ async function main(): Promise<void> {
       const concurrency =
         concurrencyIndex >= 0 ? Number(args[concurrencyIndex + 1]) : undefined;
       return importFiles({ family, concurrency, force: args.includes('--force') });
+    }
+    case 'inspect-files': {
+      const { inspectFiles } = await import('./commands.js');
+      const familyIndex = args.indexOf('--family');
+      const family = familyIndex >= 0 ? args[familyIndex + 1] : undefined;
+      const idIndex = args.indexOf('--id');
+      const id = idIndex >= 0 ? args[idIndex + 1] : undefined;
+      const concurrencyIndex = args.indexOf('--concurrency');
+      const concurrency =
+        concurrencyIndex >= 0 ? Number(args[concurrencyIndex + 1]) : undefined;
+      return inspectFiles({ family, id, concurrency, force: args.includes('--force') });
     }
     case 'normalize': {
       const { normalize } = await import('./commands.js');

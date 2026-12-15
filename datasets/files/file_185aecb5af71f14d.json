@@ -5,5 +5,42 @@
   "format": "ttf",
   "id": "file_185aecb5af71f14d",
   "sha256": "e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc",
-  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/longcang/LongCang-Regular.ttf"
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/longcang/LongCang-Regular.ttf",
+  "technical": {
+    "ascender": 880,
+    "axes": [],
+    "capHeight": 684,
+    "descender": -120,
+    "error": null,
+    "features": [
+      "kern"
+    ],
+    "fsType": 0,
+    "glyphCount": 7017,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 512
+  }
 }
