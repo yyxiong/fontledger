@@ -2,6 +2,16 @@
 
 > 格式：`data-vX.Y.Z (YYYY-MM-DD) — 摘要`。由 `npm run release` 与人工审核共同维护。
 
+## data-v0.6.0 (2026-12-15)
+
+冲突口径修订与证据/历史能力补齐：多 hash 不再自动判冲突，仅 curated `materiality=substantive` 的差异升级为 `conflicting`，非实质性 `license_revision` 保留双证据与快照 diff。
+
+- 冲突元数据新增 `materiality`（`substantive` 默认 / `non_substantive`）；`non_substantive` 仅允许 `license_revision`，且来源必须声明 `licenseHistory`；`validate` 强制 `conflicting` 版本必须为 `substantive`、非冲突版本不得携带 `conflict`。
+- 冲突收敛为 **10 个家族 / 10 个版本 / 110 条 conflicting 规则**：Montserrat、Playfair Display、Noto Sans SC 因 RFN/正文变化保持 `conflicting`；Roboto、Inter 4.1（rsms/inter）、Noto Sans Thai、Fira Code 的署名/FAQ URL 修订降级为 `needs_review`，保留全部证据、版本/证据 diff 与快照；Inter 家族仍因 Google Fonts 来源的 `source_mismatch` 保持冲突。`changes/conflicts.json` 与 `sources.json` 同步更新。
+- 新增条款级 License Diff（EXT-02）：段落/句子级确定性 diff、变化类型标注、11 维映射、JSON/RSS 输出、人工复核队列、DIF-02 冲突回填、DIF-12 issue 草稿与回测 harness。
+- 新增 Review History 事件账本（EXT-09，`datasets/history/reviews/`，1924 条事件）与 License 文本快照/真实变更回测（EXT-08，1464 个快照）；新增 Font License Lockfile + Drift Bot（EXT-01，`schema/font-license.lock.schema.json` 与 `lockfile` 命令）。
+- 当前规模：1906 families / 1914 versions / 107 files / 5 licenses / 1465 evidence / 21054 usage rules；D1 来源可追溯 100%、D2 版本级绑定 100%、D2b 文件绑定 92.00%；`validate` + Golden Dataset 9/9 通过。
+
 ## data-v0.5.0 (2026-12-11)
 
 DIF-03 版本差异视图：补录 3 个历史版本，站点样张页支持同家族 A/B 版本对比。

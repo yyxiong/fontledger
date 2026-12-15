@@ -1,10 +1,6 @@
 {
   "conditions": [
-    "Conflict type: license_revision.",
-    "Note: Google Fonts OFL.txt copyright attribution changed from Mozilla/Telefónica to Fira Code Project Authors.",
-    "Pinned repository commit: 9710da1eacb3be272583c3224dcb70f9da6eadbb.",
-    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firacode/OFL.txt (sha256 926041dac670, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb).",
-    "Evidence: https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firasans/OFL.txt (sha256 8f24842e9174, revision 9710da1eacb3be272583c3224dcb70f9da6eadbb)."
+    "OFL-1.1 prohibits selling the font software by itself."
   ],
   "dimension": "standalone_resale",
   "evidenceIds": [
@@ -15,6 +11,6 @@
   "id": "rule_84e59de1aae9b85c",
   "licenseId": "lic_a0ed475e091f0916",
   "reviewedAt": null,
-  "ruleVersion": "conflict-v1",
-  "status": "conflicting"
+  "ruleVersion": "ofl-v1",
+  "status": "restricted"
 }

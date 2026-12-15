@@ -66,7 +66,7 @@ function baseVersion(familyId: string): Version {
     commitDate: '2026-01-05T00:00:00.000Z',
     sourceType: 'official_repository',
     verificationStatus: 'conflicting',
-    conflict: { type: 'source_mismatch', note: 'Two official texts differ.' },
+    conflict: { type: 'source_mismatch', materiality: 'substantive', note: 'Two official texts differ.' },
     evidenceIds: ['ev_a', 'ev_b'],
     createdAt: '2026-01-02T00:00:00.000Z',
   };

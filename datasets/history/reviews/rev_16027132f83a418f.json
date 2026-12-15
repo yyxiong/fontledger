@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03T08:38:14.354Z",
+  "evidenceIds": [
+    "ev_58d1e17ffe5109a7ae296caa",
+    "ev_a0bd498de6b7991f56378971"
+  ],
+  "familyId": "fam_9b0e990dade8d19c",
+  "id": "rev_16027132f83a418f",
+  "issueUrl": null,
+  "kind": "conflict",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Unresolved license conflict: license_change — LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+  "versionId": "ver_6e210309d120aea4"
+}

@@ -1,5 +1,6 @@
 {
   "conflict": {
+    "materiality": "substantive",
     "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
     "type": "additional_terms"
   },

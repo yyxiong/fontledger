@@ -8,7 +8,7 @@
 - **Unknown is valid**：证据不足返回 `unknown`，不默认推断为允许。
 - **Version-aware**：授权绑定到具体版本 / 文件；家族级标签不能代替版本级证据。
 - **Rule-first**：标准 License 用确定性规则；AI 只作为非标准文本的候选解析。
-- **Append-only evidence**：新证据写新文件，不覆盖旧证据；冲突保留并标记 `conflicting`。
+- **Append-only evidence**：新证据写新文件，不覆盖旧证据；多份文本 hash 不同时默认保留为冲突；只有 curated 标记为非实质性的 `license_revision`（仅署名/FAQ URL/排版变化，许可正文与 RFN 未变）才保留双份证据但不标 `conflicting`。
 - **Official display name**：家族 `name` 以官方 specimen 页或上游仓库 `METADATA.pb` 为准，不得直接取目录 slug（曾把 `lxgwwenkaitc` 误作显示名，正确为 `LXGW WenKai TC`）。
 - **No legal overclaim**：输出是信息辅助，不是法律意见。
 
@@ -31,8 +31,8 @@
 1. 解析 issue 中的 family/version/current evidence URL，定位唯一 confirmed candidate。
 2. 用 `safeFetchText` 抓取新来源（仅 HTTPS、拒绝私有 host、限制重定向/大小/超时），校验文本类型与可选 SHA256。
 3. 新证据按内容寻址写入，`verificationStatus: community_submitted`、`verifiedAt: null`；旧证据不修改、不删除。
-4. 新 hash 与既有证据不同时，必须有 issue 提供的 `conflict-type` + `conflict-note` 才写入 `candidate.conflict`；否则拒绝，交给维护者。
-5. 重新 `normalize` 后，冲突版本仍为 `conflicting`、`reviewedAt: null`；`expected` 自由文本只作审计，不自动应用。
+4. 新 hash 与既有证据不同时，必须有 issue 提供的 `conflict-type` + `conflict-note` 才写入 `candidate.conflict`（社区修正默认 `materiality = substantive`）；否则拒绝，交给维护者。
+5. 重新 `normalize` 后，实质性冲突版本仍为 `conflicting`、`reviewedAt: null`；`expected` 自由文本只作审计，不自动应用。
 6. 通过 `validate` 与确定性检查后创建 `needs_review` PR；合并后由 `publish.yml` 按 patch 发布 `data-vX.Y.Z`，并在配置 deploy hook 时触发站点重建。
 
 ## 已知边界

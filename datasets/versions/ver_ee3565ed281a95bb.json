@@ -1,5 +1,6 @@
 {
   "conflict": {
+    "materiality": "substantive",
     "note": "UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
     "type": "additional_terms"
   },

@@ -1,6 +1,7 @@
 {
   "conflict": {
-    "note": "Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin.",
+    "materiality": "substantive",
+    "note": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
     "type": "license_revision"
   },
   "createdAt": "2026-12-03T08:44:18.856Z",

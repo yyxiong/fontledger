@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03T08:44:18.856Z",
+  "evidenceIds": [
+    "ev_2e98fd23a52d253db8612cd5",
+    "ev_5e0da210fb04058a8c008798"
+  ],
+  "familyId": "fam_2bfb91ddadffbd1a",
+  "id": "rev_097c9e3437bee7ce",
+  "issueUrl": null,
+  "kind": "version_record",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "accepted",
+  "summary": "Upstream version unversioned recorded (9710da1eacb3)",
+  "versionId": "ver_990cbf06a4fa7390"
+}

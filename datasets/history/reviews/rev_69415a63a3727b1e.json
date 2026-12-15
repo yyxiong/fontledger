@@ -1,0 +1,18 @@
+{
+  "date": "2017-05-25T19:40:37Z",
+  "evidenceIds": [
+    "ev_c71d239df91726fc519c6eb7"
+  ],
+  "familyId": "fam_2ec8c15143991b9f",
+  "id": "rev_69415a63a3727b1e",
+  "issueUrl": null,
+  "kind": "version_record",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "accepted",
+  "summary": "Upstream version v2.138 recorded (ab4876f650a4)",
+  "versionId": "ver_e0e760ceeae11a81"
+}

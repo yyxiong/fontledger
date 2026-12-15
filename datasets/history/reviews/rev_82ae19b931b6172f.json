@@ -1,0 +1,18 @@
+{
+  "date": "2014-07-11T11:18:18Z",
+  "evidenceIds": [
+    "ev_2ca6fada369794fb76573c24"
+  ],
+  "familyId": "fam_f81fc7a020733d5c",
+  "id": "rev_82ae19b931b6172f",
+  "issueUrl": null,
+  "kind": "version_record",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "accepted",
+  "summary": "Upstream version v1.000 recorded (f25136e6c310)",
+  "versionId": "ver_d8b68e017209df9d"
+}

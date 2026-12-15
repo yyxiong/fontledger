@@ -423,7 +423,7 @@ describe('applyCorrection', () => {
 
   it('preserves existing conflict metadata without new conflict fields', async () => {
     const candidate = baseCandidate({
-      conflict: { type: 'license_revision', note: 'Existing recorded conflict.' },
+      conflict: { type: 'license_revision', materiality: 'substantive', note: 'Existing recorded conflict.' },
     });
     await writeJson(join(temp, 'imports', 'candidates.json'), [candidate]);
     const issueFile = await writeIssue(issueBody());

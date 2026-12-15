@@ -2,6 +2,7 @@
   {
     "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
+      "materiality": "substantive",
       "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
       "type": "source_mismatch"
     },
@@ -48,7 +49,8 @@
   {
     "commitDate": "2022-12-09T13:35:10Z",
     "conflict": {
-      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ.",
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:41:18.594Z",
@@ -78,6 +80,7 @@
   {
     "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
+      "materiality": "substantive",
       "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
       "type": "source_mismatch"
     },
@@ -105,6 +108,7 @@
   {
     "commitDate": "2025-06-18T20:34:01Z",
     "conflict": {
+      "materiality": "substantive",
       "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
       "type": "license_change"
     },
@@ -177,7 +181,8 @@
   {
     "commitDate": "2024-11-16T00:16:18Z",
     "conflict": {
-      "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar.",
+      "materiality": "non_substantive",
+      "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution only; the OFL-1.1 body is unchanged.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:35:29.270Z",
@@ -271,6 +276,7 @@
   },
   {
     "conflict": {
+      "materiality": "substantive",
       "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
       "type": "additional_terms"
     },
@@ -300,6 +306,7 @@
   },
   {
     "conflict": {
+      "materiality": "substantive",
       "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
       "type": "license_change"
     },
@@ -371,6 +378,7 @@
   },
   {
     "conflict": {
+      "materiality": "substantive",
       "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
       "type": "source_mismatch"
     },
@@ -421,7 +429,8 @@
   },
   {
     "conflict": {
-      "note": "Google Fonts OFL.txt copyright line changed from Google 2012 to Noto Project Authors 2022; the Reserved Font Name wording also differs. The earlier revision text is content-identical to the shared Noto OFL revision ingested for Noto Sans SC.",
+      "materiality": "non_substantive",
+      "note": "Google Fonts OFL.txt attribution changed from Copyright 2012 Google Inc. to Copyright 2022 The Noto Project Authors and the FAQ URL was updated; the OFL-1.1 body is unchanged.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
@@ -493,7 +502,8 @@
   {
     "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
-      "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged.",
+      "materiality": "non_substantive",
+      "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution and FAQ URL updated; the OFL-1.1 body is unchanged.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
@@ -608,7 +618,8 @@
   },
   {
     "conflict": {
-      "note": "Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin.",
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
@@ -637,7 +648,8 @@
   },
   {
     "conflict": {
-      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017.",
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
@@ -666,7 +678,8 @@
   },
   {
     "conflict": {
-      "note": "Google Fonts OFL.txt copyright attribution changed from Mozilla/Telefónica to Fira Code Project Authors.",
+      "materiality": "non_substantive",
+      "note": "Google Fonts OFL.txt attribution changed from Mozilla Foundation and Telefonica S.A. to Fira Code Project Authors and the FAQ URL was updated; the OFL-1.1 body is unchanged.",
       "type": "license_revision"
     },
     "discoveredAt": "2026-12-03T08:44:06.873Z",
@@ -776,6 +789,7 @@
   },
   {
     "conflict": {
+      "materiality": "substantive",
       "note": "UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
       "type": "additional_terms"
     },

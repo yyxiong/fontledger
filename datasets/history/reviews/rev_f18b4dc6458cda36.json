@@ -1,0 +1,18 @@
+{
+  "date": "2019-04-09T15:14:39Z",
+  "evidenceIds": [
+    "ev_0983abed9371adc8958c321b"
+  ],
+  "familyId": "fam_f81fc7a020733d5c",
+  "id": "rev_f18b4dc6458cda36",
+  "issueUrl": null,
+  "kind": "version_record",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "accepted",
+  "summary": "Upstream version v2.001 recorded (a69eda09a2fb)",
+  "versionId": "ver_125531f5bf28c1ba"
+}

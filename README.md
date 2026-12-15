@@ -56,7 +56,7 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 1. **触发**：`npm run monitor` 报告 `needsPin`（无 pin）或 `pinned ≠ latest`（上游前进），详见 `datasets/changes/pending.json`。
 2. **确认**：检查上游 `repoPath` 的最新 commit 是否影响我们引用的内容（`OFL.txt` / `LICENSE.txt` 等）。用 `gh api repos/<owner>/<repo>/commits?path=<repoPath>&per_page=1` 查看；对 release 型仓库优先 pin release tag 对应的 commit（不可变）。
 3. **更新**：改 `sources.json` 的 `pinnedCommit` 与 `licenseUrl`（URL 中嵌入同一 commit），提交信息注明依据（release tag / commit 日期 / diff 结论）。
-4. **重跑**：`npm run fetch && npm run normalize && npm run validate`。若 License 文本内容 hash 变化，会生成新的 append-only evidence 并把该版本标记为 `conflicting`，等待人工复核 —— 这是预期行为，不是错误。
+4. **重跑**：`npm run fetch && npm run normalize && npm run validate`。若 License 文本内容 hash 变化，会生成新的 append-only evidence；默认按实质性冲突把该版本标记为 `conflicting` 等待人工复核。仅当 curated `conflict` 明确为 `type: license_revision` + `materiality: non_substantive`（例如仅版权署名/FAQ URL 变化、许可正文与 RFN 未变）时，才保留双份证据而不标冲突（见 `datasets/imports/conflict-taxonomy.md`）。
 5. **留痕**：`datasets/CHANGELOG.md` 记录 pin 变更。
 
 数据策略：pin 前进**不自动跟随**；monitor 只报告差异，重 pin 必须人工确认后提交。
@@ -109,7 +109,7 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 
 ## 质量门禁
 
-- **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条 evidence 且 ≥2 个不同 `contentHash`、带 conditions 与 curated `conflict` 元数据（见 `datasets/imports/conflict-taxonomy.md`）/ License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
+- **门禁（validate）**：schema / ID 唯一（含 catalog bundle）/ 引用一致性 / `normalizedName` 全库唯一 / catalog 必有 `officialUrl`+`popularity` / 每个 version 至少 1 条 evidence / `conditional` 必带条件 / `allowed`、`restricted` 必有证据 / `conflicting` 必须 ≥2 条 evidence 且 ≥2 个不同 `contentHash`、带 conditions 与 curated `conflict` 元数据且 `materiality = substantive`（见 `datasets/imports/conflict-taxonomy.md`）；`non_substantive` 仅允许 `license_revision` 且必须有 `licenseHistory`；非冲突版本不得携带 `conflict` / License 必有 `spdxId` 或 `LicenseRef-*`（互斥）/ SPDX License 的 `officialUrl` 必须指向 SPDX 定义 / 不提交字体二进制。
 - **Golden Dataset**：`evaluation/cases/`（标准 OFL / 自定义授权 / 冲突 / 缺失 4 类），随 validate 每次回归。
 - **可复现**：normalize 对内容未变的记录保留时间戳；manifest 以 `datasetHash` 判定内容变化；CI 中第二次 normalize 必须产出与第一次完全一致的结果。
 

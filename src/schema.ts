@@ -41,11 +41,25 @@ export const ConflictType = z.enum([
   'file_level',
 ]);
 
-export const ConflictMeta = z.object({
-  type: ConflictType,
-  // 差异点与适用版本/commit；normalize 会并入冲突规则的 conditions。
-  note: z.string().min(1),
-});
+export const ConflictMateriality = z.enum(['substantive', 'non_substantive']);
+
+export const ConflictMeta = z
+  .object({
+    type: ConflictType,
+    // substantive 才升级为 conflicting；仅 license_revision 可显式标记为非实质性。
+    materiality: ConflictMateriality.default('substantive'),
+    // 差异点与适用版本/commit；normalize 会并入冲突规则的 conditions。
+    note: z.string().min(1),
+  })
+  .superRefine((value, ctx) => {
+    if (value.materiality === 'non_substantive' && value.type !== 'license_revision') {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['materiality'],
+        message: 'non_substantive materiality is only allowed for license_revision',
+      });
+    }
+  });
 
 export const SourceType = z.enum([
   'official_site',

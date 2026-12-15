@@ -325,6 +325,7 @@ describe('normalize A0 behavior', () => {
     ];
     candidates[0].conflict = {
       type: 'license_revision',
+      materiality: 'substantive',
       note: 'OFL copyright line changed between revisions.',
     };
     await writeJson(join(temp, 'imports', 'candidates.json'), candidates);
@@ -333,6 +334,7 @@ describe('normalize A0 behavior', () => {
     expect(version.verificationStatus).toBe('conflicting');
     expect(version.conflict).toEqual({
       type: 'license_revision',
+      materiality: 'substantive',
       note: 'OFL copyright line changed between revisions.',
     });
     const conflicts = JSON.parse(
@@ -356,6 +358,54 @@ describe('normalize A0 behavior', () => {
       expect(conditions[0]).toBe('Conflict type: license_revision.');
       expect(conditions.some((line) => line.includes('Pinned repository commit'))).toBe(true);
       expect(conditions.filter((line) => line.startsWith('Evidence:'))).toHaveLength(2);
+    }
+  });
+
+  it('keeps attribution-only license revisions traceable without marking them conflicting', async () => {
+    await seedCandidate();
+    const secondHash = sha256('same OFL body with updated copyright attribution');
+    await writeJson(join(temp, 'evidence', `ev_${secondHash.slice(0, 24)}.json`), {
+      id: `ev_${secondHash.slice(0, 24)}`,
+      sourceId: 'gf-test',
+      sourceType: 'license_file',
+      sourceUrl: 'https://example.com/old/OFL.txt',
+      contentHash: secondHash,
+      retrievedAt: '2026-12-03T00:00:00.000Z',
+      verifiedAt: null,
+      verificationStatus: 'community_submitted',
+      textStorage: 'external_only',
+      rights: 'third-party-original',
+    });
+    const candidates = JSON.parse(
+      await readFile(join(temp, 'imports', 'candidates.json'), 'utf8'),
+    ) as Array<{ evidenceIds?: string[]; conflict?: Record<string, string> }>;
+    candidates[0].evidenceIds = [
+      `ev_${sha256(LICENSE_TEXT).slice(0, 24)}`,
+      `ev_${secondHash.slice(0, 24)}`,
+    ];
+    candidates[0].conflict = {
+      type: 'license_revision',
+      materiality: 'non_substantive',
+      note: 'Copyright attribution updated; ofl body unchanged.',
+    };
+    await writeJson(join(temp, 'imports', 'candidates.json'), candidates);
+    await normalize();
+
+    const [version] = await readCollection<Record<string, unknown>>('versions');
+    expect(version.verificationStatus).toBe('needs_review');
+    expect(version.conflict).toBeUndefined();
+    expect(version.evidenceIds).toHaveLength(2);
+    const conflicts = JSON.parse(
+      await readFile(join(temp, 'changes', 'conflicts.json'), 'utf8'),
+    ) as unknown[];
+    expect(conflicts).toEqual([]);
+    const rules = await readCollection<Record<string, unknown>>('usage-rules');
+    expect(rules).toHaveLength(11);
+    for (const rule of rules) {
+      expect(rule.status).not.toBe('conflicting');
+      expect(rule.ruleVersion).toBe('ofl-v1');
+      expect(rule.evidenceIds).toHaveLength(2);
+      expect((rule.conditions as string[]).join(' ')).not.toContain('Conflict type:');
     }
   });
 
@@ -732,6 +782,65 @@ describe('A4 validate gates', () => {
     const result = await validate();
     expect(result.ok).toBe(false);
     expect(result.errors.join('\n')).toContain('curated conflict metadata');
+  });
+
+  it('rejects conflicting versions carrying non_substantive conflict metadata', async () => {
+    const files = await readdir(join(temp, 'versions'));
+    const path = join(temp, 'versions', files[0]);
+    const version = JSON.parse(await readFile(path, 'utf8')) as Record<string, unknown>;
+    await writeJson(path, {
+      ...version,
+      verificationStatus: 'conflicting',
+      conflict: {
+        type: 'license_revision',
+        materiality: 'non_substantive',
+        note: 'Attribution only.',
+      },
+    });
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('substantive conflict metadata');
+  });
+
+  it('rejects non_substantive materiality outside license_revision', async () => {
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'src-g',
+        name: 'Gate Sans',
+        type: 'official_repository',
+        licenseUrl: 'https://example.com/OFL.txt',
+        licenseHistory: ['https://example.com/old/OFL.txt'],
+        conflict: {
+          type: 'source_mismatch',
+          materiality: 'non_substantive',
+          note: 'Wrong materiality.',
+        },
+        tags: [],
+      },
+    ]);
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('non_substantive materiality is only allowed for license_revision');
+  });
+
+  it('rejects non_substantive revisions without declared licenseHistory', async () => {
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: 'src-g',
+        name: 'Gate Sans',
+        type: 'official_repository',
+        licenseUrl: 'https://example.com/OFL.txt',
+        conflict: {
+          type: 'license_revision',
+          materiality: 'non_substantive',
+          note: 'Attribution only.',
+        },
+        tags: [],
+      },
+    ]);
+    const result = await validate();
+    expect(result.ok).toBe(false);
+    expect(result.errors.join('\n')).toContain('non_substantive license_revision requires licenseHistory');
   });
 
   it('rejects restricted rules without evidence', async () => {

@@ -1,0 +1,19 @@
+{
+  "date": "2022-12-09T13:35:10Z",
+  "evidenceIds": [
+    "ev_1c05c68c34f9708415aada51",
+    "ev_5e0da210fb04058a8c008798"
+  ],
+  "familyId": "fam_3b22172e4ae52b21",
+  "id": "rev_9da1bda2572bb77b",
+  "issueUrl": null,
+  "kind": "conflict",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Unresolved license conflict: license_revision — Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
+  "versionId": "ver_37a1ad13760f6322"
+}

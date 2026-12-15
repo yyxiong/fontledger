@@ -1,5 +1,6 @@
 {
   "conflict": {
+    "materiality": "substantive",
     "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
     "type": "license_change"
   },

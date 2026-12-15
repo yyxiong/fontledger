@@ -327,7 +327,14 @@ export async function discover(): Promise<void> {
       discoveredAt: previousDiscoveredAt.get(id) ?? now(),
       ...(carriedEvidence?.size ? { evidenceIds: [...carriedEvidence].sort() } : {}),
       ...(source.licenseHistory?.length ? { licenseHistory: source.licenseHistory } : {}),
-      ...(source.conflict ? { conflict: source.conflict } : {}),
+      ...(source.conflict
+        ? {
+            conflict: {
+              ...source.conflict,
+              materiality: source.conflict.materiality ?? 'substantive',
+            },
+          }
+        : {}),
     };
   });
 
@@ -924,8 +931,21 @@ export async function normalize(): Promise<void> {
       ? evidence.filter((item) => candidate.evidenceIds!.includes(item.id))
       : bySource.get(candidate.sourceId) ?? [];
     const hashes = [...new Set(sourceEvidence.map((item) => item.contentHash))].sort();
-    const isConflict = hashes.length > 1;
-    const conflictMeta = isConflict ? candidate.conflict : undefined;
+    // 只有明确 curated 的非实质性 license_revision（如仅版权署名/FAQ URL 变化）
+    // 才只保留多份证据而不升级为 conflicting；其余多 hash 情况一律保留冲突。
+    const nonSubstantiveRevision =
+      hashes.length > 1 &&
+      candidate.conflict?.type === 'license_revision' &&
+      candidate.conflict.materiality === 'non_substantive';
+    const isConflict = hashes.length > 1 && !nonSubstantiveRevision;
+    const conflictMeta = isConflict
+      ? candidate.conflict
+        ? {
+            ...candidate.conflict,
+            materiality: candidate.conflict.materiality ?? 'substantive',
+          }
+        : undefined
+      : undefined;
     if (isConflict) {
       conflicts.push({
         sourceId: candidate.sourceId,
@@ -1244,9 +1264,21 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
               );
               continue;
             }
-            const source = result.data as { id: string };
+            const source = result.data as {
+              id: string;
+              licenseHistory?: string[];
+              conflict?: { type: string; materiality: string };
+            };
             if (sourceIds.has(source.id)) errors.push(`sources: duplicate id ${source.id}`);
             sourceIds.add(source.id);
+            if (
+              source.conflict?.materiality === 'non_substantive' &&
+              !(source.licenseHistory?.length)
+            ) {
+              errors.push(
+                `sources: ${source.id}: non_substantive license_revision requires licenseHistory`,
+              );
+            }
           }
         }
       }
@@ -1763,6 +1795,12 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     }
     if (version.verificationStatus === 'conflicting' && !version.conflict) {
       errors.push(`version ${version.id}: conflicting requires curated conflict metadata`);
+    }
+    if (
+      version.verificationStatus === 'conflicting' &&
+      version.conflict?.materiality === 'non_substantive'
+    ) {
+      errors.push(`version ${version.id}: conflicting requires substantive conflict metadata`);
     }
     if (version.verificationStatus !== 'conflicting' && version.conflict) {
       errors.push(`version ${version.id}: conflict metadata requires conflicting status`);

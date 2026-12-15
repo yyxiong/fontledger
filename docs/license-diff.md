@@ -67,4 +67,4 @@ npm run license-diff -- backtest \
 
 - 回测 harness 读取 `evaluation/license-diff/cases.json`，校验格式差异判定、变化类型、11 维映射、误报与法律结论泄漏，输出 `dimensionPassRate`、`falsePositiveRate`、`legalConclusionViolations`、按 `kind` 汇总与逐例结果。
 - 本地回归 fixture：12 个案例（3 个 control + 9 个变化样例）本地全部通过，维度映射 12/12、误报 0、法律结论泄漏 0。这些是**回归 fixture，不是 gate 要求的真实授权变更历史**。
-- 未完成 / 未声明通过的外部 gate：20 个真实许可证变更历史回放（当前数据集有 14 个带 `licenseHistory` 与冲突记录的 source 对，尚不足以覆盖 20 个真实历史，也尚未完成人工复核 ≥90% 通过率）；误报 <10% 的真实历史统计；法律审查 gate；R1 订阅侧 ≥50 订阅者与 7 日回访 ≥30%。
+- 未完成 / 未声明通过的外部 gate：20 个真实许可证变更历史回放（当前数据集有 14 个带 `licenseHistory` 的 source（其中 10 个为实质性冲突记录，4 个为保留证据的非实质性署名/FAQ 修订），尚不足以覆盖 20 个真实历史，也尚未完成人工复核 ≥90% 通过率）；误报 <10% 的真实历史统计；法律审查 gate；R1 订阅侧 ≥50 订阅者与 7 日回访 ≥30%。

@@ -514,6 +514,7 @@ export async function applyCorrection(options: ApplyCorrectionOptions): Promise<
     }
     conflict = {
       type: parsed.conflictType,
+      materiality: 'substantive',
       note: `${parsed.conflictNote} (community correction #${parsed.issueNumber}; ${parsed.issueUrl})`,
     };
     conflictAdded = true;

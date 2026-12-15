@@ -1,6 +1,7 @@
 {
   "conflict": {
-    "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017.",
+    "materiality": "substantive",
+    "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
     "type": "license_revision"
   },
   "createdAt": "2026-12-03T08:44:18.856Z",

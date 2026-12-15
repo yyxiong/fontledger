@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07T05:43:45.546Z",
+  "evidenceIds": [
+    "ev_26a2d7fdb01093ed0dfdeef0",
+    "ev_2f0015108d68627bd788d313"
+  ],
+  "familyId": "fam_2b7e42dea8f5cba3",
+  "id": "rev_857e5c5150a30152",
+  "issueUrl": null,
+  "kind": "conflict",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Unresolved license conflict: additional_terms — UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
+  "versionId": "ver_ee3565ed281a95bb"
+}

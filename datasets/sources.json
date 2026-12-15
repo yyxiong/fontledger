@@ -1,8 +1,10 @@
 [
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
-      "type": "source_mismatch",
-      "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision."
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+      "type": "source_mismatch"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -16,10 +18,10 @@
     "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repoPath": "ofl/inter",
     "repositoryUrl": "https://github.com/google/fonts",
-    "type": "official_repository",
-    "commitDate": "2026-09-30T09:54:00Z"
+    "type": "official_repository"
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "gf-noto-sans-sc",
@@ -29,13 +31,14 @@
     "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repoPath": "ofl/notosanssc",
     "repositoryUrl": "https://github.com/google/fonts",
-    "type": "official_repository",
-    "commitDate": "2026-09-30T09:54:00Z"
+    "type": "official_repository"
   },
   {
+    "commitDate": "2022-12-09T13:35:10Z",
     "conflict": {
-      "type": "license_revision",
-      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and RFN wording differ."
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -53,13 +56,14 @@
       "cjk",
       "license-revision-review"
     ],
-    "type": "official_repository",
-    "commitDate": "2022-12-09T13:35:10Z"
+    "type": "official_repository"
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
-      "type": "source_mismatch",
-      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC."
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+      "type": "source_mismatch"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -73,13 +77,14 @@
     "pinnedCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repoPath": "ofl/notosanstc",
     "repositoryUrl": "https://github.com/google/fonts",
-    "type": "official_repository",
-    "commitDate": "2026-09-30T09:54:00Z"
+    "type": "official_repository"
   },
   {
+    "commitDate": "2025-06-18T20:34:01Z",
     "conflict": {
-      "type": "license_change",
-      "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases."
+      "materiality": "substantive",
+      "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+      "type": "license_change"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Adobe",
@@ -94,10 +99,10 @@
     "repoPath": "LICENSE.txt",
     "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
     "type": "official_repository",
-    "version": "2.005",
-    "commitDate": "2025-06-18T20:34:01Z"
+    "version": "2.005"
   },
   {
+    "commitDate": "2019-04-09T15:14:39Z",
     "expectedLicense": "OFL-1.1",
     "foundry": "Adobe",
     "id": "adobe-source-han-sans@2.001",
@@ -112,10 +117,10 @@
       "historical-version"
     ],
     "type": "official_repository",
-    "version": "2.001",
-    "commitDate": "2019-04-09T15:14:39Z"
+    "version": "2.001"
   },
   {
+    "commitDate": "2014-07-11T11:18:18Z",
     "expectedLicense": "Apache-2.0",
     "foundry": "Adobe",
     "id": "adobe-source-han-sans@1.000",
@@ -131,13 +136,14 @@
       "apache-license"
     ],
     "type": "official_repository",
-    "version": "1.000",
-    "commitDate": "2014-07-11T11:18:18Z"
+    "version": "1.000"
   },
   {
+    "commitDate": "2024-11-16T00:16:18Z",
     "conflict": {
-      "type": "license_revision",
-      "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution differs; OFL terms otherwise similar."
+      "materiality": "non_substantive",
+      "note": "Upstream LICENSE.txt changed between the 2017 revision 3b1fffad (Interface Project 2017) and v4.1 (Inter Project 2016). Copyright attribution only; the OFL-1.1 body is unchanged.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Rasmus Andersson",
@@ -156,10 +162,10 @@
       "upstream-foundry"
     ],
     "type": "official_repository",
-    "version": "4.1",
-    "commitDate": "2024-11-16T00:16:18Z"
+    "version": "4.1"
   },
   {
+    "commitDate": "2022-01-27T06:59:44Z",
     "expectedLicense": "OFL-1.1",
     "foundry": "Noto (Google)",
     "id": "notofonts-noto-sans-sc@2.004",
@@ -174,10 +180,10 @@
       "historical-version"
     ],
     "type": "official_repository",
-    "version": "2.004",
-    "commitDate": "2022-01-27T06:59:44Z"
+    "version": "2.004"
   },
   {
+    "commitDate": "2022-01-27T06:59:44Z",
     "expectedLicense": "OFL-1.1",
     "foundry": "Noto (Google)",
     "id": "notofonts-noto-sans-tc@2.004",
@@ -192,8 +198,7 @@
       "historical-version"
     ],
     "type": "official_repository",
-    "version": "2.004",
-    "commitDate": "2022-01-27T06:59:44Z"
+    "version": "2.004"
   },
   {
     "expectedLicense": "IBM Plex License",
@@ -213,8 +218,9 @@
   },
   {
     "conflict": {
-      "type": "additional_terms",
-      "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses."
+      "materiality": "substantive",
+      "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+      "type": "additional_terms"
     },
     "expectedLicense": "DejaVu Font License",
     "foundry": "DejaVu community (Bitstream Vera derivative)",
@@ -236,8 +242,9 @@
   },
   {
     "conflict": {
-      "type": "license_change",
-      "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin."
+      "materiality": "substantive",
+      "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+      "type": "license_change"
     },
     "expectedLicense": "Apache-2.0",
     "foundry": "Google",
@@ -291,8 +298,9 @@
   },
   {
     "conflict": {
-      "type": "source_mismatch",
-      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR."
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
+      "type": "source_mismatch"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -330,8 +338,9 @@
   },
   {
     "conflict": {
-      "type": "license_revision",
-      "note": "Google Fonts OFL.txt copyright line changed from Google 2012 to Noto Project Authors 2022; the Reserved Font Name wording also differs. The earlier revision text is content-identical to the shared Noto OFL revision ingested for Noto Sans SC."
+      "materiality": "non_substantive",
+      "note": "Google Fonts OFL.txt attribution changed from Copyright 2012 Google Inc. to Copyright 2022 The Noto Project Authors and the FAQ URL was updated; the OFL-1.1 body is unchanged.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -384,9 +393,11 @@
     "type": "official_repository"
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "conflict": {
-      "type": "license_revision",
-      "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution only; the OFL-1.1 body is unchanged."
+      "materiality": "non_substantive",
+      "note": "Google Fonts OFL.txt changed between 113bac09 (google/roboto attribution) and the current pin (googlefonts/roboto-classic attribution). Copyright attribution and FAQ URL updated; the OFL-1.1 body is unchanged.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -403,10 +414,10 @@
     "tags": [
       "sans-serif"
     ],
-    "type": "official_repository",
-    "commitDate": "2026-09-30T09:54:00Z"
+    "type": "official_repository"
   },
   {
+    "commitDate": "2017-05-25T19:40:37Z",
     "expectedLicense": "Apache-2.0",
     "foundry": "Google",
     "id": "google-roboto@2.138",
@@ -422,10 +433,10 @@
       "apache-license"
     ],
     "type": "official_repository",
-    "version": "2.138",
-    "commitDate": "2017-05-25T19:40:37Z"
+    "version": "2.138"
   },
   {
+    "commitDate": "2026-09-30T09:54:00Z",
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
     "id": "gf-opensans",
@@ -438,10 +449,10 @@
     "tags": [
       "sans-serif"
     ],
-    "type": "official_repository",
-    "commitDate": "2026-09-30T09:54:00Z"
+    "type": "official_repository"
   },
   {
+    "commitDate": "2016-09-26T14:51:46Z",
     "expectedLicense": "Apache-2.0",
     "foundry": "Google Fonts catalogue",
     "id": "gf-opensans@apache",
@@ -456,8 +467,7 @@
       "historical-version",
       "apache-license"
     ],
-    "type": "official_repository",
-    "commitDate": "2016-09-26T14:51:46Z"
+    "type": "official_repository"
   },
   {
     "expectedLicense": "OFL-1.1",
@@ -476,8 +486,9 @@
   },
   {
     "conflict": {
-      "type": "license_revision",
-      "note": "Google Fonts OFL.txt copyright line changed: Julieta Ulanovsky 2011-2012 at 90abd17b vs Montserrat Project Authors 2024 at the current pin."
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -499,8 +510,9 @@
   },
   {
     "conflict": {
-      "type": "license_revision",
-      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017."
+      "materiality": "substantive",
+      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -522,8 +534,9 @@
   },
   {
     "conflict": {
-      "type": "license_revision",
-      "note": "Google Fonts OFL.txt copyright attribution changed from Mozilla/Telefónica to Fira Code Project Authors."
+      "materiality": "non_substantive",
+      "note": "Google Fonts OFL.txt attribution changed from Mozilla Foundation and Telefonica S.A. to Fira Code Project Authors and the FAQ URL was updated; the OFL-1.1 body is unchanged.",
+      "type": "license_revision"
     },
     "expectedLicense": "OFL-1.1",
     "foundry": "Google Fonts catalogue",
@@ -606,8 +619,9 @@
   },
   {
     "conflict": {
-      "type": "additional_terms",
-      "note": "UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding."
+      "materiality": "substantive",
+      "note": "UFL-1.0 is accompanied by Canonical trademark policy, a separate terms document that applies to Ubuntu font distribution and branding.",
+      "type": "additional_terms"
     },
     "expectedLicense": "Ubuntu Font License",
     "foundry": "Dalton Maag / Canonical",

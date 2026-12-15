@@ -1,0 +1,19 @@
+{
+  "date": "2025-06-18T20:34:01Z",
+  "evidenceIds": [
+    "ev_2ca6fada369794fb76573c24",
+    "ev_fcac737e761ec63dbfbdce11"
+  ],
+  "familyId": "fam_f81fc7a020733d5c",
+  "id": "rev_ace112b3e7181a28",
+  "issueUrl": null,
+  "kind": "conflict",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Unresolved license conflict: license_change — LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+  "versionId": "ver_8ea659a1d0bfd670"
+}

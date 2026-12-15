@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03T08:38:14.354Z",
+  "evidenceIds": [
+    "ev_6b07a2a6b192d39baeca18f3",
+    "ev_7a083b136e64d064794c3419"
+  ],
+  "familyId": "fam_72e548ffa107a6fd",
+  "id": "rev_e5cdc91287eed559",
+  "issueUrl": null,
+  "kind": "conflict",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Unresolved license conflict: additional_terms — Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+  "versionId": "ver_28fdfd09115a3ab1"
+}

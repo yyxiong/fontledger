@@ -534,7 +534,7 @@ describe('license diff IO, queue and correction linkage', () => {
         licenseUrl: 'https://example.com/current/OFL.txt',
         repositoryCommit: COMMIT,
         expectedLicense: 'OFL-1.1',
-        conflict: { type: 'license_revision', note: 'License revision differs.' },
+        conflict: { type: 'license_revision', materiality: 'substantive', note: 'License revision differs.' },
         evidenceIds: ['ev_before', 'ev_after'],
         discoveredAt: '2026-12-03T00:00:00.000Z',
       },

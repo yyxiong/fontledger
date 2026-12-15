@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03T08:44:18.856Z",
+  "evidenceIds": [
+    "ev_8b7141c03fa4f8d44e6345d5",
+    "ev_c54957d55e7c9e66c28e474c"
+  ],
+  "familyId": "fam_2438d67cd4e99454",
+  "id": "rev_434e401717c507e0",
+  "issueUrl": null,
+  "kind": "conflict",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Unresolved license conflict: license_revision — Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
+  "versionId": "ver_970d810a49c0acf6"
+}
