@@ -62,6 +62,16 @@ import {
   validateReviewEvent,
   type ReviewHistoryInput,
 } from './review-history.js';
+import {
+  HISTORY_RELEASES_DIR,
+  buildHistoryArtifact,
+  buildReleaseBundle,
+  buildReleaseSnapshot,
+  datasetBundleSha256,
+  loadReleaseSnapshots,
+  validateReleaseSnapshotFile,
+  writeReleaseSnapshot,
+} from './history-release.js';
 
 const COLLECTIONS = [
   'candidates',
@@ -1645,6 +1655,38 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
   }
 
   {
+    const historyFiles = await listJson(join(getDataDir(), HISTORY_RELEASES_DIR));
+    let previous: { release: string; generatedAt: string } | undefined;
+    const seenReleases = new Set<string>();
+    for (const file of historyFiles) {
+      const fileName = file.split('/').pop() ?? file;
+      const raw = await readFile(file, 'utf8');
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`${HISTORY_RELEASES_DIR}/${fileName}: invalid JSON (${String(error)})`);
+        continue;
+      }
+      const snapshotErrors = validateReleaseSnapshotFile({
+        fileName,
+        raw,
+        parsed,
+        familyIds,
+        previous,
+      });
+      errors.push(...snapshotErrors);
+      if (snapshotErrors.length > 0) continue;
+      const snapshot = parsed as { release: string; generatedAt: string };
+      if (seenReleases.has(snapshot.release)) {
+        errors.push(`${HISTORY_RELEASES_DIR}/${fileName}: duplicate release ${snapshot.release}`);
+      }
+      seenReleases.add(snapshot.release);
+      previous = { release: snapshot.release, generatedAt: snapshot.generatedAt };
+    }
+  }
+
+  {
     const indexPath = join(getDataDir(), LICENSE_SNAPSHOTS_DIR, LICENSE_SNAPSHOT_INDEX_FILE);
     let raw: string | null = null;
     try {
@@ -2932,7 +2974,7 @@ export async function buildFreshness(
   };
 }
 
-export async function release(): Promise<void> {
+async function loadReleaseInputs() {
   const [families, versions, files, licenses, evidence, rules, corrections] = await Promise.all([
     loadCollection<Family>('families'),
     loadCollection<Version>('versions'),
@@ -2951,35 +2993,114 @@ export async function release(): Promise<void> {
   const reviewHistory = (await listReviewEvents()).sort((a, b) => a.id.localeCompare(b.id));
   const licenseSnapshots = (await loadLicenseSnapshots()).sort((a, b) => a.id.localeCompare(b.id));
   const manifest = await readJson<Manifest>(join(getDataDir(), 'manifest.json'));
-  const bundle = {
-    schemaVersion: manifest.schemaVersion,
-    pipelineVersion: manifest.pipelineVersion,
-    generatedAt: manifest.lastCleanedAt ?? now(),
+  return {
     families,
     versions,
     files,
     licenses,
     evidence,
-    usageRules: rules,
+    rules,
+    corrections,
     reviewHistory,
     licenseSnapshots,
+    manifest,
   };
+}
+
+export async function historySnapshot(args: string[] = []): Promise<void> {
+  const releaseIndex = args.indexOf('--release');
+  const flagValue = releaseIndex >= 0 ? args[releaseIndex + 1] : undefined;
+  const releaseTag = (flagValue ?? process.env.RELEASE_TAG ?? '').trim();
+  if (!releaseTag) {
+    throw new Error('history-snapshot requires --release <data-vX.Y.Z> (or RELEASE_TAG)');
+  }
+  const inputs = await loadReleaseInputs();
+  const generatedAt = inputs.manifest.lastCleanedAt ?? now();
+  const bundle = buildReleaseBundle({
+    manifest: inputs.manifest,
+    generatedAt,
+    families: inputs.families,
+    versions: inputs.versions,
+    files: inputs.files,
+    licenses: inputs.licenses,
+    evidence: inputs.evidence,
+    usageRules: inputs.rules,
+    reviewHistory: inputs.reviewHistory,
+    licenseSnapshots: inputs.licenseSnapshots,
+  });
+  const datasetSha256 = datasetBundleSha256(bundle);
+  const freshness = await buildFreshness(
+    inputs.families,
+    inputs.versions,
+    inputs.evidence,
+    generatedAt,
+  );
+  const snapshot = buildReleaseSnapshot({
+    release: releaseTag,
+    datasetSha256,
+    generatedAt,
+    families: inputs.families,
+    versions: inputs.versions,
+    evidence: inputs.evidence,
+    usageRules: inputs.rules,
+    reviewHistory: inputs.reviewHistory,
+    licenseSnapshots: inputs.licenseSnapshots,
+    corrections: inputs.corrections,
+    freshness: freshness.families,
+  });
+  const result = await writeReleaseSnapshot(snapshot);
+  console.log(
+    `history-snapshot: ${releaseTag} (${result.written ? 'written' : 'unchanged'}) — ${datasetSha256.slice(0, 16)} → ${result.path}`,
+  );
+}
+
+export async function release(): Promise<void> {
+  const inputs = await loadReleaseInputs();
+  const generatedAt = inputs.manifest.lastCleanedAt ?? now();
+  const bundle = buildReleaseBundle({
+    manifest: inputs.manifest,
+    generatedAt,
+    families: inputs.families,
+    versions: inputs.versions,
+    files: inputs.files,
+    licenses: inputs.licenses,
+    evidence: inputs.evidence,
+    usageRules: inputs.rules,
+    reviewHistory: inputs.reviewHistory,
+    licenseSnapshots: inputs.licenseSnapshots,
+  });
   const text = stableStringify(bundle);
+  const datasetSha256 = datasetBundleSha256(bundle);
+  const releaseSnapshots = await loadReleaseSnapshots();
+  if (releaseSnapshots.length > 0) {
+    const latest = [...releaseSnapshots].sort(
+      (a, b) =>
+        Date.parse(a.generatedAt) - Date.parse(b.generatedAt) ||
+        a.release.localeCompare(b.release),
+    )[releaseSnapshots.length - 1];
+    if (latest.datasetSha256 !== datasetSha256) {
+      throw new Error(
+        `release: current dataset hash ${datasetSha256.slice(0, 16)} does not match latest history snapshot ${latest.release}; run npm run history:snapshot -- --release <tag> and commit datasets/history/releases/`,
+      );
+    }
+  }
+  const historyText = stableStringify(buildHistoryArtifact(releaseSnapshots));
   const freshnessText = stableStringify(
-    await buildFreshness(families, versions, evidence, manifest.lastCleanedAt ?? now()),
+    await buildFreshness(inputs.families, inputs.versions, inputs.evidence, generatedAt),
   );
   const { mkdir, writeFile } = await import('node:fs/promises');
   const dist = resolve(process.cwd(), 'dist');
   await mkdir(dist, { recursive: true });
   await writeFile(join(dist, 'dataset.json'), text, 'utf8');
   await writeFile(join(dist, 'freshness.json'), freshnessText, 'utf8');
+  await writeFile(join(dist, 'history.json'), historyText, 'utf8');
   await writeFile(
     join(dist, 'SHA256SUMS'),
-    `${sha256(text)}  dataset.json\n${sha256(freshnessText)}  freshness.json\n`,
+    `${sha256(text)}  dataset.json\n${sha256(freshnessText)}  freshness.json\n${sha256(historyText)}  history.json\n`,
     'utf8',
   );
   console.log(
-    `release: dist/dataset.json (${sha256(text).slice(0, 16)}), dist/freshness.json (${sha256(freshnessText).slice(0, 16)})`,
+    `release: dist/dataset.json (${datasetSha256.slice(0, 16)}), dist/freshness.json (${sha256(freshnessText).slice(0, 16)}), dist/history.json (${sha256(historyText).slice(0, 16)}, ${releaseSnapshots.length} snapshot(s))`,
   );
 }
 

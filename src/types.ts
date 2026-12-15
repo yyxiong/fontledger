@@ -7,6 +7,10 @@ import type {
   FontFamilyRecord,
   FontFileRecord,
   FontVersionRecord,
+  HistoryArtifactRecord,
+  HistoryFamilySnapshotRecord,
+  HistoryReleaseSnapshotRecord,
+  HistoryRuleStatusCountsRecord,
   LicenseRecord,
   ManifestRecord,
   ReviewEventRecord,
@@ -26,3 +30,7 @@ export type License = z.infer<typeof LicenseRecord>;
 export type UsageRule = z.infer<typeof UsageRuleRecord>;
 export type Manifest = z.infer<typeof ManifestRecord>;
 export type ReviewEvent = z.infer<typeof ReviewEventRecord>;
+export type HistoryFamilySnapshot = z.infer<typeof HistoryFamilySnapshotRecord>;
+export type HistoryRuleStatusCounts = z.infer<typeof HistoryRuleStatusCountsRecord>;
+export type HistoryReleaseSnapshot = z.infer<typeof HistoryReleaseSnapshotRecord>;
+export type HistoryArtifact = z.infer<typeof HistoryArtifactRecord>;

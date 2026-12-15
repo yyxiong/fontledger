@@ -21,7 +21,8 @@ async function main(): Promise<void> {
           '  monitor        检查上游 commit 变化',
           '  metrics        计算 D1/D2/D2b/D9 指标写入 manifest',
           '  correction     应用社区修正 issue（--issue-file <path> [--dry-run] [--report <path>]）',
-          '  release        生成 dist/dataset.json、freshness.json 与 SHA256SUMS',
+          '  release        生成 dist/dataset.json、freshness.json、history.json 与 SHA256SUMS',
+          '  history-snapshot  写入不可变 release 历史快照（--release data-vX.Y.Z）',
           '  inspect-font   本地字体元数据（需要文件路径）',
           '  lockfile       生成 / 对比 font-license.lock.json（generate | drift）',
           '  license-diff   条款级 License 文本 diff、复核队列与回测（diff | source | backtest）',
@@ -117,6 +118,10 @@ async function main(): Promise<void> {
     case 'release': {
       const { release } = await import('./commands.js');
       return release();
+    }
+    case 'history-snapshot': {
+      const { historySnapshot } = await import('./commands.js');
+      return historySnapshot(args);
     }
     case 'inspect-font': {
       const { inspectFont } = await import('./commands.js');

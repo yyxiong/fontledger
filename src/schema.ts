@@ -555,6 +555,50 @@ export const HistoryMonitorSnapshotRecord = z.object({
   transientFailures: z.number().int().nonnegative(),
 });
 
+const HistoryTimestamp = z
+  .string()
+  .min(1)
+  .refine((value) => Number.isFinite(Date.parse(value)), { message: 'invalid ISO timestamp' });
+
+export const HistoryRuleStatusCountsRecord = z.object({
+  allowed: z.number().int().nonnegative(),
+  conditional: z.number().int().nonnegative(),
+  restricted: z.number().int().nonnegative(),
+  unknown: z.number().int().nonnegative(),
+  conflicting: z.number().int().nonnegative(),
+});
+
+export const HistoryFamilySnapshotRecord = z.object({
+  familyId: z.string().min(1),
+  versionCount: z.number().int().nonnegative(),
+  latestVersionAt: HistoryTimestamp.nullable(),
+  evidenceCount: z.number().int().nonnegative(),
+  lastEvidenceAt: HistoryTimestamp.nullable(),
+  lastVerifiedAt: HistoryTimestamp.nullable(),
+  licenseSnapshotHashes: z.array(Sha256Hex),
+  ruleStatusCounts: HistoryRuleStatusCountsRecord,
+  openConflictCount: z.number().int().nonnegative(),
+  oldestOpenConflictAt: HistoryTimestamp.nullable(),
+  pendingCount: z.number().int().nonnegative(),
+  correctionSubmittedCount: z.number().int().nonnegative(),
+  correctionAppliedCount: z.number().int().nonnegative(),
+});
+
+export const HistoryReleaseSnapshotRecord = z.object({
+  schemaVersion: z.literal(1),
+  release: z.string().regex(/^data-v[0-9][0-9A-Za-z.-]*$/),
+  datasetSha256: Sha256Hex,
+  generatedAt: HistoryTimestamp,
+  families: z.array(HistoryFamilySnapshotRecord),
+});
+
+export const HistoryArtifactRecord = z.object({
+  schemaVersion: z.literal(1),
+  dataSince: HistoryTimestamp.nullable(),
+  generatedAt: HistoryTimestamp.nullable(),
+  releases: z.array(HistoryReleaseSnapshotRecord),
+});
+
 export const ALL_SCHEMAS = {
   sources: SourceRecord,
   candidates: CandidateRecord,

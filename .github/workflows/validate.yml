@@ -29,6 +29,20 @@ jobs:
         run: npm test
       - name: Dataset gates
         run: npm run validate
+      - name: History release snapshots are append-only
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          changed=$(git diff --name-only --diff-filter=MDR "$BASE_SHA" "$HEAD_SHA" -- datasets/history/releases)
+          if [ -n "$changed" ]; then
+            echo "Existing history release snapshots must not be modified, deleted or renamed:"
+            echo "$changed"
+            exit 1
+          fi
+          echo "History release snapshots append-only OK"
       - name: DCO sign-off
         if: github.event_name == 'pull_request'
         env:

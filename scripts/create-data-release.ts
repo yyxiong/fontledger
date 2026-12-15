@@ -126,6 +126,7 @@ execFileSync(
     tag,
     'dist/dataset.json',
     'dist/freshness.json',
+    'dist/history.json',
     'dist/SHA256SUMS',
     '--clobber',
   ],
