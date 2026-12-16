@@ -1,5 +1,6 @@
 import type { z } from 'zod';
 import type {
+  AliasRecord,
   CandidateRecord,
   ConflictMeta,
   CorrectionRecord,
@@ -19,6 +20,7 @@ import type {
 } from './schema.js';
 
 export type Source = z.infer<typeof SourceRecord>;
+export type Alias = z.infer<typeof AliasRecord>;
 export type Candidate = z.infer<typeof CandidateRecord>;
 export type Conflict = z.infer<typeof ConflictMeta>;
 export type Correction = z.infer<typeof CorrectionRecord>;

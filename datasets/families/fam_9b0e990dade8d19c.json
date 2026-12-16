@@ -1,5 +1,12 @@
 {
-  "aliases": [],
+  "aliases": [
+    "Google Material Icons Filled",
+    "Material Icons Filled",
+    "Material Icons Outlined",
+    "Material Icons Round",
+    "Material Icons Sharp",
+    "Material Icons Two Tone"
+  ],
   "createdAt": "2026-12-03T08:38:14.354Z",
   "foundry": "Google",
   "id": "fam_9b0e990dade8d19c",
@@ -13,5 +20,5 @@
     "icon-font"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T07:18:52.321Z"
+  "updatedAt": "2026-12-16T07:37:54.303Z"
 }

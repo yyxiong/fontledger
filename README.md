@@ -49,6 +49,17 @@ GITHUB_TOKEN=$(gh auth token) npm run discover
 
 `import-files` 同样会读取 `GITHUB_TOKEN`（Contents / Trees API），首次全量约 600MB 下载，只保留 sha256/size 元数据。
 
+## 别名注册表与人工来源补充
+
+`datasets/aliases.json` 是站点搜索、inspector 与 lockfile 共用的人工维护别名唯一数据源，结构为 `{ alias, family, kind, sourceUrl, note }`，`kind` 仅允许 `variable_package` / `icon_variant` / `legacy_name` / `vendor_alias`。`normalize` 会把别名合并进对应家族的 `aliases`（排序去重），`validate` 校验 schema、HTTPS 来源、未知家族、自别名、与其他家族名/别名/重复别名的冲突，以及是否已应用；`licenya/scripts/fetch-dataset.mjs` 原样把 `family.aliases` 导出到运行时 `catalog.json`，无需新增 release 字段。首批条目：`Inter Variable` → `Inter`（Fontsource CSS），`Google Material Icons Filled` / `Material Icons Filled|Outlined|Round|Sharp|Two Tone` → `Material Icons`（Google Fonts CSS / 图标页）。没有共享授权证据的名称（例如 `Google Sans Display` 与 `Google Sans`）不建立别名，站点侧保持显式 `unknown`。
+
+Google Fonts 之外的开源家族走既有 deep 流程，不批量导入第三方数据库、不提交字体二进制：
+
+1. 在 `datasets/sources.json` 增加官方仓库来源，pin 到不可变 release tag/commit，记录 `officialUrl`、`expectedLicense`、`foundry`、`version` 与指向该 commit 的 `licenseUrl`（例如 Paper Mono：`paper-design/paper-mono` `v1.000`，`LICENSE.txt` pinned commit）。
+2. 运行 `npm run discover && npm run fetch && npm run normalize && npm run metrics && npm run validate`，生成 candidate、append-only evidence、family/version 与来自真实许可证文本的 11 条用途规则；所有新家族初始状态保持 `needs_review`，不推断为 `allowed`。
+3. 在 `datasets/CHANGELOG.md` 记录来源依据、pin/commit、许可证 hash 与规模变化；仅当官方包/仓库实际使用某别名时才添加进 `aliases.json`。
+4. 后续扩容以站点 inspector 覆盖测试中的高频未命中名称为准，逐一提供官方来源与证据，不做无依据批量扩容。
+
 ## Pin 审核操作说明
 
 `sources.json` 中每个来源的 `pinnedCommit` 是数据集引用上游的锚点。审核流程：

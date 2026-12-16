@@ -1,5 +1,7 @@
 {
-  "aliases": [],
+  "aliases": [
+    "Inter Variable"
+  ],
   "createdAt": "2026-12-03T07:50:29.875Z",
   "foundry": "Google Fonts catalogue",
   "id": "fam_bba6147401abc7bc",
@@ -15,5 +17,5 @@
     "upstream-foundry"
   ],
   "tier": "deep",
-  "updatedAt": "2026-12-11T07:42:30.617Z"
+  "updatedAt": "2026-12-16T07:37:54.303Z"
 }

@@ -46,6 +46,12 @@ DIF-02 冲突语料扩展：**14 个冲突版本 / 13 个家族 / 4 类冲突**�
 
 ## Unreleased
 
+- 新增人工别名注册表 `datasets/aliases.json` 与 `AliasRecord` schema：`normalize` 将别名合并进 `family.aliases`（排序去重、重复运行稳定），`validate` 门禁校验 HTTPS 来源、未知家族、自别名、与其他家族名/别名/重复别名冲突以及是否已应用。
+- 首批有来源别名：`Inter Variable` → `Inter`（Fontsource `@fontsource-variable/inter` CSS）；`Google Material Icons Filled`、`Material Icons Filled|Outlined|Round|Sharp|Two Tone` → `Material Icons`（Google Fonts 图标 CSS / 官方图标页）。`Google Sans Display` 不建立别名，保持显式 `unknown`。
+- 新增 deep 人工来源 **Paper Mono**（`paper-design/paper-mono` `v1.000`，pin commit `e6eaea…`，OFL-1.1，`LICENSE.txt` 内容 hash `6c09ddf0…`；officialUrl `https://paper.design/mono`）：生成 1 family / 1 version / 1 evidence / 11 条 OFL 用途规则，版本状态保持 `needs_review`。
+- 当前规模：1907 families / 1915 versions / 107 files / 5 licenses / 1466 evidence / 21065 usage rules；`npm test`（214 项）、`npm run typecheck`、`npm run metrics`、`npm run validate`（Golden Dataset 9/9）通过。
+- 本地验证生成 `data-v0.9.0` release 历史快照与 `dist/` 产物（dataset hash `184ac1eeb40bb601`，含别名与 Paper Mono 切片；`licenya` 构建 3872 页通过）；未创建 GitHub Release、未提交、未部署。
+
 - 初始化数据仓结构（Node.js/TypeScript pipeline）。
 - 首批官方来源种子：Inter、Noto Sans SC、Noto Sans TC、Source Han Sans。
 - Schema A0 调整（`docs/decisions/0006-usage-rule-version-binding.md`）：

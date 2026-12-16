@@ -819,6 +819,28 @@
     "version": null
   },
   {
+    "discoveredAt": "2026-12-16T07:37:21.818Z",
+    "evidenceIds": [
+      "ev_6c09ddf064a0b0f7cfffd555"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "foundry": "Paper",
+    "id": "cand_812be44de6ec3fa9",
+    "licenseUrl": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/LICENSE.txt",
+    "name": "Paper Mono",
+    "officialUrl": "https://paper.design/mono",
+    "repositoryCommit": "e6eaeceaef02e77e3db997711e07a16378de2bd7",
+    "repositoryUrl": "https://github.com/paper-design/paper-mono",
+    "sourceId": "paper-mono",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "upstream-foundry"
+    ],
+    "version": "1.000"
+  },
+  {
     "discoveredAt": "2026-12-03T08:29:46.596Z",
     "expectedLicense": "OFL-1.1",
     "id": "cand_fa8f1846b1d82a49",

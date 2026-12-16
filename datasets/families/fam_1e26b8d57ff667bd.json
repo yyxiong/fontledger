@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-16T07:37:54.303Z",
+  "foundry": "Paper",
+  "id": "fam_1e26b8d57ff667bd",
+  "name": "Paper Mono",
+  "normalizedName": "paper mono",
+  "officialUrl": "https://paper.design/mono",
+  "repositoryUrl": "https://github.com/paper-design/paper-mono",
+  "rights": "own-cc0",
+  "tags": [
+    "monospace",
+    "ofl",
+    "upstream-foundry"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-16T07:37:54.303Z"
+}

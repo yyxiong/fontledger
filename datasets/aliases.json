@@ -1,0 +1,51 @@
+[
+  {
+    "alias": "Inter Variable",
+    "family": "Inter",
+    "kind": "variable_package",
+    "note": "Fontsource variable package declares the Inter family as \"Inter Variable\".",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.3.1/index.css"
+  },
+  {
+    "alias": "Google Material Icons Filled",
+    "family": "Material Icons",
+    "kind": "icon_variant",
+    "note": "Google Fonts Material Icons CSS has declared the filled icon set as \"Google Material Icons Filled\"; current CSS may emit \"Material Icons\".",
+    "sourceUrl": "https://fonts.google.com/icons"
+  },
+  {
+    "alias": "Material Icons Filled",
+    "family": "Material Icons",
+    "kind": "icon_variant",
+    "note": "Explicit filled-set label for the Material Icons icon font family.",
+    "sourceUrl": "https://fonts.google.com/icons"
+  },
+  {
+    "alias": "Material Icons Outlined",
+    "family": "Material Icons",
+    "kind": "icon_variant",
+    "note": "Google Fonts icon CSS declares this family name for the Material Icons outlined set.",
+    "sourceUrl": "https://fonts.googleapis.com/css2?family=Material+Icons+Outlined"
+  },
+  {
+    "alias": "Material Icons Round",
+    "family": "Material Icons",
+    "kind": "icon_variant",
+    "note": "Google Fonts icon CSS declares this family name for the Material Icons round set.",
+    "sourceUrl": "https://fonts.googleapis.com/css2?family=Material+Icons+Round"
+  },
+  {
+    "alias": "Material Icons Sharp",
+    "family": "Material Icons",
+    "kind": "icon_variant",
+    "note": "Google Fonts icon CSS declares this family name for the Material Icons sharp set.",
+    "sourceUrl": "https://fonts.googleapis.com/css2?family=Material+Icons+Sharp"
+  },
+  {
+    "alias": "Material Icons Two Tone",
+    "family": "Material Icons",
+    "kind": "icon_variant",
+    "note": "Google Fonts icon CSS declares this family name for the Material Icons two-tone set.",
+    "sourceUrl": "https://fonts.googleapis.com/css2?family=Material+Icons+Two+Tone"
+  }
+]

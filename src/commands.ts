@@ -24,6 +24,7 @@ import {
 } from './license-snapshot-schema.js';
 import { loadLicenseSnapshots, validateLicenseSnapshot } from './license-snapshots.js';
 import type {
+  Alias,
   Candidate,
   Conflict,
   Correction,
@@ -859,12 +860,45 @@ function conflictRuleConditions(
   return conditions;
 }
 
+function normalizeAliasKey(value: string): string {
+  return String(value ?? '').trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+async function loadCuratedAliases(): Promise<Alias[]> {
+  const path = join(getDataDir(), 'aliases.json');
+  let raw: unknown;
+  try {
+    raw = await readJson(path);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return [];
+    throw error;
+  }
+  if (!Array.isArray(raw)) throw new Error('aliases.json: expected a JSON array');
+  return raw.map((item, index) => {
+    const parsed = ALL_SCHEMAS.aliases.safeParse(item);
+    if (!parsed.success) {
+      throw new Error(
+        `aliases.json[${index}]: schema error: ${parsed.error.issues.map((i) => i.message).join('; ')}`,
+      );
+    }
+    return parsed.data;
+  });
+}
+
 export async function normalize(): Promise<void> {
   const candidates = (await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')))
     // 只对进入流水线（confirmed，旧数据无 status 视为 confirmed）的候选建记录。
     .filter((item) => (item.status ?? 'confirmed') === 'confirmed');
   const evidence = await loadCollection<Evidence>('evidence');
   const metadata = await loadGfMetadata();
+  const curatedAliases = await loadCuratedAliases();
+  const curatedAliasesByFamily = new Map<string, string[]>();
+  for (const entry of curatedAliases) {
+    const key = normalizeAliasKey(entry.family);
+    const list = curatedAliasesByFamily.get(key) ?? [];
+    list.push(entry.alias);
+    curatedAliasesByFamily.set(key, list);
+  }
 
   // 重建前读取现有记录：内容未变的记录保留时间戳，保证同输入同输出。
   const previousFamilies = new Map((await loadCollection<Family>('families')).map((r) => [r.id, r]));
@@ -989,6 +1023,7 @@ export async function normalize(): Promise<void> {
         aliases: [
           ...new Set([
             ...(existingFamily?.aliases ?? []),
+            ...(curatedAliasesByFamily.get(normalizeAliasKey(familyName)) ?? []),
             ...(tier === 'catalog' && meta && candidate.name !== meta.name ? [candidate.name] : []),
           ]),
         ].sort(),
@@ -1827,6 +1862,105 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     if (family.tier === 'catalog') {
       if (!family.officialUrl) errors.push(`family ${family.id}: catalog requires officialUrl`);
       if (!family.popularity) errors.push(`family ${family.id}: catalog requires popularity`);
+    }
+  }
+
+  {
+    const aliasOwners = new Map<string, string>();
+    for (const family of families) {
+      for (const alias of family.aliases) {
+        const key = normalizeAliasKey(alias);
+        if (!key) continue;
+        const owner = aliasOwners.get(key);
+        if (owner && owner !== family.id) {
+          errors.push(
+            `family ${family.id}: alias "${alias}" collides with family ${owner}`,
+          );
+        } else {
+          aliasOwners.set(key, family.id);
+        }
+      }
+    }
+
+    const path = join(getDataDir(), 'aliases.json');
+    let raw: string | null = null;
+    try {
+      raw = await readFile(path, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`aliases.json: ${String(error)}`);
+      }
+    }
+    if (raw !== null) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`aliases.json: invalid JSON (${String(error)})`);
+        parsed = undefined;
+      }
+      if (parsed !== undefined) {
+        if (!Array.isArray(parsed)) {
+          errors.push('aliases.json: expected a JSON array');
+        } else {
+          if (stableStringify(parsed) !== raw) {
+            errors.push('aliases.json: not deterministic (rewrite with normalize JSON formatting)');
+          }
+          const seenAliases = new Map<string, string>();
+          for (const record of parsed) {
+            const result = parseWithSchema(ALL_SCHEMAS.aliases, record);
+            if (!result.success) {
+              errors.push(
+                `aliases.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+              );
+              continue;
+            }
+            const entry = result.data as Alias;
+            const familyKey = normalizeAliasKey(entry.family);
+            const aliasKey = normalizeAliasKey(entry.alias);
+            const family = families.find((item) => item.normalizedName === familyKey);
+            if (!family) {
+              errors.push(
+                `aliases.json: alias "${entry.alias}" references unknown family "${entry.family}"`,
+              );
+              continue;
+            }
+            if (!aliasKey) {
+              errors.push(`aliases.json: alias for family ${family.id} is empty`);
+              continue;
+            }
+            if (aliasKey === family.normalizedName) {
+              errors.push(`aliases.json: alias "${entry.alias}" duplicates family name ${family.name}`);
+            }
+            const existingOwner = normalizedNames.get(aliasKey);
+            if (existingOwner && existingOwner !== family.id) {
+              const ownerName =
+                families.find((item) => item.id === existingOwner)?.name ?? existingOwner;
+              errors.push(
+                `aliases.json: alias "${entry.alias}" collides with family name ${ownerName}`,
+              );
+            }
+            if (seenAliases.has(aliasKey)) {
+              errors.push(
+                `aliases.json: duplicate alias "${entry.alias}" (also ${seenAliases.get(aliasKey)})`,
+              );
+            } else {
+              seenAliases.set(aliasKey, family.id);
+            }
+            const aliasOwner = aliasOwners.get(aliasKey);
+            if (aliasOwner && aliasOwner !== family.id) {
+              errors.push(
+                `aliases.json: alias "${entry.alias}" collides with existing alias of family ${aliasOwner}`,
+              );
+            }
+            if (!family.aliases.some((alias) => normalizeAliasKey(alias) === aliasKey)) {
+              errors.push(
+                `aliases.json: alias "${entry.alias}" not applied to family ${family.name} (run normalize)`,
+              );
+            }
+          }
+        }
+      }
     }
   }
 

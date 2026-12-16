@@ -641,5 +641,23 @@
       "ufl"
     ],
     "type": "official_repository"
+  },
+  {
+    "expectedLicense": "OFL-1.1",
+    "foundry": "Paper",
+    "id": "paper-mono",
+    "licenseUrl": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/LICENSE.txt",
+    "name": "Paper Mono",
+    "officialUrl": "https://paper.design/mono",
+    "pinnedCommit": "e6eaeceaef02e77e3db997711e07a16378de2bd7",
+    "repoPath": "LICENSE.txt",
+    "repositoryUrl": "https://github.com/paper-design/paper-mono",
+    "tags": [
+      "monospace",
+      "ofl",
+      "upstream-foundry"
+    ],
+    "type": "official_repository",
+    "version": "1.000"
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "contentHash": "6c09ddf064a0b0f7cfffd555c674bfa08bb1e1a75a3e4b7b1a63c8f7cbb5a1f2",
+  "finalUrl": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/LICENSE.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_83ca28e0a9870541"
+  ],
+  "id": "ev_6c09ddf064a0b0f7cfffd555",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-16T07:37:47.100Z",
+  "rights": "third-party-original",
+  "sourceId": "paper-mono",
+  "sourceRevision": "e6eaeceaef02e77e3db997711e07a16378de2bd7",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/LICENSE.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

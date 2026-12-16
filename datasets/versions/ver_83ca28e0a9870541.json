@@ -1,0 +1,12 @@
+{
+  "createdAt": "2026-12-16T07:37:54.303Z",
+  "evidenceIds": [
+    "ev_6c09ddf064a0b0f7cfffd555"
+  ],
+  "fontFamilyId": "fam_1e26b8d57ff667bd",
+  "id": "ver_83ca28e0a9870541",
+  "repositoryCommit": "e6eaeceaef02e77e3db997711e07a16378de2bd7",
+  "sourceType": "official_repository",
+  "verificationStatus": "needs_review",
+  "version": "1.000"
+}

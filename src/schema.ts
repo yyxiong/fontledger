@@ -183,6 +183,31 @@ export const FontFamilyRecord = z.object({
   updatedAt: z.string().min(1),
 });
 
+export const AliasKind = z.enum([
+  'variable_package',
+  'icon_variant',
+  'legacy_name',
+  'vendor_alias',
+]);
+
+export const AliasRecord = z.object({
+  alias: z.string().trim().min(1),
+  family: z.string().trim().min(1),
+  kind: AliasKind,
+  sourceUrl: z
+    .string()
+    .min(1)
+    .refine((value) => {
+      try {
+        const url = new URL(value);
+        return url.protocol === 'https:';
+      } catch {
+        return false;
+      }
+    }, 'alias sourceUrl must be https'),
+  note: z.string().trim().min(1),
+});
+
 export const FontVersionRecord = z.object({
   id: z.string().min(1),
   fontFamilyId: z.string().min(1),
@@ -601,6 +626,7 @@ export const HistoryArtifactRecord = z.object({
 
 export const ALL_SCHEMAS = {
   sources: SourceRecord,
+  aliases: AliasRecord,
   candidates: CandidateRecord,
   evidence: EvidenceRecord,
   families: FontFamilyRecord,
