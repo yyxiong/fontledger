@@ -26,6 +26,17 @@ export const HISTORY_RELEASES_DIR = 'history/releases';
 
 const RELEASE_TAG_RE = /^data-v[0-9][0-9A-Za-z.-]*$/;
 
+export function compareReleaseSnapshotFiles(a: string, b: string): number {
+  const parts = (file: string): number[] | null => {
+    const match = (file.split('/').pop() ?? file).match(/^data-v(\d+)\.(\d+)\.(\d+)\.json$/);
+    return match ? [Number(match[1]), Number(match[2]), Number(match[3])] : null;
+  };
+  const left = parts(a);
+  const right = parts(b);
+  if (!left || !right) return a.localeCompare(b);
+  return left[0] - right[0] || left[1] - right[1] || left[2] - right[2] || a.localeCompare(b);
+}
+
 export interface ReleaseBundleInput {
   manifest: Manifest;
   generatedAt: string;

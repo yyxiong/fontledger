@@ -78,6 +78,7 @@ import {
   buildHistoryArtifact,
   buildReleaseBundle,
   buildReleaseSnapshot,
+  compareReleaseSnapshotFiles,
   datasetBundleSha256,
   loadReleaseSnapshots,
   validateReleaseSnapshotFile,
@@ -2843,6 +2844,7 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
 
   {
     const historyFiles = await listJson(join(getDataDir(), HISTORY_RELEASES_DIR));
+    historyFiles.sort(compareReleaseSnapshotFiles);
     let previous: { release: string; generatedAt: string } | undefined;
     const seenReleases = new Set<string>();
     for (const file of historyFiles) {

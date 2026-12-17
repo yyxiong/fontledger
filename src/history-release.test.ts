@@ -309,6 +309,15 @@ describe('history release persistence', () => {
 });
 
 describe('release snapshot validation helper', () => {
+  it('orders release snapshot filenames by semantic version instead of lexicographically', async () => {
+    const { compareReleaseSnapshotFiles } = await import('./history-release.js');
+    expect(
+      ['data-v0.10.0.json', 'data-v0.9.0.json', 'data-v0.8.0.json', 'data-v0.11.0.json'].sort(
+        compareReleaseSnapshotFiles,
+      ),
+    ).toEqual(['data-v0.8.0.json', 'data-v0.9.0.json', 'data-v0.10.0.json', 'data-v0.11.0.json']);
+  });
+
   it('detects filename, determinism, reference, and ordering errors', async () => {
     const { validateReleaseSnapshotFile } = await import('./history-release.js');
     const snapshot = buildReleaseSnapshot(baseSnapshotInput);

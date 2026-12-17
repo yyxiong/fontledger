@@ -46,6 +46,11 @@ DIF-02 冲突语料扩展：**14 个冲突版本 / 13 个家族 / 4 类冲突**�
 
 ## Unreleased
 
+- Phase 4 P4-1/P4-2 本地发布与站点验证（2026-12-17）：
+  - 新增 append-only 历史快照 `history/releases/data-v0.10.0.json`（`datasetSha256=831463ba…`、`generatedAt=2026-12-17T15:18:08.923Z`）；修复 `validate` 按语义版本排序 release 快照文件并补回归测试；`npm run validate` 通过（Golden Dataset 11/11）。
+  - `npm run release` 连续两次生成一致的 `dist/dataset.json`、`dist/freshness.json`、`dist/history.json`、`dist/SHA256SUMS`（三项 `sha256sum -c` 全 OK），并交叉校验 dataset hash、3 个 history 快照、freshness families/时间/监控计数与 manifest 记录数全部一致；`npm run release:data -- --dry-run --tag=data-v0.10.0` 仅本地生成 notes，未创建 GitHub Release。
+  - `licenya` 使用本地 release 产物离线构建 preview 通过（`data-v0.10.0 · 1994 families · 106 family manifests`），新增 `e2e/phase4-preview.spec.ts` 并更新两处旧 E2E 断言；针对性 E2E 23/23、`licenya` typecheck/单测 41 文件 321 项通过；未提交、未推送、未发布 Release、未部署生产。详见 `../../docs/phase4-release-site-2026-12-17.md`。
+
 - Phase 3 文件证据与版本深度（2026-12-17）：
   - 既有 43 个 deep 家族缺口盘点完成：42 个有文件记录，DejaVu Sans 有显式官方 `fileGapReason`；Paper Mono 补齐 6 个官方文件并修复 `discover` 保留既有候选 `files`/`tier`/`foundry`/`aliases`/`licenseHistory` 等 curated 字段；Open Sans 历史 Apache 版本补 6 个官方 TTF；Source Han Sans 1.000 与 Roboto 2.138 写入显式官方 gap（pinned commit 仅源码/资源）。
   - 87 个 Phase 2 新增 deep 家族全部具备文件记录或明确官方 gap：44 个家族 78 条文件记录（全部 `fontkit@3.0.0` parsed 技术档案），43 个家族显式官方 gap；`import-files` 对 manifest/直连文件支持增量补齐（仅下载缺失项、保留已有记录/hash、重跑跳过），gap 候选记录显式 `official file gap` failure 且不 fetch。
