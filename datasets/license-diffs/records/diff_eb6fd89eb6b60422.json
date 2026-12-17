@@ -1,0 +1,366 @@
+{
+  "affectedDimensions": [
+    "modification"
+  ],
+  "after": {
+    "byteLength": 4449,
+    "contentHash": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+    "evidenceId": null,
+    "label": "Playfair Display (current)",
+    "normalizedHash": "7306027a77e7b6d7d42f040436d8afb0c8e9d8d6a3f4e191f4b3602b98cd8a41",
+    "retrievedAt": "2026-12-17T14:51:17.873Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt",
+    "version": null
+  },
+  "before": {
+    "byteLength": 4411,
+    "contentHash": "04121cc1103e6000878792da201584fc564f02442b74a77aafe4e8b543910960",
+    "evidenceId": null,
+    "label": "Playfair Display (licenseHistory)",
+    "normalizedHash": "712f8075d0c18d471eea40a601641e8556a67fa696d55d42b533f14aec2fa88c",
+    "retrievedAt": "2026-12-17T14:51:17.870Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt",
+    "version": null
+  },
+  "changeTypes": [
+    "copyright_notice_changed",
+    "attribution_changed",
+    "modification_changed"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 0,
+      "afterText": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 0,
+      "beforeText": "Copyright (c) 2010-2013 by Claus Eggers Sørensen (es@forthehearts.net), with Reserved Font Name 'Playfair'",
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_4e81a0d8cfbc407b",
+      "kind": "modified",
+      "paragraphId": "para_928288897ada",
+      "signals": [
+        "copyright",
+        "reserved font name"
+      ],
+      "similarity": 0.375
+    }
+  ],
+  "conflictRefs": [
+    {
+      "familyId": "fam_b397e34b5b4daeee",
+      "familyName": "Playfair Display",
+      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
+      "sourceId": "gf-playfairdisplay",
+      "type": "license_revision",
+      "versionId": "ver_a3f945c3393a706b"
+    }
+  ],
+  "display": {
+    "affectedDimensions": [
+      "modification"
+    ],
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "modification_changed"
+    ],
+    "clauseCount": 1,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+        "beforeText": "Copyright (c) 2010-2013 by Claus Eggers Sørensen (es@forthehearts.net), with Reserved Font Name 'Playfair'",
+        "changeTypes": [
+          "copyright_notice_changed",
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_4e81a0d8cfbc407b",
+        "kind": "modified"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_eb6fd89eb6b60422",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": 0,
+      "afterText": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+      "beforeIndex": 0,
+      "beforeText": "Copyright (c) 2010-2013 by Claus Eggers Sørensen (es@forthehearts.net), with Reserved Font Name 'Playfair'",
+      "id": "para_928288897ada",
+      "kind": "modified",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\"",
+          "beforeIndex": 0,
+          "beforeText": "Copyright (c) 2010-2013 by Claus Eggers Sørensen (es@forthehearts.net), with Reserved Font Name 'Playfair'",
+          "kind": "modified",
+          "similarity": 0.375
+        }
+      ],
+      "similarity": 0.375
+    },
+    {
+      "afterIndex": 1,
+      "afterText": null,
+      "beforeIndex": 1,
+      "beforeText": null,
+      "id": "para_c0942773104c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 2,
+      "afterText": null,
+      "beforeIndex": 2,
+      "beforeText": null,
+      "id": "para_b052e1ead692",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 3,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": null,
+      "id": "para_19cb21aeda9a",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 4,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": null,
+      "id": "para_dc99741d1d37",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 5,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": null,
+      "id": "para_fbb884432d58",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 6,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": null,
+      "id": "para_d10c65f2df81",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 7,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": null,
+      "id": "para_2c585a227adb",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 8,
+      "afterText": null,
+      "beforeIndex": 8,
+      "beforeText": null,
+      "id": "para_f07bd48e4a33",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 9,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": null,
+      "id": "para_058c2299e766",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 10,
+      "afterText": null,
+      "beforeIndex": 10,
+      "beforeText": null,
+      "id": "para_e02a7f654472",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 11,
+      "afterText": null,
+      "beforeIndex": 11,
+      "beforeText": null,
+      "id": "para_be076caddc50",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 12,
+      "afterText": null,
+      "beforeIndex": 12,
+      "beforeText": null,
+      "id": "para_bbc14cbb11c6",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 13,
+      "afterText": null,
+      "beforeIndex": 13,
+      "beforeText": null,
+      "id": "para_b65a022fd64c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 14,
+      "afterText": null,
+      "beforeIndex": 14,
+      "beforeText": null,
+      "id": "para_489b9107fc16",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 15,
+      "afterText": null,
+      "beforeIndex": 15,
+      "beforeText": null,
+      "id": "para_5624b374850c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 16,
+      "afterText": null,
+      "beforeIndex": 16,
+      "beforeText": null,
+      "id": "para_da0c3d203ea0",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 17,
+      "afterText": null,
+      "beforeIndex": 17,
+      "beforeText": null,
+      "id": "para_682fb2144f83",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_7c3fc87c19ded7b4",
+    "reasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_b397e34b5b4daeee",
+    "familyName": "Playfair Display",
+    "id": "gf-playfairdisplay",
+    "name": "Playfair Display",
+    "versionId": "ver_a3f945c3393a706b"
+  },
+  "summary": {
+    "changedClauses": 1,
+    "paragraphsAdded": 0,
+    "paragraphsAfter": 18,
+    "paragraphsBefore": 18,
+    "paragraphsModified": 1,
+    "paragraphsRemoved": 0,
+    "paragraphsUnchanged": 17,
+    "sentencesAdded": 0,
+    "sentencesAfter": 27,
+    "sentencesBefore": 27,
+    "sentencesModified": 1,
+    "sentencesRemoved": 0,
+    "sentencesUnchanged": 26,
+    "substantiveChanges": true,
+    "textSimilarity": 0.9676,
+    "unchangedRatio": 0.9671
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

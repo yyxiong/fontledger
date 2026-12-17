@@ -46,6 +46,35 @@ DIF-02 冲突语料扩展：**14 个冲突版本 / 13 个家族 / 4 类冲突**�
 
 ## Unreleased
 
+- Phase 3 文件证据与版本深度（2026-12-17）：
+  - 既有 43 个 deep 家族缺口盘点完成：42 个有文件记录，DejaVu Sans 有显式官方 `fileGapReason`；Paper Mono 补齐 6 个官方文件并修复 `discover` 保留既有候选 `files`/`tier`/`foundry`/`aliases`/`licenseHistory` 等 curated 字段；Open Sans 历史 Apache 版本补 6 个官方 TTF；Source Han Sans 1.000 与 Roboto 2.138 写入显式官方 gap（pinned commit 仅源码/资源）。
+  - 87 个 Phase 2 新增 deep 家族全部具备文件记录或明确官方 gap：44 个家族 78 条文件记录（全部 `fontkit@3.0.0` parsed 技术档案），43 个家族显式官方 gap；`import-files` 对 manifest/直连文件支持增量补齐（仅下载缺失项、保留已有记录/hash、重跑跳过），gap 候选记录显式 `official file gap` failure 且不 fetch。
+  - `imports/catalog-file-pilot.json` 扩展为 20 个显式高频 catalog 家族、44 个文件（全部 pin `google/fonts` commit `9710da1eacb3…`，不做全量下载）；`file-import-report.json` 记录 `catalogPilot` 元数据；修正 `validate` 对 pilot 仓库相对 `path` 与 URL 全路径的错误比较。
+  - 数据一致性清理：Material Symbols 6 条文件文件名按 pinned URL 实际 basename 校正（discovery/candidates/files 三层）；移除 manifest 中被配方 include 规则排除的 2 条 `.woff` 条目（Bootstrap Icons、IBM Plex Math）；同步 `admission-report.json` 与 5 个 `admissions-phase2-*` 批次的候选 tags；清理 15 个既有 evidence 文件中 17 条指向不存在版本的孤儿 `fontVersionIds` 引用；`validate` 新增 evidence `fontVersionIds`/`fontFileIds`/`licenseIds` 引用完整性校验。
+  - 14 个声明 `licenseHistory` 的 source 生成 14 条 `license-diffs/records` 与 `review-queue.json`（全部 `pending` / `pending_legal_review`），其中 9 条回填 `changes/conflicts.json` 的 `licenseDiff`；Ubuntu 外部页面内容变化未自动关联；不自动跟随新版本、不改写 `UsageRule`，冲突保持 10 个/110 条 conflicting 规则。
+  - 当前规模：1994 families / 2002 versions / 241 files（239 唯一 SHA-256，缺失 hash 0）/ 6 licenses / 34 sources / 2121 candidates / 1481 evidence / 22022 rules；deep 130 families / 138 versions，86 个 deep 家族有文件、44 个有显式 gap，92 个 deep 版本有文件；catalog pilot 20 家族/44 文件；文件总大小 1,386,233,152 字节（约 1322.0 MiB），技术档案 241/241 parsed，无孤儿文件、无字体二进制入库。
+  - 验证：`inspect-files --force --concurrency 8` 241/241 updated（0 failed、0 download failed）；连续两次 `normalize` 后 `datasets/` 全目录内容哈希一致（复验哈希见 `../docs/phase3-file-depth-2026-12-17.md`）；`metrics` D1 100%、D2 100%、D2b 66.67%、D9 n/a；`coverage-report`；`validate` 通过（Golden Dataset 11/11）；`typecheck` 通过；`npm test` 28 文件 / 250 测试通过（新增 `src/commands.phase3.test.ts` 4 项）。未提交、未发布 Release、未部署。详见 `../docs/phase3-file-depth-2026-12-17.md`。
+
+- Phase 2 官方来源分批扩量（2026-12-17）：
+  - 在 `datasets/discovery.json` 新增 21 个 `p2-*` manifest 配方（21 个官方仓库，逐条目 pin 到不可变 commit），分批准入 87 个非 Google Fonts deep 家族（pilot 20 + cjk 49 + dev-ui 9 + system-ui 6 + icon-symbol 3），覆盖 CJK/多语言 56、开发/UI/等宽 16、系统/开源 UI 9、图标/符号 6；`imports/admission-report.json` 合计 87 条。
+  - 全部 87 个家族均有 pinned 官方来源、许可证 evidence、`official_repository` 版本记录（`needs_review`）与 11 维规则；OFL 非图标 75 个家族生成 825 条模板规则（allowed 675 / conditional 75 / restricted 75），非 OFL 文本 6 个与图标/符号 6 个家族共 132 条规则保持 `unknown`，冲突数保持 10。Font Awesome 记录 `font-license-ofl-1.1` / `icon-license-cc-by-4.0`（官方 LICENSE 含 Icons CC BY 4.0 与 Fonts OFL 1.1 两节），Material Symbols 与 Bootstrap Icons 分别记录字体/图标许可标签，均不推断 allowed。
+  - 为 33 个新增家族导入官方文件指纹（33 文件、33 唯一 SHA-256、0 缺失、全部含 fontkit 技术档案；总计 463,721,260 字节，仅在内存处理、不落盘）；29 个条目通过内容 hash 复用既有 evidence，新增 15 条 evidence。
+  - P2-9 新增 `coverage-requests` 命令/`CoverageRequestsRecord` schema/`validate` 交叉校验、公开 issue 表单 `.github/ISSUE_TEMPLATE/family-request.yml` 与 workflow `.github/workflows/coverage-requests.yml`（按频次整理 `imports/coverage-requests.json`，仅创建 `needs_review` PR，不自动合并）；`licenya` 首页/页脚新增中英文公开请求入口。
+  - Phase 2 完成时规模：1994 families / 2002 versions / 140 files（139 唯一 SHA-256）/ 6 licenses / 1481 evidence / 22022 rules（allowed 17784、conditional 1976、restricted 1976、conflicting 110、unknown 176）；deep 家族 130、deep 版本 138。验证：`typecheck`、`npm test`（27 文件 / 246 测试）、连续两次 `normalize` 内容哈希一致、`metrics`（D1 100%、D2 100%、D2b 57.25%）、`coverage-report`、`validate`（Golden Dataset 11/11）及新增站点 e2e 全部通过。未提交、未发布 Release、未部署。详见 `../docs/phase2-official-intake-2026-12-17.md`。
+
+- Phase 1 多来源发现、准入与文件导入适配器：
+  - 新增 `datasets/discovery.json` 配方与 `DiscoveryRecord` schema：`github-tree`（含既有 `tree-scan` 兼容配方）、`github-release`、受审 `manifest` 三种适配器，支持 include/exclude、license 文件名、名称提取、文件/校验和规则、标签与 pin 校验；`discover` 保留候选状态/证据/发现时间与确定性输出，不自动跟随上游。
+  - 新增 `admit` 命令与 `AdmissionsInputRecord` / `AdmissionReportRecord` schema：仅将符合配方 pin 与受审清单的 `queued` 候选原子准入为 `confirmed/deep`，写入 `imports/admission-report.json`，不修改用途规则；拒绝未知/非 queued 候选、pin 过期、非官方 HTTPS/带凭据 URL、不支持 License、commit 形版本号与名称/别名冲突。
+  - `SourceRecord.type` 收敛为 `SourceType` 枚举并迁移既有数据；`normalize` 从 source/recipe 传播 `Version.sourceType`，非 OFL 未复核保持 11 维 `unknown`，多 hash 冲突保持 `conflicting`。
+  - `validate` 接受 recipe sourceId、校验 discovery 配方与 admission report 一致性，移除 `tree-scan` 特例；`monitor` 增加 recipe commit/tag 漂移检查。
+  - `import-files`/`inspect-files` 支持多来源文件解析、可选 SHA256SUMS 校验、大小/数量限制、并发校验、重试、不安全 URL 拒绝、失败/跳过报告与幂等，字体二进制不落盘；`inspect-files` 重新核验 hash 并保留失败记录。
+  - Golden Dataset 增至 11 个案例（非 OFL 未复核全 unknown、缺失 evidence 被 validate 拒绝、多 hash 证据全 conflicting）；验证：`npm run typecheck`、`npm test`（239 项）、`npm run validate`（Golden Dataset 11/11）、`npm run normalize` 连续两次零 diff 通过，既有 1907 families / 1915 versions / 21065 rules 无意外变化。未提交、未发布 Release、未部署。
+
+- Phase 0 候选池清理与覆盖度量：新增 `triage` 命令及 `TriageReport` / `TriageDecisions` / `CoverageReport` schema，新增 `coverage-report` 命令并接入 `validate`（schema、确定性、dismissed 引用一致性）。
+- `imports/triage-report.json`（确定性、无时间戳）：119 个 queued 候选分类为 18 个 `already_deep` + 101 个 `not_in_gf_metadata`，0 个 `duplicate_name` / `stale_pin` / 未分类；`imports/triage-decisions.json` 逐条记录 119 条人工 `dismiss` 决定并已应用，当前候选状态 confirmed 1915 / dismissed 119 / queued 0。
+- `imports/coverage-report.json` 基线：1907 families / 1915 versions / 107 files（106 唯一 SHA-256，0 缺失）/ 5 licenses / 34 sources / 2034 candidates / 1466 evidence / 21065 rules；规则状态 allowed 17109、conditional 1901、restricted 1901、conflicting 110、unknown 44。
+- 验证：`npm run typecheck`、`npm test`（220 项）、`npm run validate`（Golden Dataset 9/9）通过；未提交、未发布 Release、未部署。
+
 - 新增人工别名注册表 `datasets/aliases.json` 与 `AliasRecord` schema：`normalize` 将别名合并进 `family.aliases`（排序去重、重复运行稳定），`validate` 门禁校验 HTTPS 来源、未知家族、自别名、与其他家族名/别名/重复别名冲突以及是否已应用。
 - 首批有来源别名：`Inter Variable` → `Inter`（Fontsource `@fontsource-variable/inter` CSS）；`Google Material Icons Filled`、`Material Icons Filled|Outlined|Round|Sharp|Two Tone` → `Material Icons`（Google Fonts 图标 CSS / 官方图标页）。`Google Sans Display` 不建立别名，保持显式 `unknown`。
 - 新增 deep 人工来源 **Paper Mono**（`paper-design/paper-mono` `v1.000`，pin commit `e6eaea…`，OFL-1.1，`LICENSE.txt` 内容 hash `6c09ddf0…`；officialUrl `https://paper.design/mono`）：生成 1 family / 1 version / 1 evidence / 11 条 OFL 用途规则，版本状态保持 `needs_review`。

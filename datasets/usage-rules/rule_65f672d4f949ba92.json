@@ -1,0 +1,13 @@
+{
+  "conditions": [],
+  "dimension": "desktop_software",
+  "evidenceIds": [
+    "ev_7a083b136e64d064794c3419"
+  ],
+  "fontVersionId": "ver_32f19e56ffed29ea",
+  "id": "rule_65f672d4f949ba92",
+  "licenseId": "lic_c8b5b89a05aae37e",
+  "reviewedAt": null,
+  "ruleVersion": "unknown-v1",
+  "status": "unknown"
+}

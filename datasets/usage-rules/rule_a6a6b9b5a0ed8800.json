@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    "Modified versions must respect Reserved Font Names and remain under OFL-1.1."
+  ],
+  "dimension": "modification",
+  "evidenceIds": [
+    "ev_32c932e0dbae4f6e6386964b"
+  ],
+  "fontVersionId": "ver_5d699a1921d90e35",
+  "id": "rule_a6a6b9b5a0ed8800",
+  "licenseId": "lic_a0ed475e091f0916",
+  "reviewedAt": null,
+  "ruleVersion": "ofl-v1",
+  "status": "allowed"
+}

@@ -1,0 +1,42 @@
+{
+  "fileSize": 1950492,
+  "filename": "MapleMono-NF-Base-Propo.ttf",
+  "fontVersionId": "ver_8a1b6ace26f0f877",
+  "format": "ttf",
+  "id": "file_60ad1c6b8f2ff595",
+  "sha256": "a7867ab1da869572ca509e86287045e27304fb26250246f8f26bfe9170d4e0ed",
+  "sourceUrl": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono-NF-Base-Propo.ttf",
+  "technical": {
+    "ascender": 1020,
+    "axes": [],
+    "capHeight": 730,
+    "descender": -300,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 10362,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 550
+  }
+}

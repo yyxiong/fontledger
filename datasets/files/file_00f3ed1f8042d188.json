@@ -1,0 +1,52 @@
+{
+  "fileSize": 108008,
+  "filename": "hack-bold.woff2",
+  "fontVersionId": "ver_f0a279e81fe90e87",
+  "format": "woff2",
+  "id": "file_00f3ed1f8042d188",
+  "sha256": "d5a65190e12d1d7a4e804085dc3cc2bc8264ba0f63351bb8c8905c501fa69aa3",
+  "sourceUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/web/fonts/hack-bold.woff2",
+  "technical": {
+    "ascender": 1901,
+    "axes": [],
+    "capHeight": 1495,
+    "descender": -483,
+    "error": null,
+    "features": [
+      "aalt",
+      "frac",
+      "locl",
+      "ordn",
+      "sinf",
+      "subs",
+      "sups"
+    ],
+    "fsType": 0,
+    "glyphCount": 1655,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GSUB",
+      "OS/2",
+      "TTFA",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1120
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "fileSize": 19548,
+  "filename": "fa-regular-400.woff2",
+  "fontVersionId": "ver_b540f250195b5ddf",
+  "format": "woff2",
+  "id": "file_cb1dba42f4635270",
+  "sha256": "1a2b6b9e20a6fb9d763b204d64f1a219058b70fee0a6190bb382990b57b9ab0c",
+  "sourceUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/webfonts/fa-regular-400.woff2",
+  "technical": {
+    "ascender": 448,
+    "axes": [],
+    "capHeight": 512,
+    "descender": -64,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 170,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 512
+  }
+}

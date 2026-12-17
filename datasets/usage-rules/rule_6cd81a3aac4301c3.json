@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    "OFL-1.1 prohibits selling the font software by itself."
+  ],
+  "dimension": "standalone_resale",
+  "evidenceIds": [
+    "ev_fcac737e761ec63dbfbdce11"
+  ],
+  "fontVersionId": "ver_3858c4d537b74a41",
+  "id": "rule_6cd81a3aac4301c3",
+  "licenseId": "lic_a0ed475e091f0916",
+  "reviewedAt": null,
+  "ruleVersion": "ofl-v1",
+  "status": "restricted"
+}

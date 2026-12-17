@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "Liberation Fonts Project",
+  "id": "fam_685b426256959b5b",
+  "name": "Liberation Sans",
+  "normalizedName": "liberation sans",
+  "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+  "repositoryUrl": "https://github.com/liberationfonts/liberation-fonts",
+  "rights": "own-cc0",
+  "tags": [
+    "ofl",
+    "sans-serif",
+    "system-font"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

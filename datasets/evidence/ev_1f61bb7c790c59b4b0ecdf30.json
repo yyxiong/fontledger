@@ -1,0 +1,22 @@
+{
+  "contentHash": "1f61bb7c790c59b4b0ecdf304628b94e42ae4c8020094a8c3da73381ab212623",
+  "finalUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/LICENSE.md",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f0a279e81fe90e87"
+  ],
+  "id": "ev_1f61bb7c790c59b4b0ecdf30",
+  "licenseIds": [
+    "lic_24843607822ab72d"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:47.087Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-hack",
+  "sourceRevision": "a737c121cabb337fdfe655d8c7304729f351e30f",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/LICENSE.md",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,37 @@
+{
+  "fileSize": 115536,
+  "filename": "fa-brands-400.woff2",
+  "fontVersionId": "ver_e20d94cfbd3ee7a3",
+  "format": "woff2",
+  "id": "file_731c166de853b5c2",
+  "sha256": "3555466788ec0a9c6f05434b353cebeac96dd901ad3b353ef9a5eca3611f6150",
+  "sourceUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/webfonts/fa-brands-400.woff2",
+  "technical": {
+    "ascender": 448,
+    "axes": [],
+    "capHeight": 512,
+    "descender": -64,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 573,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 512
+  }
+}

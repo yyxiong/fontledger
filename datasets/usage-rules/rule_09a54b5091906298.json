@@ -1,0 +1,17 @@
+{
+  "conditions": [
+    "Include copyright and license notices with any font software redistribution.",
+    "Modified versions must not use Reserved Font Names.",
+    "The font software cannot be sold by itself."
+  ],
+  "dimension": "redistribution",
+  "evidenceIds": [
+    "ev_93fed46019c38bbe566b479d"
+  ],
+  "fontVersionId": "ver_70a5a8ba2506b76c",
+  "id": "rule_09a54b5091906298",
+  "licenseId": "lic_a0ed475e091f0916",
+  "reviewedAt": null,
+  "ruleVersion": "ofl-v1",
+  "status": "conditional"
+}

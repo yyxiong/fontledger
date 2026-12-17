@@ -1,0 +1,42 @@
+name: Missing font family request
+description: Request a font family that is not yet covered, using official links only
+title: "[Family request] "
+labels:
+  - coverage-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a font family that is not yet covered by Kitrora Fonts / FontLedger.
+        Please provide only the family name and official links (project homepage, official repository or release page).
+        Do not upload font binaries, attach confidential information or include personal data.
+        The site does not automatically collect browser data; requests are queued by frequency and official-source verifiability, not as a promise to add the family.
+  - type: input
+    id: family-name
+    attributes:
+      label: Family name
+      description: The font family name as published by its official project.
+      placeholder: Example Sans
+    validations:
+      required: true
+  - type: input
+    id: official-url
+    attributes:
+      label: Official URL
+      description: Public HTTPS homepage, repository or release page for the font family.
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: input
+    id: official-license-url
+    attributes:
+      label: Official license URL (optional)
+      description: Public HTTPS URL of the official license file or page, if known.
+      placeholder: https://github.com/owner/repository/blob/main/OFL.txt
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not attached font files or included confidential information or personal data.
+          required: true

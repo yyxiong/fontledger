@@ -1,0 +1,118 @@
+{
+  "fileSize": 62712,
+  "filename": "Figtree[wght].ttf",
+  "fontVersionId": "ver_d0a78f6cf991a500",
+  "format": "ttf",
+  "id": "file_fe0c49ed20ccae50",
+  "sha256": "26ad3db9b31ff7dde67a91ff515d022d2f495cd506590699cf264f0bfe6fb714",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/figtree/Figtree%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 950,
+    "axes": [
+      {
+        "default": 300,
+        "max": 900,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 700,
+    "descender": -250,
+    "error": null,
+    "features": [
+      "aalt",
+      "case",
+      "ccmp",
+      "dnom",
+      "frac",
+      "kern",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "ordn",
+      "pnum",
+      "rvrn",
+      "sinf",
+      "ss01",
+      "ss02",
+      "subs",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 459,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 500
+  }
+}

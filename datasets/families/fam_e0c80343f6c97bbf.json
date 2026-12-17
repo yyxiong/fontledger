@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:59:57.828Z",
+  "foundry": "Liberation Fonts Project",
+  "id": "fam_e0c80343f6c97bbf",
+  "name": "Liberation Mono",
+  "normalizedName": "liberation mono",
+  "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+  "repositoryUrl": "https://github.com/liberationfonts/liberation-fonts",
+  "rights": "own-cc0",
+  "tags": [
+    "monospace",
+    "ofl",
+    "system-font"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

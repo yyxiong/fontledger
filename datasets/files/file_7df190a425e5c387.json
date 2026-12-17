@@ -1,0 +1,87 @@
+{
+  "fileSize": 496268,
+  "filename": "Arimo[wght].ttf",
+  "fontVersionId": "ver_c247be7861ab8948",
+  "format": "ttf",
+  "id": "file_7df190a425e5c387",
+  "sha256": "e43898b143ec826ac8cb4034816458a7047fbe0836558de2a1f8c6223ae3e0ca",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arimo/Arimo%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 1854,
+    "axes": [
+      {
+        "default": 400,
+        "max": 700,
+        "min": 400,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1409,
+    "descender": -434,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dlig",
+      "kern",
+      "locl",
+      "mark",
+      "mkmk"
+    ],
+    "fsType": 0,
+    "glyphCount": 3301,
+    "lineGap": 67,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1082
+  }
+}

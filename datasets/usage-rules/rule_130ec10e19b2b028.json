@@ -1,0 +1,13 @@
+{
+  "conditions": [],
+  "dimension": "commercial_website",
+  "evidenceIds": [
+    "ev_7a083b136e64d064794c3419"
+  ],
+  "fontVersionId": "ver_32f19e56ffed29ea",
+  "id": "rule_130ec10e19b2b028",
+  "licenseId": "lic_c8b5b89a05aae37e",
+  "reviewedAt": null,
+  "ruleVersion": "unknown-v1",
+  "status": "unknown"
+}

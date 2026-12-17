@@ -1,0 +1,144 @@
+{
+  "candidates": {
+    "byStatus": {
+      "confirmed": 2002,
+      "dismissed": 119
+    },
+    "byTier": {
+      "catalog": 1864,
+      "deep": 257
+    },
+    "total": 2121
+  },
+  "evidence": {
+    "bySourceType": {
+      "license_file": 1480,
+      "repository_file": 1
+    },
+    "byVerificationStatus": {
+      "community_submitted": 1480,
+      "needs_review": 1
+    },
+    "total": 1481,
+    "uniqueContentHash": 1481
+  },
+  "families": {
+    "byLicense": {
+      "Apache-2.0": 4,
+      "DejaVu Font License": 6,
+      "IBM Plex License": 1,
+      "MIT": 2,
+      "OFL-1.1": 1977,
+      "Ubuntu Font License": 1,
+      "multiple": 3
+    },
+    "byTag": {
+      "apache-license": 7,
+      "arabic": 1,
+      "cjk": 188,
+      "custom-license": 8,
+      "discovered": 1881,
+      "display": 461,
+      "dual-license": 2,
+      "font-license-apache-2.0": 3,
+      "font-license-mit": 1,
+      "font-license-ofl-1.1": 2,
+      "google/fonts": 1881,
+      "handwriting": 339,
+      "hebrew": 1,
+      "historical-version": 5,
+      "icon-font": 7,
+      "icon-license-apache-2.0": 3,
+      "icon-license-cc-by-4.0": 2,
+      "icon-license-mit": 1,
+      "icon-symbol": 6,
+      "latin": 1783,
+      "license-revision-review": 1,
+      "math": 2,
+      "mit": 2,
+      "monospace": 87,
+      "multilingual": 56,
+      "ofl": 78,
+      "programming": 20,
+      "sans-serif": 741,
+      "serif": 360,
+      "symbol": 6,
+      "system-font": 9,
+      "thai": 1,
+      "ufl": 1,
+      "upstream-foundry": 4
+    },
+    "byTier": {
+      "catalog": 1864,
+      "deep": 130
+    },
+    "total": 1994
+  },
+  "files": {
+    "byFormat": {
+      "otf": 48,
+      "ttf": 165,
+      "woff": 2,
+      "woff2": 26
+    },
+    "familiesWithFiles": 106,
+    "missingSha256": 0,
+    "total": 241,
+    "uniqueSha256": 239
+  },
+  "licenses": {
+    "byCategory": {
+      "open": 3,
+      "unknown": 3
+    },
+    "byRedistributionPolicy": {
+      "redistributable": 1,
+      "unknown": 5
+    },
+    "total": 6
+  },
+  "rules": {
+    "byStatus": {
+      "allowed": 17784,
+      "conditional": 1976,
+      "conflicting": 110,
+      "restricted": 1976,
+      "unknown": 176
+    },
+    "total": 22022
+  },
+  "schemaVersion": 1,
+  "sources": {
+    "byRepository": {
+      "adobe-fonts/source-han-sans": 3,
+      "dejavu-fonts/dejavu-fonts": 1,
+      "google/fonts": 23,
+      "google/material-design-icons": 1,
+      "google/roboto": 1,
+      "ibm/plex": 1,
+      "notofonts/noto-cjk": 2,
+      "paper-design/paper-mono": 1,
+      "rsms/inter": 1
+    },
+    "byType": {
+      "official_repository": 34
+    },
+    "total": 34
+  },
+  "versions": {
+    "byLicense": {
+      "Apache-2.0": 7,
+      "DejaVu Font License": 6,
+      "IBM Plex License": 1,
+      "MIT": 2,
+      "OFL-1.1": 1985,
+      "Ubuntu Font License": 1
+    },
+    "byTier": {
+      "catalog": 1864,
+      "deep": 138
+    },
+    "total": 2002,
+    "withFiles": 112
+  }
+}

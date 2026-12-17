@@ -1,0 +1,427 @@
+{
+  "entries": [
+    {
+      "candidateId": "cand_010dddb2854fcec0",
+      "candidateName": "poppins",
+      "familyId": "fam_5ad40d1eff9e502f",
+      "familyName": "Poppins",
+      "files": [
+        {
+          "filename": "Poppins-Regular.ttf",
+          "path": "ofl/poppins/Poppins-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/poppins/Poppins-Regular.ttf"
+        },
+        {
+          "filename": "Poppins-Bold.ttf",
+          "path": "ofl/poppins/Poppins-Bold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/poppins/Poppins-Bold.ttf"
+        },
+        {
+          "filename": "Poppins-Italic.ttf",
+          "path": "ofl/poppins/Poppins-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/poppins/Poppins-Italic.ttf"
+        },
+        {
+          "filename": "Poppins-Medium.ttf",
+          "path": "ofl/poppins/Poppins-Medium.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/poppins/Poppins-Medium.ttf"
+        },
+        {
+          "filename": "Poppins-SemiBold.ttf",
+          "path": "ofl/poppins/Poppins-SemiBold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/poppins/Poppins-SemiBold.ttf"
+        },
+        {
+          "filename": "Poppins-Light.ttf",
+          "path": "ofl/poppins/Poppins-Light.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/poppins/Poppins-Light.ttf"
+        }
+      ],
+      "popularity": 11,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 11"
+    },
+    {
+      "candidateId": "cand_039bc7ee1792a9b1",
+      "candidateName": "arimo",
+      "familyId": "fam_49a2d4a145e7444c",
+      "familyName": "Arimo",
+      "files": [
+        {
+          "filename": "Arimo[wght].ttf",
+          "path": "ofl/arimo/Arimo[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arimo/Arimo%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "Arimo-Italic[wght].ttf",
+          "path": "ofl/arimo/Arimo-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arimo/Arimo-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 15,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 15"
+    },
+    {
+      "candidateId": "cand_bc11fa57b5a059e7",
+      "candidateName": "robotocondensed",
+      "familyId": "fam_6007db999ddfd211",
+      "familyName": "Roboto Condensed",
+      "files": [
+        {
+          "filename": "RobotoCondensed[wght].ttf",
+          "path": "ofl/robotocondensed/RobotoCondensed[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotocondensed/RobotoCondensed%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "RobotoCondensed-Italic[wght].ttf",
+          "path": "ofl/robotocondensed/RobotoCondensed-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotocondensed/RobotoCondensed-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 17,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 17"
+    },
+    {
+      "candidateId": "cand_0f4d92d7a1db2521",
+      "candidateName": "robotomono",
+      "familyId": "fam_686c46f279d6fac0",
+      "familyName": "Roboto Mono",
+      "files": [
+        {
+          "filename": "RobotoMono[wght].ttf",
+          "path": "ofl/robotomono/RobotoMono[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotomono/RobotoMono%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "RobotoMono-Italic[wght].ttf",
+          "path": "ofl/robotomono/RobotoMono-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotomono/RobotoMono-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 18,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 18"
+    },
+    {
+      "candidateId": "cand_64a71641688bc6f9",
+      "candidateName": "notosans",
+      "familyId": "fam_2ad0c8011839dac5",
+      "familyName": "Noto Sans",
+      "files": [
+        {
+          "filename": "NotoSans[wdth,wght].ttf",
+          "path": "ofl/notosans/NotoSans[wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/NotoSans%5Bwdth%2Cwght%5D.ttf"
+        },
+        {
+          "filename": "NotoSans-Italic[wdth,wght].ttf",
+          "path": "ofl/notosans/NotoSans-Italic[wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/NotoSans-Italic%5Bwdth%2Cwght%5D.ttf"
+        }
+      ],
+      "popularity": 20,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 20"
+    },
+    {
+      "candidateId": "cand_d198eac7141b0011",
+      "candidateName": "oswald",
+      "familyId": "fam_5e17838e202ef7c6",
+      "familyName": "Oswald",
+      "files": [
+        {
+          "filename": "Oswald[wght].ttf",
+          "path": "ofl/oswald/Oswald[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/oswald/Oswald%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 21,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 21"
+    },
+    {
+      "candidateId": "cand_4a5cad094b869586",
+      "candidateName": "dmsans",
+      "familyId": "fam_a3db63e63fb6f68e",
+      "familyName": "DM Sans",
+      "files": [
+        {
+          "filename": "DMSans[opsz,wght].ttf",
+          "path": "ofl/dmsans/DMSans[opsz,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf"
+        },
+        {
+          "filename": "DMSans-Italic[opsz,wght].ttf",
+          "path": "ofl/dmsans/DMSans-Italic[opsz,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dmsans/DMSans-Italic%5Bopsz%2Cwght%5D.ttf"
+        }
+      ],
+      "popularity": 22,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 22"
+    },
+    {
+      "candidateId": "cand_0f1e7e952d66846d",
+      "candidateName": "nunito",
+      "familyId": "fam_badf09ac79dcf90c",
+      "familyName": "Nunito",
+      "files": [
+        {
+          "filename": "Nunito[wght].ttf",
+          "path": "ofl/nunito/Nunito[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/Nunito%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "Nunito-Italic[wght].ttf",
+          "path": "ofl/nunito/Nunito-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/Nunito-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 25,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 25"
+    },
+    {
+      "candidateId": "cand_91b1174a2db8ff65",
+      "candidateName": "raleway",
+      "familyId": "fam_6edf0ee11cb2d6e8",
+      "familyName": "Raleway",
+      "files": [
+        {
+          "filename": "Raleway[wght].ttf",
+          "path": "ofl/raleway/Raleway[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/raleway/Raleway%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "Raleway-Italic[wght].ttf",
+          "path": "ofl/raleway/Raleway-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/raleway/Raleway-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 26,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 26"
+    },
+    {
+      "candidateId": "cand_c8b9802089ed6d86",
+      "candidateName": "nunitosans",
+      "familyId": "fam_93c8d302d4c42e30",
+      "familyName": "Nunito Sans",
+      "files": [
+        {
+          "filename": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "path": "ofl/nunitosans/NunitoSans[YTLC,opsz,wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunitosans/NunitoSans%5BYTLC%2Copsz%2Cwdth%2Cwght%5D.ttf"
+        },
+        {
+          "filename": "NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "path": "ofl/nunitosans/NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunitosans/NunitoSans-Italic%5BYTLC%2Copsz%2Cwdth%2Cwght%5D.ttf"
+        }
+      ],
+      "popularity": 27,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 27"
+    },
+    {
+      "candidateId": "cand_39127d641c54d17d",
+      "candidateName": "mallanna",
+      "familyId": "fam_0f3658e447974e49",
+      "familyName": "Mallanna",
+      "files": [
+        {
+          "filename": "Mallanna-Regular.ttf",
+          "path": "ofl/mallanna/Mallanna-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mallanna/Mallanna-Regular.ttf"
+        }
+      ],
+      "popularity": 29,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 29"
+    },
+    {
+      "candidateId": "cand_8766ba800879f921",
+      "candidateName": "manrope",
+      "familyId": "fam_93a1e01e908b4b69",
+      "familyName": "Manrope",
+      "files": [
+        {
+          "filename": "Manrope[wght].ttf",
+          "path": "ofl/manrope/Manrope[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/manrope/Manrope%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 30,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 30"
+    },
+    {
+      "candidateId": "cand_7d992103884f3178",
+      "candidateName": "rubik",
+      "familyId": "fam_585496035f8e3e6e",
+      "familyName": "Rubik",
+      "files": [
+        {
+          "filename": "Rubik[wght].ttf",
+          "path": "ofl/rubik/Rubik[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rubik/Rubik%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "Rubik-Italic[wght].ttf",
+          "path": "ofl/rubik/Rubik-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rubik/Rubik-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 31,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 31"
+    },
+    {
+      "candidateId": "cand_ae1639d503e4b6df",
+      "candidateName": "outfit",
+      "familyId": "fam_c64737a1bc8e6ae0",
+      "familyName": "Outfit",
+      "files": [
+        {
+          "filename": "Outfit[wght].ttf",
+          "path": "ofl/outfit/Outfit[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/outfit/Outfit%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 32,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 32"
+    },
+    {
+      "candidateId": "cand_3e0f58fec396ece5",
+      "candidateName": "merriweather",
+      "familyId": "fam_c0e46cae1abe6348",
+      "familyName": "Merriweather",
+      "files": [
+        {
+          "filename": "Merriweather[opsz,wdth,wght].ttf",
+          "path": "ofl/merriweather/Merriweather[opsz,wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/merriweather/Merriweather%5Bopsz%2Cwdth%2Cwght%5D.ttf"
+        },
+        {
+          "filename": "Merriweather-Italic[opsz,wdth,wght].ttf",
+          "path": "ofl/merriweather/Merriweather-Italic[opsz,wdth,wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/merriweather/Merriweather-Italic%5Bopsz%2Cwdth%2Cwght%5D.ttf"
+        }
+      ],
+      "popularity": 33,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 33"
+    },
+    {
+      "candidateId": "cand_79fd53cee2ff72a0",
+      "candidateName": "plusjakartasans",
+      "familyId": "fam_f0f67813922603d3",
+      "familyName": "Plus Jakarta Sans",
+      "files": [
+        {
+          "filename": "PlusJakartaSans[wght].ttf",
+          "path": "ofl/plusjakartasans/PlusJakartaSans[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/plusjakartasans/PlusJakartaSans%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "PlusJakartaSans-Italic[wght].ttf",
+          "path": "ofl/plusjakartasans/PlusJakartaSans-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/plusjakartasans/PlusJakartaSans-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 34,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 34"
+    },
+    {
+      "candidateId": "cand_049ac59c45927808",
+      "candidateName": "kanit",
+      "familyId": "fam_f6f61e71c4afcf64",
+      "familyName": "Kanit",
+      "files": [
+        {
+          "filename": "Kanit-Regular.ttf",
+          "path": "ofl/kanit/Kanit-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kanit/Kanit-Regular.ttf"
+        },
+        {
+          "filename": "Kanit-Bold.ttf",
+          "path": "ofl/kanit/Kanit-Bold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kanit/Kanit-Bold.ttf"
+        },
+        {
+          "filename": "Kanit-Italic.ttf",
+          "path": "ofl/kanit/Kanit-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kanit/Kanit-Italic.ttf"
+        },
+        {
+          "filename": "Kanit-Medium.ttf",
+          "path": "ofl/kanit/Kanit-Medium.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kanit/Kanit-Medium.ttf"
+        },
+        {
+          "filename": "Kanit-SemiBold.ttf",
+          "path": "ofl/kanit/Kanit-SemiBold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kanit/Kanit-SemiBold.ttf"
+        },
+        {
+          "filename": "Kanit-Light.ttf",
+          "path": "ofl/kanit/Kanit-Light.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kanit/Kanit-Light.ttf"
+        }
+      ],
+      "popularity": 35,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 35"
+    },
+    {
+      "candidateId": "cand_298b88e12caf1822",
+      "candidateName": "figtree",
+      "familyId": "fam_5647e1bbd07be575",
+      "familyName": "Figtree",
+      "files": [
+        {
+          "filename": "Figtree[wght].ttf",
+          "path": "ofl/figtree/Figtree[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/figtree/Figtree%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "Figtree-Italic[wght].ttf",
+          "path": "ofl/figtree/Figtree-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/figtree/Figtree-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 38,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 38"
+    },
+    {
+      "candidateId": "cand_9c95943fbb96bde7",
+      "candidateName": "worksans",
+      "familyId": "fam_650fe9671b0e7d8b",
+      "familyName": "Work Sans",
+      "files": [
+        {
+          "filename": "WorkSans[wght].ttf",
+          "path": "ofl/worksans/WorkSans[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/WorkSans%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "WorkSans-Italic[wght].ttf",
+          "path": "ofl/worksans/WorkSans-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/WorkSans-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 40,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 40"
+    },
+    {
+      "candidateId": "cand_821287c65396605b",
+      "candidateName": "lora",
+      "familyId": "fam_b912c2f374959a2f",
+      "familyName": "Lora",
+      "files": [
+        {
+          "filename": "Lora[wght].ttf",
+          "path": "ofl/lora/Lora[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lora/Lora%5Bwght%5D.ttf"
+        },
+        {
+          "filename": "Lora-Italic[wght].ttf",
+          "path": "ofl/lora/Lora-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lora/Lora-Italic%5Bwght%5D.ttf"
+        }
+      ],
+      "popularity": 41,
+      "reason": "Phase 3 high-frequency catalog pilot: Google Fonts defaultSort popularity rank 41"
+    }
+  ],
+  "generatedAt": "2026-12-17T00:00:00.000Z",
+  "schemaVersion": 1,
+  "selectionRule": "Explicit Phase 3 pilot: 20 mainstream Latin/UI catalog families selected from non-deep catalog families by ascending Google Fonts defaultSort popularity rank (ranks 11-41; excludes deep families, Noto minority-script and novelty display families), all pinned to google/fonts commit 9710da1eacb3be272583c3224dcb70f9da6eadbb. No bulk catalog download; only entries listed here are eligible."
+}

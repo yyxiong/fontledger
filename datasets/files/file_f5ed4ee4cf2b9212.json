@@ -1,0 +1,126 @@
+{
+  "fileSize": 110884,
+  "filename": "Outfit[wght].ttf",
+  "fontVersionId": "ver_003afc454d89144b",
+  "format": "ttf",
+  "id": "file_f5ed4ee4cf2b9212",
+  "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/outfit/Outfit%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 1000,
+    "axes": [
+      {
+        "default": 100,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 676,
+    "descender": -260,
+    "error": null,
+    "features": [
+      "aalt",
+      "ccmp",
+      "dlig",
+      "frac",
+      "kern",
+      "liga",
+      "mark",
+      "mkmk",
+      "ordn",
+      "pnum",
+      "rvrn",
+      "salt",
+      "ss01",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 416,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 460
+  }
+}

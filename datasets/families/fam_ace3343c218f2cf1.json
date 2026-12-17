@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "DejaVu community (Bitstream Vera derivative)",
+  "id": "fam_ace3343c218f2cf1",
+  "name": "DejaVu Serif",
+  "normalizedName": "dejavu serif",
+  "officialUrl": "https://dejavu-fonts.github.io/",
+  "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+  "rights": "own-cc0",
+  "tags": [
+    "custom-license",
+    "serif",
+    "system-font"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

@@ -1,0 +1,52 @@
+{
+  "fileSize": 106236,
+  "filename": "hack-regular.woff2",
+  "fontVersionId": "ver_f0a279e81fe90e87",
+  "format": "woff2",
+  "id": "file_7d9b79027e67646c",
+  "sha256": "0b0ef254dfc7afc172528e3166eace813989e1cf77f576ddae5f5e8fb2897c06",
+  "sourceUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/web/fonts/hack-regular.woff2",
+  "technical": {
+    "ascender": 1901,
+    "axes": [],
+    "capHeight": 1493,
+    "descender": -483,
+    "error": null,
+    "features": [
+      "aalt",
+      "frac",
+      "locl",
+      "ordn",
+      "sinf",
+      "subs",
+      "sups"
+    ],
+    "fsType": 0,
+    "glyphCount": 1573,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GSUB",
+      "OS/2",
+      "TTFA",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1120
+  }
+}

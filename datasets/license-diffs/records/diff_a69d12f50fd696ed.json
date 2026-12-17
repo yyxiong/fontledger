@@ -1,0 +1,364 @@
+{
+  "affectedDimensions": [
+    "template",
+    "modification",
+    "redistribution",
+    "standalone_resale"
+  ],
+  "after": {
+    "byteLength": 4380,
+    "contentHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "evidenceId": null,
+    "label": "Inter (current)",
+    "normalizedHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "retrievedAt": "2026-12-17T14:51:05.003Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+    "version": "4.1"
+  },
+  "before": {
+    "byteLength": 4365,
+    "contentHash": "36be9f15bdccfc1992e35f56123723652e8a31e753b8d8caafab97a8d53e8693",
+    "evidenceId": null,
+    "label": "Inter (licenseHistory)",
+    "normalizedHash": "36be9f15bdccfc1992e35f56123723652e8a31e753b8d8caafab97a8d53e8693",
+    "retrievedAt": "2026-12-17T14:51:05.005Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt",
+    "version": null
+  },
+  "changeTypes": [
+    "copyright_notice_changed",
+    "attribution_changed"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 0,
+      "afterText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 0,
+      "beforeText": "Copyright (c) 2017 The Interface Project Authors (me@rsms.me)",
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "id": "chg_6e040872d0bdd847",
+      "kind": "modified",
+      "paragraphId": "para_6f40507253c1",
+      "signals": [
+        "copyright",
+        "notice/attribution"
+      ],
+      "similarity": 0.6
+    }
+  ],
+  "conflictRefs": [],
+  "display": {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed"
+    ],
+    "clauseCount": 1,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+        "beforeText": "Copyright (c) 2017 The Interface Project Authors (me@rsms.me)",
+        "changeTypes": [
+          "copyright_notice_changed",
+          "attribution_changed"
+        ],
+        "id": "chg_6e040872d0bdd847",
+        "kind": "modified"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_a69d12f50fd696ed",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": 0,
+      "afterText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "beforeIndex": 0,
+      "beforeText": "Copyright (c) 2017 The Interface Project Authors (me@rsms.me)",
+      "id": "para_6f40507253c1",
+      "kind": "modified",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+          "beforeIndex": 0,
+          "beforeText": "Copyright (c) 2017 The Interface Project Authors (me@rsms.me)",
+          "kind": "modified",
+          "similarity": 0.6
+        }
+      ],
+      "similarity": 0.6
+    },
+    {
+      "afterIndex": 1,
+      "afterText": null,
+      "beforeIndex": 1,
+      "beforeText": null,
+      "id": "para_c0942773104c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 2,
+      "afterText": null,
+      "beforeIndex": 2,
+      "beforeText": null,
+      "id": "para_b052e1ead692",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 3,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": null,
+      "id": "para_19cb21aeda9a",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 4,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": null,
+      "id": "para_dc99741d1d37",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 5,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": null,
+      "id": "para_fbb884432d58",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 6,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": null,
+      "id": "para_d10c65f2df81",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 7,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": null,
+      "id": "para_2c585a227adb",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 8,
+      "afterText": null,
+      "beforeIndex": 8,
+      "beforeText": null,
+      "id": "para_f07bd48e4a33",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 9,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": null,
+      "id": "para_058c2299e766",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 10,
+      "afterText": null,
+      "beforeIndex": 10,
+      "beforeText": null,
+      "id": "para_3dfb3f737e2d",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 11,
+      "afterText": null,
+      "beforeIndex": 11,
+      "beforeText": null,
+      "id": "para_be076caddc50",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 12,
+      "afterText": null,
+      "beforeIndex": 12,
+      "beforeText": null,
+      "id": "para_bbc14cbb11c6",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 13,
+      "afterText": null,
+      "beforeIndex": 13,
+      "beforeText": null,
+      "id": "para_b65a022fd64c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 14,
+      "afterText": null,
+      "beforeIndex": 14,
+      "beforeText": null,
+      "id": "para_489b9107fc16",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 15,
+      "afterText": null,
+      "beforeIndex": 15,
+      "beforeText": null,
+      "id": "para_5624b374850c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 16,
+      "afterText": null,
+      "beforeIndex": 16,
+      "beforeText": null,
+      "id": "para_da0c3d203ea0",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 17,
+      "afterText": null,
+      "beforeIndex": 17,
+      "beforeText": null,
+      "id": "para_682fb2144f83",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_1707de35ccdcd92e",
+    "reasons": [
+      "substantive_text_change"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_bba6147401abc7bc",
+    "familyName": "Inter",
+    "id": "rsms-inter@4.1",
+    "name": "Inter",
+    "versionId": "ver_9c3cfa73ea934d75"
+  },
+  "summary": {
+    "changedClauses": 1,
+    "paragraphsAdded": 0,
+    "paragraphsAfter": 18,
+    "paragraphsBefore": 18,
+    "paragraphsModified": 1,
+    "paragraphsRemoved": 0,
+    "paragraphsUnchanged": 17,
+    "sentencesAdded": 0,
+    "sentencesAfter": 27,
+    "sentencesBefore": 27,
+    "sentencesModified": 1,
+    "sentencesRemoved": 0,
+    "sentencesUnchanged": 26,
+    "substantiveChanges": true,
+    "textSimilarity": 0.9847,
+    "unchangedRatio": 0.9825
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

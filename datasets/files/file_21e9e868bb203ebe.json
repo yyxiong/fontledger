@@ -1,0 +1,53 @@
+{
+  "fileSize": 317628,
+  "filename": "Hack-Bold.ttf",
+  "fontVersionId": "ver_f0a279e81fe90e87",
+  "format": "ttf",
+  "id": "file_21e9e868bb203ebe",
+  "sha256": "5bbf531eff7f8a0c2559c9a0656718e2828a012a9b1f60b5f54006d59a4de8d4",
+  "sourceUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-Bold.ttf",
+  "technical": {
+    "ascender": 1901,
+    "axes": [],
+    "capHeight": 1495,
+    "descender": -483,
+    "error": null,
+    "features": [
+      "aalt",
+      "frac",
+      "locl",
+      "ordn",
+      "sinf",
+      "subs",
+      "sups"
+    ],
+    "fsType": 0,
+    "glyphCount": 1655,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GSUB",
+      "OS/2",
+      "TTFA",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1120
+  }
+}

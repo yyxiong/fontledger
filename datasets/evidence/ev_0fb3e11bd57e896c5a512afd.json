@@ -1,0 +1,22 @@
+{
+  "contentHash": "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969",
+  "finalUrl": "https://raw.githubusercontent.com/twbs/icons/6cfbca3118744b2f112eec7620aaf6fd0ec11465/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_f3c5cc67df908e8b"
+  ],
+  "id": "ev_0fb3e11bd57e896c5a512afd",
+  "licenseIds": [
+    "lic_24843607822ab72d"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:47.087Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-bootstrap-icons",
+  "sourceRevision": "6cfbca3118744b2f112eec7620aaf6fd0ec11465",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/twbs/icons/6cfbca3118744b2f112eec7620aaf6fd0ec11465/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -1,0 +1,19 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:58:46.909Z",
+  "foundry": "Adobe",
+  "id": "fam_47c132f5e0eb08c5",
+  "name": "Source Han Serif",
+  "normalizedName": "source han serif",
+  "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+  "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+  "rights": "own-cc0",
+  "tags": [
+    "cjk",
+    "multilingual",
+    "ofl",
+    "serif"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

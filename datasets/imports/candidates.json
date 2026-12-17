@@ -162,6 +162,7 @@
       "ev_2ca6fada369794fb76573c24"
     ],
     "expectedLicense": "Apache-2.0",
+    "fileGapReason": "pinned 1.000 commit contains font source files (cidfont data and build scripts) only; compiled Source Han Sans binaries were distributed in separate release archives, not committed to the repository",
     "foundry": "Adobe",
     "id": "cand_ff2ae3e64e780c12",
     "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt",
@@ -286,6 +287,7 @@
       "ev_7a083b136e64d064794c3419"
     ],
     "expectedLicense": "DejaVu Font License",
+    "fileGapReason": "pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
     "foundry": "DejaVu community (Bitstream Vera derivative)",
     "id": "cand_2f0ccd739486e6b3",
     "licenseHistory": [
@@ -536,6 +538,7 @@
       "ev_c71d239df91726fc519c6eb7"
     ],
     "expectedLicense": "Apache-2.0",
+    "fileGapReason": "pinned v2.138 commit contains build sources, resources and samples only; compiled Roboto binaries were distributed in release archives, not committed to the repository",
     "foundry": "Google",
     "id": "cand_56dfd316e2212151",
     "licenseUrl": "https://raw.githubusercontent.com/google/roboto/ab4876f650a4aeb9b661c83fee47f908c739bb70/LICENSE",
@@ -580,6 +583,38 @@
       "ev_3ddf9be5c28fe27dad143a5d"
     ],
     "expectedLicense": "Apache-2.0",
+    "files": [
+      {
+        "filename": "OpenSans-Regular.ttf",
+        "path": "apache/opensans/OpenSans-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/OpenSans-Regular.ttf"
+      },
+      {
+        "filename": "OpenSans-Bold.ttf",
+        "path": "apache/opensans/OpenSans-Bold.ttf",
+        "url": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/OpenSans-Bold.ttf"
+      },
+      {
+        "filename": "OpenSans-Italic.ttf",
+        "path": "apache/opensans/OpenSans-Italic.ttf",
+        "url": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/OpenSans-Italic.ttf"
+      },
+      {
+        "filename": "OpenSans-BoldItalic.ttf",
+        "path": "apache/opensans/OpenSans-BoldItalic.ttf",
+        "url": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/OpenSans-BoldItalic.ttf"
+      },
+      {
+        "filename": "OpenSans-Semibold.ttf",
+        "path": "apache/opensans/OpenSans-Semibold.ttf",
+        "url": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/OpenSans-Semibold.ttf"
+      },
+      {
+        "filename": "OpenSans-Light.ttf",
+        "path": "apache/opensans/OpenSans-Light.ttf",
+        "url": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/OpenSans-Light.ttf"
+      }
+    ],
     "foundry": "Google Fonts catalogue",
     "id": "cand_6245a81120a17fec",
     "licenseUrl": "https://raw.githubusercontent.com/google/fonts/49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd/apache/opensans/LICENSE.txt",
@@ -824,6 +859,38 @@
       "ev_6c09ddf064a0b0f7cfffd555"
     ],
     "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "PaperMono[wght].ttf",
+        "path": "fonts/variable/PaperMono[wght].ttf",
+        "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/variable/PaperMono%5Bwght%5D.ttf"
+      },
+      {
+        "filename": "PaperMono-Regular.ttf",
+        "path": "fonts/ttf/PaperMono-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/ttf/PaperMono-Regular.ttf"
+      },
+      {
+        "filename": "PaperMono-Bold.ttf",
+        "path": "fonts/ttf/PaperMono-Bold.ttf",
+        "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/ttf/PaperMono-Bold.ttf"
+      },
+      {
+        "filename": "PaperMono-Regular.otf",
+        "path": "fonts/otf/PaperMono-Regular.otf",
+        "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/otf/PaperMono-Regular.otf"
+      },
+      {
+        "filename": "PaperMono-Regular.woff2",
+        "path": "fonts/webfonts/PaperMono-Regular.woff2",
+        "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/webfonts/PaperMono-Regular.woff2"
+      },
+      {
+        "filename": "PaperMono-Bold.woff2",
+        "path": "fonts/webfonts/PaperMono-Bold.woff2",
+        "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/webfonts/PaperMono-Bold.woff2"
+      }
+    ],
     "foundry": "Paper",
     "id": "cand_812be44de6ec3fa9",
     "licenseUrl": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/LICENSE.txt",
@@ -849,7 +916,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -1065,7 +1132,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -1301,7 +1368,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -2017,7 +2084,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -2293,7 +2360,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -4469,7 +4536,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -4485,7 +4552,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -4941,7 +5008,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5057,7 +5124,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5153,7 +5220,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5169,7 +5236,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5205,7 +5272,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5221,7 +5288,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5237,7 +5304,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5253,7 +5320,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5289,7 +5356,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5305,7 +5372,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5321,7 +5388,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5337,7 +5404,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5353,7 +5420,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -5369,7 +5436,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -6405,7 +6472,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -6581,7 +6648,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -9237,7 +9304,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -9453,7 +9520,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -9489,7 +9556,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -9845,7 +9912,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -9861,7 +9928,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -10277,7 +10344,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -11293,7 +11360,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -11352,7 +11419,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -11688,7 +11755,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -13464,7 +13531,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -13480,7 +13547,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -13516,7 +13583,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -13532,7 +13599,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -13828,7 +13895,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -13844,7 +13911,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -14040,7 +14107,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -14156,7 +14223,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -14192,7 +14259,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -14208,7 +14275,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -14527,7 +14594,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -15723,7 +15790,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -15739,7 +15806,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -15755,7 +15822,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -15934,7 +16001,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -16950,7 +17017,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -17166,7 +17233,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -17222,7 +17289,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -17661,7 +17728,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -17857,7 +17924,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -18733,7 +18800,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -18749,7 +18816,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -18765,7 +18832,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -19640,7 +19707,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -19779,7 +19846,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -19895,7 +19962,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -20111,7 +20178,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -20187,7 +20254,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -20283,7 +20350,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -21062,7 +21129,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -21098,7 +21165,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -21674,7 +21741,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -21950,7 +22017,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22046,7 +22113,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22162,7 +22229,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22198,7 +22265,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22334,7 +22401,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22430,7 +22497,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22526,7 +22593,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22665,7 +22732,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22681,7 +22748,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -22837,7 +22904,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23193,7 +23260,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23429,7 +23496,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23485,7 +23552,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23564,7 +23631,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23760,7 +23827,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23856,7 +23923,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23915,7 +23982,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -23971,7 +24038,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -24167,7 +24234,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -24523,7 +24590,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -24659,7 +24726,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -24935,7 +25002,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -25291,7 +25358,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -25687,7 +25754,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -25743,7 +25810,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -25782,7 +25849,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -25818,7 +25885,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -26357,7 +26424,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -26573,7 +26640,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -26652,7 +26719,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -26731,7 +26798,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -27247,7 +27314,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -27446,7 +27513,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -27622,7 +27689,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -28641,7 +28708,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -30917,7 +30984,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -31153,7 +31220,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -31729,7 +31796,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -32828,7 +32895,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -32984,7 +33051,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -33100,7 +33167,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -33576,7 +33643,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -34092,7 +34159,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -34228,7 +34295,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -35204,7 +35271,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -35220,7 +35287,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -35356,7 +35423,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -35932,7 +35999,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -35951,7 +36018,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -36727,7 +36794,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -37483,7 +37550,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -37499,7 +37566,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -39475,7 +39542,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -39691,7 +39758,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -40110,7 +40177,7 @@
     "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
     "repositoryUrl": "https://github.com/google/fonts",
     "sourceId": "tree-scan",
-    "status": "queued",
+    "status": "dismissed",
     "tags": [
       "google/fonts",
       "discovered"
@@ -40416,5 +40483,2610 @@
     ],
     "tier": "catalog",
     "version": null
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.017Z",
+    "evidenceIds": [
+      "ev_0fb3e11bd57e896c5a512afd"
+    ],
+    "expectedLicense": "MIT",
+    "files": [
+      {
+        "filename": "bootstrap-icons.woff2",
+        "path": "font/fonts/bootstrap-icons.woff2",
+        "url": "https://raw.githubusercontent.com/twbs/icons/6cfbca3118744b2f112eec7620aaf6fd0ec11465/font/fonts/bootstrap-icons.woff2"
+      }
+    ],
+    "foundry": "The Bootstrap Authors",
+    "id": "cand_a3444df8bfa2a961",
+    "licenseUrl": "https://raw.githubusercontent.com/twbs/icons/6cfbca3118744b2f112eec7620aaf6fd0ec11465/LICENSE",
+    "name": "bootstrap-icons",
+    "officialUrl": "https://icons.getbootstrap.com/",
+    "repositoryCommit": "6cfbca3118744b2f112eec7620aaf6fd0ec11465",
+    "repositoryUrl": "https://github.com/twbs/icons",
+    "sourceId": "p2-bootstrap-icons",
+    "status": "confirmed",
+    "tags": [
+      "font-license-mit",
+      "icon-font",
+      "icon-license-mit",
+      "icon-symbol",
+      "mit",
+      "symbol"
+    ],
+    "tier": "deep",
+    "version": "1.13.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.017Z",
+    "evidenceIds": [
+      "ev_51882cd3cdba4e16f220f44d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only VTT test source fonts under sources/vtt_data; distributable Cascadia PL fonts are published as GitHub release assets, not committed to the repository",
+    "foundry": "Microsoft",
+    "id": "cand_91372a67e89d6288",
+    "licenseUrl": "https://raw.githubusercontent.com/microsoft/cascadia-code/56bcca3f2c1e4cb19458954f0e2bb4635960df91/LICENSE",
+    "name": "Cascadia Code PL",
+    "officialUrl": "https://github.com/microsoft/cascadia-code",
+    "repositoryCommit": "56bcca3f2c1e4cb19458954f0e2bb4635960df91",
+    "repositoryUrl": "https://github.com/microsoft/cascadia-code",
+    "sourceId": "p2-cascadia-code",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "2407.24"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.017Z",
+    "evidenceIds": [
+      "ev_51882cd3cdba4e16f220f44d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only VTT test source fonts under sources/vtt_data; distributable Cascadia PL fonts are published as GitHub release assets, not committed to the repository",
+    "foundry": "Microsoft",
+    "id": "cand_c7525c00841a67a9",
+    "licenseUrl": "https://raw.githubusercontent.com/microsoft/cascadia-code/56bcca3f2c1e4cb19458954f0e2bb4635960df91/LICENSE",
+    "name": "Cascadia Mono PL",
+    "officialUrl": "https://github.com/microsoft/cascadia-code",
+    "repositoryCommit": "56bcca3f2c1e4cb19458954f0e2bb4635960df91",
+    "repositoryUrl": "https://github.com/microsoft/cascadia-code",
+    "sourceId": "p2-cascadia-code",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "2407.24"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.039Z",
+    "evidenceIds": [
+      "ev_7a083b136e64d064794c3419"
+    ],
+    "expectedLicense": "DejaVu Font License",
+    "fileGapReason": "pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "DejaVu community (Bitstream Vera derivative)",
+    "id": "cand_0e43ae8df85a9983",
+    "licenseUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+    "name": "DejaVu Math TeX Gyre",
+    "officialUrl": "https://dejavu-fonts.github.io/",
+    "repositoryCommit": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+    "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+    "sourceId": "p2-dejavu-fonts",
+    "status": "confirmed",
+    "tags": [
+      "custom-license",
+      "math",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.37"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.039Z",
+    "evidenceIds": [
+      "ev_7a083b136e64d064794c3419"
+    ],
+    "expectedLicense": "DejaVu Font License",
+    "fileGapReason": "pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "DejaVu community (Bitstream Vera derivative)",
+    "id": "cand_562bfda54100f90f",
+    "licenseUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+    "name": "DejaVu Sans Condensed",
+    "officialUrl": "https://dejavu-fonts.github.io/",
+    "repositoryCommit": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+    "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+    "sourceId": "p2-dejavu-fonts",
+    "status": "confirmed",
+    "tags": [
+      "custom-license",
+      "sans-serif",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.37"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.039Z",
+    "evidenceIds": [
+      "ev_7a083b136e64d064794c3419"
+    ],
+    "expectedLicense": "DejaVu Font License",
+    "fileGapReason": "pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "DejaVu community (Bitstream Vera derivative)",
+    "id": "cand_a1696f5deabf74f4",
+    "licenseUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+    "name": "DejaVu Serif Condensed",
+    "officialUrl": "https://dejavu-fonts.github.io/",
+    "repositoryCommit": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+    "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+    "sourceId": "p2-dejavu-fonts",
+    "status": "confirmed",
+    "tags": [
+      "custom-license",
+      "serif",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.37"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.039Z",
+    "evidenceIds": [
+      "ev_7a083b136e64d064794c3419"
+    ],
+    "expectedLicense": "DejaVu Font License",
+    "fileGapReason": "pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "DejaVu community (Bitstream Vera derivative)",
+    "id": "cand_a2c1049c9ace49f6",
+    "licenseUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+    "name": "DejaVu Serif",
+    "officialUrl": "https://dejavu-fonts.github.io/",
+    "repositoryCommit": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+    "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+    "sourceId": "p2-dejavu-fonts",
+    "status": "confirmed",
+    "tags": [
+      "custom-license",
+      "serif",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.37"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.039Z",
+    "evidenceIds": [
+      "ev_7a083b136e64d064794c3419"
+    ],
+    "expectedLicense": "DejaVu Font License",
+    "fileGapReason": "pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "DejaVu community (Bitstream Vera derivative)",
+    "id": "cand_b95c6e3a75acad6e",
+    "licenseUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+    "name": "DejaVu Sans Mono",
+    "officialUrl": "https://dejavu-fonts.github.io/",
+    "repositoryCommit": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf",
+    "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+    "sourceId": "p2-dejavu-fonts",
+    "status": "confirmed",
+    "tags": [
+      "custom-license",
+      "monospace",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.37"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_20c6f40715a567c97b80f694"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "Font Awesome 7 Free-Regular-400.otf",
+        "path": "otfs/Font Awesome 7 Free-Regular-400.otf",
+        "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/otfs/Font%20Awesome%207%20Free-Regular-400.otf"
+      },
+      {
+        "filename": "Font Awesome 7 Free-Solid-900.otf",
+        "path": "otfs/Font Awesome 7 Free-Solid-900.otf",
+        "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/otfs/Font%20Awesome%207%20Free-Solid-900.otf"
+      },
+      {
+        "filename": "fa-regular-400.woff2",
+        "path": "webfonts/fa-regular-400.woff2",
+        "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/webfonts/fa-regular-400.woff2"
+      },
+      {
+        "filename": "fa-solid-900.woff2",
+        "path": "webfonts/fa-solid-900.woff2",
+        "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/webfonts/fa-solid-900.woff2"
+      }
+    ],
+    "foundry": "Fonticons, Inc.",
+    "id": "cand_d4ef2402025804be",
+    "licenseUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/LICENSE.txt",
+    "name": "Font Awesome 7 Free",
+    "officialUrl": "https://fontawesome.com/",
+    "repositoryCommit": "14c65a3747d0f3b751f15831fc719236aea8729d",
+    "repositoryUrl": "https://github.com/FortAwesome/Font-Awesome",
+    "sourceId": "p2-font-awesome",
+    "status": "confirmed",
+    "tags": [
+      "dual-license",
+      "font-license-ofl-1.1",
+      "icon-font",
+      "icon-license-cc-by-4.0",
+      "icon-symbol",
+      "ofl",
+      "symbol"
+    ],
+    "tier": "deep",
+    "version": "7.3.1"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_20c6f40715a567c97b80f694"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "Font Awesome 7 Brands-Regular-400.otf",
+        "path": "otfs/Font Awesome 7 Brands-Regular-400.otf",
+        "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/otfs/Font%20Awesome%207%20Brands-Regular-400.otf"
+      },
+      {
+        "filename": "fa-brands-400.woff2",
+        "path": "webfonts/fa-brands-400.woff2",
+        "url": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/webfonts/fa-brands-400.woff2"
+      }
+    ],
+    "foundry": "Fonticons, Inc.",
+    "id": "cand_e6696daaa7e6122b",
+    "licenseUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/LICENSE.txt",
+    "name": "Font Awesome 7 Brands",
+    "officialUrl": "https://fontawesome.com/",
+    "repositoryCommit": "14c65a3747d0f3b751f15831fc719236aea8729d",
+    "repositoryUrl": "https://github.com/FortAwesome/Font-Awesome",
+    "sourceId": "p2-font-awesome",
+    "status": "confirmed",
+    "tags": [
+      "dual-license",
+      "font-license-ofl-1.1",
+      "icon-font",
+      "icon-license-cc-by-4.0",
+      "icon-symbol",
+      "ofl",
+      "symbol"
+    ],
+    "tier": "deep",
+    "version": "7.3.1"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_1f61bb7c790c59b4b0ecdf30"
+    ],
+    "expectedLicense": "MIT",
+    "files": [
+      {
+        "filename": "Hack-Bold.ttf",
+        "path": "build/ttf/Hack-Bold.ttf",
+        "url": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-Bold.ttf"
+      },
+      {
+        "filename": "Hack-BoldItalic.ttf",
+        "path": "build/ttf/Hack-BoldItalic.ttf",
+        "url": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-BoldItalic.ttf"
+      },
+      {
+        "filename": "Hack-Italic.ttf",
+        "path": "build/ttf/Hack-Italic.ttf",
+        "url": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-Italic.ttf"
+      },
+      {
+        "filename": "Hack-Regular.ttf",
+        "path": "build/ttf/Hack-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-Regular.ttf"
+      },
+      {
+        "filename": "hack-bold.woff2",
+        "path": "build/web/fonts/hack-bold.woff2",
+        "url": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/web/fonts/hack-bold.woff2"
+      },
+      {
+        "filename": "hack-regular.woff2",
+        "path": "build/web/fonts/hack-regular.woff2",
+        "url": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/web/fonts/hack-regular.woff2"
+      }
+    ],
+    "foundry": "Source Foundry Authors",
+    "id": "cand_7fdbbd95e4b9f3b4",
+    "licenseUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/LICENSE.md",
+    "name": "Hack",
+    "officialUrl": "https://sourcefoundry.org/hack/",
+    "repositoryCommit": "a737c121cabb337fdfe655d8c7304729f351e30f",
+    "repositoryUrl": "https://github.com/source-foundry/Hack",
+    "sourceId": "p2-hack",
+    "status": "confirmed",
+    "tags": [
+      "mit",
+      "monospace",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "3.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_7e6b2818edbd8f6a01ae8064"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "IBMPlexMath-Regular.otf",
+        "path": "packages/plex-math/fonts/complete/otf/IBMPlexMath-Regular.otf",
+        "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-math/fonts/complete/otf/IBMPlexMath-Regular.otf"
+      },
+      {
+        "filename": "IBMPlexMath-Regular.ttf",
+        "path": "packages/plex-math/fonts/complete/ttf/IBMPlexMath-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-math/fonts/complete/ttf/IBMPlexMath-Regular.ttf"
+      },
+      {
+        "filename": "IBMPlexMath-Regular.woff2",
+        "path": "packages/plex-math/fonts/complete/woff2/IBMPlexMath-Regular.woff2",
+        "url": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-math/fonts/complete/woff2/IBMPlexMath-Regular.woff2"
+      }
+    ],
+    "foundry": "IBM",
+    "id": "cand_c0c5cb89a786e439",
+    "licenseUrl": "https://raw.githubusercontent.com/IBM/plex/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-math/LICENSE.txt",
+    "name": "IBM Plex Math",
+    "officialUrl": "https://www.ibm.com/plex/",
+    "repositoryCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+    "repositoryUrl": "https://github.com/IBM/plex",
+    "sourceId": "p2-ibm-plex-math",
+    "status": "confirmed",
+    "tags": [
+      "math",
+      "ofl",
+      "upstream-foundry"
+    ],
+    "tier": "deep",
+    "version": "1.000"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_262481e844521b326f5ecd05"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "InterDisplay-Bold.woff2",
+        "path": "docs/font-files/InterDisplay-Bold.woff2",
+        "url": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterDisplay-Bold.woff2"
+      },
+      {
+        "filename": "InterDisplay-BoldItalic.woff2",
+        "path": "docs/font-files/InterDisplay-BoldItalic.woff2",
+        "url": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterDisplay-BoldItalic.woff2"
+      },
+      {
+        "filename": "InterDisplay-Italic.woff2",
+        "path": "docs/font-files/InterDisplay-Italic.woff2",
+        "url": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterDisplay-Italic.woff2"
+      },
+      {
+        "filename": "InterDisplay-Medium.woff2",
+        "path": "docs/font-files/InterDisplay-Medium.woff2",
+        "url": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterDisplay-Medium.woff2"
+      },
+      {
+        "filename": "InterDisplay-Regular.woff2",
+        "path": "docs/font-files/InterDisplay-Regular.woff2",
+        "url": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterDisplay-Regular.woff2"
+      },
+      {
+        "filename": "InterDisplay-SemiBold.woff2",
+        "path": "docs/font-files/InterDisplay-SemiBold.woff2",
+        "url": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterDisplay-SemiBold.woff2"
+      }
+    ],
+    "foundry": "The Inter Project Authors",
+    "id": "cand_ca71a989ac47c1e4",
+    "licenseUrl": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/LICENSE.txt",
+    "name": "Inter Display",
+    "officialUrl": "https://rsms.me/inter/",
+    "repositoryCommit": "353b61b9f4430d5f420d56605a6e7993e0941470",
+    "repositoryUrl": "https://github.com/rsms/inter",
+    "sourceId": "p2-inter-display",
+    "status": "confirmed",
+    "tags": [
+      "display",
+      "ofl",
+      "sans-serif",
+      "upstream-foundry"
+    ],
+    "tier": "deep",
+    "version": "4.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_1d38023e0c5377d6",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Slab",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_4d184aa1ae76befd",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Curly",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_5365f82acae6e0fb",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_926882f0e2f9d18b",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Fixed Slab",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_a2c93029905f6f8f",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Fixed",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.040Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_e212c2e38e9c5169",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Term",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_f0df6372048dcadb",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Curly Slab",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_4ba53c7c1cb39279aae5f8d7"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+    "foundry": "Renzhi Li (Belleve Invis)",
+    "id": "cand_f8bdb48bc49d93e0",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+    "name": "Iosevka Term Slab",
+    "officialUrl": "https://github.com/be5invis/Iosevka",
+    "repositoryCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+    "repositoryUrl": "https://github.com/be5invis/Iosevka",
+    "sourceId": "p2-iosevka",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "34.9.2"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_a76abf002c49097d146e8674"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "JetBrainsMonoNL-Bold.ttf",
+        "path": "fonts/archives/ttf/JetBrainsMonoNL-Bold.ttf",
+        "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Bold.ttf"
+      },
+      {
+        "filename": "JetBrainsMonoNL-BoldItalic.ttf",
+        "path": "fonts/archives/ttf/JetBrainsMonoNL-BoldItalic.ttf",
+        "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-BoldItalic.ttf"
+      },
+      {
+        "filename": "JetBrainsMonoNL-Italic.ttf",
+        "path": "fonts/archives/ttf/JetBrainsMonoNL-Italic.ttf",
+        "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Italic.ttf"
+      },
+      {
+        "filename": "JetBrainsMonoNL-Light.ttf",
+        "path": "fonts/archives/ttf/JetBrainsMonoNL-Light.ttf",
+        "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Light.ttf"
+      },
+      {
+        "filename": "JetBrainsMonoNL-Medium.ttf",
+        "path": "fonts/archives/ttf/JetBrainsMonoNL-Medium.ttf",
+        "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Medium.ttf"
+      },
+      {
+        "filename": "JetBrainsMonoNL-Regular.ttf",
+        "path": "fonts/archives/ttf/JetBrainsMonoNL-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Regular.ttf"
+      }
+    ],
+    "foundry": "JetBrains",
+    "id": "cand_be17b022f1fd43a2",
+    "licenseUrl": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/OFL.txt",
+    "name": "JetBrains Mono NL",
+    "officialUrl": "https://www.jetbrains.com/lp/mono/",
+    "repositoryCommit": "19371302b95d218af43299bce79ddbddd0bc364d",
+    "repositoryUrl": "https://github.com/JetBrains/JetBrainsMono",
+    "sourceId": "p2-jetbrains-mono-nl",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "2.305"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.041Z",
+    "evidenceIds": [
+      "ev_bae3beff9e15f1a680c2764c"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "JuliaMono-Bold.ttf",
+        "path": "JuliaMono-Bold.ttf",
+        "url": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/JuliaMono-Bold.ttf"
+      },
+      {
+        "filename": "JuliaMono-BoldItalic.ttf",
+        "path": "JuliaMono-BoldItalic.ttf",
+        "url": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/JuliaMono-BoldItalic.ttf"
+      },
+      {
+        "filename": "JuliaMono-Light.ttf",
+        "path": "JuliaMono-Light.ttf",
+        "url": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/JuliaMono-Light.ttf"
+      },
+      {
+        "filename": "JuliaMono-Medium.ttf",
+        "path": "JuliaMono-Medium.ttf",
+        "url": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/JuliaMono-Medium.ttf"
+      },
+      {
+        "filename": "JuliaMono-Regular.ttf",
+        "path": "JuliaMono-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/JuliaMono-Regular.ttf"
+      },
+      {
+        "filename": "JuliaMono-RegularItalic.ttf",
+        "path": "JuliaMono-RegularItalic.ttf",
+        "url": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/JuliaMono-RegularItalic.ttf"
+      }
+    ],
+    "foundry": "Cormullion",
+    "id": "cand_14a5bb2ab308ec8f",
+    "licenseUrl": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/LICENSE",
+    "name": "JuliaMono",
+    "officialUrl": "https://github.com/cormullion/JuliaMono",
+    "repositoryCommit": "5c85612615eb521dde5976b032ac259dd976387c",
+    "repositoryUrl": "https://github.com/cormullion/JuliaMono",
+    "sourceId": "p2-julia-mono",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "0.64.0"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_93fed46019c38bbe566b479d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "Liberation Fonts Project",
+    "id": "cand_159b95b83580db53",
+    "licenseUrl": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/49e1358e4017577429c9f8c39a3e6e879093264e/LICENSE",
+    "name": "Liberation Serif",
+    "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "repositoryCommit": "49e1358e4017577429c9f8c39a3e6e879093264e",
+    "repositoryUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "sourceId": "p2-liberation-fonts",
+    "status": "confirmed",
+    "tags": [
+      "ofl",
+      "serif",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.1.5"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_93fed46019c38bbe566b479d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "Liberation Fonts Project",
+    "id": "cand_9254455db3f1556d",
+    "licenseUrl": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/49e1358e4017577429c9f8c39a3e6e879093264e/LICENSE",
+    "name": "Liberation Sans",
+    "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "repositoryCommit": "49e1358e4017577429c9f8c39a3e6e879093264e",
+    "repositoryUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "sourceId": "p2-liberation-fonts",
+    "status": "confirmed",
+    "tags": [
+      "ofl",
+      "sans-serif",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.1.5"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_93fed46019c38bbe566b479d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "Liberation Fonts Project",
+    "id": "cand_9a422263e2919ee9",
+    "licenseUrl": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/49e1358e4017577429c9f8c39a3e6e879093264e/LICENSE",
+    "name": "Liberation Mono",
+    "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "repositoryCommit": "49e1358e4017577429c9f8c39a3e6e879093264e",
+    "repositoryUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "sourceId": "p2-liberation-fonts",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.1.5"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_93fed46019c38bbe566b479d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+    "foundry": "Liberation Fonts Project",
+    "id": "cand_c95bd214264eeb7f",
+    "licenseUrl": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/49e1358e4017577429c9f8c39a3e6e879093264e/LICENSE",
+    "name": "Liberation Sans Narrow",
+    "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "repositoryCommit": "49e1358e4017577429c9f8c39a3e6e879093264e",
+    "repositoryUrl": "https://github.com/liberationfonts/liberation-fonts",
+    "sourceId": "p2-liberation-fonts",
+    "status": "confirmed",
+    "tags": [
+      "ofl",
+      "sans-serif",
+      "system-font"
+    ],
+    "tier": "deep",
+    "version": "2.1.5"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_1a25e35da1031c6c3436fde5"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKai-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKai-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/f4cc16fa07f7d115135d203065e711d43c3076d3/fonts/TTF/LXGWWenKai-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_47feec7fb301133c",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/f4cc16fa07f7d115135d203065e711d43c3076d3/OFL.txt",
+    "name": "LXGW WenKai",
+    "officialUrl": "https://github.com/lxgw/LxgwWenKai",
+    "repositoryCommit": "f4cc16fa07f7d115135d203065e711d43c3076d3",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenKai",
+    "sourceId": "p2-lxgw-wenkai",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "handwriting",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.530"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_1a25e35da1031c6c3436fde5"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiMono-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiMono-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/f4cc16fa07f7d115135d203065e711d43c3076d3/fonts/TTF/LXGWWenKaiMono-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_feabf065b86b5606",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/f4cc16fa07f7d115135d203065e711d43c3076d3/OFL.txt",
+    "name": "LXGW WenKai Mono",
+    "officialUrl": "https://github.com/lxgw/LxgwWenKai",
+    "repositoryCommit": "f4cc16fa07f7d115135d203065e711d43c3076d3",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenKai",
+    "sourceId": "p2-lxgw-wenkai",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.530"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_a8aa32c38a3402ba4e40fb6d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiMonoGB-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiMonoGB-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKaiGB/20aa2b45ba613e011f101f767ea11395577bf8af/fonts/TTF/LXGWWenKaiMonoGB-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_13bdf496ea2ae773",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKaiGB/20aa2b45ba613e011f101f767ea11395577bf8af/OFL.txt",
+    "name": "LXGW WenKai Mono GB",
+    "officialUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+    "repositoryCommit": "20aa2b45ba613e011f101f767ea11395577bf8af",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+    "sourceId": "p2-lxgw-wenkai-gb",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.530"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.042Z",
+    "evidenceIds": [
+      "ev_a8aa32c38a3402ba4e40fb6d"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiGB-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiGB-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKaiGB/20aa2b45ba613e011f101f767ea11395577bf8af/fonts/TTF/LXGWWenKaiGB-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_ddf19c3a37c92024",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKaiGB/20aa2b45ba613e011f101f767ea11395577bf8af/OFL.txt",
+    "name": "LXGW WenKai GB",
+    "officialUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+    "repositoryCommit": "20aa2b45ba613e011f101f767ea11395577bf8af",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+    "sourceId": "p2-lxgw-wenkai-gb",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "handwriting",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.530"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_e270ddb6be9ebd4d25c460dc"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiKR-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiKR-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenkaiKR/c46aaf83e7d5e0385f32e13af9f0feb4ab4064a5/fonts/TTF/LXGWWenKaiKR-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_3d3a816e9b1a310a",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenkaiKR/c46aaf83e7d5e0385f32e13af9f0feb4ab4064a5/OFL.txt",
+    "name": "LXGW WenKai KR",
+    "officialUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+    "repositoryCommit": "c46aaf83e7d5e0385f32e13af9f0feb4ab4064a5",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+    "sourceId": "p2-lxgw-wenkai-kr",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "handwriting",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "0.902"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_e270ddb6be9ebd4d25c460dc"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiMonoKR-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiMonoKR-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenkaiKR/c46aaf83e7d5e0385f32e13af9f0feb4ab4064a5/fonts/TTF/LXGWWenKaiMonoKR-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_404fa98146ae31db",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenkaiKR/c46aaf83e7d5e0385f32e13af9f0feb4ab4064a5/OFL.txt",
+    "name": "LXGW WenKai Mono KR",
+    "officialUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+    "repositoryCommit": "c46aaf83e7d5e0385f32e13af9f0feb4ab4064a5",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+    "sourceId": "p2-lxgw-wenkai-kr",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "0.902"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_0333a85fe077b6849f8e417a"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiMonoLite-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiMonoLite-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Lite/99ff9e4f4507cbb64ca61588ad8dd89a5d3293e0/fonts/TTF/LXGWWenKaiMonoLite-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_6f9b0272f78fca5c",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Lite/99ff9e4f4507cbb64ca61588ad8dd89a5d3293e0/OFL.txt",
+    "name": "LXGW WenKai Mono Lite",
+    "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+    "repositoryCommit": "99ff9e4f4507cbb64ca61588ad8dd89a5d3293e0",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+    "sourceId": "p2-lxgw-wenkai-lite",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.530"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_0333a85fe077b6849f8e417a"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "LXGWWenKaiLite-Regular.ttf",
+        "path": "fonts/TTF/LXGWWenKaiLite-Regular.ttf",
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Lite/99ff9e4f4507cbb64ca61588ad8dd89a5d3293e0/fonts/TTF/LXGWWenKaiLite-Regular.ttf"
+      }
+    ],
+    "foundry": "LXGW",
+    "id": "cand_d0a709efa564a4ff",
+    "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Lite/99ff9e4f4507cbb64ca61588ad8dd89a5d3293e0/OFL.txt",
+    "name": "LXGW WenKai Lite",
+    "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+    "repositoryCommit": "99ff9e4f4507cbb64ca61588ad8dd89a5d3293e0",
+    "repositoryUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+    "sourceId": "p2-lxgw-wenkai-lite",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "handwriting",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.530"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_eb2d28d2e565a0757e3d64e3"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "MapleMono-Italic[wght]-VF.ttf",
+        "path": "source/MapleMono-Italic[wght]-VF.ttf",
+        "url": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono-Italic%5Bwght%5D-VF.ttf"
+      },
+      {
+        "filename": "MapleMono-NF-Base-Mono.ttf",
+        "path": "source/MapleMono-NF-Base-Mono.ttf",
+        "url": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono-NF-Base-Mono.ttf"
+      },
+      {
+        "filename": "MapleMono-NF-Base-Propo.ttf",
+        "path": "source/MapleMono-NF-Base-Propo.ttf",
+        "url": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono-NF-Base-Propo.ttf"
+      },
+      {
+        "filename": "MapleMono-NF-Base.ttf",
+        "path": "source/MapleMono-NF-Base.ttf",
+        "url": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono-NF-Base.ttf"
+      },
+      {
+        "filename": "MapleMono[wght]-VF.ttf",
+        "path": "source/MapleMono[wght]-VF.ttf",
+        "url": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono%5Bwght%5D-VF.ttf"
+      },
+      {
+        "filename": "MapleMono[wght]-VF.woff2",
+        "path": "woff2/var/MapleMono[wght]-VF.woff2",
+        "url": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/woff2/var/MapleMono%5Bwght%5D-VF.woff2"
+      }
+    ],
+    "foundry": "Maple Mono Project Authors",
+    "id": "cand_414ac4db1077d78a",
+    "licenseUrl": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/OFL.txt",
+    "name": "Maple Mono",
+    "officialUrl": "https://github.com/subframe7536/maple-font",
+    "repositoryCommit": "1de515664bd67c29787512b155317104029d4a57",
+    "repositoryUrl": "https://github.com/subframe7536/maple-font",
+    "sourceId": "p2-maple-mono",
+    "status": "confirmed",
+    "tags": [
+      "monospace",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "7.000"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_58d1e17ffe5109a7ae296caa"
+    ],
+    "expectedLicense": "Apache-2.0",
+    "files": [
+      {
+        "filename": "MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf",
+        "path": "variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf",
+        "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/variablefont/MaterialSymbolsRounded%5BFILL%2CGRAD%2Copsz%2Cwght%5D.ttf"
+      },
+      {
+        "filename": "MaterialSymbolsRounded[FILL,GRAD,opsz,wght].woff2",
+        "path": "variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].woff2",
+        "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/variablefont/MaterialSymbolsRounded%5BFILL%2CGRAD%2Copsz%2Cwght%5D.woff2"
+      }
+    ],
+    "foundry": "Google",
+    "id": "cand_2bcd55b22b02a240",
+    "licenseUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE",
+    "name": "Material Symbols Rounded",
+    "officialUrl": "https://github.com/google/material-design-icons",
+    "repositoryCommit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+    "repositoryUrl": "https://github.com/google/material-design-icons",
+    "sourceId": "p2-material-symbols",
+    "status": "confirmed",
+    "tags": [
+      "apache-license",
+      "font-license-apache-2.0",
+      "icon-font",
+      "icon-license-apache-2.0",
+      "icon-symbol",
+      "symbol"
+    ],
+    "tier": "deep",
+    "version": "2.978"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_58d1e17ffe5109a7ae296caa"
+    ],
+    "expectedLicense": "Apache-2.0",
+    "files": [
+      {
+        "filename": "MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].ttf",
+        "path": "variablefont/MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].ttf",
+        "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/variablefont/MaterialSymbolsOutlined%5BFILL%2CGRAD%2Copsz%2Cwght%5D.ttf"
+      },
+      {
+        "filename": "MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].woff2",
+        "path": "variablefont/MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].woff2",
+        "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/variablefont/MaterialSymbolsOutlined%5BFILL%2CGRAD%2Copsz%2Cwght%5D.woff2"
+      }
+    ],
+    "foundry": "Google",
+    "id": "cand_300e0fb377426ca3",
+    "licenseUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE",
+    "name": "Material Symbols Outlined",
+    "officialUrl": "https://github.com/google/material-design-icons",
+    "repositoryCommit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+    "repositoryUrl": "https://github.com/google/material-design-icons",
+    "sourceId": "p2-material-symbols",
+    "status": "confirmed",
+    "tags": [
+      "apache-license",
+      "font-license-apache-2.0",
+      "icon-font",
+      "icon-license-apache-2.0",
+      "icon-symbol",
+      "symbol"
+    ],
+    "tier": "deep",
+    "version": "2.978"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_58d1e17ffe5109a7ae296caa"
+    ],
+    "expectedLicense": "Apache-2.0",
+    "files": [
+      {
+        "filename": "MaterialSymbolsSharp[FILL,GRAD,opsz,wght].ttf",
+        "path": "variablefont/MaterialSymbolsSharp[FILL,GRAD,opsz,wght].ttf",
+        "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/variablefont/MaterialSymbolsSharp%5BFILL%2CGRAD%2Copsz%2Cwght%5D.ttf"
+      },
+      {
+        "filename": "MaterialSymbolsSharp[FILL,GRAD,opsz,wght].woff2",
+        "path": "variablefont/MaterialSymbolsSharp[FILL,GRAD,opsz,wght].woff2",
+        "url": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/variablefont/MaterialSymbolsSharp%5BFILL%2CGRAD%2Copsz%2Cwght%5D.woff2"
+      }
+    ],
+    "foundry": "Google",
+    "id": "cand_5d921eb7dd61ae4b",
+    "licenseUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE",
+    "name": "Material Symbols Sharp",
+    "officialUrl": "https://github.com/google/material-design-icons",
+    "repositoryCommit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+    "repositoryUrl": "https://github.com/google/material-design-icons",
+    "sourceId": "p2-material-symbols",
+    "status": "confirmed",
+    "tags": [
+      "apache-license",
+      "font-license-apache-2.0",
+      "icon-font",
+      "icon-license-apache-2.0",
+      "icon-symbol",
+      "symbol"
+    ],
+    "tier": "deep",
+    "version": "2.978"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSerifCJKjp-Regular.otf",
+        "path": "Serif/OTF/Japanese/NotoSerifCJKjp-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/Japanese/NotoSerifCJKjp-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_0ac1d23d2d8a8caf",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/LICENSE",
+    "name": "Noto Serif CJK JP",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansMonoCJKsc-Regular.otf",
+        "path": "Sans/Mono/NotoSansMonoCJKsc-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/Mono/NotoSansMonoCJKsc-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_1195076082a775b6",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans Mono CJK SC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSerifCJKtc-Regular.otf",
+        "path": "Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_11fa36aef48f7bfa",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/LICENSE",
+    "name": "Noto Serif CJK TC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansMonoCJKtc-Regular.otf",
+        "path": "Sans/Mono/NotoSansMonoCJKtc-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/Mono/NotoSansMonoCJKtc-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_33a39c98a72a8100",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans Mono CJK TC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSerifCJKhk-Regular.otf",
+        "path": "Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_45f6e8ebe2dcebca",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/LICENSE",
+    "name": "Noto Serif CJK HK",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansCJKhk-Regular.otf",
+        "path": "Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_6abf7250c566a9a8",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans CJK HK",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansCJKkr-Regular.otf",
+        "path": "Sans/OTF/Korean/NotoSansCJKkr-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/Korean/NotoSansCJKkr-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_6d694d83aa995e93",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans CJK KR",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansMonoCJKjp-Regular.otf",
+        "path": "Sans/Mono/NotoSansMonoCJKjp-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/Mono/NotoSansMonoCJKjp-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_74b2279302fc392c",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans Mono CJK JP",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansCJKsc-Regular.otf",
+        "path": "Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_78d59c3af2b378f0",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans CJK SC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.043Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansCJKjp-Regular.otf",
+        "path": "Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_7b9273f827628451",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans CJK JP",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSerifCJKkr-Regular.otf",
+        "path": "Serif/OTF/Korean/NotoSerifCJKkr-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/Korean/NotoSerifCJKkr-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_85322aaf4b37cebb",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/LICENSE",
+    "name": "Noto Serif CJK KR",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansMonoCJKkr-Regular.otf",
+        "path": "Sans/Mono/NotoSansMonoCJKkr-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/Mono/NotoSansMonoCJKkr-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_9767d551c905fc18",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans Mono CJK KR",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansMonoCJKhk-Regular.otf",
+        "path": "Sans/Mono/NotoSansMonoCJKhk-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/Mono/NotoSansMonoCJKhk-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_9b7651cf84380694",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans Mono CJK HK",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSerifCJKsc-Regular.otf",
+        "path": "Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_a38cec7d251accdf",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/LICENSE",
+    "name": "Noto Serif CJK SC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.044Z",
+    "evidenceIds": [
+      "ev_6a73f9541c2de74158c0e7cf"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "NotoSansCJKtc-Regular.otf",
+        "path": "Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf",
+        "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe / Google",
+    "id": "cand_c7982b41215b15ed",
+    "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+    "name": "Noto Sans CJK TC",
+    "officialUrl": "https://github.com/notofonts/noto-cjk",
+    "repositoryCommit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+    "sourceId": "p2-noto-cjk",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.004"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_0183c5f5e098da0d",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa UI HC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_2d0a2f04c04402d3",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Gothic K",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_2dc19fed54ecc668",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa UI J",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_37211804f868be44",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Term TC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_39ae42984f5d756d",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Mono CL",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_3f404a977530ca34",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Mono SC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_59f1cca54f9c28c8",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa UI TC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_6605500124be3c75",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Mono HC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_703f4873198c6fae",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Mono TC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_7e4c951d503574e9",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Gothic SC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_8b5fdf590ffe44a6",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Gothic TC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_9ccd3b873b0dba21",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Mono J",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_a34a5a5b11843f1f",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Term SC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_ad82e09255f6bb08",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa UI SC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_ae642c41072a3395",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Gothic J",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_b514bd640e36b081",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Term CL",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_c076058469c2dab3",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Term K",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_ca5245a4a4c2d08c",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Gothic HC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_d49bcd02b7493939",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Term HC",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_d93a0dcaed1dfe08",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa UI K",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_e3ddcd0c6644e887",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Term J",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl",
+      "programming"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_e6bef428a5e7785a",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa UI CL",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_efbf8908c3a24b58",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Mono K",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "monospace",
+      "multilingual",
+      "ofl"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.045Z",
+    "evidenceIds": [
+      "ev_32c932e0dbae4f6e6386964b"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "fileGapReason": "pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+    "foundry": "be5invis",
+    "id": "cand_f32c1cd477bc1334",
+    "licenseUrl": "https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+    "name": "Sarasa Gothic CL",
+    "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "repositoryCommit": "7e4d1074d586870d64d8a8486b65d31bcb6b3b3d",
+    "repositoryUrl": "https://github.com/be5invis/Sarasa-Gothic",
+    "sourceId": "p2-sarasa-gothic",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "1.0.44"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_fcac737e761ec63dbfbdce11"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSansK-Regular.otf",
+        "path": "OTF/Korean/SourceHanSansK-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/OTF/Korean/SourceHanSansK-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_396ec4f52e9471a0",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/LICENSE.txt",
+    "name": "Source Han Sans K",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+    "repositoryCommit": "a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "sourceId": "p2-source-han-sans",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.005"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_fcac737e761ec63dbfbdce11"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSansTC-Regular.otf",
+        "path": "OTF/TraditionalChinese/SourceHanSansTC-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/OTF/TraditionalChinese/SourceHanSansTC-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_9337271e775688a9",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/LICENSE.txt",
+    "name": "Source Han Sans TC",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+    "repositoryCommit": "a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "sourceId": "p2-source-han-sans",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.005"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_fcac737e761ec63dbfbdce11"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSansHC-Regular.otf",
+        "path": "OTF/TraditionalChineseHK/SourceHanSansHC-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/OTF/TraditionalChineseHK/SourceHanSansHC-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_9e6b4c41f8552202",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/LICENSE.txt",
+    "name": "Source Han Sans HC",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+    "repositoryCommit": "a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "sourceId": "p2-source-han-sans",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.005"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_fcac737e761ec63dbfbdce11"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSansSC-Regular.otf",
+        "path": "OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_a3b82b8ba47b6778",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2/LICENSE.txt",
+    "name": "Source Han Sans SC",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+    "repositoryCommit": "a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-sans",
+    "sourceId": "p2-source-han-sans",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "sans-serif"
+    ],
+    "tier": "deep",
+    "version": "2.005"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_9ff5bb567e1b92c801fc1069"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSerifK-Regular.otf",
+        "path": "OTF/Korean/SourceHanSerifK-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/OTF/Korean/SourceHanSerifK-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_3a6d3f852a3a5abc",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+    "name": "Source Han Serif K",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+    "repositoryCommit": "7889f11bf31170b5d092a083b357c8c8130f89e0",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+    "sourceId": "p2-source-han-serif",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_9ff5bb567e1b92c801fc1069"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSerif-Regular.otf",
+        "path": "OTF/Japanese/SourceHanSerif-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/OTF/Japanese/SourceHanSerif-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_3ec9da9025f7ce57",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+    "name": "Source Han Serif",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+    "repositoryCommit": "7889f11bf31170b5d092a083b357c8c8130f89e0",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+    "sourceId": "p2-source-han-serif",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_9ff5bb567e1b92c801fc1069"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSerifSC-Regular.otf",
+        "path": "OTF/SimplifiedChinese/SourceHanSerifSC-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/OTF/SimplifiedChinese/SourceHanSerifSC-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_821d677d0bb3f43d",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+    "name": "Source Han Serif SC",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+    "repositoryCommit": "7889f11bf31170b5d092a083b357c8c8130f89e0",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+    "sourceId": "p2-source-han-serif",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_9ff5bb567e1b92c801fc1069"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSerifTC-Regular.otf",
+        "path": "OTF/TraditionalChinese/SourceHanSerifTC-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/OTF/TraditionalChinese/SourceHanSerifTC-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_929fce718c4826c8",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+    "name": "Source Han Serif TC",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+    "repositoryCommit": "7889f11bf31170b5d092a083b357c8c8130f89e0",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+    "sourceId": "p2-source-han-serif",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
+  },
+  {
+    "discoveredAt": "2026-12-17T10:57:18.046Z",
+    "evidenceIds": [
+      "ev_9ff5bb567e1b92c801fc1069"
+    ],
+    "expectedLicense": "OFL-1.1",
+    "files": [
+      {
+        "filename": "SourceHanSerifHC-Regular.otf",
+        "path": "OTF/TraditionalChineseHK/SourceHanSerifHC-Regular.otf",
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/OTF/TraditionalChineseHK/SourceHanSerifHC-Regular.otf"
+      }
+    ],
+    "foundry": "Adobe",
+    "id": "cand_f81af513da184dab",
+    "licenseUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+    "name": "Source Han Serif HC",
+    "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+    "repositoryCommit": "7889f11bf31170b5d092a083b357c8c8130f89e0",
+    "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+    "sourceId": "p2-source-han-serif",
+    "status": "confirmed",
+    "tags": [
+      "cjk",
+      "multilingual",
+      "ofl",
+      "serif"
+    ],
+    "tier": "deep",
+    "version": "2.003"
   }
 ]

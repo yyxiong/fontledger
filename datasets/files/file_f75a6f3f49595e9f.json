@@ -1,0 +1,171 @@
+{
+  "fileSize": 2322640,
+  "filename": "NotoSans-Italic[wdth,wght].ttf",
+  "fontVersionId": "ver_7a31b8c140c6a504",
+  "format": "ttf",
+  "id": "file_f75a6f3f49595e9f",
+  "sha256": "58e6e0ebd1931b29a365aa2d3e2ee9a9e831a3af7cf3ad1462d4e72154f0b291",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/NotoSans-Italic%5Bwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 1069,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 62.5,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 714,
+    "descender": -293,
+    "error": null,
+    "features": [
+      "aalt",
+      "abvm",
+      "abvs",
+      "akhn",
+      "blwf",
+      "blwm",
+      "blws",
+      "c2sc",
+      "case",
+      "ccmp",
+      "cjct",
+      "dist",
+      "dnom",
+      "frac",
+      "half",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "nukt",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "pres",
+      "psts",
+      "rkrf",
+      "rphf",
+      "rtlm",
+      "salt",
+      "sinf",
+      "smcp",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss06",
+      "ss07",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 4526,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 200
+        },
+        "name": "ExtraLight Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 100
+        },
+        "name": "Thin Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 536
+  }
+}

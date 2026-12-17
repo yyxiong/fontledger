@@ -1,0 +1,37 @@
+{
+  "fileSize": 119048,
+  "filename": "fa-solid-900.woff2",
+  "fontVersionId": "ver_b540f250195b5ddf",
+  "format": "woff2",
+  "id": "file_33a854d3ff5b8ae5",
+  "sha256": "82304d961ee43d49efa1227fc5d893ba77a69f2148bea7c1381d0f447793d760",
+  "sourceUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/webfonts/fa-solid-900.woff2",
+  "technical": {
+    "ascender": 448,
+    "axes": [],
+    "capHeight": 512,
+    "descender": -64,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 1423,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 512
+  }
+}

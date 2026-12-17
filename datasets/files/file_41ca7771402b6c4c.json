@@ -1,0 +1,169 @@
+{
+  "fileSize": 2049096,
+  "filename": "NotoSans[wdth,wght].ttf",
+  "fontVersionId": "ver_7a31b8c140c6a504",
+  "format": "ttf",
+  "id": "file_41ca7771402b6c4c",
+  "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosans/NotoSans%5Bwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 1069,
+    "axes": [
+      {
+        "default": 100,
+        "max": 100,
+        "min": 62.5,
+        "tag": "wdth"
+      },
+      {
+        "default": 400,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 714,
+    "descender": -293,
+    "error": null,
+    "features": [
+      "aalt",
+      "abvm",
+      "abvs",
+      "akhn",
+      "blwf",
+      "blwm",
+      "blws",
+      "c2sc",
+      "case",
+      "ccmp",
+      "cjct",
+      "dist",
+      "dnom",
+      "frac",
+      "half",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "nukt",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "pres",
+      "psts",
+      "rkrf",
+      "rphf",
+      "rtlm",
+      "salt",
+      "sinf",
+      "smcp",
+      "ss03",
+      "ss04",
+      "ss06",
+      "ss07",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 4515,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wdth": 100,
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 536
+  }
+}

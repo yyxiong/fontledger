@@ -1,0 +1,719 @@
+{
+  "decisions": [
+    {
+      "action": "dismiss",
+      "candidateId": "cand_05e09e805508405b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_06576850e18a72e2",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_07cfe3ad4fedd777",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_084171b7a883538d",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_08556c43d39a844e",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_0acfb7833b8046c2",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_0b5dfe649becfdc9",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_0cac6aa07aa3d79e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_12cdc8587d418eb9",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_14c4452b2f4aefb1",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_1563eadf79f2f636",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_15f94921e7354607",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_16ae0a9f0327798b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_172167b7f67b2f1b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_187cd1d3dc03f550",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_197460314c545a6c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_19b88e6c4a8d9a03",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_23528985535498f0",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_23a62fea61f6db0a",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_24594dd774f9d902",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_26044e9d99e6ab71",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_2719e83bb1bcffc7",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_2810d9b7992a591c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_2c0ee6b7e689197c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_324531b573681931",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_33f19f6c8dbae50a",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_370bbd645fc200c6",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_4079b3c5edda249c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_42b9dc54e3f8c886",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_435bddfdc80d543e",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_46c4445429409db3",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_48b2d49aa4a3fb50",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_49fbee7138a8b275",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_4c454f0f5696c42f",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_4ccdb742b2a73499",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_4f0319cbb356e9e5",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_500ac33c92aa1a6e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_5023bd39e61eb47d",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_559b8c4d5ffc7a69",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_55bf25c5248826a9",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_586f1d692f02b714",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_5c0968095eab82a7",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_5cce17ec1169eb9c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_604a4df21d627a39",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_60507357c474f738",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_62a825e6ca47ea43",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_69aef6337905045d",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_6d79c75ba814675b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_6fb4a25b5428379b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_743f71cb5d54ef13",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_78e4a7c82dc6597f",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_7a2d88e8a63da326",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_7b516fd79647a08e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_7db61805227f6e10",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_7f3f5a8310a4f88e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_803eef1e5413e85e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_84a6624f20c8385c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_85bfc70cf5479d63",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_85d2eb0fbd7a1951",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_8646fb1128e115a3",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_88427e521e89e8dd",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_8a07718607ef3090",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_8b35635e567c31a2",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_8d306ec4a76536d7",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_8e0d8b1a6ea78a7f",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_8f2bd675829059c3",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_90a2d1a0e3fb3091",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_90f3eac42953e847",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_913ed1373afd6e15",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_91c4e10362472f92",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_949d885ee8a15f5e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_970cb9b7f058369f",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_99a26491c4b2f207",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_9b3ea51e4e7f3032",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_9ba7ff8802f7d911",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_9ca5e1c37efbb3d1",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_9d60cb0dd545f22a",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_9e8951b7812e7ebe",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_a2757b7d74982e7d",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_a5ab6777d438af9a",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_a60daec0141b6926",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_a6274d7c64a974c1",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_a65d3755f0d594b5",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_aa5162e8174c8056",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_aac421f3e22db047",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_b95e9568e352c803",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_b9fd8e417d59961b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_bac3f3dd910ce03b",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_bc67e1747336d4f7",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_be3b78e31dbe016f",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_c37a69f56a017866",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_c6a888ed9def152f",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_c8a095f15881dec2",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_c8f1ec5e3f8f2be3",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_cfba09ad6fc2f193",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d1b2edcb57abb0c4",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d2310caf781191d7",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d4e8f60e2ae43dc4",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d80c31b538900390",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d88b307f9700ebad",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d89997a3d2d4c52b",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d8c22459dcf6b81e",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d9426e045ef86cc1",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_d99953d51c509423",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_da6db2d6a999d39a",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_dc337a475174e4b7",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_deb3a95e7a03dbaf",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_e1afd1d59db78576",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_e4537fa1cb513786",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_e4e73fe4474df87b",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_e8173c4d8cec3c60",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_ec799670ac1a4f8c",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_ee21f36b415f8311",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_f34f73c456bae491",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_f51562965fd23fc3",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_f60018e219becd6e",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_f9e93dedb54b3269",
+      "note": "Duplicate of an existing deep family (normalized key match); original family retained.",
+      "reason": "already_deep"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_fa8f1846b1d82a49",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    },
+    {
+      "action": "dismiss",
+      "candidateId": "cand_fe51f0f3a43ef723",
+      "note": "Not present in current Google Fonts metadata index; stale discover candidate.",
+      "reason": "not_in_gf_metadata"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,53 @@
+{
+  "fileSize": 309408,
+  "filename": "Hack-Regular.ttf",
+  "fontVersionId": "ver_f0a279e81fe90e87",
+  "format": "ttf",
+  "id": "file_6cd94d014c58d4a0",
+  "sha256": "15f55cc0c85a2988d2b4b3a8cdb5d77fdfbaf319e1bb5309d725db9818fb7125",
+  "sourceUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-Regular.ttf",
+  "technical": {
+    "ascender": 1901,
+    "axes": [],
+    "capHeight": 1493,
+    "descender": -483,
+    "error": null,
+    "features": [
+      "aalt",
+      "frac",
+      "locl",
+      "ordn",
+      "sinf",
+      "subs",
+      "sups"
+    ],
+    "fsType": 0,
+    "glyphCount": 1573,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GSUB",
+      "OS/2",
+      "TTFA",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1120
+  }
+}

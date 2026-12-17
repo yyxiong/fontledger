@@ -1,0 +1,98 @@
+{
+  "fileSize": 183700,
+  "filename": "RobotoMono[wght].ttf",
+  "fontVersionId": "ver_c9b55abf3c1ba113",
+  "format": "ttf",
+  "id": "file_17f02764405c88e1",
+  "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/robotomono/RobotoMono%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 2146,
+    "axes": [
+      {
+        "default": 400,
+        "max": 700,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1456,
+    "descender": -555,
+    "error": null,
+    "features": [
+      "smcp"
+    ],
+    "fsType": 0,
+    "glyphCount": 1006,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1082
+  }
+}

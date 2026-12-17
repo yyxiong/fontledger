@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "Microsoft",
+  "id": "fam_6e2cb943478143cc",
+  "name": "Cascadia Code PL",
+  "normalizedName": "cascadia code pl",
+  "officialUrl": "https://github.com/microsoft/cascadia-code",
+  "repositoryUrl": "https://github.com/microsoft/cascadia-code",
+  "rights": "own-cc0",
+  "tags": [
+    "monospace",
+    "ofl",
+    "programming"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

@@ -1,0 +1,29 @@
+{
+  "contentHash": "4ba53c7c1cb39279aae5f8d7d22054c485c71169920e5a36ed098b115e2e3c5d",
+  "finalUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_141affa9efc33aee",
+    "ver_18897835cb4c340b",
+    "ver_18b4ea15d3a2163a",
+    "ver_29825c4c1800648c",
+    "ver_2bfede2fcc782f55",
+    "ver_c1b5feb6cf81ae91",
+    "ver_c6325033cb2cd611",
+    "ver_e41d979941109e78"
+  ],
+  "id": "ev_4ba53c7c1cb39279aae5f8d7",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:59:07.519Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-iosevka",
+  "sourceRevision": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/be5invis/Iosevka/81f991a8e4bae8c973f070dc3c4e593df0b195ea/LICENSE.md",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

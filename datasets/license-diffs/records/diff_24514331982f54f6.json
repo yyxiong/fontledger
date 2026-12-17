@@ -1,0 +1,3944 @@
+{
+  "affectedDimensions": [
+    "commercial_website",
+    "logo_branding",
+    "mobile_app",
+    "desktop_software",
+    "print",
+    "merchandise",
+    "video",
+    "template",
+    "modification",
+    "redistribution",
+    "standalone_resale"
+  ],
+  "after": {
+    "byteLength": 4463,
+    "contentHash": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+    "evidenceId": null,
+    "label": "Source Han Sans (current)",
+    "normalizedHash": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+    "retrievedAt": "2026-12-17T14:51:03.553Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt",
+    "version": "2.005"
+  },
+  "before": {
+    "byteLength": 9087,
+    "contentHash": "2ca6fada369794fb76573c242ce196441a6c967a44f786124e00114361e2fc31",
+    "evidenceId": null,
+    "label": "Source Han Sans (licenseHistory)",
+    "normalizedHash": "9f3140868c9447ed9c2d225d28a3d2f750fe005f7b2c0b57e3f8fc70f3f88bee",
+    "retrievedAt": "2026-12-17T14:51:03.555Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt",
+    "version": null
+  },
+  "changeTypes": [
+    "license_replaced"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 0,
+      "beforeText": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+      "changeTypes": [
+        "redistribution_changed"
+      ],
+      "id": "chg_5d40f74fe2f20d49",
+      "kind": "removed",
+      "paragraphId": "para_5f66c68b58be",
+      "signals": [
+        "distribute",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 0,
+      "beforeText": "1.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_4cddd061fe5a4ff1",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Definitions.",
+      "changeTypes": [
+        "definitions_changed"
+      ],
+      "id": "chg_a8c5af7c64df7427",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "definitions"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "print",
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 2,
+      "beforeText": "\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.",
+      "changeTypes": [
+        "obligation_removed",
+        "redistribution_changed"
+      ],
+      "id": "chg_e1c3a3f04296f822",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "distribute",
+        "document",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 3,
+      "beforeText": "\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced"
+      ],
+      "id": "chg_0f994929c4b73273",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 4,
+      "beforeText": "\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity.",
+      "changeTypes": [
+        "obligation_removed"
+      ],
+      "id": "chg_e5ee3429fc40b094",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 5,
+      "beforeText": "For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.",
+      "changeTypes": [
+        "definitions_changed"
+      ],
+      "id": "chg_5ac3653f31de0e3e",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "definitions"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 6,
+      "beforeText": "\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced"
+      ],
+      "id": "chg_a9fe2affbf27232a",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software",
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 7,
+      "beforeText": "\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "modification_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_0b4604446fd41f14",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "embedding",
+        "modification",
+        "modify",
+        "software"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 8,
+      "beforeText": "\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "modification_changed"
+      ],
+      "id": "chg_a11b80cfca0f6242",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "modification",
+        "transform"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 9,
+      "beforeText": "\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).",
+      "changeTypes": [
+        "obligation_removed",
+        "attribution_changed"
+      ],
+      "id": "chg_637d95acc5d9e9c5",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "attribution",
+        "notice/attribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 10,
+      "beforeText": "\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship.",
+      "changeTypes": [
+        "obligation_removed",
+        "modification_changed"
+      ],
+      "id": "chg_b1386a600b1535ff",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "derivative",
+        "modification",
+        "modify"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 11,
+      "beforeText": "For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.",
+      "changeTypes": [
+        "restriction_removed",
+        "modification_changed"
+      ],
+      "id": "chg_353410be6d64c6fe",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "derivative",
+        "modification"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 12,
+      "beforeText": "\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "modification_changed"
+      ],
+      "id": "chg_a1e6081251a609b4",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "derivative",
+        "modification",
+        "modify"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 13,
+      "beforeText": "For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"",
+      "changeTypes": [
+        "scope_reduced",
+        "embedding_changed",
+        "definitions_changed"
+      ],
+      "id": "chg_e302403ad1b8481f",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "broad-scope",
+        "definitions",
+        "embedding"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 14,
+      "beforeText": "\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.",
+      "changeTypes": [
+        "obligation_removed"
+      ],
+      "id": "chg_ecc24fdcefbe4703",
+      "kind": "removed",
+      "paragraphId": "para_1e08e0288d25",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 2,
+      "beforeSentenceIndex": 0,
+      "beforeText": "2.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_4e3426a92c61f1de",
+      "kind": "removed",
+      "paragraphId": "para_bf9149aec565",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 2,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Grant of Copyright License.",
+      "changeTypes": [
+        "scope_reduced"
+      ],
+      "id": "chg_b4d524496659ea27",
+      "kind": "removed",
+      "paragraphId": "para_bf9149aec565",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 2,
+      "beforeSentenceIndex": 2,
+      "beforeText": "Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed"
+      ],
+      "id": "chg_84ecb1f9c93e4be2",
+      "kind": "removed",
+      "paragraphId": "para_bf9149aec565",
+      "signals": [
+        "charge",
+        "commercial",
+        "derivative",
+        "distribute",
+        "modification",
+        "redistribution",
+        "sublicense"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 3,
+      "beforeSentenceIndex": 0,
+      "beforeText": "3.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_f4e50601ef43144b",
+      "kind": "removed",
+      "paragraphId": "para_09854ae2c7a7",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 3,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Grant of Patent License.",
+      "changeTypes": [
+        "scope_reduced",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_4a15dc9c27ccb925",
+      "kind": "removed",
+      "paragraphId": "para_09854ae2c7a7",
+      "signals": [
+        "patent/trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 3,
+      "beforeSentenceIndex": 2,
+      "beforeText": "Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "commercial_use_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_7e29faa0e1cf3d3e",
+      "kind": "removed",
+      "paragraphId": "para_09854ae2c7a7",
+      "signals": [
+        "charge",
+        "commercial",
+        "patent/trademark",
+        "sell"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 3,
+      "beforeSentenceIndex": 3,
+      "beforeText": "If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "termination_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_2fea2d0b08be99da",
+      "kind": "removed",
+      "paragraphId": "para_09854ae2c7a7",
+      "signals": [
+        "broad-scope",
+        "patent/trademark",
+        "termination"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 4,
+      "beforeSentenceIndex": 0,
+      "beforeText": "4.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_5867dd86a00b1c78",
+      "kind": "removed",
+      "paragraphId": "para_4095697336ec",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 4,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Redistribution.",
+      "changeTypes": [
+        "redistribution_changed"
+      ],
+      "id": "chg_c03df73ec750e0c3",
+      "kind": "removed",
+      "paragraphId": "para_4095697336ec",
+      "signals": [
+        "redistribute",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding",
+        "modification",
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 4,
+      "beforeSentenceIndex": 2,
+      "beforeText": "You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions: You must give any other recipients of the Work or Derivative Works a copy of this License; and You must cause any modified files to carry prominent notices stating that You changed the files; and You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "attribution_changed",
+        "redistribution_changed",
+        "modification_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_05b417d582bc3d10",
+      "kind": "removed",
+      "paragraphId": "para_4095697336ec",
+      "signals": [
+        "attribution",
+        "copy",
+        "derivative",
+        "distribute",
+        "modification",
+        "modify",
+        "patent/trademark",
+        "redistribution",
+        "trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 4,
+      "beforeSentenceIndex": 3,
+      "beforeText": "The contents of the NOTICE file are for informational purposes only and do not modify the License.",
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_1ed81fa08fae861a",
+      "kind": "removed",
+      "paragraphId": "para_4095697336ec",
+      "signals": [
+        "attribution",
+        "modification",
+        "modify"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 4,
+      "beforeSentenceIndex": 4,
+      "beforeText": "You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.",
+      "changeTypes": [
+        "restriction_removed",
+        "obligation_removed",
+        "scope_reduced",
+        "attribution_changed",
+        "redistribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_d3a0fcde3c4f770e",
+      "kind": "removed",
+      "paragraphId": "para_4095697336ec",
+      "signals": [
+        "attribution",
+        "derivative",
+        "distribute",
+        "modification",
+        "modify",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 4,
+      "beforeSentenceIndex": 5,
+      "beforeText": "You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.",
+      "changeTypes": [
+        "scope_reduced",
+        "redistribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_90d37a1c4ee46915",
+      "kind": "removed",
+      "paragraphId": "para_4095697336ec",
+      "signals": [
+        "derivative",
+        "distribute",
+        "modification",
+        "modify",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 5,
+      "beforeSentenceIndex": 0,
+      "beforeText": "5.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_374fcb2155d53aea",
+      "kind": "removed",
+      "paragraphId": "para_4d778521c39e",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 5,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Submission of Contributions.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_e4232f29cb577c92",
+      "kind": "removed",
+      "paragraphId": "para_4d778521c39e",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 5,
+      "beforeSentenceIndex": 2,
+      "beforeText": "Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions.",
+      "changeTypes": [
+        "obligation_removed"
+      ],
+      "id": "chg_3a3d13785b63714e",
+      "kind": "removed",
+      "paragraphId": "para_4d778521c39e",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 5,
+      "beforeSentenceIndex": 3,
+      "beforeText": "Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "modification_changed"
+      ],
+      "id": "chg_5f789bb0a0cc8413",
+      "kind": "removed",
+      "paragraphId": "para_4d778521c39e",
+      "signals": [
+        "modification",
+        "modify"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 6,
+      "beforeSentenceIndex": 0,
+      "beforeText": "6.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_7e5707f2b38d4032",
+      "kind": "removed",
+      "paragraphId": "para_00a03dfb357c",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 6,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Trademarks.",
+      "changeTypes": [
+        "patent_trademark_changed"
+      ],
+      "id": "chg_e6abcaed8d6cd227",
+      "kind": "removed",
+      "paragraphId": "para_00a03dfb357c",
+      "signals": [
+        "patent/trademark",
+        "trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 6,
+      "beforeSentenceIndex": 2,
+      "beforeText": "This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "attribution_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_56d3f78890b70107",
+      "kind": "removed",
+      "paragraphId": "para_00a03dfb357c",
+      "signals": [
+        "attribution",
+        "patent/trademark",
+        "service mark",
+        "trade name",
+        "trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 7,
+      "beforeSentenceIndex": 0,
+      "beforeText": "7.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_b220a2387f2c99e2",
+      "kind": "removed",
+      "paragraphId": "para_cbf1d4c0040f",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 7,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Disclaimer of Warranty.",
+      "changeTypes": [
+        "warranty_liability_changed"
+      ],
+      "id": "chg_f6dd81338b51e976",
+      "kind": "removed",
+      "paragraphId": "para_cbf1d4c0040f",
+      "signals": [
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 7,
+      "beforeSentenceIndex": 2,
+      "beforeText": "Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "warranty_liability_changed"
+      ],
+      "id": "chg_e08cf843f9c7f600",
+      "kind": "removed",
+      "paragraphId": "para_cbf1d4c0040f",
+      "signals": [
+        "broad-scope",
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "redistribution"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 7,
+      "beforeSentenceIndex": 3,
+      "beforeText": "You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.",
+      "changeTypes": [
+        "obligation_removed",
+        "redistribution_changed"
+      ],
+      "id": "chg_f3268952079ce842",
+      "kind": "removed",
+      "paragraphId": "para_cbf1d4c0040f",
+      "signals": [
+        "redistribute",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 0,
+      "afterText": "Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_7f25a5d92c05ee7b",
+      "kind": "added",
+      "paragraphId": "para_9fd07d4eb273",
+      "signals": [
+        "reserved font name"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 1,
+      "afterText": "Source is a trademark of Adobe in the United States and/or other countries.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "patent_trademark_changed"
+      ],
+      "id": "chg_e18f0d7d968aca5d",
+      "kind": "added",
+      "paragraphId": "para_9fd07d4eb273",
+      "signals": [
+        "patent/trademark",
+        "trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 1,
+      "afterSentenceIndex": 0,
+      "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_85d31882c5f5356c",
+      "kind": "added",
+      "paragraphId": "para_125376d47777",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 2,
+      "afterSentenceIndex": 0,
+      "afterText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_35338a166f74a3b3",
+      "kind": "added",
+      "paragraphId": "para_d669655f7d18",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 3,
+      "afterSentenceIndex": 0,
+      "afterText": "----------------------------------------------------------- SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 -----------------------------------------------------------",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_0915b75f44387074",
+      "kind": "added",
+      "paragraphId": "para_6f4079a4af77",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "redistribution"
+      ],
+      "afterParagraphIndex": 4,
+      "afterSentenceIndex": 0,
+      "afterText": "PREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "scope_expanded",
+        "redistribution_changed"
+      ],
+      "id": "chg_61a3b4acfcd3e166",
+      "kind": "added",
+      "paragraphId": "para_110c5cfdb516",
+      "signals": [
+        "redistribution",
+        "share"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 5,
+      "afterSentenceIndex": 0,
+      "afterText": "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed"
+      ],
+      "id": "chg_2e64bc7f672fab83",
+      "kind": "added",
+      "paragraphId": "para_27ef194c1605",
+      "signals": [
+        "commercial",
+        "modification",
+        "modify",
+        "redistribute",
+        "redistribution",
+        "sold"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 5,
+      "afterSentenceIndex": 1,
+      "afterText": "The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_061071d3c60f0dd4",
+      "kind": "added",
+      "paragraphId": "para_27ef194c1605",
+      "signals": [
+        "bundle",
+        "commercial",
+        "derivative",
+        "embed",
+        "embedding",
+        "modification",
+        "redistribute",
+        "redistribution",
+        "software",
+        "sold"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 5,
+      "afterSentenceIndex": 2,
+      "afterText": "The fonts and derivatives, however, cannot be released under any other type of license.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added",
+        "modification_changed"
+      ],
+      "id": "chg_d3b08320035b849b",
+      "kind": "added",
+      "paragraphId": "para_27ef194c1605",
+      "signals": [
+        "derivative",
+        "modification"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "print",
+        "modification"
+      ],
+      "afterParagraphIndex": 5,
+      "afterSentenceIndex": 3,
+      "afterText": "The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "modification_changed"
+      ],
+      "id": "chg_3b8d63c264fb4e60",
+      "kind": "added",
+      "paragraphId": "para_27ef194c1605",
+      "signals": [
+        "derivative",
+        "document",
+        "modification"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 6,
+      "afterSentenceIndex": 0,
+      "afterText": "DEFINITIONS \"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "definitions_changed"
+      ],
+      "id": "chg_320353dd4ff2e030",
+      "kind": "added",
+      "paragraphId": "para_c5a4b07ff56a",
+      "signals": [
+        "broad-scope",
+        "definitions"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 6,
+      "afterSentenceIndex": 1,
+      "afterText": "This may include source files, build scripts and documentation.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "scope_expanded"
+      ],
+      "id": "chg_22c656e42bf17982",
+      "kind": "added",
+      "paragraphId": "para_c5a4b07ff56a",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 7,
+      "afterSentenceIndex": 0,
+      "afterText": "\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_4148a3b0c3e413e2",
+      "kind": "added",
+      "paragraphId": "para_e44189ca0495",
+      "signals": [
+        "reserved font name"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "redistribution"
+      ],
+      "afterParagraphIndex": 8,
+      "afterSentenceIndex": 0,
+      "afterText": "\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "redistribution_changed"
+      ],
+      "id": "chg_0ca80f5c4655a38f",
+      "kind": "added",
+      "paragraphId": "para_de8c1b43b167",
+      "signals": [
+        "distribute",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 9,
+      "afterSentenceIndex": 0,
+      "afterText": "\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "modification_changed"
+      ],
+      "id": "chg_1c6ee924ab50cddd",
+      "kind": "added",
+      "paragraphId": "para_8e375b557bf5",
+      "signals": [
+        "derivative",
+        "modification",
+        "modify"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 10,
+      "afterSentenceIndex": 0,
+      "afterText": "\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_903f24fa8c7b2143",
+      "kind": "added",
+      "paragraphId": "para_14396e54b499",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 11,
+      "afterSentenceIndex": 0,
+      "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_a879e2bfc17dc87b",
+      "kind": "added",
+      "paragraphId": "para_c1c10e87f916",
+      "signals": [
+        "charge",
+        "commercial",
+        "copy",
+        "embed",
+        "embedding",
+        "modification",
+        "modify",
+        "redistribute",
+        "redistribution",
+        "sell"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 12,
+      "afterSentenceIndex": 0,
+      "afterText": "1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "scope_expanded",
+        "modification_changed",
+        "commercial_use_changed"
+      ],
+      "id": "chg_8e4f48422c7d7c1f",
+      "kind": "added",
+      "paragraphId": "para_59931fc50dd6",
+      "signals": [
+        "by itself",
+        "commercial",
+        "modification",
+        "modify",
+        "sold"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 13,
+      "afterSentenceIndex": 0,
+      "afterText": "2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "attribution_changed",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_d63f521472989bf2",
+      "kind": "added",
+      "paragraphId": "para_6097f1edd63c",
+      "signals": [
+        "attribution",
+        "bundle",
+        "commercial",
+        "copy",
+        "embedding",
+        "modification",
+        "modify",
+        "redistribute",
+        "redistribution",
+        "software",
+        "sold"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 13,
+      "afterSentenceIndex": 1,
+      "afterText": "These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_91cfd145f71d4002",
+      "kind": "added",
+      "paragraphId": "para_6097f1edd63c",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 14,
+      "afterSentenceIndex": 0,
+      "afterText": "3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_06f72422882c2c26",
+      "kind": "added",
+      "paragraphId": "para_582bc56fee65",
+      "signals": [
+        "modification",
+        "modify",
+        "reserved font name"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 14,
+      "afterSentenceIndex": 1,
+      "afterText": "This restriction only applies to the primary font name as presented to the users.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added"
+      ],
+      "id": "chg_2b32d9f2fc054c45",
+      "kind": "added",
+      "paragraphId": "para_582bc56fee65",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 15,
+      "afterSentenceIndex": 0,
+      "afterText": "4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added",
+        "scope_expanded",
+        "attribution_changed",
+        "modification_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_ac13bceb28d6241b",
+      "kind": "added",
+      "paragraphId": "para_54f6db9f17eb",
+      "signals": [
+        "attribution",
+        "modification",
+        "modify",
+        "patent/trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution"
+      ],
+      "afterParagraphIndex": 16,
+      "afterSentenceIndex": 0,
+      "afterText": "5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added",
+        "obligation_added",
+        "redistribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_334b4bd9a6fa5bb3",
+      "kind": "added",
+      "paragraphId": "para_b36dbb225380",
+      "signals": [
+        "distribute",
+        "modification",
+        "modify",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "print"
+      ],
+      "afterParagraphIndex": 16,
+      "afterSentenceIndex": 1,
+      "afterText": "The requirement for fonts to remain under this license does not apply to any document created using the Font Software.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_8a556d3cd877cbc9",
+      "kind": "added",
+      "paragraphId": "para_b36dbb225380",
+      "signals": [
+        "document"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 17,
+      "afterSentenceIndex": 0,
+      "afterText": "TERMINATION This license becomes null and void if any of the above conditions are not met.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "termination_changed"
+      ],
+      "id": "chg_21abf6387bc23446",
+      "kind": "added",
+      "paragraphId": "para_43c77faddb33",
+      "signals": [
+        "termination"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 18,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 8,
+      "beforeSentenceIndex": 0,
+      "beforeText": "8.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_491a5b3faeb33098",
+      "kind": "removed",
+      "paragraphId": "para_fb061e38d5b3",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 18,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 8,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Limitation of Liability.",
+      "changeTypes": [
+        "warranty_liability_changed"
+      ],
+      "id": "chg_8f1091c573ffe27a",
+      "kind": "removed",
+      "paragraphId": "para_fb061e38d5b3",
+      "signals": [
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding"
+      ],
+      "afterParagraphIndex": 18,
+      "afterSentenceIndex": 0,
+      "afterText": "DISCLAIMER THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.",
+      "beforeParagraphIndex": 8,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "scope_expanded",
+        "warranty_liability_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_145c2099fca6db6c",
+      "kind": "added",
+      "paragraphId": "para_fb061e38d5b3",
+      "signals": [
+        "patent/trademark",
+        "trademark",
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software"
+      ],
+      "afterParagraphIndex": 18,
+      "afterSentenceIndex": 1,
+      "afterText": "IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+      "beforeParagraphIndex": 8,
+      "beforeSentenceIndex": 2,
+      "beforeText": "In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "commercial_use_changed",
+        "embedding_changed",
+        "warranty_liability_changed"
+      ],
+      "id": "chg_0da5ec35dfe9548a",
+      "kind": "modified",
+      "paragraphId": "para_fb061e38d5b3",
+      "signals": [
+        "commercial",
+        "computer",
+        "embedding",
+        "warranty/liability"
+      ],
+      "similarity": 0.4909
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 9,
+      "beforeSentenceIndex": 0,
+      "beforeText": "9.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_71b7af70060ff64e",
+      "kind": "removed",
+      "paragraphId": "para_05b684486a64",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 9,
+      "beforeSentenceIndex": 1,
+      "beforeText": "Accepting Warranty or Additional Liability.",
+      "changeTypes": [
+        "warranty_liability_changed"
+      ],
+      "id": "chg_3cc976c92bb9151b",
+      "kind": "removed",
+      "paragraphId": "para_05b684486a64",
+      "signals": [
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 9,
+      "beforeSentenceIndex": 2,
+      "beforeText": "While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License.",
+      "changeTypes": [
+        "obligation_removed",
+        "scope_reduced",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "warranty_liability_changed"
+      ],
+      "id": "chg_646c5f154f4dd79a",
+      "kind": "removed",
+      "paragraphId": "para_05b684486a64",
+      "signals": [
+        "charge",
+        "commercial",
+        "derivative",
+        "fee",
+        "modification",
+        "redistribute",
+        "redistribution",
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 9,
+      "beforeSentenceIndex": 3,
+      "beforeText": "However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.",
+      "changeTypes": [
+        "restriction_removed",
+        "obligation_removed",
+        "scope_reduced",
+        "warranty_liability_changed"
+      ],
+      "id": "chg_a79946773ceaf92b",
+      "kind": "removed",
+      "paragraphId": "para_05b684486a64",
+      "signals": [
+        "warranty/liability"
+      ],
+      "similarity": 0
+    }
+  ],
+  "conflictRefs": [
+    {
+      "familyId": "fam_f81fc7a020733d5c",
+      "familyName": "Source Han Sans",
+      "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+      "sourceId": "adobe-source-han-sans",
+      "type": "license_change",
+      "versionId": "ver_8ea659a1d0bfd670"
+    }
+  ],
+  "display": {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "changeTypes": [
+      "license_replaced"
+    ],
+    "clauseCount": 74,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+        "changeTypes": [
+          "redistribution_changed"
+        ],
+        "id": "chg_5d40f74fe2f20d49",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "1.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_4cddd061fe5a4ff1",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Definitions.",
+        "changeTypes": [
+          "definitions_changed"
+        ],
+        "id": "chg_a8c5af7c64df7427",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "print",
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.",
+        "changeTypes": [
+          "obligation_removed",
+          "redistribution_changed"
+        ],
+        "id": "chg_e1c3a3f04296f822",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced"
+        ],
+        "id": "chg_0f994929c4b73273",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity.",
+        "changeTypes": [
+          "obligation_removed"
+        ],
+        "id": "chg_e5ee3429fc40b094",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.",
+        "changeTypes": [
+          "definitions_changed"
+        ],
+        "id": "chg_5ac3653f31de0e3e",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced"
+        ],
+        "id": "chg_a9fe2affbf27232a",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software",
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "modification_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_0b4604446fd41f14",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "modification_changed"
+        ],
+        "id": "chg_a11b80cfca0f6242",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).",
+        "changeTypes": [
+          "obligation_removed",
+          "attribution_changed"
+        ],
+        "id": "chg_637d95acc5d9e9c5",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship.",
+        "changeTypes": [
+          "obligation_removed",
+          "modification_changed"
+        ],
+        "id": "chg_b1386a600b1535ff",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.",
+        "changeTypes": [
+          "restriction_removed",
+          "modification_changed"
+        ],
+        "id": "chg_353410be6d64c6fe",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "modification_changed"
+        ],
+        "id": "chg_a1e6081251a609b4",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"",
+        "changeTypes": [
+          "scope_reduced",
+          "embedding_changed",
+          "definitions_changed"
+        ],
+        "id": "chg_e302403ad1b8481f",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.",
+        "changeTypes": [
+          "obligation_removed"
+        ],
+        "id": "chg_ecc24fdcefbe4703",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "2.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_4e3426a92c61f1de",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Grant of Copyright License.",
+        "changeTypes": [
+          "scope_reduced"
+        ],
+        "id": "chg_b4d524496659ea27",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed"
+        ],
+        "id": "chg_84ecb1f9c93e4be2",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "3.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_f4e50601ef43144b",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Grant of Patent License.",
+        "changeTypes": [
+          "scope_reduced",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_4a15dc9c27ccb925",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "commercial_use_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_7e29faa0e1cf3d3e",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "termination_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_2fea2d0b08be99da",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "4.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_5867dd86a00b1c78",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "Redistribution.",
+        "changeTypes": [
+          "redistribution_changed"
+        ],
+        "id": "chg_c03df73ec750e0c3",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding",
+          "modification",
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions: You must give any other recipients of the Work or Derivative Works a copy of this License; and You must cause any modified files to carry prominent notices stating that You changed the files; and You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "attribution_changed",
+          "redistribution_changed",
+          "modification_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_05b417d582bc3d10",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "The contents of the NOTICE file are for informational purposes only and do not modify the License.",
+        "changeTypes": [
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_1ed81fa08fae861a",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.",
+        "changeTypes": [
+          "restriction_removed",
+          "obligation_removed",
+          "scope_reduced",
+          "attribution_changed",
+          "redistribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_d3a0fcde3c4f770e",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.",
+        "changeTypes": [
+          "scope_reduced",
+          "redistribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_90d37a1c4ee46915",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "5.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_374fcb2155d53aea",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Submission of Contributions.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_e4232f29cb577c92",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions.",
+        "changeTypes": [
+          "obligation_removed"
+        ],
+        "id": "chg_3a3d13785b63714e",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "modification_changed"
+        ],
+        "id": "chg_5f789bb0a0cc8413",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "6.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_7e5707f2b38d4032",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding"
+        ],
+        "afterText": null,
+        "beforeText": "Trademarks.",
+        "changeTypes": [
+          "patent_trademark_changed"
+        ],
+        "id": "chg_e6abcaed8d6cd227",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding"
+        ],
+        "afterText": null,
+        "beforeText": "This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "attribution_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_56d3f78890b70107",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "7.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_b220a2387f2c99e2",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Disclaimer of Warranty.",
+        "changeTypes": [
+          "warranty_liability_changed"
+        ],
+        "id": "chg_f6dd81338b51e976",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "warranty_liability_changed"
+        ],
+        "id": "chg_e08cf843f9c7f600",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "redistribution"
+        ],
+        "afterText": null,
+        "beforeText": "You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.",
+        "changeTypes": [
+          "obligation_removed",
+          "redistribution_changed"
+        ],
+        "id": "chg_f3268952079ce842",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+        "beforeText": null,
+        "changeTypes": [
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_7f25a5d92c05ee7b",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding"
+        ],
+        "afterText": "Source is a trademark of Adobe in the United States and/or other countries.",
+        "beforeText": null,
+        "changeTypes": [
+          "patent_trademark_changed"
+        ],
+        "id": "chg_e18f0d7d968aca5d",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_85d31882c5f5356c",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_35338a166f74a3b3",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "----------------------------------------------------------- SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 -----------------------------------------------------------",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_0915b75f44387074",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "redistribution"
+        ],
+        "afterText": "PREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.",
+        "beforeText": null,
+        "changeTypes": [
+          "scope_expanded",
+          "redistribution_changed"
+        ],
+        "id": "chg_61a3b4acfcd3e166",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves.",
+        "beforeText": null,
+        "changeTypes": [
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed"
+        ],
+        "id": "chg_2e64bc7f672fab83",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works.",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_061071d3c60f0dd4",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "The fonts and derivatives, however, cannot be released under any other type of license.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added",
+          "modification_changed"
+        ],
+        "id": "chg_d3b08320035b849b",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "print",
+          "modification"
+        ],
+        "afterText": "The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.",
+        "beforeText": null,
+        "changeTypes": [
+          "modification_changed"
+        ],
+        "id": "chg_3b8d63c264fb4e60",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "DEFINITIONS \"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such.",
+        "beforeText": null,
+        "changeTypes": [
+          "definitions_changed"
+        ],
+        "id": "chg_320353dd4ff2e030",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "This may include source files, build scripts and documentation.",
+        "beforeText": null,
+        "changeTypes": [
+          "scope_expanded"
+        ],
+        "id": "chg_22c656e42bf17982",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).",
+        "beforeText": null,
+        "changeTypes": [
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_4148a3b0c3e413e2",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "redistribution"
+        ],
+        "afterText": "\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).",
+        "beforeText": null,
+        "changeTypes": [
+          "redistribution_changed"
+        ],
+        "id": "chg_0ca80f5c4655a38f",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.",
+        "beforeText": null,
+        "changeTypes": [
+          "modification_changed"
+        ],
+        "id": "chg_1c6ee924ab50cddd",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_903f24fa8c7b2143",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "scope_expanded",
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_a879e2bfc17dc87b",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "standalone_resale"
+        ],
+        "afterText": "1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.",
+        "beforeText": null,
+        "changeTypes": [
+          "scope_expanded",
+          "modification_changed",
+          "commercial_use_changed"
+        ],
+        "id": "chg_8e4f48422c7d7c1f",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license.",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "scope_expanded",
+          "attribution_changed",
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_d63f521472989bf2",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_91cfd145f71d4002",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder.",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "scope_expanded",
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_06f72422882c2c26",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "This restriction only applies to the primary font name as presented to the users.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added"
+        ],
+        "id": "chg_2b32d9f2fc054c45",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added",
+          "scope_expanded",
+          "attribution_changed",
+          "modification_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_ac13bceb28d6241b",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution"
+        ],
+        "afterText": "5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added",
+          "obligation_added",
+          "redistribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_334b4bd9a6fa5bb3",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "print"
+        ],
+        "afterText": "The requirement for fonts to remain under this license does not apply to any document created using the Font Software.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_8a556d3cd877cbc9",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "TERMINATION This license becomes null and void if any of the above conditions are not met.",
+        "beforeText": null,
+        "changeTypes": [
+          "termination_changed"
+        ],
+        "id": "chg_21abf6387bc23446",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "8.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_491a5b3faeb33098",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Limitation of Liability.",
+        "changeTypes": [
+          "warranty_liability_changed"
+        ],
+        "id": "chg_8f1091c573ffe27a",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding"
+        ],
+        "afterText": "DISCLAIMER THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.",
+        "beforeText": null,
+        "changeTypes": [
+          "scope_expanded",
+          "warranty_liability_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_145c2099fca6db6c",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software"
+        ],
+        "afterText": "IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+        "beforeText": "In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "commercial_use_changed",
+          "embedding_changed",
+          "warranty_liability_changed"
+        ],
+        "id": "chg_0da5ec35dfe9548a",
+        "kind": "modified"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "9.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_71b7af70060ff64e",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "Accepting Warranty or Additional Liability.",
+        "changeTypes": [
+          "warranty_liability_changed"
+        ],
+        "id": "chg_3cc976c92bb9151b",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License.",
+        "changeTypes": [
+          "obligation_removed",
+          "scope_reduced",
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed",
+          "warranty_liability_changed"
+        ],
+        "id": "chg_646c5f154f4dd79a",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.",
+        "changeTypes": [
+          "restriction_removed",
+          "obligation_removed",
+          "scope_reduced",
+          "warranty_liability_changed"
+        ],
+        "id": "chg_a79946773ceaf92b",
+        "kind": "removed"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_24514331982f54f6",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 0,
+      "beforeText": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+      "id": "para_5f66c68b58be",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 1,
+      "beforeText": "1. Definitions. \"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document. \"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License. \"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity. \"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License. \"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files. \"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types. \"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below). \"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof. \"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\" \"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.",
+      "id": "para_1e08e0288d25",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 15,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "1.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Definitions.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 3,
+          "beforeText": "\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 4,
+          "beforeText": "\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 5,
+          "beforeText": "For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 6,
+          "beforeText": "\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 7,
+          "beforeText": "\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 8,
+          "beforeText": "\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 9,
+          "beforeText": "\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 10,
+          "beforeText": "\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 11,
+          "beforeText": "For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 12,
+          "beforeText": "\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 13,
+          "beforeText": "For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 14,
+          "beforeText": "\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 2,
+      "beforeText": "2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.",
+      "id": "para_bf9149aec565",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 3,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "2.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Grant of Copyright License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": "3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.",
+      "id": "para_09854ae2c7a7",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 4,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "3.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Grant of Patent License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 3,
+          "beforeText": "If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": "4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions: You must give any other recipients of the Work or Derivative Works a copy of this License; and You must cause any modified files to carry prominent notices stating that You changed the files; and You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License. You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.",
+      "id": "para_4095697336ec",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 6,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "4.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Redistribution.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions: You must give any other recipients of the Work or Derivative Works a copy of this License; and You must cause any modified files to carry prominent notices stating that You changed the files; and You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 3,
+          "beforeText": "The contents of the NOTICE file are for informational purposes only and do not modify the License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 4,
+          "beforeText": "You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 5,
+          "beforeText": "You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": "5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.",
+      "id": "para_4d778521c39e",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 4,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "5.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Submission of Contributions.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 3,
+          "beforeText": "Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": "6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.",
+      "id": "para_00a03dfb357c",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 3,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "6.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Trademarks.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": "7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.",
+      "id": "para_cbf1d4c0040f",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 4,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "7.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Disclaimer of Warranty.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 3,
+          "beforeText": "You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 0,
+      "afterText": "Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Source is a trademark of Adobe in the United States and/or other countries.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_9fd07d4eb273",
+      "kind": "added",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Copyright 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "Source is a trademark of Adobe in the United States and/or other countries.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 1,
+      "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_125376d47777",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 2,
+      "afterText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_d669655f7d18",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 3,
+      "afterText": "----------------------------------------------------------- SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 -----------------------------------------------------------",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_6f4079a4af77",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "----------------------------------------------------------- SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 -----------------------------------------------------------",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 4,
+      "afterText": "PREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_110c5cfdb516",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "PREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 5,
+      "afterText": "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_27ef194c1605",
+      "kind": "added",
+      "sentenceCountAfter": 4,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 2,
+          "afterText": "The fonts and derivatives, however, cannot be released under any other type of license.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 3,
+          "afterText": "The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 6,
+      "afterText": "DEFINITIONS \"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_c5a4b07ff56a",
+      "kind": "added",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "DEFINITIONS \"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This may include source files, build scripts and documentation.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 7,
+      "afterText": "\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_e44189ca0495",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 8,
+      "afterText": "\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_de8c1b43b167",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 9,
+      "afterText": "\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_8e375b557bf5",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 10,
+      "afterText": "\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_14396e54b499",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 11,
+      "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_c1c10e87f916",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 12,
+      "afterText": "1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_59931fc50dd6",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 13,
+      "afterText": "2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_6097f1edd63c",
+      "kind": "added",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 14,
+      "afterText": "3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_582bc56fee65",
+      "kind": "added",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This restriction only applies to the primary font name as presented to the users.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 15,
+      "afterText": "4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_54f6db9f17eb",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 16,
+      "afterText": "5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_b36dbb225380",
+      "kind": "added",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "The requirement for fonts to remain under this license does not apply to any document created using the Font Software.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 17,
+      "afterText": "TERMINATION This license becomes null and void if any of the above conditions are not met.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_43c77faddb33",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "TERMINATION This license becomes null and void if any of the above conditions are not met.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 18,
+      "afterText": "DISCLAIMER THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+      "beforeIndex": 8,
+      "beforeText": "8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.",
+      "id": "para_fb061e38d5b3",
+      "kind": "modified",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 3,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "8.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Limitation of Liability.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 0,
+          "afterText": "DISCLAIMER THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+          "beforeIndex": 2,
+          "beforeText": "In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.",
+          "kind": "modified",
+          "similarity": 0.4909
+        }
+      ],
+      "similarity": 0.5
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": "9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.",
+      "id": "para_05b684486a64",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 4,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "9.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "Accepting Warranty or Additional Liability.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 2,
+          "beforeText": "While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 3,
+          "beforeText": "However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_971a00f849cc50a5",
+    "reasons": [
+      "substantive_text_change",
+      "license_replaced",
+      "matches_conflict_record"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_f81fc7a020733d5c",
+    "familyName": "Source Han Sans",
+    "id": "adobe-source-han-sans",
+    "name": "Source Han Sans",
+    "versionId": "ver_8ea659a1d0bfd670"
+  },
+  "summary": {
+    "changedClauses": 74,
+    "paragraphsAdded": 18,
+    "paragraphsAfter": 19,
+    "paragraphsBefore": 10,
+    "paragraphsModified": 1,
+    "paragraphsRemoved": 9,
+    "paragraphsUnchanged": 0,
+    "sentencesAdded": 27,
+    "sentencesAfter": 28,
+    "sentencesBefore": 47,
+    "sentencesModified": 1,
+    "sentencesRemoved": 46,
+    "sentencesUnchanged": 0,
+    "substantiveChanges": true,
+    "textSimilarity": 0.4042,
+    "unchangedRatio": 0
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

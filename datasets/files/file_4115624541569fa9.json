@@ -1,0 +1,41 @@
+{
+  "fileSize": 134012,
+  "filename": "bootstrap-icons.woff2",
+  "fontVersionId": "ver_f3c5cc67df908e8b",
+  "format": "woff2",
+  "id": "file_4115624541569fa9",
+  "sha256": "2b7689746f87e0beeae25338bc021dd2515c2f6f003f3d3d064d878d380b2150",
+  "sourceUrl": "https://raw.githubusercontent.com/twbs/icons/6cfbca3118744b2f112eec7620aaf6fd0ec11465/font/fonts/bootstrap-icons.woff2",
+  "technical": {
+    "ascender": 300,
+    "axes": [],
+    "capHeight": 0,
+    "descender": 0,
+    "error": null,
+    "features": [
+      "liga"
+    ],
+    "fsType": 0,
+    "glyphCount": 2077,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 300,
+    "xHeight": 0
+  }
+}

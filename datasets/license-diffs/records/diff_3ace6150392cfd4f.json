@@ -1,0 +1,489 @@
+{
+  "affectedDimensions": [
+    "template",
+    "modification",
+    "redistribution",
+    "standalone_resale"
+  ],
+  "after": {
+    "byteLength": 4377,
+    "contentHash": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "evidenceId": null,
+    "label": "Inter (current)",
+    "normalizedHash": "5693b775d32906098b321868f31a9702c3a402b47137cffaea41908354fe2d0c",
+    "retrievedAt": "2026-12-17T14:50:59.582Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt",
+    "version": null
+  },
+  "before": {
+    "byteLength": 4380,
+    "contentHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "evidenceId": null,
+    "label": "Inter (licenseHistory)",
+    "normalizedHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "retrievedAt": "2026-12-17T14:50:59.634Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+    "version": null
+  },
+  "changeTypes": [
+    "copyright_notice_changed",
+    "attribution_changed",
+    "redistribution_changed",
+    "modification_changed",
+    "commercial_use_changed",
+    "embedding_changed",
+    "other_text_change"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 0,
+      "afterText": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 0,
+      "beforeText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "id": "chg_03c6a0bea7655039",
+      "kind": "modified",
+      "paragraphId": "para_2bb77b65bd22",
+      "signals": [
+        "copyright",
+        "notice/attribution"
+      ],
+      "similarity": 0.8571
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 1,
+      "afterSentenceIndex": 1,
+      "afterText": "This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 1,
+      "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_383c9f088341e903",
+      "kind": "modified",
+      "paragraphId": "para_f522a78f96d7",
+      "signals": [],
+      "similarity": 0.9412
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 10,
+      "afterSentenceIndex": 0,
+      "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+      "beforeParagraphIndex": 10,
+      "beforeSentenceIndex": 0,
+      "beforeText": "PERMISSION AND CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+      "changeTypes": [
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_5a3c887e6d04724e",
+      "kind": "modified",
+      "paragraphId": "para_325550ba1b0e",
+      "signals": [
+        "charge",
+        "commercial",
+        "copy",
+        "embed",
+        "embedding",
+        "modification",
+        "modify",
+        "redistribute",
+        "redistribution",
+        "sell"
+      ],
+      "similarity": 1
+    }
+  ],
+  "conflictRefs": [
+    {
+      "familyId": "fam_bba6147401abc7bc",
+      "familyName": "Inter",
+      "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+      "sourceId": "gf-inter",
+      "type": "source_mismatch",
+      "versionId": "ver_20787a41ea708b34"
+    }
+  ],
+  "display": {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "redistribution_changed",
+      "modification_changed",
+      "commercial_use_changed",
+      "embedding_changed",
+      "other_text_change"
+    ],
+    "clauseCount": 3,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+        "beforeText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+        "changeTypes": [
+          "copyright_notice_changed",
+          "attribution_changed"
+        ],
+        "id": "chg_03c6a0bea7655039",
+        "kind": "modified"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+        "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_383c9f088341e903",
+        "kind": "modified"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+        "beforeText": "PERMISSION AND CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+        "changeTypes": [
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_5a3c887e6d04724e",
+        "kind": "modified"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_3ace6150392cfd4f",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": 0,
+      "afterText": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+      "beforeIndex": 0,
+      "beforeText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "id": "para_2bb77b65bd22",
+      "kind": "modified",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+          "beforeIndex": 0,
+          "beforeText": "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+          "kind": "modified",
+          "similarity": 0.8571
+        }
+      ],
+      "similarity": 0.8571
+    },
+    {
+      "afterIndex": 1,
+      "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+      "beforeIndex": 1,
+      "beforeText": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "id": "para_f522a78f96d7",
+      "kind": "modified",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 2,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": null,
+          "kind": "unchanged",
+          "similarity": 1
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+          "beforeIndex": 1,
+          "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+          "kind": "modified",
+          "similarity": 0.9412
+        }
+      ],
+      "similarity": 0.96
+    },
+    {
+      "afterIndex": 2,
+      "afterText": null,
+      "beforeIndex": 2,
+      "beforeText": null,
+      "id": "para_b052e1ead692",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 3,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": null,
+      "id": "para_19cb21aeda9a",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 4,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": null,
+      "id": "para_dc99741d1d37",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 5,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": null,
+      "id": "para_fbb884432d58",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 6,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": null,
+      "id": "para_d10c65f2df81",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 7,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": null,
+      "id": "para_2c585a227adb",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 8,
+      "afterText": null,
+      "beforeIndex": 8,
+      "beforeText": null,
+      "id": "para_f07bd48e4a33",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 9,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": null,
+      "id": "para_058c2299e766",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 10,
+      "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+      "beforeIndex": 10,
+      "beforeText": "PERMISSION AND CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+      "id": "para_325550ba1b0e",
+      "kind": "modified",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+          "beforeIndex": 0,
+          "beforeText": "PERMISSION AND CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:",
+          "kind": "modified",
+          "similarity": 1
+        }
+      ],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 11,
+      "afterText": null,
+      "beforeIndex": 11,
+      "beforeText": null,
+      "id": "para_be076caddc50",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 12,
+      "afterText": null,
+      "beforeIndex": 12,
+      "beforeText": null,
+      "id": "para_bbc14cbb11c6",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 13,
+      "afterText": null,
+      "beforeIndex": 13,
+      "beforeText": null,
+      "id": "para_b65a022fd64c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 14,
+      "afterText": null,
+      "beforeIndex": 14,
+      "beforeText": null,
+      "id": "para_489b9107fc16",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 15,
+      "afterText": null,
+      "beforeIndex": 15,
+      "beforeText": null,
+      "id": "para_5624b374850c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 16,
+      "afterText": null,
+      "beforeIndex": 16,
+      "beforeText": null,
+      "id": "para_da0c3d203ea0",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 17,
+      "afterText": null,
+      "beforeIndex": 17,
+      "beforeText": null,
+      "id": "para_682fb2144f83",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_d434a2d972b00128",
+    "reasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_bba6147401abc7bc",
+    "familyName": "Inter",
+    "id": "gf-inter",
+    "name": "Inter",
+    "versionId": "ver_20787a41ea708b34"
+  },
+  "summary": {
+    "changedClauses": 3,
+    "paragraphsAdded": 0,
+    "paragraphsAfter": 18,
+    "paragraphsBefore": 18,
+    "paragraphsModified": 3,
+    "paragraphsRemoved": 0,
+    "paragraphsUnchanged": 15,
+    "sentencesAdded": 0,
+    "sentencesAfter": 27,
+    "sentencesBefore": 27,
+    "sentencesModified": 3,
+    "sentencesRemoved": 0,
+    "sentencesUnchanged": 24,
+    "substantiveChanges": true,
+    "textSimilarity": 0.9923,
+    "unchangedRatio": 0.8789
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

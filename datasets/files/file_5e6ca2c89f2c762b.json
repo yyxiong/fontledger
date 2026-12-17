@@ -1,0 +1,40 @@
+{
+  "fileSize": 222180,
+  "filename": "Font Awesome 7 Brands-Regular-400.otf",
+  "fontVersionId": "ver_e20d94cfbd3ee7a3",
+  "format": "otf",
+  "id": "file_5e6ca2c89f2c762b",
+  "sha256": "0d1253642b9a55347cf6f020cedf47ac770379b76dd332db91ebe99fea7a06c2",
+  "sourceUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/otfs/Font%20Awesome%207%20Brands-Regular-400.otf",
+  "technical": {
+    "ascender": 448,
+    "axes": [],
+    "capHeight": 512,
+    "descender": -64,
+    "error": null,
+    "features": [
+      "liga"
+    ],
+    "fsType": 0,
+    "glyphCount": 612,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 512
+  }
+}

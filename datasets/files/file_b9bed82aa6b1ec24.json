@@ -1,0 +1,95 @@
+{
+  "fileSize": 212196,
+  "filename": "Lora[wght].ttf",
+  "fontVersionId": "ver_c603dbc8d42d9433",
+  "format": "ttf",
+  "id": "file_b9bed82aa6b1ec24",
+  "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lora/Lora%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 1006,
+    "axes": [
+      {
+        "default": 400,
+        "max": 700,
+        "min": 400,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 700,
+    "descender": -274,
+    "error": null,
+    "features": [
+      "aalt",
+      "calt",
+      "case",
+      "ccmp",
+      "frac",
+      "kern",
+      "liga",
+      "locl",
+      "mark",
+      "mkmk",
+      "ordn",
+      "pnum",
+      "rvrn",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 892,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 500
+  }
+}

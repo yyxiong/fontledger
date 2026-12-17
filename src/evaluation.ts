@@ -1,7 +1,7 @@
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { normalize } from './commands.js';
+import { metrics, normalize, validate } from './commands.js';
 import type { Version } from './types.js';
 import { getDataDir, setDataDir, sha256, writeJson } from './util.js';
 
@@ -18,6 +18,9 @@ export interface GoldenCaseExpect {
   verificationStatus?: string;
   ruleVersion?: string;
   ruleStatus?: Record<string, string>;
+  ruleStatusAll?: string;
+  validateRejected?: boolean;
+  validateErrorIncludes?: string;
   // 冲突样例：版本 conflict.type 必须匹配，且每条规则 conditions 包含指定片段。
   conflictType?: string;
   ruleConditionsInclude?: string[];
@@ -83,6 +86,15 @@ async function runCase(testCase: GoldenCase, temp: string): Promise<CaseResult> 
       });
       evidenceIds.push(id);
     }
+    await writeJson(join(temp, 'sources.json'), [
+      {
+        id: testCase.input.sourceId,
+        name: testCase.input.name,
+        type: 'official_repository',
+        licenseUrl: `https://example.com/eval/${testCase.input.sourceId}/OFL.txt`,
+        tags: [],
+      },
+    ]);
     await writeJson(join(temp, 'imports', 'candidates.json'), [
       {
         id: `cand_${testCase.input.sourceId}`,
@@ -147,6 +159,19 @@ async function runCase(testCase: GoldenCase, temp: string): Promise<CaseResult> 
           failures.push(`${dimension}: expected ${expected}, got ${rule.status}`);
         }
       }
+      if (testCase.expect.ruleStatusAll) {
+        const expected = testCase.expect.ruleStatusAll;
+        const mismatch = rules.filter((rule) => rule.status !== expected);
+        if (rules.length === 0) {
+          failures.push('missing usage rules');
+        } else if (mismatch.length > 0) {
+          failures.push(
+            `${mismatch.length} rule(s) not ${expected}: ${mismatch
+              .map((rule) => `${String(rule.dimension)}=${String(rule.status)}`)
+              .join(', ')}`,
+          );
+        }
+      }
       if (testCase.expect.license) {
         const license = licenses[0];
         for (const [key, expected] of Object.entries(testCase.expect.license)) {
@@ -154,6 +179,21 @@ async function runCase(testCase: GoldenCase, temp: string): Promise<CaseResult> 
             failures.push(`license.${key}: expected ${String(expected)}, got ${String(license[key])}`);
           }
         }
+      }
+    }
+
+    if (testCase.expect.validateRejected) {
+      await metrics();
+      const validation = await validate();
+      if (validation.ok) {
+        failures.push('validate: expected rejection, got ok');
+      } else if (
+        testCase.expect.validateErrorIncludes &&
+        !validation.errors.some((error) => error.includes(testCase.expect.validateErrorIncludes!))
+      ) {
+        failures.push(
+          `validate: expected error including "${testCase.expect.validateErrorIncludes}", got: ${validation.errors.join('; ')}`,
+        );
       }
     }
   } finally {

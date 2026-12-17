@@ -1,0 +1,654 @@
+{
+  "affectedDimensions": [
+    "commercial_website",
+    "logo_branding",
+    "mobile_app",
+    "desktop_software",
+    "print",
+    "merchandise",
+    "video",
+    "template",
+    "modification",
+    "redistribution",
+    "standalone_resale"
+  ],
+  "after": {
+    "byteLength": 4388,
+    "contentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "evidenceId": null,
+    "label": "Noto Sans SC (current)",
+    "normalizedHash": "ea7155bae3d6079d0e3c9dba24bc8d447ec666877d695e33be8379e5091c152a",
+    "retrievedAt": "2026-12-17T14:51:00.947Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt",
+    "version": null
+  },
+  "before": {
+    "byteLength": 4350,
+    "contentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "evidenceId": null,
+    "label": "Noto Sans SC (licenseHistory)",
+    "normalizedHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "retrievedAt": "2026-12-17T14:51:00.937Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt",
+    "version": null
+  },
+  "changeTypes": [
+    "copyright_notice_changed",
+    "attribution_changed",
+    "modification_changed",
+    "other_text_change"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 0,
+      "beforeText": "Copyright 2012 Google Inc.",
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "id": "chg_d094ef5d7be21cba",
+      "kind": "removed",
+      "paragraphId": "para_2124feac25fa",
+      "signals": [
+        "copyright",
+        "notice/attribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 1,
+      "beforeText": "All Rights Reserved.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_5da0b056892bb52d",
+      "kind": "removed",
+      "paragraphId": "para_2124feac25fa",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 0,
+      "beforeText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_9c5cb3a2d7f59980",
+      "kind": "removed",
+      "paragraphId": "para_6cabbd435fab",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 0,
+      "afterText": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_9bdf2d104d473e40",
+      "kind": "added",
+      "paragraphId": "para_51df80666c26",
+      "signals": [
+        "reserved font name"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 1,
+      "afterSentenceIndex": 0,
+      "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "beforeParagraphIndex": 2,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_7c2700e1c374640d",
+      "kind": "added",
+      "paragraphId": "para_a856efd9b1d2",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 1,
+      "afterSentenceIndex": 1,
+      "afterText": "This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+      "beforeParagraphIndex": 2,
+      "beforeSentenceIndex": 0,
+      "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_79dd506e086510aa",
+      "kind": "modified",
+      "paragraphId": "para_a856efd9b1d2",
+      "signals": [],
+      "similarity": 0.9412
+    }
+  ],
+  "conflictRefs": [
+    {
+      "familyId": "fam_3b22172e4ae52b21",
+      "familyName": "Noto Sans SC",
+      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
+      "sourceId": "gf-noto-sans-sc@revision-review",
+      "type": "license_revision",
+      "versionId": "ver_37a1ad13760f6322"
+    }
+  ],
+  "display": {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "modification_changed",
+      "other_text_change"
+    ],
+    "clauseCount": 6,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "Copyright 2012 Google Inc.",
+        "changeTypes": [
+          "copyright_notice_changed",
+          "attribution_changed"
+        ],
+        "id": "chg_d094ef5d7be21cba",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": null,
+        "beforeText": "All Rights Reserved.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_5da0b056892bb52d",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": null,
+        "beforeText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_9c5cb3a2d7f59980",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+        "beforeText": null,
+        "changeTypes": [
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_9bdf2d104d473e40",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_7c2700e1c374640d",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+        "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_79dd506e086510aa",
+        "kind": "modified"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_a95e5bfd1d14896a",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 0,
+      "beforeText": "Copyright 2012 Google Inc. All Rights Reserved.",
+      "id": "para_2124feac25fa",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 2,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "Copyright 2012 Google Inc.",
+          "kind": "removed",
+          "similarity": 0
+        },
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 1,
+          "beforeText": "All Rights Reserved.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 1,
+      "beforeText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "id": "para_6cabbd435fab",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 0,
+      "afterText": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_51df80666c26",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 1,
+      "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+      "beforeIndex": 2,
+      "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "id": "para_a856efd9b1d2",
+      "kind": "modified",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL",
+          "beforeIndex": 0,
+          "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+          "kind": "modified",
+          "similarity": 0.9412
+        }
+      ],
+      "similarity": 0.7619
+    },
+    {
+      "afterIndex": 2,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": null,
+      "id": "para_336c505c1195",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 3,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": null,
+      "id": "para_fc860a1c7b30",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 4,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": null,
+      "id": "para_fd033c80454a",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 5,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": null,
+      "id": "para_19766c70e820",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 6,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": null,
+      "id": "para_88a7e9a3f281",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 7,
+      "afterText": null,
+      "beforeIndex": 8,
+      "beforeText": null,
+      "id": "para_93868db10507",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 8,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": null,
+      "id": "para_c6f7e7d924ed",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 9,
+      "afterText": null,
+      "beforeIndex": 10,
+      "beforeText": null,
+      "id": "para_715283d47498",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 10,
+      "afterText": null,
+      "beforeIndex": 11,
+      "beforeText": null,
+      "id": "para_f68684792f6f",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 11,
+      "afterText": null,
+      "beforeIndex": 12,
+      "beforeText": null,
+      "id": "para_745b9a96cf82",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 12,
+      "afterText": null,
+      "beforeIndex": 13,
+      "beforeText": null,
+      "id": "para_05e61befa3e1",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 13,
+      "afterText": null,
+      "beforeIndex": 14,
+      "beforeText": null,
+      "id": "para_729dbd84af2c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 14,
+      "afterText": null,
+      "beforeIndex": 15,
+      "beforeText": null,
+      "id": "para_2a087e02125b",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 15,
+      "afterText": null,
+      "beforeIndex": 16,
+      "beforeText": null,
+      "id": "para_ac8f813fa2e8",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 16,
+      "afterText": null,
+      "beforeIndex": 17,
+      "beforeText": null,
+      "id": "para_f2a875ce376c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 17,
+      "afterText": null,
+      "beforeIndex": 18,
+      "beforeText": null,
+      "id": "para_257dd80ee467",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_75653aa5d921ba57",
+    "reasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_3b22172e4ae52b21",
+    "familyName": "Noto Sans SC",
+    "id": "gf-noto-sans-sc@revision-review",
+    "name": "Noto Sans SC",
+    "versionId": "ver_37a1ad13760f6322"
+  },
+  "summary": {
+    "changedClauses": 6,
+    "paragraphsAdded": 1,
+    "paragraphsAfter": 18,
+    "paragraphsBefore": 19,
+    "paragraphsModified": 1,
+    "paragraphsRemoved": 2,
+    "paragraphsUnchanged": 16,
+    "sentencesAdded": 2,
+    "sentencesAfter": 27,
+    "sentencesBefore": 28,
+    "sentencesModified": 1,
+    "sentencesRemoved": 3,
+    "sentencesUnchanged": 24,
+    "substantiveChanges": true,
+    "textSimilarity": 0.9787,
+    "unchangedRatio": 0.9416
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

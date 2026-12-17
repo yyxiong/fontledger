@@ -1,0 +1,19 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:58:46.909Z",
+  "foundry": "Adobe / Google",
+  "id": "fam_5b12bbd91c0898fb",
+  "name": "Noto Sans CJK TC",
+  "normalizedName": "noto sans cjk tc",
+  "officialUrl": "https://github.com/notofonts/noto-cjk",
+  "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+  "rights": "own-cc0",
+  "tags": [
+    "cjk",
+    "multilingual",
+    "ofl",
+    "sans-serif"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

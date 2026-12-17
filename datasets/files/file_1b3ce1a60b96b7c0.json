@@ -1,0 +1,158 @@
+{
+  "fileSize": 473016,
+  "filename": "MapleMono-Italic[wght]-VF.ttf",
+  "fontVersionId": "ver_8a1b6ace26f0f877",
+  "format": "ttf",
+  "id": "file_1b3ce1a60b96b7c0",
+  "sha256": "c9d1afb30cf3bbbaf2488433d026fb580e9003c4827a99a91f2a65dbcb178c16",
+  "sourceUrl": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/source/MapleMono-Italic%5Bwght%5D-VF.ttf",
+  "technical": {
+    "ascender": 1020,
+    "axes": [
+      {
+        "default": 400,
+        "max": 800,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 730,
+    "descender": -300,
+    "error": null,
+    "features": [
+      "aalt",
+      "calt",
+      "case",
+      "ccmp",
+      "cv01",
+      "cv02",
+      "cv03",
+      "cv04",
+      "cv05",
+      "cv06",
+      "cv07",
+      "cv08",
+      "cv09",
+      "cv10",
+      "cv11",
+      "cv31",
+      "cv32",
+      "cv33",
+      "cv34",
+      "cv35",
+      "cv36",
+      "cv37",
+      "cv38",
+      "cv39",
+      "cv40",
+      "cv41",
+      "cv42",
+      "cv43",
+      "cv44",
+      "cv61",
+      "cv62",
+      "cv63",
+      "cv64",
+      "cv65",
+      "cv66",
+      "dnom",
+      "frac",
+      "locl",
+      "numr",
+      "ordn",
+      "sinf",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "ss06",
+      "ss07",
+      "ss08",
+      "ss09",
+      "ss10",
+      "ss11",
+      "subs",
+      "sups",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 2060,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "Extra LightItalic"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 550
+  }
+}

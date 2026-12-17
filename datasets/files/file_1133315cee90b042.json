@@ -1,0 +1,43 @@
+{
+  "fileSize": 212156,
+  "filename": "JetBrainsMonoNL-Italic.ttf",
+  "fontVersionId": "ver_4fe03d0744fa520c",
+  "format": "ttf",
+  "id": "file_1133315cee90b042",
+  "sha256": "e79ad007a27cb6db087810538bff43240e0bab1bdccf5ba0aaa2f0f8239c8efc",
+  "sourceUrl": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Italic.ttf",
+  "technical": {
+    "ascender": 1020,
+    "axes": [],
+    "capHeight": 730,
+    "descender": -300,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 1581,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "OS/2",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 550
+  }
+}

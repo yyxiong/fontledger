@@ -10,6 +10,29 @@
       "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
       "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed",
+        "other_text_change"
+      ],
+      "changedClauses": 3,
+      "diffId": "diff_3ace6150392cfd4f",
+      "formattingOnly": false,
+      "queueItemId": "ldq_d434a2d972b00128",
+      "textSimilarity": 0.9923,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
     "sourceId": "gf-inter",
     "type": "source_mismatch",
@@ -26,6 +49,40 @@
       "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
       "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "restriction_added",
+        "obligation_added",
+        "scope_expanded",
+        "attribution_changed",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed",
+        "warranty_liability_changed",
+        "patent_trademark_changed",
+        "other_text_change"
+      ],
+      "changedClauses": 25,
+      "diffId": "diff_8b3dddbc12355082",
+      "formattingOnly": false,
+      "queueItemId": "ldq_f517dd9f2f24db10",
+      "textSimilarity": 0.7651,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
     "sourceId": "dejavu-sans",
     "type": "additional_terms",
@@ -42,6 +99,32 @@
       "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
       "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed",
+        "other_text_change"
+      ],
+      "changedClauses": 4,
+      "diffId": "diff_f7d64def9325b518",
+      "formattingOnly": false,
+      "queueItemId": "ldq_492b6bdbe3f9e1a8",
+      "textSimilarity": 0.9883,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
     "sourceId": "gf-notosanskr",
     "type": "source_mismatch",
@@ -58,6 +141,33 @@
       "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
       "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "modification_changed",
+        "other_text_change"
+      ],
+      "changedClauses": 6,
+      "diffId": "diff_a95e5bfd1d14896a",
+      "formattingOnly": false,
+      "queueItemId": "ldq_75653aa5d921ba57",
+      "textSimilarity": 0.9787,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
     "sourceId": "gf-noto-sans-sc@revision-review",
     "type": "license_revision",
@@ -74,6 +184,30 @@
       "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
       "a0bd498de6b7991f563789715e3cf9f9a77860b6bb5b2c2b072fb3bb36361008"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "license_replaced"
+      ],
+      "changedClauses": 236,
+      "diffId": "diff_3b6960abe56ac909",
+      "formattingOnly": false,
+      "queueItemId": "ldq_e6c45de02d673921",
+      "textSimilarity": 0.439,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
     "sourceId": "google-material-icons",
     "type": "license_change",
@@ -90,6 +224,30 @@
       "2ca6fada369794fb76573c242ce196441a6c967a44f786124e00114361e2fc31",
       "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "license_replaced"
+      ],
+      "changedClauses": 74,
+      "diffId": "diff_24514331982f54f6",
+      "formattingOnly": false,
+      "queueItemId": "ldq_971a00f849cc50a5",
+      "textSimilarity": 0.4042,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
     "sourceId": "adobe-source-han-sans",
     "type": "license_change",
@@ -106,6 +264,26 @@
       "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
       "c54957d55e7c9e66c28e474cd39de75dc044e8f69056788cae44eb78841ceef1"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "modification_changed",
+        "other_text_change"
+      ],
+      "changedClauses": 3,
+      "diffId": "diff_37d1eedfc139da2d",
+      "formattingOnly": false,
+      "queueItemId": "ldq_2f063628ca41fa98",
+      "textSimilarity": 0.9713,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
     "sourceId": "gf-montserrat",
     "type": "license_revision",
@@ -122,6 +300,22 @@
       "04121cc1103e6000878792da201584fc564f02442b74a77aafe4e8b543910960",
       "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "changedClauses": 1,
+      "diffId": "diff_eb6fd89eb6b60422",
+      "formattingOnly": false,
+      "queueItemId": "ldq_7c3fc87c19ded7b4",
+      "textSimilarity": 0.9676,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
     "sourceId": "gf-playfairdisplay",
     "type": "license_revision",
@@ -138,6 +332,32 @@
       "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
       "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     ],
+    "licenseDiff": {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed",
+        "other_text_change"
+      ],
+      "changedClauses": 4,
+      "diffId": "diff_d473ff3a0557afc8",
+      "formattingOnly": false,
+      "queueItemId": "ldq_be8f198023532a55",
+      "textSimilarity": 0.9883,
+      "wordingGate": "pending_legal_review"
+    },
     "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
     "sourceId": "gf-noto-sans-tc",
     "type": "source_mismatch",

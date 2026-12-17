@@ -1,0 +1,125 @@
+{
+  "fileSize": 281832,
+  "filename": "Nunito-Italic[wght].ttf",
+  "fontVersionId": "ver_283d14fc1a183c63",
+  "format": "ttf",
+  "id": "file_805340838426ac4c",
+  "sha256": "b520cc871868b0acfca1beda875df7f4a44ebce914f8a89f83977fc9c09529c8",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nunito/Nunito-Italic%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 1011,
+    "axes": [
+      {
+        "default": 200,
+        "max": 1000,
+        "min": 200,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 705,
+    "descender": -353,
+    "error": null,
+    "features": [
+      "aalt",
+      "calt",
+      "case",
+      "ccmp",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "salt",
+      "sinf",
+      "ss01",
+      "ss02",
+      "subs",
+      "sups"
+    ],
+    "fsType": 0,
+    "glyphCount": 1103,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 484
+  }
+}

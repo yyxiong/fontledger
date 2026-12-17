@@ -1,0 +1,1732 @@
+{
+  "affectedDimensions": [
+    "commercial_website",
+    "logo_branding",
+    "mobile_app",
+    "desktop_software",
+    "print",
+    "merchandise",
+    "video",
+    "template",
+    "modification",
+    "redistribution",
+    "standalone_resale"
+  ],
+  "after": {
+    "byteLength": 8816,
+    "contentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
+    "evidenceId": null,
+    "label": "DejaVu Sans (current)",
+    "normalizedHash": "224a1cd662406006a0605cb76b9eec551c1d18c061f17bb80086f4734b09cecb",
+    "retrievedAt": "2026-12-17T14:51:06.340Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+    "version": null
+  },
+  "before": {
+    "byteLength": 4772,
+    "contentHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+    "evidenceId": null,
+    "label": "DejaVu Sans (licenseHistory)",
+    "normalizedHash": "b7666e9925d7a933b0ef3ea8ee4d152249263663a6e3739bd60f04d89ccea4a0",
+    "retrievedAt": "2026-12-17T14:51:06.389Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+    "version": null
+  },
+  "changeTypes": [
+    "restriction_added",
+    "obligation_added",
+    "scope_expanded",
+    "attribution_changed",
+    "redistribution_changed",
+    "modification_changed",
+    "commercial_use_changed",
+    "embedding_changed",
+    "warranty_liability_changed",
+    "patent_trademark_changed",
+    "other_text_change"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 19,
+      "afterSentenceIndex": 0,
+      "afterText": "TeX Gyre DJV Math ----------------- Fonts are (c) Bitstream (see below).",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_601efb45e4f7f017",
+      "kind": "added",
+      "paragraphId": "para_9f294a25d198",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 19,
+      "afterSentenceIndex": 1,
+      "afterText": "DejaVu changes are in public domain.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_5311b623a174776f",
+      "kind": "added",
+      "paragraphId": "para_9f294a25d198",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 20,
+      "afterSentenceIndex": 0,
+      "afterText": "Math extensions done by B. Jackowski, P. Strzelczyk and P. Pianowski (on behalf of TeX users groups) are in public domain.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_2e982e933d8e2763",
+      "kind": "added",
+      "paragraphId": "para_ce8dab2e1470",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 21,
+      "afterSentenceIndex": 0,
+      "afterText": "Letters imported from Euler Fraktur from AMSfonts are (c) American Mathematical Society (see below).",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_d62596e2e2196516",
+      "kind": "added",
+      "paragraphId": "para_a36bc994239e",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 21,
+      "afterSentenceIndex": 1,
+      "afterText": "Bitstream Vera Fonts Copyright Copyright (c) 2003 by Bitstream, Inc.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_200daa2d5d74abb2",
+      "kind": "added",
+      "paragraphId": "para_a36bc994239e",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 21,
+      "afterSentenceIndex": 2,
+      "afterText": "All Rights Reserved.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_7acef0e7dede84d4",
+      "kind": "added",
+      "paragraphId": "para_a36bc994239e",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding"
+      ],
+      "afterParagraphIndex": 21,
+      "afterSentenceIndex": 3,
+      "afterText": "Bitstream Vera is a trademark of Bitstream, Inc.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "patent_trademark_changed"
+      ],
+      "id": "chg_c390b166d8bc1b95",
+      "kind": "added",
+      "paragraphId": "para_a36bc994239e",
+      "signals": [
+        "patent/trademark",
+        "trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 22,
+      "afterSentenceIndex": 0,
+      "afterText": "Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (“Fonts”) and associated documentation files (the “Font Software”), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "redistribution_changed",
+        "commercial_use_changed"
+      ],
+      "id": "chg_184a0ab839242552",
+      "kind": "added",
+      "paragraphId": "para_418800c3fa8e",
+      "signals": [
+        "charge",
+        "commercial",
+        "copy",
+        "distribute",
+        "redistribution",
+        "sell"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding",
+        "redistribution"
+      ],
+      "afterParagraphIndex": 23,
+      "afterSentenceIndex": 0,
+      "afterText": "The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "scope_expanded",
+        "attribution_changed",
+        "redistribution_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_e23839378097d90d",
+      "kind": "added",
+      "paragraphId": "para_90990061fae7",
+      "signals": [
+        "attribution",
+        "copy",
+        "patent/trademark",
+        "redistribution",
+        "trademark"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 24,
+      "afterSentenceIndex": 0,
+      "afterText": "The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words “Bitstream” or the word “Vera”.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added",
+        "scope_expanded",
+        "modification_changed"
+      ],
+      "id": "chg_6e51411f2fa69fe7",
+      "kind": "added",
+      "paragraphId": "para_4c6d4a4cfcdb",
+      "signals": [
+        "alter",
+        "modification",
+        "modify",
+        "rename"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification",
+        "redistribution"
+      ],
+      "afterParagraphIndex": 25,
+      "afterSentenceIndex": 0,
+      "afterText": "This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the “Bitstream Vera” names.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "redistribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_84da2cae4c7bde20",
+      "kind": "added",
+      "paragraphId": "para_67dac4478742",
+      "signals": [
+        "distribute",
+        "modification",
+        "modify",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 26,
+      "afterSentenceIndex": 0,
+      "afterText": "The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "scope_expanded",
+        "redistribution_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_1ada70cdcc986194",
+      "kind": "added",
+      "paragraphId": "para_eff292cd8e7e",
+      "signals": [
+        "by itself",
+        "commercial",
+        "copy",
+        "embedding",
+        "redistribution",
+        "software",
+        "sold"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "logo_branding"
+      ],
+      "afterParagraphIndex": 27,
+      "afterSentenceIndex": 0,
+      "afterText": "THE FONT SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "scope_expanded",
+        "warranty_liability_changed",
+        "patent_trademark_changed"
+      ],
+      "id": "chg_f7a36edf9232fed9",
+      "kind": "added",
+      "paragraphId": "para_83b57d374704",
+      "signals": [
+        "patent/trademark",
+        "trademark",
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 27,
+      "afterSentenceIndex": 1,
+      "afterText": "IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "warranty_liability_changed"
+      ],
+      "id": "chg_4b82595f6282257c",
+      "kind": "added",
+      "paragraphId": "para_83b57d374704",
+      "signals": [
+        "broad-scope",
+        "warranty/liability"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 27,
+      "afterSentenceIndex": 2,
+      "afterText": "Except as contained in this notice, the names of GNOME, the GNOME Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the GNOME Foundation or Bitstream Inc., respectively.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added",
+        "attribution_changed",
+        "commercial_use_changed"
+      ],
+      "id": "chg_bb0845be29540da0",
+      "kind": "added",
+      "paragraphId": "para_83b57d374704",
+      "signals": [
+        "attribution",
+        "commercial",
+        "sale"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 27,
+      "afterSentenceIndex": 3,
+      "afterText": "For further information, contact: fonts at gnome dot org.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_fdac94eaaf25c863",
+      "kind": "added",
+      "paragraphId": "para_83b57d374704",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 28,
+      "afterSentenceIndex": 0,
+      "afterText": "AMSFonts (v. 2.2) copyright",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_cedf417e7e50a7fa",
+      "kind": "added",
+      "paragraphId": "para_3e272fadf839",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "redistribution"
+      ],
+      "afterParagraphIndex": 29,
+      "afterSentenceIndex": 0,
+      "afterText": "The PostScript Type 1 implementation of the AMSFonts produced by and previously distributed by Blue Sky Research and Y&Y, Inc. are now freely available for general use.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "redistribution_changed"
+      ],
+      "id": "chg_cc601bb50acff7c8",
+      "kind": "added",
+      "paragraphId": "para_e86b6e5528be",
+      "signals": [
+        "distribute",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 29,
+      "afterSentenceIndex": 1,
+      "afterText": "This has been accomplished through the cooperation of a consortium of scientific publishers with Blue Sky Research and Y&Y.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_5c0c4c0968ab1e68",
+      "kind": "added",
+      "paragraphId": "para_e86b6e5528be",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 29,
+      "afterSentenceIndex": 2,
+      "afterText": "Members of this consortium include:",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_9dcc79d0ecb53c9a",
+      "kind": "added",
+      "paragraphId": "para_e86b6e5528be",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 30,
+      "afterSentenceIndex": 0,
+      "afterText": "Elsevier Science IBM Corporation Society for Industrial and Applied Mathematics (SIAM) Springer-Verlag American Mathematical Society (AMS)",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_c2e9b868f4b76624",
+      "kind": "added",
+      "paragraphId": "para_37b2e86125b3",
+      "signals": [],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "commercial_website",
+        "logo_branding",
+        "mobile_app",
+        "desktop_software",
+        "print",
+        "merchandise",
+        "video",
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 31,
+      "afterSentenceIndex": 0,
+      "afterText": "In order to assure the authenticity of these fonts, copyright will be held by the American Mathematical Society.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_27ab5b02a715d614",
+      "kind": "added",
+      "paragraphId": "para_9128171210ce",
+      "signals": [
+        "broad-scope"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software",
+        "print",
+        "modification",
+        "redistribution"
+      ],
+      "afterParagraphIndex": 31,
+      "afterSentenceIndex": 1,
+      "afterText": "This is not meant to restrict in any way the legitimate use of the fonts, such as (but not limited to) electronic distribution of documents containing these fonts, inclusion of these fonts into other public domain or commercial font collections or computer applications, use of the outline data to create derivative fonts and/or faces, etc.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "restriction_added",
+        "redistribution_changed",
+        "modification_changed",
+        "commercial_use_changed",
+        "embedding_changed"
+      ],
+      "id": "chg_06b4e6337f82b53b",
+      "kind": "added",
+      "paragraphId": "para_9128171210ce",
+      "signals": [
+        "application",
+        "commercial",
+        "computer",
+        "derivative",
+        "distribute",
+        "document",
+        "embedding",
+        "modification",
+        "redistribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": 31,
+      "afterSentenceIndex": 2,
+      "afterText": "However, the AMS does require that the AMS copyright notice be removed from any derivative versions of the fonts which have been altered in any way.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "obligation_added",
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_06645efa24e03fe0",
+      "kind": "added",
+      "paragraphId": "para_9128171210ce",
+      "signals": [
+        "alter",
+        "attribution",
+        "derivative",
+        "modification"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "desktop_software",
+        "print"
+      ],
+      "afterParagraphIndex": 31,
+      "afterSentenceIndex": 3,
+      "afterText": "In addition, to ensure the fidelity of TeX documents using Computer Modern fonts, Professor Donald Knuth, creator of the Computer Modern faces, has requested that any alterations which yield different font metrics be given a different name.",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "embedding_changed"
+      ],
+      "id": "chg_4cdbd39376552c08",
+      "kind": "added",
+      "paragraphId": "para_9128171210ce",
+      "signals": [
+        "computer",
+        "document",
+        "embedding"
+      ],
+      "similarity": 0
+    }
+  ],
+  "conflictRefs": [
+    {
+      "familyId": "fam_72e548ffa107a6fd",
+      "familyName": "DejaVu Sans",
+      "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+      "sourceId": "dejavu-sans",
+      "type": "additional_terms",
+      "versionId": "ver_28fdfd09115a3ab1"
+    }
+  ],
+  "display": {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "changeTypes": [
+      "restriction_added",
+      "obligation_added",
+      "scope_expanded",
+      "attribution_changed",
+      "redistribution_changed",
+      "modification_changed",
+      "commercial_use_changed",
+      "embedding_changed",
+      "warranty_liability_changed",
+      "patent_trademark_changed",
+      "other_text_change"
+    ],
+    "clauseCount": 25,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "TeX Gyre DJV Math ----------------- Fonts are (c) Bitstream (see below).",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_601efb45e4f7f017",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "DejaVu changes are in public domain.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_5311b623a174776f",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "Math extensions done by B. Jackowski, P. Strzelczyk and P. Pianowski (on behalf of TeX users groups) are in public domain.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_2e982e933d8e2763",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "Letters imported from Euler Fraktur from AMSfonts are (c) American Mathematical Society (see below).",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_d62596e2e2196516",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "Bitstream Vera Fonts Copyright Copyright (c) 2003 by Bitstream, Inc.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_200daa2d5d74abb2",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "All Rights Reserved.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_7acef0e7dede84d4",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding"
+        ],
+        "afterText": "Bitstream Vera is a trademark of Bitstream, Inc.",
+        "beforeText": null,
+        "changeTypes": [
+          "patent_trademark_changed"
+        ],
+        "id": "chg_c390b166d8bc1b95",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (“Fonts”) and associated documentation files (the “Font Software”), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "scope_expanded",
+          "redistribution_changed",
+          "commercial_use_changed"
+        ],
+        "id": "chg_184a0ab839242552",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding",
+          "redistribution"
+        ],
+        "afterText": "The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "scope_expanded",
+          "attribution_changed",
+          "redistribution_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_e23839378097d90d",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words “Bitstream” or the word “Vera”.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added",
+          "scope_expanded",
+          "modification_changed"
+        ],
+        "id": "chg_6e51411f2fa69fe7",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification",
+          "redistribution"
+        ],
+        "afterText": "This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the “Bitstream Vera” names.",
+        "beforeText": null,
+        "changeTypes": [
+          "redistribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_84da2cae4c7bde20",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.",
+        "beforeText": null,
+        "changeTypes": [
+          "scope_expanded",
+          "redistribution_changed",
+          "commercial_use_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_1ada70cdcc986194",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "logo_branding"
+        ],
+        "afterText": "THE FONT SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.",
+        "beforeText": null,
+        "changeTypes": [
+          "scope_expanded",
+          "warranty_liability_changed",
+          "patent_trademark_changed"
+        ],
+        "id": "chg_f7a36edf9232fed9",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "warranty_liability_changed"
+        ],
+        "id": "chg_4b82595f6282257c",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "standalone_resale"
+        ],
+        "afterText": "Except as contained in this notice, the names of GNOME, the GNOME Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the GNOME Foundation or Bitstream Inc., respectively.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added",
+          "attribution_changed",
+          "commercial_use_changed"
+        ],
+        "id": "chg_bb0845be29540da0",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "For further information, contact: fonts at gnome dot org.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_fdac94eaaf25c863",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "AMSFonts (v. 2.2) copyright",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_cedf417e7e50a7fa",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "redistribution"
+        ],
+        "afterText": "The PostScript Type 1 implementation of the AMSFonts produced by and previously distributed by Blue Sky Research and Y&Y, Inc. are now freely available for general use.",
+        "beforeText": null,
+        "changeTypes": [
+          "redistribution_changed"
+        ],
+        "id": "chg_cc601bb50acff7c8",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "This has been accomplished through the cooperation of a consortium of scientific publishers with Blue Sky Research and Y&Y.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_5c0c4c0968ab1e68",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "Members of this consortium include:",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_9dcc79d0ecb53c9a",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "Elsevier Science IBM Corporation Society for Industrial and Applied Mathematics (SIAM) Springer-Verlag American Mathematical Society (AMS)",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_c2e9b868f4b76624",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "commercial_website",
+          "logo_branding",
+          "mobile_app",
+          "desktop_software",
+          "print",
+          "merchandise",
+          "video",
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "In order to assure the authenticity of these fonts, copyright will be held by the American Mathematical Society.",
+        "beforeText": null,
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_27ab5b02a715d614",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software",
+          "print",
+          "modification",
+          "redistribution"
+        ],
+        "afterText": "This is not meant to restrict in any way the legitimate use of the fonts, such as (but not limited to) electronic distribution of documents containing these fonts, inclusion of these fonts into other public domain or commercial font collections or computer applications, use of the outline data to create derivative fonts and/or faces, etc.",
+        "beforeText": null,
+        "changeTypes": [
+          "restriction_added",
+          "redistribution_changed",
+          "modification_changed",
+          "commercial_use_changed",
+          "embedding_changed"
+        ],
+        "id": "chg_06b4e6337f82b53b",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": "However, the AMS does require that the AMS copyright notice be removed from any derivative versions of the fonts which have been altered in any way.",
+        "beforeText": null,
+        "changeTypes": [
+          "obligation_added",
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_06645efa24e03fe0",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [
+          "desktop_software",
+          "print"
+        ],
+        "afterText": "In addition, to ensure the fidelity of TeX documents using Computer Modern fonts, Professor Donald Knuth, creator of the Computer Modern faces, has requested that any alterations which yield different font metrics be given a different name.",
+        "beforeText": null,
+        "changeTypes": [
+          "embedding_changed"
+        ],
+        "id": "chg_4cdbd39376552c08",
+        "kind": "added"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_8b3dddbc12355082",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": 0,
+      "afterText": null,
+      "beforeIndex": 0,
+      "beforeText": null,
+      "id": "para_c0c0ecf829f2",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 1,
+      "afterText": null,
+      "beforeIndex": 1,
+      "beforeText": null,
+      "id": "para_90d9b3cb3f47",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 2,
+      "afterText": null,
+      "beforeIndex": 2,
+      "beforeText": null,
+      "id": "para_4f778982d7dd",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 3,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": null,
+      "id": "para_297aa0b20063",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 4,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": null,
+      "id": "para_5d57840d888a",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 5,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": null,
+      "id": "para_3842d553ebb2",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 6,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": null,
+      "id": "para_bec25f89d9de",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 7,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": null,
+      "id": "para_e22457c59956",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 8,
+      "afterText": null,
+      "beforeIndex": 8,
+      "beforeText": null,
+      "id": "para_5d3d98aac750",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 9,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": null,
+      "id": "para_55168a41fa67",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 10,
+      "afterText": null,
+      "beforeIndex": 10,
+      "beforeText": null,
+      "id": "para_d8fc01f84f36",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 11,
+      "afterText": null,
+      "beforeIndex": 11,
+      "beforeText": null,
+      "id": "para_41f7870bfdfa",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 12,
+      "afterText": null,
+      "beforeIndex": 12,
+      "beforeText": null,
+      "id": "para_7ab29c35f36c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 13,
+      "afterText": null,
+      "beforeIndex": 13,
+      "beforeText": null,
+      "id": "para_4bc1272603ed",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 14,
+      "afterText": null,
+      "beforeIndex": 14,
+      "beforeText": null,
+      "id": "para_ea59921633dc",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 15,
+      "afterText": null,
+      "beforeIndex": 15,
+      "beforeText": null,
+      "id": "para_f80167365175",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 16,
+      "afterText": null,
+      "beforeIndex": 16,
+      "beforeText": null,
+      "id": "para_2f2109dcd497",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 17,
+      "afterText": null,
+      "beforeIndex": 17,
+      "beforeText": null,
+      "id": "para_042d93a15628",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 18,
+      "afterText": null,
+      "beforeIndex": 18,
+      "beforeText": null,
+      "id": "para_aca54ec285b4",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 19,
+      "afterText": "TeX Gyre DJV Math ----------------- Fonts are (c) Bitstream (see below). DejaVu changes are in public domain.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_9f294a25d198",
+      "kind": "added",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "TeX Gyre DJV Math ----------------- Fonts are (c) Bitstream (see below).",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "DejaVu changes are in public domain.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 20,
+      "afterText": "Math extensions done by B. Jackowski, P. Strzelczyk and P. Pianowski (on behalf of TeX users groups) are in public domain.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_ce8dab2e1470",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Math extensions done by B. Jackowski, P. Strzelczyk and P. Pianowski (on behalf of TeX users groups) are in public domain.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 21,
+      "afterText": "Letters imported from Euler Fraktur from AMSfonts are (c) American Mathematical Society (see below). Bitstream Vera Fonts Copyright Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_a36bc994239e",
+      "kind": "added",
+      "sentenceCountAfter": 4,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Letters imported from Euler Fraktur from AMSfonts are (c) American Mathematical Society (see below).",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "Bitstream Vera Fonts Copyright Copyright (c) 2003 by Bitstream, Inc.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 2,
+          "afterText": "All Rights Reserved.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 3,
+          "afterText": "Bitstream Vera is a trademark of Bitstream, Inc.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 22,
+      "afterText": "Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (“Fonts”) and associated documentation files (the “Font Software”), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_418800c3fa8e",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (“Fonts”) and associated documentation files (the “Font Software”), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 23,
+      "afterText": "The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_90990061fae7",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 24,
+      "afterText": "The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words “Bitstream” or the word “Vera”.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_4c6d4a4cfcdb",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words “Bitstream” or the word “Vera”.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 25,
+      "afterText": "This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the “Bitstream Vera” names.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_67dac4478742",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the “Bitstream Vera” names.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 26,
+      "afterText": "The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_eff292cd8e7e",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 27,
+      "afterText": "THE FONT SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE. Except as contained in this notice, the names of GNOME, the GNOME Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the GNOME Foundation or Bitstream Inc., respectively. For further information, contact: fonts at gnome dot org.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_83b57d374704",
+      "kind": "added",
+      "sentenceCountAfter": 4,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "THE FONT SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 2,
+          "afterText": "Except as contained in this notice, the names of GNOME, the GNOME Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the GNOME Foundation or Bitstream Inc., respectively.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 3,
+          "afterText": "For further information, contact: fonts at gnome dot org.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 28,
+      "afterText": "AMSFonts (v. 2.2) copyright",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_3e272fadf839",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "AMSFonts (v. 2.2) copyright",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 29,
+      "afterText": "The PostScript Type 1 implementation of the AMSFonts produced by and previously distributed by Blue Sky Research and Y&Y, Inc. are now freely available for general use. This has been accomplished through the cooperation of a consortium of scientific publishers with Blue Sky Research and Y&Y. Members of this consortium include:",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_e86b6e5528be",
+      "kind": "added",
+      "sentenceCountAfter": 3,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "The PostScript Type 1 implementation of the AMSFonts produced by and previously distributed by Blue Sky Research and Y&Y, Inc. are now freely available for general use.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This has been accomplished through the cooperation of a consortium of scientific publishers with Blue Sky Research and Y&Y.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 2,
+          "afterText": "Members of this consortium include:",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 30,
+      "afterText": "Elsevier Science IBM Corporation Society for Industrial and Applied Mathematics (SIAM) Springer-Verlag American Mathematical Society (AMS)",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_37b2e86125b3",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Elsevier Science IBM Corporation Society for Industrial and Applied Mathematics (SIAM) Springer-Verlag American Mathematical Society (AMS)",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 31,
+      "afterText": "In order to assure the authenticity of these fonts, copyright will be held by the American Mathematical Society. This is not meant to restrict in any way the legitimate use of the fonts, such as (but not limited to) electronic distribution of documents containing these fonts, inclusion of these fonts into other public domain or commercial font collections or computer applications, use of the outline data to create derivative fonts and/or faces, etc. However, the AMS does require that the AMS copyright notice be removed from any derivative versions of the fonts which have been altered in any way. In addition, to ensure the fidelity of TeX documents using Computer Modern fonts, Professor Donald Knuth, creator of the Computer Modern faces, has requested that any alterations which yield different font metrics be given a different name.",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_9128171210ce",
+      "kind": "added",
+      "sentenceCountAfter": 4,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "In order to assure the authenticity of these fonts, copyright will be held by the American Mathematical Society.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This is not meant to restrict in any way the legitimate use of the fonts, such as (but not limited to) electronic distribution of documents containing these fonts, inclusion of these fonts into other public domain or commercial font collections or computer applications, use of the outline data to create derivative fonts and/or faces, etc.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 2,
+          "afterText": "However, the AMS does require that the AMS copyright notice be removed from any derivative versions of the fonts which have been altered in any way.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        },
+        {
+          "afterIndex": 3,
+          "afterText": "In addition, to ensure the fidelity of TeX documents using Computer Modern fonts, Professor Donald Knuth, creator of the Computer Modern faces, has requested that any alterations which yield different font metrics be given a different name.",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 32,
+      "afterText": null,
+      "beforeIndex": 19,
+      "beforeText": null,
+      "id": "para_ba6bb3949225",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_f517dd9f2f24db10",
+    "reasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_72e548ffa107a6fd",
+    "familyName": "DejaVu Sans",
+    "id": "dejavu-sans",
+    "name": "DejaVu Sans",
+    "versionId": "ver_28fdfd09115a3ab1"
+  },
+  "summary": {
+    "changedClauses": 25,
+    "paragraphsAdded": 13,
+    "paragraphsAfter": 33,
+    "paragraphsBefore": 20,
+    "paragraphsModified": 0,
+    "paragraphsRemoved": 0,
+    "paragraphsUnchanged": 20,
+    "sentencesAdded": 25,
+    "sentencesAfter": 54,
+    "sentencesBefore": 29,
+    "sentencesModified": 0,
+    "sentencesRemoved": 0,
+    "sentencesUnchanged": 29,
+    "substantiveChanges": true,
+    "textSimilarity": 0.7651,
+    "unchangedRatio": 0.5423
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

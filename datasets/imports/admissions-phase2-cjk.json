@@ -1,0 +1,697 @@
+{
+  "admissions": [
+    {
+      "aliases": [],
+      "candidateId": "cand_6d694d83aa995e93",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_78d59c3af2b378f0",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c7982b41215b15ed",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6abf7250c566a9a8",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_0ac1d23d2d8a8caf",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_85322aaf4b37cebb",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_11fa36aef48f7bfa",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_45f6e8ebe2dcebca",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_74b2279302fc392c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9767d551c905fc18",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_1195076082a775b6",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_33a39c98a72a8100",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9b7651cf84380694",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_396ec4f52e9471a0",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9337271e775688a9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9e6b4c41f8552202",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3ec9da9025f7ce57",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3a6d3f852a3a5abc",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_821d677d0bb3f43d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f81af513da184dab",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f32c1cd477bc1334",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_8b5fdf590ffe44a6",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ca5245a4a4c2d08c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ae642c41072a3395",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_2d0a2f04c04402d3",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_39ae42984f5d756d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3f404a977530ca34",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_703f4873198c6fae",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6605500124be3c75",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9ccd3b873b0dba21",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_efbf8908c3a24b58",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e6bef428a5e7785a",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ad82e09255f6bb08",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_59f1cca54f9c28c8",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_0183c5f5e098da0d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_2dc19fed54ecc668",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d93a0dcaed1dfe08",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_b514bd640e36b081",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a34a5a5b11843f1f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_37211804f868be44",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d49bcd02b7493939",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e3ddcd0c6644e887",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c076058469c2dab3",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_feabf065b86b5606",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ddf19c3a37c92024",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_13bdf496ea2ae773",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d0a709efa564a4ff",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6f9b0272f78fca5c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3d3a816e9b1a310a",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "0.902"
+    }
+  ],
+  "schemaVersion": 1
+}

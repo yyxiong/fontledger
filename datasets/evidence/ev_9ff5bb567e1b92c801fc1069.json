@@ -1,0 +1,26 @@
+{
+  "contentHash": "9ff5bb567e1b92c801fc1069e5fbf992ff8efccacb9db94e5959a5b3ba9bb903",
+  "finalUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_04ade6c180563712",
+    "ver_17d31626114165f0",
+    "ver_34a3279dd9d7fb6a",
+    "ver_5fb20900d8af4470",
+    "ver_99d1c47a6d321b4b"
+  ],
+  "id": "ev_9ff5bb567e1b92c801fc1069",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:26.429Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-source-han-serif",
+  "sourceRevision": "7889f11bf31170b5d092a083b357c8c8130f89e0",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

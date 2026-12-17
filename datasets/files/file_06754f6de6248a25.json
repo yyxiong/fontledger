@@ -1,0 +1,155 @@
+{
+  "fileSize": 4591168,
+  "filename": "Merriweather-Italic[opsz,wdth,wght].ttf",
+  "fontVersionId": "ver_8292da6e4d14b8b9",
+  "format": "ttf",
+  "id": "file_06754f6de6248a25",
+  "sha256": "f68a8f4989258679e4fbaf50aa42400132b5373c2d9d2514ba82ef6e85947a0b",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/merriweather/Merriweather-Italic%5Bopsz%2Cwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 1968,
+    "axes": [
+      {
+        "default": 18,
+        "max": 144,
+        "min": 18,
+        "tag": "opsz"
+      },
+      {
+        "default": 100,
+        "max": 112,
+        "min": 87,
+        "tag": "wdth"
+      },
+      {
+        "default": 300,
+        "max": 900,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1486,
+    "descender": -546,
+    "error": null,
+    "features": [
+      "aalt",
+      "c2sc",
+      "calt",
+      "case",
+      "ccmp",
+      "dlig",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "sinf",
+      "smcp",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 2381,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "meta",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2000,
+    "xHeight": 1110
+  }
+}

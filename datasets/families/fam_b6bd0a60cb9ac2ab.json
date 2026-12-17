@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:59:57.828Z",
+  "foundry": "DejaVu community (Bitstream Vera derivative)",
+  "id": "fam_b6bd0a60cb9ac2ab",
+  "name": "DejaVu Math TeX Gyre",
+  "normalizedName": "dejavu math tex gyre",
+  "officialUrl": "https://dejavu-fonts.github.io/",
+  "repositoryUrl": "https://github.com/dejavu-fonts/dejavu-fonts",
+  "rights": "own-cc0",
+  "tags": [
+    "custom-license",
+    "math",
+    "system-font"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

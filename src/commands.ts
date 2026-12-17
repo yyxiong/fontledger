@@ -3,8 +3,12 @@ import { join, resolve } from 'node:path';
 import {
   ALL_SCHEMAS,
   CHANGE_SCHEMAS,
+  DiscoveryRecord,
   HistoryMonitorSnapshotRecord,
   IMPORT_SCHEMAS,
+  AdmissionsInputRecord,
+  AdmissionReportRecord,
+  SourceType,
 } from './schema.js';
 import {
   LICENSE_DIFFS_DIR,
@@ -28,6 +32,9 @@ import type {
   Candidate,
   Conflict,
   Correction,
+  CoverageReport,
+  DiscoveryRecipe,
+  AdmissionReport,
   Evidence,
   Family,
   FontFile,
@@ -35,6 +42,8 @@ import type {
   Manifest,
   ReviewEvent,
   Source,
+  TriageDecisions,
+  TriageReport,
   UsageRule,
   Version,
 } from './types.js';
@@ -50,6 +59,7 @@ import {
   licenseDefinitionUrl,
 } from './util.js';
 import { candidateFamilyId, candidateVersionId } from './identity.js';
+import { isPublicHttpsUrl } from './public-url.js';
 import {
   emptyTechnicalProfile,
   extractTechnicalProfile,
@@ -282,6 +292,301 @@ function gfOfficialUrl(name: string, isNoto: boolean): string {
   return `https://fonts.google.com/${specimen}/${encodeURIComponent(name).replace(/%20/g, '+')}`;
 }
 
+const TRIAGE_SIGNAL_ORDER = [
+  'already_deep',
+  'not_in_gf_metadata',
+  'duplicate_name',
+  'stale_pin',
+] as const;
+
+type TriageSignalValue = (typeof TRIAGE_SIGNAL_ORDER)[number];
+
+function sortedCounts(values: Iterable<string>): Record<string, number> {
+  const counts = new Map<string, number>();
+  for (const value of values) counts.set(value, (counts.get(value) ?? 0) + 1);
+  return Object.fromEntries(
+    [...counts.entries()].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)),
+  );
+}
+
+function familyLookupKeys(family: Family): string[] {
+  return [family.name, family.normalizedName, ...family.aliases]
+    .map(normalizeKey)
+    .filter(Boolean);
+}
+
+async function buildTriageReport(): Promise<TriageReport> {
+  const [candidates, families, metadata, sources, recipes] = await Promise.all([
+    readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')),
+    loadCollection<Family>('families'),
+    loadGfMetadata(),
+    readJson<Source[]>(join(getDataDir(), 'sources.json')).catch(() => [] as Source[]),
+    loadDiscoveryRecipes(),
+  ]);
+
+  const deepKeys = new Set<string>();
+  const catalogKeys = new Set<string>();
+  for (const family of families) {
+    const target = (family.tier ?? 'deep') === 'catalog' ? catalogKeys : deepKeys;
+    for (const key of familyLookupKeys(family)) target.add(key);
+  }
+
+  const metadataKeys = metadata
+    ? new Set(Object.keys(metadata.families).map(normalizeKey))
+    : null;
+  const sourceById = new Map(sources.map((source) => [source.id, source]));
+  const recipeById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
+
+  const activeNameCounts = new Map<string, number>();
+  for (const candidate of candidates) {
+    if (candidate.status === 'dismissed') continue;
+    const key = candidateMetadataKey(candidate);
+    activeNameCounts.set(key, (activeNameCounts.get(key) ?? 0) + 1);
+  }
+
+  const queued = candidates.filter((candidate) => candidate.status === 'queued');
+  const records = queued
+    .map((candidate) => {
+      const metadataKey = candidateMetadataKey(candidate);
+      const alreadyDeep = deepKeys.has(metadataKey);
+      const duplicateName =
+        !alreadyDeep &&
+        (catalogKeys.has(metadataKey) || (activeNameCounts.get(metadataKey) ?? 0) > 1);
+      const inGfMetadata = metadataKeys ? metadataKeys.has(metadataKey) : null;
+      const notInGfMetadata = metadataKeys ? !metadataKeys.has(metadataKey) : false;
+
+      const urlRevision = (rawRevisionFromUrl(candidate.licenseUrl) ?? '').toLowerCase();
+      const candidateCommit = (candidate.repositoryCommit ?? '').toLowerCase();
+      const sourcePin = sourceById.get(candidate.sourceId)?.pinnedCommit?.toLowerCase();
+      const recipe = recipeById.get(candidate.sourceId);
+      const recipePinValue = recipe ? recipePinnedCommit(recipe)?.toLowerCase() : undefined;
+      const expectedPin = sourcePin ?? recipePinValue;
+      const stalePin =
+        Boolean(urlRevision && urlRevision !== candidateCommit) ||
+        Boolean(expectedPin && candidateCommit !== expectedPin);
+
+      const signalSet = new Set<TriageSignalValue>();
+      if (alreadyDeep) signalSet.add('already_deep');
+      if (notInGfMetadata) signalSet.add('not_in_gf_metadata');
+      if (duplicateName) signalSet.add('duplicate_name');
+      if (stalePin) signalSet.add('stale_pin');
+
+      return {
+        candidateId: candidate.id,
+        name: candidate.name,
+        sourceId: candidate.sourceId,
+        metadataKey,
+        repositoryCommit: candidate.repositoryCommit ?? null,
+        licenseUrl: candidate.licenseUrl,
+        inGfMetadata,
+        signals: TRIAGE_SIGNAL_ORDER.filter((signal) => signalSet.has(signal)),
+      };
+    })
+    .sort((a, b) => (a.candidateId < b.candidateId ? -1 : a.candidateId > b.candidateId ? 1 : 0));
+
+  const countSignal = (signal: TriageSignalValue): number =>
+    records.filter((record) => record.signals.includes(signal)).length;
+
+  return {
+    schemaVersion: 1,
+    summary: {
+      queued: records.length,
+      alreadyDeep: countSignal('already_deep'),
+      notInGfMetadata: countSignal('not_in_gf_metadata'),
+      duplicateName: countSignal('duplicate_name'),
+      stalePin: countSignal('stale_pin'),
+      matchedGfMetadata: records.filter((record) => record.inGfMetadata === true).length,
+      unclassified: records.filter((record) => record.signals.length === 0).length,
+      metadataIndexAvailable: metadata !== null,
+    },
+    candidates: records,
+  };
+}
+
+/**
+ * 只读生成 queued 候选分类报告；--apply 时逐条校验人工决定文件后标记 dismissed。
+ * 不做启发式自动丢弃，决定文件作为审计记录保留。
+ */
+export async function triage(options: { apply?: string } = {}): Promise<TriageReport> {
+  const report = await buildTriageReport();
+  await writeJson(join(getDataDir(), 'imports', 'triage-report.json'), report);
+  console.log(
+    `triage: ${report.summary.queued} queued (${report.summary.alreadyDeep} already_deep, ${report.summary.notInGfMetadata} not_in_gf_metadata, ${report.summary.duplicateName} duplicate_name, ${report.summary.stalePin} stale_pin, ${report.summary.unclassified} unclassified) → datasets/imports/triage-report.json`,
+  );
+  if (!options.apply) return report;
+
+  const decisionsPath = resolve(options.apply);
+  const parsed = IMPORT_SCHEMAS['triage-decisions'].safeParse(await readJson(decisionsPath));
+  if (!parsed.success) {
+    const details = parsed.error.issues
+      .map((issue) => `${issue.path.map(String).join('.') || 'root'}: ${issue.message}`)
+      .join('; ');
+    throw new Error(`invalid triage decisions: ${details}`);
+  }
+  const decisions = parsed.data as TriageDecisions;
+  const candidatesPath = join(getDataDir(), 'imports', 'candidates.json');
+  const candidates = await readJson<Candidate[]>(candidatesPath);
+  const indexById = new Map(candidates.map((candidate, index) => [candidate.id, index]));
+  const errors: string[] = [];
+  for (const decision of decisions.decisions) {
+    const index = indexById.get(decision.candidateId);
+    if (index === undefined) {
+      errors.push(`unknown candidate ${decision.candidateId}`);
+      continue;
+    }
+    const status = candidates[index].status;
+    if (status !== 'queued') {
+      errors.push(`candidate ${decision.candidateId} is not queued (status: ${status})`);
+    }
+  }
+  if (errors.length > 0) {
+    throw new Error(`cannot apply triage decisions: ${errors.join('; ')}`);
+  }
+  for (const decision of decisions.decisions) {
+    const index = indexById.get(decision.candidateId)!;
+    candidates[index] = { ...candidates[index], status: 'dismissed' };
+  }
+  await writeJson(candidatesPath, candidates);
+  console.log(
+    `triage: applied ${decisions.decisions.length} dismissal(s) from ${options.apply} → datasets/imports/candidates.json`,
+  );
+  return report;
+}
+
+function repositoryCoverageKey(url: string | undefined): string {
+  if (!url) return 'unknown';
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname.toLowerCase() === 'github.com') {
+      const [owner, repo] = parsed.pathname.split('/').filter(Boolean);
+      if (owner && repo) return `${owner}/${repo}`.toLowerCase();
+    }
+    return parsed.hostname.toLowerCase();
+  } catch {
+    return url;
+  }
+}
+
+function singleCoverageLabel(values: Set<string> | undefined, fallback: string): string {
+  if (!values || values.size === 0) return fallback;
+  if (values.size === 1) return [...values][0];
+  return 'multiple';
+}
+
+export async function coverageReport(): Promise<CoverageReport> {
+  const [families, versions, files, licenses, evidence, rules, sourcesRaw, candidatesRaw] =
+    await Promise.all([
+      loadCollection<Family>('families'),
+      loadCollection<Version>('versions'),
+      loadCollection<FontFile>('files'),
+      loadCollection<License>('licenses'),
+      loadCollection<Evidence>('evidence'),
+      loadCollection<UsageRule>('usage-rules'),
+      readJsonSafe<Source[]>(join(getDataDir(), 'sources.json')),
+      readJsonSafe<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')),
+    ]);
+  const sources = Array.isArray(sourcesRaw) ? sourcesRaw : [];
+  const candidates = Array.isArray(candidatesRaw) ? candidatesRaw : [];
+
+  const licenseById = new Map(licenses.map((license) => [license.id, license]));
+  const versionById = new Map(versions.map((version) => [version.id, version]));
+  const versionLicenseNames = new Map<string, Set<string>>();
+  for (const rule of rules) {
+    const names = versionLicenseNames.get(rule.fontVersionId) ?? new Set<string>();
+    names.add(licenseById.get(rule.licenseId)?.canonicalName ?? rule.licenseId);
+    versionLicenseNames.set(rule.fontVersionId, names);
+  }
+  const familyLicenseNames = new Map<string, Set<string>>();
+  for (const version of versions) {
+    const names = versionLicenseNames.get(version.id);
+    if (!names) continue;
+    const familyNames = familyLicenseNames.get(version.fontFamilyId) ?? new Set<string>();
+    for (const name of names) familyNames.add(name);
+    familyLicenseNames.set(version.fontFamilyId, familyNames);
+  }
+
+  const familyTierById = new Map(
+    families.map((family) => [family.id, family.tier ?? 'deep'] as const),
+  );
+  const fileVersionIds = new Set(files.map((file) => file.fontVersionId));
+  const familiesWithFiles = new Set(
+    files
+      .map((file) => versionById.get(file.fontVersionId)?.fontFamilyId)
+      .filter((familyId): familyId is string => Boolean(familyId)),
+  );
+  const sha256Set = new Set(
+    files
+      .map((file) => file.sha256?.toLowerCase())
+      .filter((hash): hash is string => Boolean(hash)),
+  );
+
+  const report: CoverageReport = {
+    schemaVersion: 1,
+    families: {
+      total: families.length,
+      byTier: sortedCounts(families.map((family) => family.tier ?? 'deep')),
+      byLicense: sortedCounts(
+        families.map((family) =>
+          singleCoverageLabel(familyLicenseNames.get(family.id), 'unknown'),
+        ),
+      ),
+      byTag: sortedCounts(families.flatMap((family) => family.tags)),
+    },
+    versions: {
+      total: versions.length,
+      byTier: sortedCounts(
+        versions.map((version) => familyTierById.get(version.fontFamilyId) ?? 'unknown'),
+      ),
+      byLicense: sortedCounts(
+        versions.map((version) =>
+          singleCoverageLabel(versionLicenseNames.get(version.id), 'unknown'),
+        ),
+      ),
+      withFiles: versions.filter((version) => fileVersionIds.has(version.id)).length,
+    },
+    files: {
+      total: files.length,
+      uniqueSha256: sha256Set.size,
+      missingSha256: files.filter((file) => !file.sha256).length,
+      familiesWithFiles: familiesWithFiles.size,
+      byFormat: sortedCounts(files.map((file) => file.format)),
+    },
+    licenses: {
+      total: licenses.length,
+      byCategory: sortedCounts(licenses.map((license) => license.category)),
+      byRedistributionPolicy: sortedCounts(
+        licenses.map((license) => license.redistributionPolicy),
+      ),
+    },
+    sources: {
+      total: sources.length,
+      byType: sortedCounts(sources.map((source) => source.type)),
+      byRepository: sortedCounts(sources.map((source) => repositoryCoverageKey(source.repositoryUrl))),
+    },
+    candidates: {
+      total: candidates.length,
+      byStatus: sortedCounts(candidates.map((candidate) => candidate.status ?? 'confirmed')),
+      byTier: sortedCounts(candidates.map((candidate) => candidate.tier ?? 'deep')),
+    },
+    evidence: {
+      total: evidence.length,
+      uniqueContentHash: new Set(evidence.map((item) => item.contentHash)).size,
+      bySourceType: sortedCounts(evidence.map((item) => item.sourceType)),
+      byVerificationStatus: sortedCounts(evidence.map((item) => item.verificationStatus)),
+    },
+    rules: {
+      total: rules.length,
+      byStatus: sortedCounts(rules.map((rule) => rule.status)),
+    },
+  };
+
+  await writeJson(join(getDataDir(), 'imports', 'coverage-report.json'), report);
+  console.log(
+    `coverage-report: ${report.families.total} families / ${report.versions.total} versions / ${report.files.total} files (${report.files.uniqueSha256} unique sha256) / ${report.licenses.total} licenses / ${report.sources.total} sources / ${report.candidates.total} candidates / ${report.evidence.total} evidence / ${report.rules.total} rules → datasets/imports/coverage-report.json`,
+  );
+  return report;
+}
+
 async function sleep(ms: number): Promise<void> {
   await new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -304,6 +609,151 @@ async function mapLimit<T, R>(
   return results;
 }
 
+export async function loadDiscoveryRecipes(): Promise<DiscoveryRecipe[]> {
+  const path = join(getDataDir(), 'discovery.json');
+  let raw: string;
+  try {
+    raw = await readFile(path, 'utf8');
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return [];
+    throw error;
+  }
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (error) {
+    throw new Error(`discovery.json: invalid JSON (${String(error)})`);
+  }
+  const result = DiscoveryRecord.safeParse(parsed);
+  if (!result.success) {
+    throw new Error(
+      `discovery.json: schema error: ${result.error.issues.map((issue) => issue.message).join('; ')}`,
+    );
+  }
+  return result.data.recipes;
+}
+
+function recipeSourceType(recipe: DiscoveryRecipe): Source['type'] {
+  if (recipe.sourceType) return recipe.sourceType;
+  if (recipe.adapter === 'github-release') return 'github_release';
+  if (recipe.adapter === 'github-tree') return 'official_repository';
+  return 'official_site';
+}
+
+function recipePinnedCommit(recipe: DiscoveryRecipe): string | null {
+  if (recipe.adapter === 'github-tree') return recipe.pinnedCommit;
+  if (recipe.adapter === 'github-release') return recipe.pinnedCommit ?? null;
+  return null;
+}
+
+function recipePin(recipe: DiscoveryRecipe): string | null {
+  if (recipe.adapter === 'github-tree') return recipe.pinnedCommit;
+  return recipe.pinnedTag;
+}
+
+function regexMatches(patterns: string[], value: string): boolean {
+  return patterns.some((pattern) => new RegExp(pattern).test(value));
+}
+
+function pathAllowedByRecipe(
+  recipe: DiscoveryRecipe,
+  path: string,
+  options: { licensePath: boolean },
+): boolean {
+  if (recipe.include.length > 0 && !regexMatches(recipe.include, path)) return false;
+  if (recipe.exclude.length > 0 && regexMatches(recipe.exclude, path)) return false;
+  if (options.licensePath) {
+    const base = (path.split('/').pop() ?? path).toLowerCase();
+    if (
+      recipe.licenseFiles.length > 0 &&
+      !recipe.licenseFiles.some((name) => name.toLowerCase() === base)
+    ) {
+      return false;
+    }
+  }
+  return true;
+}
+
+function fileAllowedByRecipe(recipe: DiscoveryRecipe, path: string): boolean {
+  if (recipe.fileRules.include.length > 0 && !regexMatches(recipe.fileRules.include, path)) {
+    return false;
+  }
+  if (recipe.fileRules.exclude.length > 0 && regexMatches(recipe.fileRules.exclude, path)) {
+    return false;
+  }
+  return true;
+}
+
+function extractRecipeName(path: string, recipe: DiscoveryRecipe): string | null {
+  const rule = recipe.nameRule;
+  let name: string | null = null;
+  if (rule.regex) {
+    const match = path.match(new RegExp(rule.regex));
+    if (!match) return null;
+    name = match[1] ?? match[0];
+  } else {
+    const segments = path.split('/');
+    const index = rule.segment ?? Math.max(0, segments.length - 2);
+    name = segments[index] ?? null;
+  }
+  if (!name) return null;
+  if (rule.stripPrefix && name.startsWith(rule.stripPrefix)) {
+    name = name.slice(rule.stripPrefix.length);
+  }
+  if (rule.stripSuffix && name.endsWith(rule.stripSuffix)) {
+    name = name.slice(0, name.length - rule.stripSuffix.length);
+  }
+  name = name.trim();
+  return name.length > 0 ? name : null;
+}
+
+function githubOwnerRepo(repositoryUrl: string): { owner: string; repo: string } {
+  const [, owner, repo] = new URL(repositoryUrl).pathname.split('/');
+  return { owner, repo };
+}
+
+function treeCachePath(recipeId: string): string {
+  const filename =
+    recipeId === 'tree-scan' ? 'discover-cache.json' : `discover-cache-${recipeId}.json`;
+  return join(getDataDir(), 'imports', filename);
+}
+
+function mergeCandidateIdentity(
+  fresh: Candidate,
+  existing: Candidate | undefined,
+  previousDiscoveredAt: Map<string, string>,
+  previousStatus: Map<string, Candidate['status']>,
+): Candidate {
+  const id = fresh.id;
+  const existingEvidence = existing?.evidenceIds?.length ? existing.evidenceIds : [];
+  return {
+    ...fresh,
+    // tier/foundry/aliases 等 curated 字段不在 recipe 中，重跑 discover 不能丢失。
+    ...(fresh.tier === undefined && existing?.tier ? { tier: existing.tier } : {}),
+    ...(fresh.foundry === undefined && existing?.foundry ? { foundry: existing.foundry } : {}),
+    ...(!fresh.aliases?.length && existing?.aliases?.length ? { aliases: existing.aliases } : {}),
+    ...(!fresh.licenseHistory?.length && existing?.licenseHistory?.length
+      ? { licenseHistory: existing.licenseHistory }
+      : {}),
+    ...(fresh.commitDate === undefined && existing?.commitDate
+      ? { commitDate: existing.commitDate }
+      : {}),
+    ...(fresh.conflict === undefined && existing?.conflict ? { conflict: existing.conflict } : {}),
+    ...(!fresh.files?.length && !fresh.fileGapReason && existing?.files?.length
+      ? { files: existing.files }
+      : {}),
+    ...(!fresh.files?.length && !fresh.fileGapReason && existing?.fileGapReason
+      ? { fileGapReason: existing.fileGapReason }
+      : {}),
+    ...(!fresh.checksumUrls?.length && existing?.checksumUrls?.length
+      ? { checksumUrls: existing.checksumUrls }
+      : {}),
+    status: previousStatus.get(id) ?? existing?.status ?? fresh.status,
+    discoveredAt: previousDiscoveredAt.get(id) ?? existing?.discoveredAt ?? fresh.discoveredAt,
+    ...(existingEvidence.length ? { evidenceIds: [...existingEvidence].sort() } : {}),
+  };
+}
+
 export async function discover(): Promise<void> {
   const sources = await readJson<Source[]>(join(getDataDir(), 'sources.json'));
   let existing: Candidate[] = [];
@@ -313,12 +763,17 @@ export async function discover(): Promise<void> {
     // 首次运行没有候选文件
   }
   const previousDiscoveredAt = new Map(existing.map((item) => [item.id, item.discoveredAt]));
-  const previousStatus = new Map(existing.map((item) => [item.id, item.status]));
+  const previousStatus = new Map<string, Candidate['status']>(
+    existing.map((item) => [item.id, item.status]),
+  );
+  const existingById = new Map(existing.map((item) => [item.id, item]));
+  let recipes: DiscoveryRecipe[] = await loadDiscoveryRecipes();
+  const discoveryRecipeIds = new Set(recipes.map((recipe) => recipe.id));
   // curated 来源的 evidenceIds 必须按 sourceId 保留：pin 前进后 candidate id 会变，
   // 若随重建丢弃旧 revision 证据，真实冲突会退化为无冲突（L5 回退）。
   const previousEvidence = new Map<string, Set<string>>();
   for (const item of existing) {
-    if (item.sourceId === 'tree-scan') continue;
+    if (discoveryRecipeIds.has(item.sourceId)) continue;
     const ids = previousEvidence.get(item.sourceId) ?? new Set<string>();
     for (const id of item.evidenceIds ?? []) ids.add(id);
     previousEvidence.set(item.sourceId, ids);
@@ -326,7 +781,7 @@ export async function discover(): Promise<void> {
   const candidates: Candidate[] = sources.map((source) => {
     const id = stableId('cand', [source.id, source.pinnedCommit ?? source.licenseUrl]);
     const carriedEvidence = previousEvidence.get(source.id);
-    return {
+    const fresh: Candidate = {
       id,
       sourceId: source.id,
       name: source.name,
@@ -352,141 +807,571 @@ export async function discover(): Promise<void> {
           }
         : {}),
     };
+    return mergeCandidateIdentity(
+      fresh,
+      existingById.get(id),
+      previousDiscoveredAt,
+      previousStatus,
+    );
   });
 
-  // 上游发现：Git Trees API 递归扫描含 OFL 目录的仓库（如 google/fonts）。
-  // 以 curated 来源的 pinned commit 为扫描锚点，保证结果可复现。
-  const scanSource = sources.find(
-    (source) =>
-      source.pinnedCommit &&
-      source.repositoryUrl?.includes('github.com/') &&
-      source.repoPath?.startsWith('ofl/'),
+  const knownDirectories = new Set<string>(
+    sources.map((source) => source.repoPath?.toLowerCase()).filter((p): p is string => Boolean(p)),
   );
-  if (scanSource) {
-    const [, owner, repo] = new URL(scanSource.repositoryUrl!).pathname.split('/');
-    const commit = scanSource.pinnedCommit!;
-    // 既有自动发现候选全部保留（status/discoveredAt 不丢），并把锚点刷新到当前 pin。
-    const carried = existing
-      .filter((item) => item.sourceId === 'tree-scan')
-      .map((item) => {
-        const match = item.licenseUrl.match(/\/(ofl\/[^/]+\/OFL\.txt)$/i);
-        if (!match) return item;
+  for (const item of existing) {
+    const ref = parseRawGitHubUrl(item.licenseUrl);
+    if (ref) knownDirectories.add(ref.path.split('/').slice(0, -1).join('/').toLowerCase());
+  }
+
+  if (recipes.length === 0) {
+    // 兼容旧数据/测试：discovery.json 尚未建立时，从既有 GitHub 来源推导 tree-scan recipe。
+    const legacy = sources.find(
+      (source) =>
+        source.pinnedCommit &&
+        source.repositoryUrl?.includes('github.com/') &&
+        source.repoPath?.startsWith('ofl/'),
+    );
+    if (legacy?.pinnedCommit && legacy.repositoryUrl) {
+      recipes = [
+        {
+          id: 'tree-scan',
+          name: 'Legacy tree scan',
+          adapter: 'github-tree',
+          sourceType: 'official_repository',
+          repositoryUrl: legacy.repositoryUrl,
+          pinnedCommit: legacy.pinnedCommit,
+          repoPath: 'ofl',
+          expectedLicense: 'OFL-1.1',
+          officialUrl: undefined,
+          include: ['^ofl/[^/]+/OFL\\.txt$'],
+          exclude: [],
+          licenseFiles: ['OFL.txt'],
+          nameRule: { segment: 1 },
+          fileRules: { include: [], exclude: [] },
+          checksumFiles: [],
+          tags: [`${githubOwnerRepo(legacy.repositoryUrl).owner}/${githubOwnerRepo(legacy.repositoryUrl).repo}`, 'discovered'],
+        } as DiscoveryRecipe,
+      ];
+    }
+  }
+
+  for (const recipe of recipes) {
+    if (recipe.adapter === 'github-tree') {
+      const { owner, repo } = githubOwnerRepo(recipe.repositoryUrl);
+      const commit = recipe.pinnedCommit;
+      const existingForRecipe = existing.filter((item) => item.sourceId === recipe.id);
+      const carried = existingForRecipe.map((item) => {
+        const ref = parseRawGitHubUrl(item.licenseUrl);
+        if (!ref || ref.owner !== owner || ref.repo !== repo) return item;
+        if (!pathAllowedByRecipe(recipe, ref.path, { licensePath: true })) return item;
         return {
           ...item,
-          licenseUrl: `https://raw.githubusercontent.com/${owner}/${repo}/${commit}/${match[1]}`,
+          licenseUrl: `https://raw.githubusercontent.com/${owner}/${repo}/${commit}/${ref.path}`,
           repositoryCommit: commit,
+          expectedLicense: recipe.expectedLicense ?? item.expectedLicense,
+          tags: [...new Set([...(item.tags ?? []), ...recipe.tags])],
+          ...(recipe.officialUrl ? { officialUrl: recipe.officialUrl } : {}),
         };
       });
-    candidates.push(...carried);
+      candidates.push(...carried);
 
-    const treeUrl = `https://api.github.com/repos/${owner}/${repo}/git/trees/${commit}?recursive=1`;
-    const githubHeaders = {
-      accept: 'application/vnd.github+json',
-      ...(process.env.GITHUB_TOKEN
-        ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
-        : {}),
-    };
-    const cachePath = join(getDataDir(), 'imports', 'discover-cache.json');
-    let cache: { commit: string; etag: string | null; paths: string[]; scannedAt: string } | null = null;
-    try {
-      cache = await readJson(cachePath);
-    } catch {
-      // 无缓存时全量拉取
-    }
-
-    function parseTree(text: string): string[] {
-      const parsed = JSON.parse(text) as { truncated?: boolean; tree?: Array<{ path?: string }> };
-      if (parsed.truncated) {
-        console.warn('discover: tree response truncated; results may be incomplete');
-      }
-      return (parsed.tree ?? [])
-        .map((entry) => entry.path ?? '')
-        .filter((path) => /^ofl\/[^/]+\/OFL\.txt$/.test(path))
-        .sort();
-    }
-
-    let paths: string[] | null = null;
-    let etag: string | null = null;
-    if (cache?.commit === commit && cache.etag) {
-      // 条件请求：命中 304 时复用缓存路径列表，省流量且保持输出稳定。
+      const treeUrl = `https://api.github.com/repos/${owner}/${repo}/git/trees/${commit}?recursive=1`;
+      const headers = githubHeaders();
+      const cachePath = treeCachePath(recipe.id);
+      let cache: { commit: string; etag: string | null; paths: string[]; scannedAt: string } | null = null;
       try {
-        const result = await safeFetchText(treeUrl, {
-          headers: { ...githubHeaders, 'if-none-match': cache.etag },
-          allowNotModified: true,
-        });
-        if (result.notModified) {
-          paths = cache.paths;
-        } else {
+        cache = await readJson(cachePath);
+      } catch {
+        // 无缓存时全量拉取
+      }
+
+      function parseTree(text: string): string[] {
+        const parsed = JSON.parse(text) as { truncated?: boolean; tree?: Array<{ path?: string }> };
+        if (parsed.truncated) {
+          console.warn(`discover: ${recipe.id} tree response truncated; results may be incomplete`);
+        }
+        return (parsed.tree ?? [])
+          .map((entry) => entry.path ?? '')
+          .filter((path) => pathAllowedByRecipe(recipe, path, { licensePath: true }))
+          .sort();
+      }
+
+      let paths: string[] | null = null;
+      let etag: string | null = null;
+      if (cache?.commit === commit && cache.etag) {
+        // 条件请求：命中 304 时复用缓存路径列表，省流量且保持输出稳定。
+        try {
+          const result = await safeFetchText(treeUrl, {
+            headers: { ...headers, 'if-none-match': cache.etag },
+            allowNotModified: true,
+          });
+          if (result.notModified) {
+            paths = cache.paths;
+          } else {
+            paths = parseTree(result.text);
+            etag = result.etag;
+          }
+        } catch (error) {
+          console.warn(
+            `discover: ${recipe.id} conditional tree request failed (${error instanceof Error ? error.message : String(error)})`,
+          );
+        }
+      }
+      if (!paths) {
+        try {
+          // 递归树 JSON（全仓 ~15000 条目）较大，放宽读取上限；仍是元数据而非二进制。
+          const result = await safeFetchText(treeUrl, { headers, maxBytes: 20_000_000 });
           paths = parseTree(result.text);
           etag = result.etag;
+        } catch (error) {
+          console.warn(
+            `discover: ${recipe.id} tree scan failed (${error instanceof Error ? error.message : String(error)}); no upstream candidates this run`,
+          );
         }
-      } catch (error) {
-        console.warn(
-          `discover: conditional tree request failed (${error instanceof Error ? error.message : String(error)})`,
-        );
       }
-    }
-    if (!paths) {
-      try {
-        // 递归树 JSON（全仓 ~15000 条目）较大，放宽读取上限；仍是元数据而非二进制。
-        const result = await safeFetchText(treeUrl, { headers: githubHeaders, maxBytes: 20_000_000 });
-        paths = parseTree(result.text);
-        etag = result.etag;
-      } catch (error) {
-        console.warn(
-          `discover: tree scan failed (${error instanceof Error ? error.message : String(error)}); no upstream candidates this run`,
-        );
-      }
-    }
 
-    if (paths) {
-      // 路径列表未变化时不重写 cache（etag/scannedAt 不稳定会造成 bot PR 噪音）。
-      const unchanged = cache?.commit === commit && stableStringify(cache.paths) === stableStringify(paths);
-      if (!unchanged) {
-        await writeJson(cachePath, {
-          commit,
-          etag: etag ?? cache?.etag ?? null,
-          paths,
-          scannedAt: now(),
+      if (paths) {
+        // 路径列表未变化时不重写 cache（etag/scannedAt 不稳定会造成 bot PR 噪音）。
+        const unchanged =
+          cache?.commit === commit && stableStringify(cache.paths) === stableStringify(paths);
+        if (!unchanged) {
+          await writeJson(cachePath, {
+            commit,
+            etag: etag ?? cache?.etag ?? null,
+            paths,
+            scannedAt: now(),
+          });
+        }
+        const discoveredPaths = paths.filter((path) => {
+          const dir = path.split('/').slice(0, -1).join('/').toLowerCase();
+          return !knownDirectories.has(dir);
         });
-      }
-      // 已知家族：curated 来源 + 既有候选（含人工确认过的发现项），避免重复候选。
-      const known = new Set<string>(
-        sources.map((source) => source.repoPath?.toLowerCase()).filter((p): p is string => Boolean(p)),
-      );
-      for (const item of existing) {
-        const match = item.licenseUrl.match(/\/(ofl\/[^/]+)\/OFL\.txt/i);
-        if (match) known.add(match[1].toLowerCase());
-      }
-      const discovered = paths
-        .filter((path) => !known.has(path.slice(0, path.lastIndexOf('/')).toLowerCase()))
-        .map((path): Candidate => {
-          const slug = path.split('/')[1];
-          const id = stableId('cand', ['tree-scan', path]);
-          return {
+        const discovered: Candidate[] = [];
+        for (const path of discoveredPaths) {
+          const name = extractRecipeName(path, recipe);
+          if (!name) continue;
+          const id = stableId('cand', [recipe.id, path]);
+          const fresh: Candidate = {
             id,
-            sourceId: 'tree-scan',
-            name: slug,
+            sourceId: recipe.id,
+            name,
             licenseUrl: `https://raw.githubusercontent.com/${owner}/${repo}/${commit}/${path}`,
-            repositoryUrl: `https://github.com/${owner}/${repo}`,
-            version: null,
+            repositoryUrl: recipe.repositoryUrl,
+            ...(recipe.officialUrl ? { officialUrl: recipe.officialUrl } : {}),
+            version: recipe.version ?? null,
             repositoryCommit: commit,
-            expectedLicense: 'OFL-1.1',
-            tags: [`${owner}/${repo}`, 'discovered'],
+            ...(recipe.expectedLicense ? { expectedLicense: recipe.expectedLicense } : {}),
+            tags: [...recipe.tags],
             // 人工已确认/否决的状态不因重跑被降级。
             status: previousStatus.get(id) ?? 'queued',
             discoveredAt: previousDiscoveredAt.get(id) ?? now(),
           };
+          const merged = mergeCandidateIdentity(
+            fresh,
+            existingById.get(id),
+            previousDiscoveredAt,
+            previousStatus,
+          );
+          if (!carried.some((item) => item.id === merged.id)) discovered.push(merged);
+        }
+        candidates.push(...discovered);
+        console.log(
+          `discover: ${discovered.length} new candidate(s) from ${recipe.id} (${owner}/${repo}) tree scan at ${commit.slice(0, 12)}`,
+        );
+      }
+      continue;
+    }
+
+    if (recipe.adapter === 'github-release') {
+      const { owner, repo } = githubOwnerRepo(recipe.repositoryUrl);
+      const existingForRecipe = existing.filter((item) => item.sourceId === recipe.id);
+      const releaseUrl = `https://api.github.com/repos/${owner}/${repo}/releases/tags/${encodeURIComponent(recipe.pinnedTag)}`;
+      let release: {
+        tag_name?: string;
+        assets?: Array<{ name?: string; browser_download_url?: string; size?: number }>;
+      } | null = null;
+      try {
+        const result = await safeFetchText(releaseUrl, {
+          headers: githubHeaders(),
+          maxBytes: 5_000_000,
         });
-      candidates.push(...discovered);
+        release = JSON.parse(result.text);
+      } catch (error) {
+        console.warn(
+          `discover: ${recipe.id} release fetch failed (${error instanceof Error ? error.message : String(error)}); preserving existing candidates`,
+        );
+      }
+      if (!release) {
+        candidates.push(...existingForRecipe);
+        continue;
+      }
+      const assets = (release.assets ?? [])
+        .filter((asset): asset is { name: string; browser_download_url: string; size?: number } =>
+          Boolean(asset.name && asset.browser_download_url && isPublicHttpsUrl(asset.browser_download_url)),
+        )
+        .sort((a, b) => a.name.localeCompare(b.name));
+      const licenseAsset = recipe.licenseUrl
+        ? null
+        : assets.find((asset) => {
+            const base = asset.name.toLowerCase();
+            return recipe.licenseFiles.some((name) => name.toLowerCase() === base);
+          });
+      const licenseUrl = recipe.licenseUrl ?? licenseAsset?.browser_download_url;
+      if (!licenseUrl) {
+        console.warn(
+          `discover: ${recipe.id} has no license asset matching ${recipe.licenseFiles.join(', ')}; preserving existing candidates`,
+        );
+        candidates.push(...existingForRecipe);
+        continue;
+      }
+      const files = assets
+        .filter((asset) => asset.name !== licenseAsset?.name)
+        .filter((asset) => fontFileFormat(asset.name) !== null)
+        .filter((asset) => fileAllowedByRecipe(recipe, asset.name))
+        .map((asset) => ({ url: asset.browser_download_url, filename: asset.name, path: asset.name }));
+      const checksumUrls = assets
+        .filter((asset) =>
+          recipe.checksumFiles.some((name) => name.toLowerCase() === asset.name.toLowerCase()),
+        )
+        .map((asset) => asset.browser_download_url);
+      const id = stableId('cand', [recipe.id, recipe.pinnedTag, licenseUrl]);
+      const fresh: Candidate = {
+        id,
+        sourceId: recipe.id,
+        name: recipe.familyName ?? recipe.name,
+        licenseUrl,
+        repositoryUrl: recipe.repositoryUrl,
+        ...(recipe.officialUrl ? { officialUrl: recipe.officialUrl } : {}),
+        version: recipe.version ?? null,
+        repositoryCommit: recipe.pinnedCommit ?? null,
+        ...(recipe.expectedLicense ? { expectedLicense: recipe.expectedLicense } : {}),
+        tags: [...recipe.tags],
+        ...(files.length ? { files } : {}),
+        ...(checksumUrls.length ? { checksumUrls } : {}),
+        status: previousStatus.get(id) ?? 'queued',
+        discoveredAt: previousDiscoveredAt.get(id) ?? now(),
+      };
+      candidates.push(
+        mergeCandidateIdentity(
+          fresh,
+          existingById.get(id),
+          previousDiscoveredAt,
+          previousStatus,
+        ),
+      );
       console.log(
-        `discover: ${discovered.length} new candidate(s) from ${owner}/${repo} tree scan at ${commit.slice(0, 12)}`,
+        `discover: release recipe ${recipe.id} (${owner}/${repo}@${recipe.pinnedTag}) → ${files.length} font asset(s)`,
+      );
+      continue;
+    }
+
+    // manifest：受审官方 URL 清单，无网络请求。
+    const generated: Candidate[] = [];
+    for (const entry of recipe.entries) {
+      if (recipe.include.length > 0 && !regexMatches(recipe.include, entry.name)) continue;
+      if (recipe.exclude.length > 0 && regexMatches(recipe.exclude, entry.name)) continue;
+      const id = stableId('cand', [recipe.id, entry.name, entry.licenseUrl]);
+      const tags = [...new Set([...recipe.tags, ...entry.tags])].sort();
+      const files = entry.files
+        .filter((file) => fileAllowedByRecipe(recipe, file.path ?? file.filename ?? file.url))
+        .map((file) => ({
+          url: file.url,
+          ...(file.filename ? { filename: file.filename } : {}),
+          ...(file.path ? { path: file.path } : {}),
+        }));
+      const fresh: Candidate = {
+        id,
+        sourceId: recipe.id,
+        name: entry.name,
+        licenseUrl: entry.licenseUrl,
+        ...(entry.repositoryUrl ? { repositoryUrl: entry.repositoryUrl } : {}),
+        ...((entry.officialUrl ?? recipe.officialUrl)
+          ? { officialUrl: entry.officialUrl ?? recipe.officialUrl }
+          : {}),
+        version: entry.version ?? recipe.version ?? null,
+        repositoryCommit: entry.repositoryCommit ?? null,
+        ...((entry.expectedLicense ?? recipe.expectedLicense)
+          ? { expectedLicense: entry.expectedLicense ?? recipe.expectedLicense }
+          : {}),
+        tags,
+        ...(files.length ? { files } : {}),
+        ...(entry.fileGapReason ? { fileGapReason: entry.fileGapReason } : {}),
+        ...(entry.checksumUrls.length ? { checksumUrls: entry.checksumUrls } : {}),
+        status: previousStatus.get(id) ?? 'queued',
+        discoveredAt: previousDiscoveredAt.get(id) ?? now(),
+      };
+      generated.push(
+        mergeCandidateIdentity(
+          fresh,
+          existingById.get(id),
+          previousDiscoveredAt,
+          previousStatus,
+        ),
       );
     }
+    generated.sort((a, b) => a.id.localeCompare(b.id));
+    candidates.push(...generated);
+    console.log(`discover: manifest recipe ${recipe.id} → ${generated.length} candidate(s)`);
   }
 
   await writeJson(join(getDataDir(), 'imports', 'candidates.json'), candidates);
   console.log(`discover: ${candidates.length} candidates → datasets/imports/candidates.json`);
+}
+
+function pinnedLicenseError(candidate: Candidate, recipe: DiscoveryRecipe): string | null {
+  if (!isPublicHttpsUrl(candidate.licenseUrl)) {
+    return 'licenseUrl must be a public credential-free HTTPS URL';
+  }
+  if (recipe.adapter === 'github-tree') {
+    if (!candidate.repositoryCommit || candidate.repositoryCommit !== recipe.pinnedCommit) {
+      return `licenseUrl pin is stale (candidate ${candidate.repositoryCommit ?? 'none'}, recipe ${recipe.pinnedCommit})`;
+    }
+    const ref = parseRawGitHubUrl(candidate.licenseUrl);
+    if (!ref) return 'licenseUrl must be a pinned raw.githubusercontent.com URL';
+    const { owner, repo } = githubOwnerRepo(recipe.repositoryUrl);
+    if (ref.owner !== owner || ref.repo !== repo) {
+      return 'licenseUrl repository does not match discovery recipe';
+    }
+    if (ref.commit !== recipe.pinnedCommit) {
+      return `licenseUrl revision ${ref.commit} does not match recipe pin ${recipe.pinnedCommit}`;
+    }
+    if (!pathAllowedByRecipe(recipe, ref.path, { licensePath: true })) {
+      return 'licenseUrl path is not allowed by discovery recipe';
+    }
+    return null;
+  }
+  if (recipe.adapter === 'github-release') {
+    if (recipe.licenseUrl) {
+      if (candidate.licenseUrl !== recipe.licenseUrl) {
+        return 'licenseUrl does not match recipe pinned licenseUrl';
+      }
+    } else {
+      const url = new URL(candidate.licenseUrl);
+      const segments = url.pathname.split('/').filter(Boolean);
+      const releaseIndex = segments.indexOf('releases');
+      if (
+        releaseIndex >= 0 &&
+        segments[releaseIndex + 1] === 'download' &&
+        segments[releaseIndex + 2] !== undefined
+      ) {
+        let tag = segments[releaseIndex + 2];
+        try {
+          tag = decodeURIComponent(tag);
+        } catch {
+          // keep raw
+        }
+        if (tag !== recipe.pinnedTag) {
+          return `release asset tag ${tag} does not match recipe pin ${recipe.pinnedTag}`;
+        }
+      } else if (candidate.licenseUrl.startsWith('https://raw.githubusercontent.com/')) {
+        const ref = parseRawGitHubUrl(candidate.licenseUrl);
+        if (!ref || !recipe.pinnedCommit || ref.commit !== recipe.pinnedCommit) {
+          return 'raw licenseUrl must match a pinnedCommit on the recipe';
+        }
+      } else {
+        return 'licenseUrl is not a pinned GitHub release asset URL';
+      }
+    }
+    const ref = parseRawGitHubUrl(candidate.licenseUrl);
+    if (ref) {
+      if (!recipe.pinnedCommit || ref.commit !== recipe.pinnedCommit) {
+        return 'raw licenseUrl must match recipe pinnedCommit';
+      }
+      if (candidate.repositoryCommit && candidate.repositoryCommit !== ref.commit) {
+        return 'candidate repositoryCommit does not match licenseUrl revision';
+      }
+    }
+    return null;
+  }
+  // manifest：licenseUrl 必须来自受审清单条目，且与候选名称一致。
+  const entry = recipe.entries.find(
+    (item) => item.licenseUrl === candidate.licenseUrl && item.name === candidate.name,
+  );
+  if (!entry) return 'licenseUrl is not present in the reviewed manifest recipe';
+  if (entry.repositoryCommit && candidate.repositoryCommit !== entry.repositoryCommit) {
+    return 'candidate repositoryCommit does not match manifest pin';
+  }
+  if (candidate.repositoryCommit && entry.repositoryCommit !== candidate.repositoryCommit) {
+    return 'manifest entry repositoryCommit does not match candidate pin';
+  }
+  const ref = parseRawGitHubUrl(candidate.licenseUrl);
+  if (ref && candidate.repositoryCommit && ref.commit !== candidate.repositoryCommit) {
+    return 'licenseUrl revision does not match candidate repositoryCommit';
+  }
+  return null;
+}
+
+export async function admit(inputPath: string): Promise<AdmissionReport> {
+  const { readFile } = await import('node:fs/promises');
+  let raw: string;
+  try {
+    raw = await readFile(resolve(inputPath), 'utf8');
+  } catch (error) {
+    throw new Error(`admit: cannot read ${inputPath}: ${String(error)}`);
+  }
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (error) {
+    throw new Error(`admit: invalid JSON in ${inputPath}: ${String(error)}`);
+  }
+  const inputResult = AdmissionsInputRecord.safeParse(parsed);
+  if (!inputResult.success) {
+    throw new Error(
+      `admit: invalid admission input: ${inputResult.error.issues.map((issue) => `${issue.path.join('.')}: ${issue.message}`).join('; ')}`,
+    );
+  }
+  const admissions = inputResult.data.admissions;
+  const candidatesPath = join(getDataDir(), 'imports', 'candidates.json');
+  const candidates = await readJson<Candidate[]>(candidatesPath);
+  const recipes = await loadDiscoveryRecipes();
+  const recipeById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
+  const families = await loadCollection<Family>('families');
+  const familyKeys = new Set<string>();
+  const aliasKeys = new Set<string>();
+  for (const family of families) {
+    familyKeys.add(family.normalizedName);
+    familyKeys.add(family.name.toLowerCase());
+    aliasKeys.add(normalizeAliasKey(family.name));
+    for (const alias of family.aliases) aliasKeys.add(normalizeAliasKey(alias));
+  }
+  const errors: string[] = [];
+  const pendingNames = new Map<string, string>();
+  const pendingAliases = new Map<string, string>();
+  const prepared: Array<{
+    admission: (typeof admissions)[number];
+    candidate: Candidate;
+  }> = [];
+
+  for (const admission of admissions) {
+    const candidate = candidates.find((item) => item.id === admission.candidateId);
+    if (!candidate) {
+      errors.push(`${admission.candidateId}: unknown candidate`);
+      continue;
+    }
+    if ((candidate.status ?? 'confirmed') !== 'queued') {
+      errors.push(
+        `${admission.candidateId}: candidate is not queued (status: ${candidate.status ?? 'confirmed'})`,
+      );
+      continue;
+    }
+    const recipe = recipeById.get(candidate.sourceId);
+    if (!recipe) {
+      errors.push(`${admission.candidateId}: missing discovery recipe ${candidate.sourceId}`);
+      continue;
+    }
+    const pinError = pinnedLicenseError(candidate, recipe);
+    if (pinError) {
+      errors.push(`${admission.candidateId}: ${pinError}`);
+      continue;
+    }
+    const nameKey = candidate.name.trim().toLowerCase();
+    if (familyKeys.has(nameKey)) {
+      errors.push(`${admission.candidateId}: normalized name conflicts with an existing family (${nameKey})`);
+      continue;
+    }
+    const confirmedSameName = candidates.find(
+      (other) =>
+        other.id !== candidate.id &&
+        (other.status ?? 'confirmed') === 'confirmed' &&
+        other.name.trim().toLowerCase() === nameKey,
+    );
+    if (confirmedSameName) {
+      errors.push(
+        `${admission.candidateId}: normalized name conflicts with confirmed candidate ${confirmedSameName.id} (${nameKey})`,
+      );
+      continue;
+    }
+    if (pendingNames.has(nameKey)) {
+      errors.push(
+        `${admission.candidateId}: normalized name conflicts with admission ${pendingNames.get(nameKey)} (${nameKey})`,
+      );
+      continue;
+    }
+    let aliasError: string | null = null;
+    for (const alias of admission.aliases) {
+      const aliasKey = normalizeAliasKey(alias);
+      if (!aliasKey) continue;
+      if (aliasKey === normalizeAliasKey(candidate.name)) {
+        aliasError = `alias "${alias}" duplicates family name`;
+        break;
+      }
+      if (aliasKeys.has(aliasKey) || familyKeys.has(alias.trim().toLowerCase())) {
+        aliasError = `alias "${alias}" conflicts with an existing family`;
+        break;
+      }
+      if (pendingAliases.has(aliasKey)) {
+        aliasError = `alias "${alias}" conflicts with admission ${pendingAliases.get(aliasKey)}`;
+        break;
+      }
+    }
+    if (aliasError) {
+      errors.push(`${admission.candidateId}: ${aliasError}`);
+      continue;
+    }
+    pendingNames.set(nameKey, candidate.id);
+    for (const alias of admission.aliases) {
+      const key = normalizeAliasKey(alias);
+      if (key) pendingAliases.set(key, candidate.id);
+    }
+    prepared.push({ admission, candidate });
+  }
+
+  if (errors.length > 0) {
+    throw new Error(`admit: validation failed:\n${errors.join('\n')}`);
+  }
+
+  const reportEntries: AdmissionReport['admissions'] = [];
+  for (const { admission, candidate } of prepared.sort((a, b) =>
+    a.candidate.id.localeCompare(b.candidate.id),
+  )) {
+    candidate.status = 'confirmed';
+    candidate.tier = 'deep';
+    candidate.foundry = admission.foundry;
+    candidate.officialUrl = admission.officialUrl;
+    candidate.version = admission.version;
+    candidate.expectedLicense = admission.expectedLicense;
+    candidate.aliases = [...new Set([...(candidate.aliases ?? []), ...admission.aliases])].sort();
+    candidate.tags = [...new Set([...(candidate.tags ?? []), ...admission.tags])].sort();
+    reportEntries.push({
+      candidateId: candidate.id,
+      name: candidate.name,
+      sourceId: candidate.sourceId,
+      foundry: admission.foundry,
+      officialUrl: admission.officialUrl,
+      version: admission.version,
+      expectedLicense: admission.expectedLicense,
+      aliases: candidate.aliases,
+      tags: candidate.tags,
+    });
+  }
+  const reportPath = join(getDataDir(), 'imports', 'admission-report.json');
+  const previousEntries: AdmissionReport['admissions'] = [];
+  try {
+    const previousRaw = await readFile(reportPath, 'utf8');
+    const previousParsed = AdmissionReportRecord.safeParse(JSON.parse(previousRaw));
+    if (!previousParsed.success) {
+      throw new Error(previousParsed.error.issues.map((issue) => issue.message).join('; '));
+    }
+    previousEntries.push(...previousParsed.data.admissions);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+      throw new Error(`admit: cannot reuse existing admission report: ${String(error)}`);
+    }
+  }
+  const mergedEntries = new Map(previousEntries.map((entry) => [entry.candidateId, entry]));
+  for (const entry of reportEntries) mergedEntries.set(entry.candidateId, entry);
+  const report: AdmissionReport = {
+    schemaVersion: 1,
+    generatedAt: now(),
+    admissions: [...mergedEntries.values()].sort((a, b) =>
+      a.candidateId.localeCompare(b.candidateId),
+    ),
+  };
+  await writeJson(candidatesPath, candidates);
+  await writeJson(reportPath, report);
+  console.log(`admit: ${reportEntries.length} candidate(s) → confirmed/deep`);
+  return report;
 }
 
 /**
@@ -891,6 +1776,16 @@ export async function normalize(): Promise<void> {
     .filter((item) => (item.status ?? 'confirmed') === 'confirmed');
   const evidence = await loadCollection<Evidence>('evidence');
   const metadata = await loadGfMetadata();
+  const discoveryRecipes = await loadDiscoveryRecipes();
+  let sourceRecords: Source[] = [];
+  try {
+    sourceRecords = await readJson<Source[]>(join(getDataDir(), 'sources.json'));
+  } catch {
+    // 首次/最小测试数据集可能没有 sources.json
+  }
+  const sourceTypeById = new Map<string, Version['sourceType']>();
+  for (const source of sourceRecords) sourceTypeById.set(source.id, source.type);
+  for (const recipe of discoveryRecipes) sourceTypeById.set(recipe.id, recipeSourceType(recipe));
   const curatedAliases = await loadCuratedAliases();
   const curatedAliasesByFamily = new Map<string, string[]>();
   for (const entry of curatedAliases) {
@@ -1024,6 +1919,7 @@ export async function normalize(): Promise<void> {
           ...new Set([
             ...(existingFamily?.aliases ?? []),
             ...(curatedAliasesByFamily.get(normalizeAliasKey(familyName)) ?? []),
+            ...(candidate.aliases ?? []),
             ...(tier === 'catalog' && meta && candidate.name !== meta.name ? [candidate.name] : []),
           ]),
         ].sort(),
@@ -1050,7 +1946,9 @@ export async function normalize(): Promise<void> {
         version: candidate.version ?? null,
         repositoryCommit: candidate.repositoryCommit ?? null,
         ...(candidate.commitDate ? { commitDate: candidate.commitDate } : {}),
-        sourceType: 'official_repository',
+        sourceType:
+          sourceTypeById.get(candidate.sourceId) ??
+          (candidate.sourceId === 'tree-scan' ? 'official_repository' : 'other'),
         verificationStatus: isConflict ? 'conflicting' : 'needs_review',
         ...(conflictMeta ? { conflict: conflictMeta } : {}),
         evidenceIds: sourceEvidence.map((item) => item.id),
@@ -1078,7 +1976,11 @@ export async function normalize(): Promise<void> {
 
     // 没有真实字体元数据时不生成占位 File 记录；File 由字体扫描/显式导入产生。
 
-    const useTemplate = licenseName.startsWith('OFL') && !isConflict && sourceEvidence.length > 0;
+    const isIconFont = (candidate.tags ?? []).some(
+      (tag) => tag === 'icon-font' || tag === 'icon-symbol',
+    );
+    const useTemplate =
+      licenseName.startsWith('OFL') && !isConflict && sourceEvidence.length > 0 && !isIconFont;
     const conflictConditions = conflictMeta
       ? conflictRuleConditions(candidate, conflictMeta, sourceEvidence)
       : [];
@@ -1281,6 +2183,20 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     value: unknown,
   ) => schema.safeParse(value);
 
+  const candidateStatuses = new Map<string, string>();
+  const candidateTiers = new Map<string, string | undefined>();
+  const candidateById = new Map<
+    string,
+    {
+      status?: string;
+      tier?: string;
+      evidenceIds?: string[];
+      name?: string;
+      licenseUrl?: string;
+      repositoryCommit?: string | null;
+      expectedLicense?: string;
+    }
+  >();
   const sourceIds = new Set<string>();
   {
     const path = join(getDataDir(), 'sources.json');
@@ -1335,6 +2251,62 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     }
   }
 
+  const recipeIds = new Set<string>();
+  {
+    const path = join(getDataDir(), 'discovery.json');
+    let raw: string | null = null;
+    try {
+      raw = await readFile(path, 'utf8');
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+        errors.push(`discovery.json: ${String(error)}`);
+      }
+    }
+    if (raw !== null) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(`discovery.json: invalid JSON (${String(error)})`);
+        parsed = undefined;
+      }
+      if (parsed !== undefined) {
+        if (stableStringify(parsed) !== raw) {
+          errors.push('discovery.json: not deterministic (rewrite with normalized JSON)');
+        }
+        const result = parseWithSchema(ALL_SCHEMAS.discovery, parsed);
+        if (!result.success) {
+          errors.push(
+            `discovery.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
+          );
+        } else {
+          for (const recipe of (result.data as { recipes: Array<{ id: string }> }).recipes) {
+            if (recipeIds.has(recipe.id)) {
+              errors.push(`discovery.json: duplicate recipe id ${recipe.id}`);
+            }
+            recipeIds.add(recipe.id);
+            if (sourceIds.has(recipe.id)) {
+              errors.push(`discovery.json: recipe id ${recipe.id} collides with sources.json id`);
+            }
+          }
+        }
+      }
+    }
+  }
+  const knownSourceIds = new Set<string>([...sourceIds, ...recipeIds]);
+
+  for (const item of evidence) {
+    for (const id of item.fontVersionIds ?? []) {
+      if (!versionIds.has(id)) errors.push(`evidence ${item.id}: missing version ${id}`);
+    }
+    for (const id of item.fontFileIds ?? []) {
+      if (!filesById.has(id)) errors.push(`evidence ${item.id}: missing file ${id}`);
+    }
+    for (const id of item.licenseIds ?? []) {
+      if (!licenseIds.has(id)) errors.push(`evidence ${item.id}: missing license ${id}`);
+    }
+  }
+
   {
     const path = join(getDataDir(), 'imports', 'candidates.json');
     let raw: string | null = null;
@@ -1372,15 +2344,20 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
             const candidate = result.data as {
               id: string;
               sourceId: string;
+              name?: string;
+              licenseUrl?: string;
+              repositoryCommit?: string | null;
+              expectedLicense?: string;
+              status?: string;
+              tier?: string;
               evidenceIds?: string[];
             };
             if (seen.has(candidate.id)) errors.push(`candidates: duplicate id ${candidate.id}`);
             seen.add(candidate.id);
-            if (
-              candidate.sourceId !== 'tree-scan' &&
-              sourceIds.size > 0 &&
-              !sourceIds.has(candidate.sourceId)
-            ) {
+            candidateStatuses.set(candidate.id, candidate.status ?? 'confirmed');
+            candidateTiers.set(candidate.id, candidate.tier);
+            candidateById.set(candidate.id, candidate);
+            if (knownSourceIds.size > 0 && !knownSourceIds.has(candidate.sourceId)) {
               errors.push(`candidate ${candidate.id}: missing source ${candidate.sourceId}`);
             }
             for (const id of candidate.evidenceIds ?? []) {
@@ -1401,7 +2378,14 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
     ['file-import-report', IMPORT_SCHEMAS['file-import-report']],
     ['gf-metadata', IMPORT_SCHEMAS['gf-metadata']],
     ['promotion-report', IMPORT_SCHEMAS['promotion-report']],
+    ['admission-report', IMPORT_SCHEMAS['admission-report']],
+    ['catalog-file-pilot', IMPORT_SCHEMAS['catalog-file-pilot']],
+    ['triage-report', IMPORT_SCHEMAS['triage-report']],
+    ['triage-decisions', IMPORT_SCHEMAS['triage-decisions']],
+    ['coverage-report', IMPORT_SCHEMAS['coverage-report']],
+    ['coverage-requests', IMPORT_SCHEMAS['coverage-requests']],
   ] as const;
+  const parsedImports = new Map<string, unknown>();
   for (const [name, schema] of importSpecs) {
     const path = join(getDataDir(), 'imports', `${name}.json`);
     let raw: string | null = null;
@@ -1428,6 +2412,174 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
       errors.push(
         `imports/${name}.json: schema error: ${result.error?.issues.map((i) => i.message).join('; ') ?? 'invalid'}`,
       );
+    } else {
+      parsedImports.set(name, result.data);
+    }
+  }
+  const triageDecisions = parsedImports.get('triage-decisions') as TriageDecisions | undefined;
+  if (triageDecisions) {
+    for (const decision of triageDecisions.decisions) {
+      const status = candidateStatuses.get(decision.candidateId);
+      if (status === undefined) {
+        errors.push(
+          `imports/triage-decisions.json: candidate ${decision.candidateId} does not exist`,
+        );
+      } else if (status !== 'dismissed') {
+        errors.push(
+          `imports/triage-decisions.json: candidate ${decision.candidateId} is not dismissed (status: ${status})`,
+        );
+      }
+    }
+  }
+
+  const admissionReport = parsedImports.get('admission-report') as AdmissionReport | undefined;
+  if (admissionReport) {
+    for (const entry of admissionReport.admissions) {
+      const status = candidateStatuses.get(entry.candidateId);
+      if (status === undefined) {
+        errors.push(`imports/admission-report.json: candidate ${entry.candidateId} does not exist`);
+      } else if (status !== 'confirmed' || candidateTiers.get(entry.candidateId) !== 'deep') {
+        errors.push(
+          `imports/admission-report.json: candidate ${entry.candidateId} is not confirmed/deep`,
+        );
+      }
+    }
+  }
+
+  const catalogFilePilot = parsedImports.get('catalog-file-pilot') as
+    | {
+        entries: Array<{
+          candidateId: string;
+          familyId: string;
+          familyName: string;
+          candidateName: string;
+          popularity: number;
+          files: Array<{ url: string; filename: string; path: string }>;
+        }>;
+      }
+    | undefined;
+  if (catalogFilePilot) {
+    for (const entry of catalogFilePilot.entries) {
+      const candidate = candidateById.get(entry.candidateId);
+      const family = families.find((item) => item.id === entry.familyId);
+      if (!candidate) {
+        errors.push(
+          `imports/catalog-file-pilot.json: candidate ${entry.candidateId} does not exist`,
+        );
+        continue;
+      }
+      if ((candidate.status ?? 'confirmed') !== 'confirmed' || candidate.tier !== 'catalog') {
+        errors.push(
+          `imports/catalog-file-pilot.json: candidate ${entry.candidateId} is not confirmed/catalog`,
+        );
+      }
+      if (candidate.name !== entry.candidateName) {
+        errors.push(
+          `imports/catalog-file-pilot.json: candidate ${entry.candidateId} name mismatch`,
+        );
+      }
+      if (!family) {
+        errors.push(`imports/catalog-file-pilot.json: unknown family ${entry.familyId}`);
+      } else {
+        if (family.tier !== 'catalog') {
+          errors.push(
+            `imports/catalog-file-pilot.json: family ${entry.familyId} is not catalog tier`,
+          );
+        }
+        if (family.name !== entry.familyName) {
+          errors.push(
+            `imports/catalog-file-pilot.json: family ${entry.familyId} name mismatch`,
+          );
+        }
+        if (family.popularity !== entry.popularity) {
+          errors.push(
+            `imports/catalog-file-pilot.json: family ${entry.familyId} popularity mismatch`,
+          );
+        }
+      }
+      const commit = candidate.repositoryCommit;
+      if (!commit) {
+        errors.push(
+          `imports/catalog-file-pilot.json: candidate ${entry.candidateId} missing repositoryCommit`,
+        );
+        continue;
+      }
+      const prefix = `https://raw.githubusercontent.com/google/fonts/${commit}/`;
+      if (!candidate.licenseUrl?.startsWith(prefix)) {
+        errors.push(
+          `imports/catalog-file-pilot.json: candidate ${entry.candidateId} licenseUrl is not pinned to google/fonts`,
+        );
+      }
+      for (const file of entry.files) {
+        if (!file.url.startsWith(prefix)) {
+          errors.push(
+            `imports/catalog-file-pilot.json: ${entry.candidateId} file URL is not pinned to candidate repositoryCommit`,
+          );
+        }
+        let urlPath = '';
+        try {
+          const pathname = decodeURIComponent(new URL(file.url).pathname.slice(1));
+          const repoPrefix = `google/fonts/${commit}/`;
+          urlPath = pathname.startsWith(repoPrefix) ? pathname.slice(repoPrefix.length) : pathname;
+        } catch {
+          errors.push(`imports/catalog-file-pilot.json: ${entry.candidateId} invalid file URL`);
+        }
+        if (urlPath && urlPath !== file.path) {
+          errors.push(
+            `imports/catalog-file-pilot.json: ${entry.candidateId} file path mismatch for ${file.filename}`,
+          );
+        }
+        if (file.filename !== file.path.split('/').pop()) {
+          errors.push(
+            `imports/catalog-file-pilot.json: ${entry.candidateId} filename mismatch for ${file.path}`,
+          );
+        }
+      }
+    }
+  }
+
+  const coverageRequests = parsedImports.get('coverage-requests') as
+    | {
+        entries: Array<{
+          id: string;
+          normalizedName: string;
+          status: 'queued' | 'already_covered';
+          knownFamilyId: string | null;
+        }>;
+      }
+    | undefined;
+  if (coverageRequests) {
+    for (const entry of coverageRequests.entries) {
+      const family = entry.knownFamilyId
+        ? families.find((item) => item.id === entry.knownFamilyId)
+        : undefined;
+      if (entry.status === 'already_covered') {
+        if (!family) {
+          errors.push(
+            `imports/coverage-requests.json: ${entry.id} references unknown family ${entry.knownFamilyId}`,
+          );
+        } else {
+          const names = new Set(
+            [family.name, family.normalizedName, ...family.aliases].map(normalizeAliasKey),
+          );
+          if (!names.has(entry.normalizedName)) {
+            errors.push(
+              `imports/coverage-requests.json: ${entry.id} knownFamilyId ${family.id} does not match ${entry.normalizedName}`,
+            );
+          }
+        }
+      } else {
+        const owner = families.find((item) =>
+          [item.name, item.normalizedName, ...item.aliases]
+            .map(normalizeAliasKey)
+            .includes(entry.normalizedName),
+        );
+        if (owner) {
+          errors.push(
+            `imports/coverage-requests.json: ${entry.id} is queued but family ${owner.id} already exists`,
+          );
+        }
+      }
     }
   }
 
@@ -1477,7 +2629,7 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
       }
       const row = result.data as Record<string, unknown>;
       const sourceId = String(row.sourceId);
-      if (sourceIds.size > 0 && !sourceIds.has(sourceId)) {
+      if (knownSourceIds.size > 0 && !knownSourceIds.has(sourceId)) {
         errors.push(`changes/${name}.json: unknown sourceId ${sourceId}`);
       }
       const key =
@@ -1590,7 +2742,7 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
                 );
               }
             }
-            if (item.sourceId && sourceIds.size > 0 && !sourceIds.has(item.sourceId)) {
+            if (item.sourceId && knownSourceIds.size > 0 && !knownSourceIds.has(item.sourceId)) {
               errors.push(
                 `${LICENSE_DIFFS_DIR}/${LICENSE_DIFF_QUEUE_FILE}: unknown sourceId ${item.sourceId}`,
               );
@@ -2159,6 +3311,71 @@ export async function monitor(): Promise<void> {
     }
   }
 
+  // discovery.json recipe pin 漂移检查：只检测、不自动跟随或改写 recipe。
+  const discoveryRecipes = await loadDiscoveryRecipes();
+  for (const recipe of discoveryRecipes) {
+    if (recipe.adapter === 'github-tree') {
+      const { owner, repo } = githubOwnerRepo(recipe.repositoryUrl);
+      const pathQuery = recipe.repoPath ? `path=${encodeURIComponent(recipe.repoPath)}&` : '';
+      const url = `https://api.github.com/repos/${owner}/${repo}/commits?${pathQuery}per_page=1`;
+      try {
+        const result = await safeFetchText(url, {
+          headers: {
+            accept: 'application/vnd.github+json',
+            ...(process.env.GITHUB_TOKEN
+              ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+              : {}),
+          },
+        });
+        const parsed = JSON.parse(result.text) as Array<{ sha: string }>;
+        commitChecked.add(recipe.id);
+        const latest = parsed[0]?.sha ?? null;
+        if (latest && latest !== recipe.pinnedCommit) {
+          changes.push({
+            sourceId: recipe.id,
+            pinned: recipe.pinnedCommit,
+            latest,
+            needsPin: false,
+            detectedAt: now(),
+            url,
+          });
+        }
+      } catch (error) {
+        console.warn(`monitor recipe ${recipe.id}: ${error instanceof Error ? error.message : String(error)}`);
+      }
+      continue;
+    }
+    if (recipe.adapter === 'github-release') {
+      const { owner, repo } = githubOwnerRepo(recipe.repositoryUrl);
+      const url = `https://api.github.com/repos/${owner}/${repo}/releases/latest`;
+      try {
+        const result = await safeFetchText(url, {
+          headers: {
+            accept: 'application/vnd.github+json',
+            ...(process.env.GITHUB_TOKEN
+              ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+              : {}),
+          },
+        });
+        commitChecked.add(recipe.id);
+        const latest = (JSON.parse(result.text) as { tag_name?: string }).tag_name ?? null;
+        if (latest && latest !== recipe.pinnedTag) {
+          changes.push({
+            sourceId: recipe.id,
+            pinned: recipe.pinnedTag,
+            latest,
+            needsPin: false,
+            detectedAt: now(),
+            url,
+          });
+        }
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        if (!message.includes('404')) console.warn(`monitor recipe ${recipe.id}: ${message}`);
+      }
+    }
+  }
+
   await writeJson(join(getDataDir(), 'changes', 'pending.json'), changes);
 
   // D1 + D3：License 文件 hash 监控 + 链接失效检查（一次 GET 同时得出结论）。
@@ -2705,22 +3922,63 @@ function pickFontEntries(entries: GitHubEntry[], familyName: string): GitHubEntr
   return selected;
 }
 
+async function readResponseBytes(
+  response: Response,
+  maxBytes: number,
+  url: string,
+): Promise<Buffer> {
+  const declared = response.headers.get('content-length');
+  if (declared && Number(declared) > maxBytes) {
+    throw new Error(`Response too large (content-length ${declared}): ${url}`);
+  }
+  const reader = response.body?.getReader();
+  if (!reader) {
+    const bytes = Buffer.from(await response.arrayBuffer());
+    if (bytes.byteLength > maxBytes) {
+      throw new Error(`Response exceeded ${maxBytes} bytes: ${url}`);
+    }
+    return bytes;
+  }
+  const chunks: Buffer[] = [];
+  let total = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    const chunk = Buffer.from(value);
+    total += chunk.byteLength;
+    if (total > maxBytes) {
+      await reader.cancel();
+      throw new Error(`Response exceeded ${maxBytes} bytes: ${url}`);
+    }
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks);
+}
+
 async function downloadBytes(
   url: string,
   userAgent = 'fontledger-import-files',
+  maxBytes = MAX_FILE_BYTES,
 ): Promise<Buffer> {
+  if (!isPublicHttpsUrl(url)) {
+    throw new Error(`Refusing unsafe URL: ${url}`);
+  }
   let lastError: unknown;
   for (let attempt = 0; attempt < 3; attempt += 1) {
     let retry = true;
     try {
       const response = await globalThis.fetch(url, { headers: { 'user-agent': userAgent } });
       if (response.ok) {
-        return Buffer.from(await response.arrayBuffer());
+        return await readResponseBytes(response, maxBytes, url);
       }
-      lastError = new Error(`raw ${response.status} ${url}`);
+      lastError = new Error(`download ${response.status} ${url}`);
       retry = response.status === 429 || response.status >= 500;
     } catch (error) {
       lastError = error;
+      const message = error instanceof Error ? error.message : String(error);
+      if (message.startsWith('Response too large') || message.startsWith('Response exceeded') || message.startsWith('Refusing')) {
+        retry = false;
+      }
     }
     if (!retry) break;
     await sleep(500 * (attempt + 1));
@@ -2728,13 +3986,174 @@ async function downloadBytes(
   throw lastError instanceof Error ? lastError : new Error(String(lastError));
 }
 
-async function downloadFontFile(
-  ref: GitHubRawRef,
-  path: string,
-): Promise<{ sha256: string; size: number; technical: FontTechnicalProfile }> {
-  const bytes = await downloadBytes(rawGitHubUrl(ref, path));
+interface ResolvedFontEntry {
+  path: string;
+  filename: string;
+  url: string;
+  size?: number;
+}
+
+interface FileSourceCaches {
+  dirCache: Map<string, GitHubEntry[]>;
+  treeCache: Map<string, GitHubEntry[]>;
+}
+
+async function resolveCandidateSource(
+  candidate: Candidate,
+  recipe: DiscoveryRecipe | undefined,
+  caches: FileSourceCaches,
+): Promise<{ entries: ResolvedFontEntry[]; checksumUrls: string[]; kind: string }> {
+  const checksumUrls = new Set<string>();
+  const manifestEntry =
+    recipe?.adapter === 'manifest'
+      ? recipe.entries.find(
+          (entry) => entry.licenseUrl === candidate.licenseUrl && entry.name === candidate.name,
+        )
+      : undefined;
+  const directFiles = candidate.files?.length ? candidate.files : manifestEntry?.files ?? [];
+  if (directFiles.length > 0) {
+    for (const url of candidate.checksumUrls ?? manifestEntry?.checksumUrls ?? []) {
+      checksumUrls.add(url);
+    }
+    const entries: ResolvedFontEntry[] = [];
+    for (const file of directFiles) {
+      if (!isPublicHttpsUrl(file.url)) {
+        throw new Error(`unsafe font file URL: ${file.url}`);
+      }
+      const urlPath = new URL(file.url).pathname;
+      let urlFilename = urlPath.split('/').pop() ?? urlPath;
+      try {
+        urlFilename = decodeURIComponent(urlFilename);
+      } catch {
+        // keep encoded
+      }
+      const path = file.path ?? file.filename ?? urlFilename;
+      const filename = file.filename ?? path.split('/').pop() ?? path;
+      if (fontFileFormat(filename) === null && fontFileFormat(path) === null) continue;
+      if (recipe && !fileAllowedByRecipe(recipe, path)) continue;
+      entries.push({ path, filename, url: file.url });
+    }
+    entries.sort((a, b) => a.path.localeCompare(b.path) || a.url.localeCompare(b.url));
+    return { entries, checksumUrls: [...checksumUrls].sort(), kind: 'manifest' };
+  }
+
+  const ref = parseRawGitHubUrl(candidate.licenseUrl);
+  if (!ref) {
+    if (recipe?.adapter === 'github-release') {
+      return { entries: [], checksumUrls: [...checksumUrls].sort(), kind: 'github-release' };
+    }
+    throw new Error(`unsupported file source URL: ${candidate.licenseUrl}`);
+  }
+  const licenseDir = ref.path.split('/').slice(0, -1).join('/');
+  const refKey = `${ref.owner}/${ref.repo}@${ref.commit}`;
+  let rawEntries: GitHubEntry[] = [];
+  let sourceEntries: GitHubEntry[] = [];
+  if (licenseDir) {
+    const dirKey = `${refKey}:${licenseDir}`;
+    rawEntries =
+      caches.dirCache.get(dirKey) ?? (await listDirectoryFiles(ref, licenseDir));
+    caches.dirCache.set(dirKey, rawEntries);
+    sourceEntries = rawEntries;
+  }
+  let picked = rawEntries.filter(
+    (entry) => !recipe || fileAllowedByRecipe(recipe, entry.path),
+  );
+  let selectedEntries = picked;
+  if (pickFontEntries(picked, candidate.name).length === 0) {
+    const tree =
+      caches.treeCache.get(refKey) ?? (await listTreeOrShallow(ref));
+    caches.treeCache.set(refKey, tree);
+    sourceEntries = tree;
+    picked = tree.filter((entry) => !recipe || fileAllowedByRecipe(recipe, entry.path));
+    selectedEntries = picked;
+  }
+  if (recipe) {
+    for (const entry of selectedEntries) {
+      const base = (entry.path.split('/').pop() ?? entry.path).toLowerCase();
+      if (recipe.checksumFiles.some((name) => name.toLowerCase() === base)) {
+        checksumUrls.add(rawGitHubUrl(ref, entry.path));
+      }
+    }
+  }
+  const entries: ResolvedFontEntry[] = selectedEntries
+    .filter((entry) => fontFileFormat(entry.path) !== null)
+    .map((entry) => ({
+      path: entry.path,
+      filename: entry.path.split('/').pop() ?? entry.path,
+      url: rawGitHubUrl(ref, entry.path),
+      size: entry.size,
+    }));
   return {
-    sha256: sha256(bytes),
+    entries,
+    checksumUrls: [...checksumUrls].sort(),
+    kind: 'github-tree',
+  };
+}
+
+function limitResolvedEntries(entries: ResolvedFontEntry[]): ResolvedFontEntry[] {
+  const sorted = [...entries].sort(
+    (a, b) => rankFontPath(a.path) - rankFontPath(b.path) || a.path.localeCompare(b.path),
+  );
+  const selected: ResolvedFontEntry[] = [];
+  let totalBytes = 0;
+  for (const entry of sorted) {
+    if (selected.length >= MAX_FILES_PER_VERSION) break;
+    if (entry.size !== undefined && entry.size > MAX_FILE_BYTES) continue;
+    if (entry.size !== undefined && totalBytes + entry.size > MAX_VERSION_BYTES) continue;
+    selected.push(entry);
+    if (entry.size !== undefined) totalBytes += entry.size;
+  }
+  return selected;
+}
+
+async function loadChecksums(urls: string[]): Promise<Map<string, string>> {
+  const map = new Map<string, string>();
+  for (const url of [...urls].sort()) {
+    const text = (await downloadBytes(url, 'fontledger-import-files', 1_000_000)).toString('utf8');
+    for (const rawLine of text.split(/\r?\n/)) {
+      const line = rawLine.trim();
+      if (!line) continue;
+      const match = line.match(/^([a-f0-9]{64})\s+\*?(.+)$/i);
+      if (!match) continue;
+      const hash = match[1].toLowerCase();
+      let name = match[2].trim();
+      if (name.startsWith('./')) name = name.slice(2);
+      map.set(name, hash);
+      map.set(name.toLowerCase(), hash);
+      const base = name.split('/').pop();
+      if (base) {
+        if (!map.has(base)) map.set(base, hash);
+        if (!map.has(base.toLowerCase())) map.set(base.toLowerCase(), hash);
+      }
+    }
+  }
+  return map;
+}
+
+function expectedChecksum(
+  checksums: Map<string, string>,
+  entry: ResolvedFontEntry,
+): string | undefined {
+  const keys = [entry.path, entry.path.replace(/^\.?\//, ''), entry.filename];
+  for (const key of keys) {
+    const hash = checksums.get(key) ?? checksums.get(key.toLowerCase());
+    if (hash) return hash;
+  }
+  return undefined;
+}
+
+async function downloadFontFile(
+  entry: ResolvedFontEntry,
+  checksums: Map<string, string>,
+): Promise<{ sha256: string; size: number; technical: FontTechnicalProfile }> {
+  const bytes = await downloadBytes(entry.url, 'fontledger-import-files', MAX_FILE_BYTES);
+  const hash = sha256(bytes);
+  const expected = expectedChecksum(checksums, entry);
+  if (expected && expected !== hash) {
+    throw new Error(`sha256 checksum mismatch for ${entry.filename}: expected ${expected}, got ${hash}`);
+  }
+  return {
+    sha256: hash,
     size: bytes.byteLength,
     technical: extractTechnicalProfile(bytes),
   };
@@ -2744,97 +4163,209 @@ export interface ImportFilesOptions {
   family?: string;
   concurrency?: number;
   force?: boolean;
+  catalogPilot?: string;
 }
 
 export async function importFiles(options: ImportFilesOptions = {}): Promise<void> {
+  const concurrency = options.concurrency ?? 2;
+  if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 32) {
+    throw new Error('import-files: concurrency must be an integer between 1 and 32');
+  }
+  interface CatalogPilotEntry {
+    candidateId: string;
+    familyId: string;
+    familyName: string;
+    candidateName: string;
+    popularity: number;
+    reason: string;
+    files: Array<{ url: string; filename: string; path: string }>;
+  }
+  let pilotEntries: CatalogPilotEntry[] = [];
+  if (options.catalogPilot) {
+    const raw = await readFile(options.catalogPilot, 'utf8');
+    let parsedPilot: unknown;
+    try {
+      parsedPilot = JSON.parse(raw);
+    } catch (error) {
+      throw new Error(
+        `import-files: invalid catalog pilot JSON: ${error instanceof Error ? error.message : String(error)}`,
+      );
+    }
+    const result = IMPORT_SCHEMAS['catalog-file-pilot'].safeParse(parsedPilot);
+    if (!result.success) {
+      throw new Error(
+        `import-files: invalid catalog pilot: ${result.error.issues.map((issue) => issue.message).join('; ')}`,
+      );
+    }
+    pilotEntries = (result.data as { entries: CatalogPilotEntry[] }).entries;
+  }
+  const pilotByCandidateId = new Map(pilotEntries.map((entry) => [entry.candidateId, entry]));
   const candidates = (
     await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json'))
   ).filter(
     (item) =>
-      (item.status ?? 'confirmed') === 'confirmed' && (item.tier ?? 'deep') !== 'catalog',
+      (item.status ?? 'confirmed') === 'confirmed' &&
+      ((item.tier ?? 'deep') !== 'catalog' || pilotByCandidateId.has(item.id)),
   );
   const versionsById = new Map(
     (await loadCollection<Version>('versions')).map((item) => [item.id, item]),
   );
+  const recipes = await loadDiscoveryRecipes();
+  const recipeById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
   const familyFilter = options.family?.toLowerCase();
 
   interface ImportTask {
     versionId: string;
     familyName: string;
-    ref: GitHubRawRef;
-    licenseDir: string;
+    candidate: Candidate;
+    recipe: DiscoveryRecipe | undefined;
   }
 
   const tasks = new Map<string, ImportTask>();
-  const unparsable: Array<{ family: string; reason: string }> = [];
+  const unparsable: Array<{ versionId: string; family: string; reason: string }> = [];
   for (const candidate of candidates) {
     if (familyFilter && candidate.name.toLowerCase() !== familyFilter) continue;
-    const ref = parseRawGitHubUrl(candidate.licenseUrl);
-    if (!ref) {
-      unparsable.push({ family: candidate.name, reason: `unsupported license URL: ${candidate.licenseUrl}` });
+    const pilotEntry = pilotByCandidateId.get(candidate.id);
+    const effectiveCandidate: Candidate = pilotEntry
+      ? { ...candidate, files: pilotEntry.files }
+      : candidate;
+    const recipe = recipeById.get(effectiveCandidate.sourceId);
+    const manifestEntry =
+      recipe?.adapter === 'manifest'
+        ? recipe.entries.find(
+            (entry) =>
+              entry.licenseUrl === effectiveCandidate.licenseUrl &&
+              entry.name === effectiveCandidate.name,
+          )
+        : undefined;
+    const hasDirectFiles = Boolean(effectiveCandidate.files?.length);
+    const hasManifestFiles = Boolean(manifestEntry && manifestEntry.files.length > 0);
+    const gapReason = effectiveCandidate.fileGapReason ?? manifestEntry?.fileGapReason;
+    const versionId = candidateVersionId(effectiveCandidate);
+    if (!hasDirectFiles && !hasManifestFiles && gapReason) {
+      unparsable.push({
+        versionId: versionsById.has(versionId) ? versionId : '',
+        family: effectiveCandidate.name,
+        reason: `official file gap: ${gapReason}`,
+      });
       continue;
     }
-    const versionId = candidateVersionId(candidate);
+    const hasGitHubSource = parseRawGitHubUrl(effectiveCandidate.licenseUrl) !== null;
+    if (!hasDirectFiles && !hasManifestFiles && !hasGitHubSource) {
+      unparsable.push({
+        versionId: versionsById.has(versionId) ? versionId : '',
+        family: effectiveCandidate.name,
+        reason: `unsupported file source URL: ${effectiveCandidate.licenseUrl}`,
+      });
+      continue;
+    }
     if (!versionsById.has(versionId)) continue;
-    const licenseDir = ref.path.split('/').slice(0, -1).join('/');
-    tasks.set(versionId, { versionId, familyName: candidate.name, ref, licenseDir });
+    tasks.set(versionId, {
+      versionId,
+      familyName: effectiveCandidate.name,
+      candidate: effectiveCandidate,
+      recipe,
+    });
   }
 
-  const dirCache = new Map<string, GitHubEntry[]>();
-  const treeCache = new Map<string, GitHubEntry[]>();
+  const caches: FileSourceCaches = { dirCache: new Map(), treeCache: new Map() };
   const existing = await loadCollection<FontFile>('files');
-  const versionsWithFiles = new Set(existing.map((item) => item.fontVersionId));
+  const existingByVersion = new Map<string, FontFile[]>();
+  for (const item of existing) {
+    const list = existingByVersion.get(item.fontVersionId) ?? [];
+    list.push(item);
+    existingByVersion.set(item.fontVersionId, list);
+  }
   const files: FontFile[] = [];
   const succeeded = new Set<string>();
-  const failures: Array<{ versionId: string; family: string; reason: string }> = [];
+  const failures: Array<{ versionId: string; family: string; reason: string }> = [
+    ...unparsable,
+  ];
+  const skips: Array<{ versionId: string; family: string; reason: string }> = [];
   let skipped = 0;
   let totalBytes = 0;
 
   for (const task of [...tasks.values()].sort((a, b) => a.versionId.localeCompare(b.versionId))) {
-    // 默认幂等：已有该版本文件记录时跳过；--force 重新抓取。
-    if (!options.force && versionsWithFiles.has(task.versionId)) {
-      skipped += 1;
-      continue;
-    }
     try {
-      const refKey = `${task.ref.owner}/${task.ref.repo}@${task.ref.commit}`;
-      let entries: GitHubEntry[] = [];
-      if (task.licenseDir) {
-        const dirKey = `${refKey}:${task.licenseDir}`;
-        entries = dirCache.get(dirKey) ?? (await listDirectoryFiles(task.ref, task.licenseDir));
-        dirCache.set(dirKey, entries);
-      }
-      let picked = pickFontEntries(entries, task.familyName);
-      if (picked.length === 0) {
-        const tree = treeCache.get(refKey) ?? (await listTreeOrShallow(task.ref));
-        treeCache.set(refKey, tree);
-        picked = pickFontEntries(tree, task.familyName);
-      }
-      if (picked.length === 0) {
-        failures.push({ versionId: task.versionId, family: task.familyName, reason: 'no font files found' });
+      const existingVersionFiles = existingByVersion.get(task.versionId) ?? [];
+      const hasExisting = existingVersionFiles.length > 0;
+      // manifest / 直连文件可低成本核对期望列表，只补齐新增文件；github-tree 保持整版本跳过。
+      const canReconcile =
+        Boolean(task.candidate.files?.length) || task.recipe?.adapter === 'manifest';
+      if (!options.force && hasExisting && !canReconcile) {
+        skipped += 1;
+        skips.push({
+          versionId: task.versionId,
+          family: task.familyName,
+          reason: 'existing file records',
+        });
         continue;
       }
-      const downloaded = await mapLimit(
-        picked,
-        options.concurrency ?? 2,
-        async (entry) => ({ entry, hash: await downloadFontFile(task.ref, entry.path) }),
-      );
+      const resolved = await resolveCandidateSource(task.candidate, task.recipe, caches);
+      const picked = limitResolvedEntries(resolved.entries);
+      if (picked.length === 0) {
+        failures.push({
+          versionId: task.versionId,
+          family: task.familyName,
+          reason: 'no font files found',
+        });
+        continue;
+      }
+      let targetEntries = picked;
+      let partial = false;
+      if (!options.force && hasExisting) {
+        const existingUrls = new Set(existingVersionFiles.map((item) => item.sourceUrl));
+        const missing = picked.filter((entry) => !existingUrls.has(entry.url));
+        const keptCount = existingVersionFiles.filter(
+          (item) =>
+            !picked.some(
+              (entry) =>
+                stableId('file', [task.versionId, entry.path]) === item.id &&
+                entry.url !== item.sourceUrl,
+            ),
+        ).length;
+        targetEntries = missing.slice(0, Math.max(0, MAX_FILES_PER_VERSION - keptCount));
+        if (targetEntries.length === 0) {
+          skipped += 1;
+          skips.push({
+            versionId: task.versionId,
+            family: task.familyName,
+            reason: 'existing file records',
+          });
+          continue;
+        }
+        partial = true;
+      }
+      const checksums = await loadChecksums(resolved.checksumUrls);
+      const downloaded = await mapLimit(targetEntries, concurrency, async (entry) => ({
+        entry,
+        hash: await downloadFontFile(entry, checksums),
+      }));
+      let versionBytes = 0;
       for (const { entry, hash } of downloaded) {
-        const format = fontFileFormat(entry.path);
+        versionBytes += hash.size;
+        if (versionBytes > MAX_VERSION_BYTES) {
+          throw new Error(
+            `version exceeds MAX_VERSION_BYTES (${MAX_VERSION_BYTES}) while downloading ${entry.filename}`,
+          );
+        }
+      }
+      for (const { entry, hash } of downloaded) {
+        const format = fontFileFormat(entry.filename) ?? fontFileFormat(entry.path);
         if (!format) continue;
         files.push({
           id: stableId('file', [task.versionId, entry.path]),
           fontVersionId: task.versionId,
-          filename: entry.path.split('/').pop() ?? entry.path,
+          filename: entry.filename,
           format,
-          sourceUrl: rawGitHubUrl(task.ref, entry.path),
+          sourceUrl: entry.url,
           sha256: hash.sha256,
           fileSize: hash.size,
           technical: hash.technical,
         });
         totalBytes += hash.size;
       }
-      succeeded.add(task.versionId);
+      if (!partial) succeeded.add(task.versionId);
     } catch (error) {
       failures.push({
         versionId: task.versionId,
@@ -2845,7 +4376,10 @@ export async function importFiles(options: ImportFilesOptions = {}): Promise<voi
   }
 
   // 本次抓取失败的版本保留旧记录，避免一次网络抖动清空已有元数据。
-  const kept = existing.filter((item) => !succeeded.has(item.fontVersionId));
+  const writtenIds = new Set(files.map((item) => item.id));
+  const kept = existing.filter(
+    (item) => !succeeded.has(item.fontVersionId) && !writtenIds.has(item.id),
+  );
   const all = [...kept, ...files].sort((a, b) => a.id.localeCompare(b.id));
   const filesDir = join(getDataDir(), 'files');
   const { rm } = await import('node:fs/promises');
@@ -2860,7 +4394,16 @@ export async function importFiles(options: ImportFilesOptions = {}): Promise<voi
     recordsWritten: files.length,
     recordsTotal: all.length,
     totalBytes,
-    failures: [...failures, ...unparsable.map((item) => ({ versionId: '', ...item }))],
+    failures,
+    skips,
+    ...(pilotEntries.length > 0
+      ? {
+          catalogPilot: {
+            familyNames: pilotEntries.map((entry) => entry.familyName),
+            candidateIds: pilotEntries.map((entry) => entry.candidateId),
+          },
+        }
+      : {}),
   });
 
   console.log(
@@ -2909,28 +4452,75 @@ export async function inspectFiles(options: InspectFilesOptions = {}): Promise<v
   }
 
   const tasks: FontFile[] = [];
+  const skippedReasons: Array<{ fileId: string; filename: string; reason: string }> = [];
   let skipped = 0;
   for (const file of files) {
     if (options.id && file.id !== options.id) continue;
     if (allowedVersionIds && !allowedVersionIds.has(file.fontVersionId)) continue;
     if (!options.force && file.technical?.status === 'parsed') {
       skipped += 1;
+      skippedReasons.push({
+        fileId: file.id,
+        filename: file.filename,
+        reason: 'already parsed',
+      });
       continue;
     }
     tasks.push(file);
   }
 
+  const inspectCandidates = (
+    await readJson<Candidate[]>(join(getDataDir(), 'imports', 'candidates.json')).catch(
+      () => [] as Candidate[],
+    )
+  ).filter(
+    (item) =>
+      (item.status ?? 'confirmed') === 'confirmed' && (item.tier ?? 'deep') !== 'catalog',
+  );
+  const inspectCandidateByVersion = new Map<string, Candidate>();
+  for (const candidate of inspectCandidates) {
+    const versionId = candidateVersionId(candidate);
+    if (!inspectCandidateByVersion.has(versionId)) {
+      inspectCandidateByVersion.set(versionId, candidate);
+    }
+  }
+  const inspectRecipes = await loadDiscoveryRecipes();
+  const inspectRecipeById = new Map(inspectRecipes.map((recipe) => [recipe.id, recipe]));
+  const inspectCaches: FileSourceCaches = { dirCache: new Map(), treeCache: new Map() };
+
   const mismatches: string[] = [];
   const failures: Array<{ fileId: string; filename: string; reason: string }> = [];
   const updates = await mapLimit(tasks, concurrency, async (file) => {
-    if (!file.sourceUrl) {
+    let resolvedUrl = file.sourceUrl;
+    const candidate = inspectCandidateByVersion.get(file.fontVersionId);
+    if (candidate) {
+      try {
+        const resolved = await resolveCandidateSource(
+          candidate,
+          inspectRecipeById.get(candidate.sourceId),
+          inspectCaches,
+        );
+        const match = resolved.entries.find(
+          (entry) => entry.url === file.sourceUrl || entry.filename === file.filename,
+        );
+        if (match) resolvedUrl = match.url;
+      } catch {
+        // 解析失败时回退到记录的 sourceUrl，仍会执行 HTTPS 校验与 hash 核验。
+      }
+    }
+    if (!resolvedUrl) {
+      failures.push({
+        fileId: file.id,
+        filename: file.filename,
+        reason: 'missing sourceUrl for technical profile',
+      });
       return {
         file,
         technical: emptyTechnicalProfile('failed', 'Missing sourceUrl for technical profile'),
       };
     }
     try {
-      const bytes = await downloadBytes(file.sourceUrl, 'fontledger-inspect-files');
+      const bytes = await downloadBytes(resolvedUrl, 'fontledger-inspect-files', MAX_FILE_BYTES);
       const actualHash = sha256(bytes);
       if (file.sha256 && actualHash !== file.sha256) {
         mismatches.push(
@@ -2975,6 +4565,7 @@ export async function inspectFiles(options: InspectFilesOptions = {}): Promise<v
     parsed,
     failed,
     downloadFailures: failures,
+    skips: skippedReasons,
   });
 
   console.log(

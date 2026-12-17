@@ -1,9 +1,10 @@
 {
   "downloadFailures": [],
   "failed": 0,
-  "generatedAt": "2026-12-15T09:06:49.250Z",
-  "parsed": 106,
-  "selected": 106,
-  "skipped": 1,
-  "updated": 106
+  "generatedAt": "2026-12-17T14:53:27.871Z",
+  "parsed": 241,
+  "selected": 241,
+  "skipped": 0,
+  "skips": [],
+  "updated": 241
 }

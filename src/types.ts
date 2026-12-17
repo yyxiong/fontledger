@@ -4,6 +4,13 @@ import type {
   CandidateRecord,
   ConflictMeta,
   CorrectionRecord,
+  CoverageReportRecord,
+  CoverageRequestEntryRecord,
+  CoverageRequestsRecord,
+  DiscoveryRecord,
+  DiscoveryRecipeRecord,
+  AdmissionsInputRecord,
+  AdmissionReportRecord,
   EvidenceRecord,
   FontFamilyRecord,
   FontFileRecord,
@@ -16,6 +23,8 @@ import type {
   ManifestRecord,
   ReviewEventRecord,
   SourceRecord,
+  TriageDecisionsRecord,
+  TriageReportRecord,
   UsageRuleRecord,
 } from './schema.js';
 
@@ -36,3 +45,13 @@ export type HistoryFamilySnapshot = z.infer<typeof HistoryFamilySnapshotRecord>;
 export type HistoryRuleStatusCounts = z.infer<typeof HistoryRuleStatusCountsRecord>;
 export type HistoryReleaseSnapshot = z.infer<typeof HistoryReleaseSnapshotRecord>;
 export type HistoryArtifact = z.infer<typeof HistoryArtifactRecord>;
+export type TriageReport = z.infer<typeof TriageReportRecord>;
+export type TriageDecisions = z.infer<typeof TriageDecisionsRecord>;
+export type CoverageReport = z.infer<typeof CoverageReportRecord>;
+export type CoverageRequestEntry = z.infer<typeof CoverageRequestEntryRecord>;
+export type CoverageRequests = z.infer<typeof CoverageRequestsRecord>;
+export type DiscoveryConfig = z.infer<typeof DiscoveryRecord>;
+export type DiscoveryRecipe = z.infer<typeof DiscoveryRecipeRecord>;
+export type AdmissionsInput = z.infer<typeof AdmissionsInputRecord>;
+export type Admission = AdmissionsInput['admissions'][number];
+export type AdmissionReport = z.infer<typeof AdmissionReportRecord>;

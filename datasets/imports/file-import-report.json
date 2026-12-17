@@ -1,15 +1,843 @@
 {
+  "catalogPilot": {
+    "candidateIds": [
+      "cand_010dddb2854fcec0",
+      "cand_039bc7ee1792a9b1",
+      "cand_bc11fa57b5a059e7",
+      "cand_0f4d92d7a1db2521",
+      "cand_64a71641688bc6f9",
+      "cand_d198eac7141b0011",
+      "cand_4a5cad094b869586",
+      "cand_0f1e7e952d66846d",
+      "cand_91b1174a2db8ff65",
+      "cand_c8b9802089ed6d86",
+      "cand_39127d641c54d17d",
+      "cand_8766ba800879f921",
+      "cand_7d992103884f3178",
+      "cand_ae1639d503e4b6df",
+      "cand_3e0f58fec396ece5",
+      "cand_79fd53cee2ff72a0",
+      "cand_049ac59c45927808",
+      "cand_298b88e12caf1822",
+      "cand_9c95943fbb96bde7",
+      "cand_821287c65396605b"
+    ],
+    "familyNames": [
+      "Poppins",
+      "Arimo",
+      "Roboto Condensed",
+      "Roboto Mono",
+      "Noto Sans",
+      "Oswald",
+      "DM Sans",
+      "Nunito",
+      "Raleway",
+      "Nunito Sans",
+      "Mallanna",
+      "Manrope",
+      "Rubik",
+      "Outfit",
+      "Merriweather",
+      "Plus Jakarta Sans",
+      "Kanit",
+      "Figtree",
+      "Work Sans",
+      "Lora"
+    ]
+  },
   "failures": [
     {
+      "family": "Source Han Sans",
+      "reason": "official file gap: pinned 1.000 commit contains font source files (cidfont data and build scripts) only; compiled Source Han Sans binaries were distributed in separate release archives, not committed to the repository",
+      "versionId": "ver_d8b68e017209df9d"
+    },
+    {
       "family": "DejaVu Sans",
-      "reason": "no font files found",
+      "reason": "official file gap: pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
       "versionId": "ver_28fdfd09115a3ab1"
+    },
+    {
+      "family": "Roboto",
+      "reason": "official file gap: pinned v2.138 commit contains build sources, resources and samples only; compiled Roboto binaries were distributed in release archives, not committed to the repository",
+      "versionId": "ver_e0e760ceeae11a81"
+    },
+    {
+      "family": "Cascadia Code PL",
+      "reason": "official file gap: pinned commit contains only VTT test source fonts under sources/vtt_data; distributable Cascadia PL fonts are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_ba698d246d9e59a8"
+    },
+    {
+      "family": "Cascadia Mono PL",
+      "reason": "official file gap: pinned commit contains only VTT test source fonts under sources/vtt_data; distributable Cascadia PL fonts are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_2f7b40bcb50d2c62"
+    },
+    {
+      "family": "DejaVu Math TeX Gyre",
+      "reason": "official file gap: pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_32f19e56ffed29ea"
+    },
+    {
+      "family": "DejaVu Sans Condensed",
+      "reason": "official file gap: pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_a3dce0e674cfb0d2"
+    },
+    {
+      "family": "DejaVu Serif Condensed",
+      "reason": "official file gap: pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_707a5f5d75eeccb2"
+    },
+    {
+      "family": "DejaVu Serif",
+      "reason": "official file gap: pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_7a43736b1cfa437f"
+    },
+    {
+      "family": "DejaVu Sans Mono",
+      "reason": "official file gap: pinned commit contains build sources, scripts and documentation only; DejaVu font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_7d84eefc4caf4f4e"
+    },
+    {
+      "family": "Iosevka Slab",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_141affa9efc33aee"
+    },
+    {
+      "family": "Iosevka Curly",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_c6325033cb2cd611"
+    },
+    {
+      "family": "Iosevka",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_c1b5feb6cf81ae91"
+    },
+    {
+      "family": "Iosevka Fixed Slab",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_18b4ea15d3a2163a"
+    },
+    {
+      "family": "Iosevka Fixed",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_2bfede2fcc782f55"
+    },
+    {
+      "family": "Iosevka Term",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_e41d979941109e78"
+    },
+    {
+      "family": "Iosevka Curly Slab",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_18897835cb4c340b"
+    },
+    {
+      "family": "Iosevka Term Slab",
+      "reason": "official file gap: pinned commit contains Iosevka source definitions only; compiled font binaries are published as GitHub release assets, not committed to the repository",
+      "versionId": "ver_29825c4c1800648c"
+    },
+    {
+      "family": "Liberation Serif",
+      "reason": "official file gap: pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_70a5a8ba2506b76c"
+    },
+    {
+      "family": "Liberation Sans",
+      "reason": "official file gap: pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_f1423852500c5367"
+    },
+    {
+      "family": "Liberation Mono",
+      "reason": "official file gap: pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_26489172ecbfd163"
+    },
+    {
+      "family": "Liberation Sans Narrow",
+      "reason": "official file gap: pinned commit contains build sources and scripts only; Liberation font binaries are distributed in release archives, not committed to the repository",
+      "versionId": "ver_4c84359d3853209c"
+    },
+    {
+      "family": "Sarasa UI HC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_58ae808b2d715f92"
+    },
+    {
+      "family": "Sarasa Gothic K",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_6c9e4c90cab7c156"
+    },
+    {
+      "family": "Sarasa UI J",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_d2c8eeb0864c6c11"
+    },
+    {
+      "family": "Sarasa Term TC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_f346d47548ed2025"
+    },
+    {
+      "family": "Sarasa Mono CL",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_1e11d2ef0495b192"
+    },
+    {
+      "family": "Sarasa Mono SC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_a37e6c41bbaac3ef"
+    },
+    {
+      "family": "Sarasa UI TC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_62790f48b5ca3696"
+    },
+    {
+      "family": "Sarasa Mono HC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_cb1928bfbed2017b"
+    },
+    {
+      "family": "Sarasa Mono TC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_2c9a2971350369ac"
+    },
+    {
+      "family": "Sarasa Gothic SC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_118ad757014c1787"
+    },
+    {
+      "family": "Sarasa Gothic TC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_8424c12e5943c19c"
+    },
+    {
+      "family": "Sarasa Mono J",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_1f27fa5b6caf0165"
+    },
+    {
+      "family": "Sarasa Term SC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_203850104696f43e"
+    },
+    {
+      "family": "Sarasa UI SC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_5d699a1921d90e35"
+    },
+    {
+      "family": "Sarasa Gothic J",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_d9c881ac6658e33b"
+    },
+    {
+      "family": "Sarasa Term CL",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_6b1ef90c285ac62e"
+    },
+    {
+      "family": "Sarasa Term K",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_996823e6415fa8fc"
+    },
+    {
+      "family": "Sarasa Gothic HC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_668b6c6fcf108060"
+    },
+    {
+      "family": "Sarasa Term HC",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_18f0c388a24cd2f6"
+    },
+    {
+      "family": "Sarasa UI K",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_dd6ba1c734ad00a5"
+    },
+    {
+      "family": "Sarasa Term J",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_3f9b8c63b9c14be3"
+    },
+    {
+      "family": "Sarasa UI CL",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_bd697af9b8a91d3e"
+    },
+    {
+      "family": "Sarasa Mono K",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_b2bbff38d9a6adc6"
+    },
+    {
+      "family": "Sarasa Gothic CL",
+      "reason": "official file gap: pinned commit contains only build input sources (Inter/Iosevka/Source Han Sans) under sources/; built Sarasa fonts are distributed in external release archives, not committed to the repository",
+      "versionId": "ver_87fd5b4971e89b4b"
     }
   ],
-  "generatedAt": "2026-12-11T07:09:38.836Z",
-  "recordsTotal": 107,
-  "recordsWritten": 0,
-  "skipped": 46,
-  "totalBytes": 0,
-  "versionsProcessed": 47
+  "generatedAt": "2026-12-17T14:49:47.044Z",
+  "recordsTotal": 241,
+  "recordsWritten": 6,
+  "skipped": 111,
+  "skips": [
+    {
+      "family": "LXGW WenKai Mono GB",
+      "reason": "existing file records",
+      "versionId": "ver_0017cc9358cdef83"
+    },
+    {
+      "family": "outfit",
+      "reason": "existing file records",
+      "versionId": "ver_003afc454d89144b"
+    },
+    {
+      "family": "Source Han Serif SC",
+      "reason": "existing file records",
+      "versionId": "ver_04ade6c180563712"
+    },
+    {
+      "family": "Noto Sans Mono CJK TC",
+      "reason": "existing file records",
+      "versionId": "ver_0bdeac989052f58a"
+    },
+    {
+      "family": "Open Sans",
+      "reason": "existing file records",
+      "versionId": "ver_10c761b246cb548e"
+    },
+    {
+      "family": "Source Han Sans",
+      "reason": "existing file records",
+      "versionId": "ver_125531f5bf28c1ba"
+    },
+    {
+      "family": "Source Han Serif",
+      "reason": "existing file records",
+      "versionId": "ver_17d31626114165f0"
+    },
+    {
+      "family": "Inter Display",
+      "reason": "existing file records",
+      "versionId": "ver_1dd47a3696dafd6c"
+    },
+    {
+      "family": "Inter",
+      "reason": "existing file records",
+      "versionId": "ver_20787a41ea708b34"
+    },
+    {
+      "family": "Material Symbols Rounded",
+      "reason": "existing file records",
+      "versionId": "ver_2165ea83044389bb"
+    },
+    {
+      "family": "Noto Serif CJK JP",
+      "reason": "existing file records",
+      "versionId": "ver_2450b03ba9d7af61"
+    },
+    {
+      "family": "Noto Sans SC",
+      "reason": "existing file records",
+      "versionId": "ver_263e045dea138f71"
+    },
+    {
+      "family": "kanit",
+      "reason": "existing file records",
+      "versionId": "ver_27ac9477f546a5b0"
+    },
+    {
+      "family": "nunito",
+      "reason": "existing file records",
+      "versionId": "ver_283d14fc1a183c63"
+    },
+    {
+      "family": "Noto Sans Mono CJK SC",
+      "reason": "existing file records",
+      "versionId": "ver_2c73588285bb1f30"
+    },
+    {
+      "family": "ZCOOL KuaiLe",
+      "reason": "existing file records",
+      "versionId": "ver_2d0786218ebcafab"
+    },
+    {
+      "family": "ZCOOL QingKe HuangYou",
+      "reason": "existing file records",
+      "versionId": "ver_2d6ea42657a64a07"
+    },
+    {
+      "family": "ZCOOL XiaoWei",
+      "reason": "existing file records",
+      "versionId": "ver_2f99389c097cb7ca"
+    },
+    {
+      "family": "Noto Sans TC",
+      "reason": "existing file records",
+      "versionId": "ver_3019fbb0361f8464"
+    },
+    {
+      "family": "Roboto",
+      "reason": "existing file records",
+      "versionId": "ver_30ce7c9121bd7806"
+    },
+    {
+      "family": "Source Han Serif K",
+      "reason": "existing file records",
+      "versionId": "ver_34a3279dd9d7fb6a"
+    },
+    {
+      "family": "Noto Serif CJK HK",
+      "reason": "existing file records",
+      "versionId": "ver_34e1ed25e32fc556"
+    },
+    {
+      "family": "Noto Sans KR",
+      "reason": "existing file records",
+      "versionId": "ver_3642b45242b2ea49"
+    },
+    {
+      "family": "Material Symbols Sharp",
+      "reason": "existing file records",
+      "versionId": "ver_36ed42274dc0f35a"
+    },
+    {
+      "family": "Noto Sans CJK TC",
+      "reason": "existing file records",
+      "versionId": "ver_375cbe0ebf320756"
+    },
+    {
+      "family": "Noto Sans SC",
+      "reason": "existing file records",
+      "versionId": "ver_37a1ad13760f6322"
+    },
+    {
+      "family": "Source Han Sans SC",
+      "reason": "existing file records",
+      "versionId": "ver_3858c4d537b74a41"
+    },
+    {
+      "family": "LXGW WenKai Mono Lite",
+      "reason": "existing file records",
+      "versionId": "ver_3b114c0b39fcaf4b"
+    },
+    {
+      "family": "Noto Serif KR",
+      "reason": "existing file records",
+      "versionId": "ver_3b25bc936d79228c"
+    },
+    {
+      "family": "Noto Serif CJK KR",
+      "reason": "existing file records",
+      "versionId": "ver_3c1abf28a5fd4963"
+    },
+    {
+      "family": "Noto Sans Mono CJK HK",
+      "reason": "existing file records",
+      "versionId": "ver_3ffbf15c3f29db08"
+    },
+    {
+      "family": "Ma Shan Zheng",
+      "reason": "existing file records",
+      "versionId": "ver_42fd3478b77e4f57"
+    },
+    {
+      "family": "Noto Serif CJK SC",
+      "reason": "existing file records",
+      "versionId": "ver_4bc03b74036a4d64"
+    },
+    {
+      "family": "Fira Code",
+      "reason": "existing file records",
+      "versionId": "ver_4f6502889b081bd6"
+    },
+    {
+      "family": "JetBrains Mono NL",
+      "reason": "existing file records",
+      "versionId": "ver_4fe03d0744fa520c"
+    },
+    {
+      "family": "LXGW WenKai KR",
+      "reason": "existing file records",
+      "versionId": "ver_51f1400bade52055"
+    },
+    {
+      "family": "Noto Serif HK",
+      "reason": "existing file records",
+      "versionId": "ver_544260e838ebadac"
+    },
+    {
+      "family": "Noto Sans CJK SC",
+      "reason": "existing file records",
+      "versionId": "ver_5805b931208aa400"
+    },
+    {
+      "family": "nunitosans",
+      "reason": "existing file records",
+      "versionId": "ver_58906b0c0796d25d"
+    },
+    {
+      "family": "Material Symbols Outlined",
+      "reason": "existing file records",
+      "versionId": "ver_5aad6d89bce7a207"
+    },
+    {
+      "family": "raleway",
+      "reason": "existing file records",
+      "versionId": "ver_5d43b67b6a95b50c"
+    },
+    {
+      "family": "Source Han Serif HC",
+      "reason": "existing file records",
+      "versionId": "ver_5fb20900d8af4470"
+    },
+    {
+      "family": "plusjakartasans",
+      "reason": "existing file records",
+      "versionId": "ver_606b5b618bb33b5d"
+    },
+    {
+      "family": "LXGW WenKai",
+      "reason": "existing file records",
+      "versionId": "ver_616577958428bd54"
+    },
+    {
+      "family": "Noto Sans Arabic",
+      "reason": "existing file records",
+      "versionId": "ver_6681e958baf76968"
+    },
+    {
+      "family": "Liu Jian Mao Cao",
+      "reason": "existing file records",
+      "versionId": "ver_6827d6b96689337d"
+    },
+    {
+      "family": "LXGW WenKai TC",
+      "reason": "existing file records",
+      "versionId": "ver_68c070565ac1687c"
+    },
+    {
+      "family": "rubik",
+      "reason": "existing file records",
+      "versionId": "ver_6affcf86960315d5"
+    },
+    {
+      "family": "Material Icons",
+      "reason": "existing file records",
+      "versionId": "ver_6e210309d120aea4"
+    },
+    {
+      "family": "Noto Sans JP",
+      "reason": "existing file records",
+      "versionId": "ver_71de5cbb4aaf8852"
+    },
+    {
+      "family": "Source Han Sans HC",
+      "reason": "existing file records",
+      "versionId": "ver_75135bc60b4c992e"
+    },
+    {
+      "family": "IBM Plex Math",
+      "reason": "existing file records",
+      "versionId": "ver_75f4623fac6ced42"
+    },
+    {
+      "family": "robotocondensed",
+      "reason": "existing file records",
+      "versionId": "ver_767f4c940108c5da"
+    },
+    {
+      "family": "Zen Maru Gothic",
+      "reason": "existing file records",
+      "versionId": "ver_773f88efb23e4230"
+    },
+    {
+      "family": "Noto Sans Hebrew",
+      "reason": "existing file records",
+      "versionId": "ver_79a493d28b6fcef6"
+    },
+    {
+      "family": "notosans",
+      "reason": "existing file records",
+      "versionId": "ver_7a31b8c140c6a504"
+    },
+    {
+      "family": "poppins",
+      "reason": "existing file records",
+      "versionId": "ver_7addeadab72d7d5a"
+    },
+    {
+      "family": "Source Han Sans K",
+      "reason": "existing file records",
+      "versionId": "ver_7c45b93accdc309b"
+    },
+    {
+      "family": "Noto Sans CJK HK",
+      "reason": "existing file records",
+      "versionId": "ver_7c89651bc126922b"
+    },
+    {
+      "family": "oswald",
+      "reason": "existing file records",
+      "versionId": "ver_7f196c95961273a8"
+    },
+    {
+      "family": "merriweather",
+      "reason": "existing file records",
+      "versionId": "ver_8292da6e4d14b8b9"
+    },
+    {
+      "family": "Paper Mono",
+      "reason": "existing file records",
+      "versionId": "ver_83ca28e0a9870541"
+    },
+    {
+      "family": "Source Han Sans TC",
+      "reason": "existing file records",
+      "versionId": "ver_876049dad28fdac7"
+    },
+    {
+      "family": "LXGW WenKai GB",
+      "reason": "existing file records",
+      "versionId": "ver_89f77c658c3406b4"
+    },
+    {
+      "family": "Maple Mono",
+      "reason": "existing file records",
+      "versionId": "ver_8a1b6ace26f0f877"
+    },
+    {
+      "family": "Source Han Sans",
+      "reason": "existing file records",
+      "versionId": "ver_8ea659a1d0bfd670"
+    },
+    {
+      "family": "JetBrains Mono",
+      "reason": "existing file records",
+      "versionId": "ver_9373eb4477105fec"
+    },
+    {
+      "family": "Noto Sans HK",
+      "reason": "existing file records",
+      "versionId": "ver_96631499fdd5a6ff"
+    },
+    {
+      "family": "Montserrat",
+      "reason": "existing file records",
+      "versionId": "ver_970d810a49c0acf6"
+    },
+    {
+      "family": "Lato",
+      "reason": "existing file records",
+      "versionId": "ver_9723f02e3a504856"
+    },
+    {
+      "family": "Noto Sans SC",
+      "reason": "existing file records",
+      "versionId": "ver_98df1727d9ebd6f7"
+    },
+    {
+      "family": "Noto Sans Thai",
+      "reason": "existing file records",
+      "versionId": "ver_990cbf06a4fa7390"
+    },
+    {
+      "family": "Source Han Serif TC",
+      "reason": "existing file records",
+      "versionId": "ver_99d1c47a6d321b4b"
+    },
+    {
+      "family": "Noto Sans Mono CJK KR",
+      "reason": "existing file records",
+      "versionId": "ver_9b20592c14ac6ce5"
+    },
+    {
+      "family": "Inter",
+      "reason": "existing file records",
+      "versionId": "ver_9c3cfa73ea934d75"
+    },
+    {
+      "family": "Zhi Mang Xing",
+      "reason": "existing file records",
+      "versionId": "ver_9e390aab1dc2da6e"
+    },
+    {
+      "family": "Playfair Display",
+      "reason": "existing file records",
+      "versionId": "ver_a3f945c3393a706b"
+    },
+    {
+      "family": "Noto Serif TC",
+      "reason": "existing file records",
+      "versionId": "ver_b4873634e8f8a88c"
+    },
+    {
+      "family": "LXGW Marker Gothic",
+      "reason": "existing file records",
+      "versionId": "ver_b5261f57f499a00e"
+    },
+    {
+      "family": "Font Awesome 7 Free",
+      "reason": "existing file records",
+      "versionId": "ver_b540f250195b5ddf"
+    },
+    {
+      "family": "Noto Sans TC",
+      "reason": "existing file records",
+      "versionId": "ver_b62c46a2ed822691"
+    },
+    {
+      "family": "Source Code Pro",
+      "reason": "existing file records",
+      "versionId": "ver_baf368ee6172b0a5"
+    },
+    {
+      "family": "mallanna",
+      "reason": "existing file records",
+      "versionId": "ver_bb3971ce603566a2"
+    },
+    {
+      "family": "arimo",
+      "reason": "existing file records",
+      "versionId": "ver_c247be7861ab8948"
+    },
+    {
+      "family": "Noto Serif CJK TC",
+      "reason": "existing file records",
+      "versionId": "ver_c35cc3683e09249f"
+    },
+    {
+      "family": "Sawarabi Gothic",
+      "reason": "existing file records",
+      "versionId": "ver_c47bedd0042c4c5d"
+    },
+    {
+      "family": "lora",
+      "reason": "existing file records",
+      "versionId": "ver_c603dbc8d42d9433"
+    },
+    {
+      "family": "dmsans",
+      "reason": "existing file records",
+      "versionId": "ver_c9215822c6e44239"
+    },
+    {
+      "family": "robotomono",
+      "reason": "existing file records",
+      "versionId": "ver_c9b55abf3c1ba113"
+    },
+    {
+      "family": "Noto Sans CJK JP",
+      "reason": "existing file records",
+      "versionId": "ver_ca534b3c1e134f6d"
+    },
+    {
+      "family": "Zen Old Mincho",
+      "reason": "existing file records",
+      "versionId": "ver_ccf3e7c336366e62"
+    },
+    {
+      "family": "LXGW WenKai Mono",
+      "reason": "existing file records",
+      "versionId": "ver_ceccd1c56a153780"
+    },
+    {
+      "family": "figtree",
+      "reason": "existing file records",
+      "versionId": "ver_d0a78f6cf991a500"
+    },
+    {
+      "family": "JuliaMono",
+      "reason": "existing file records",
+      "versionId": "ver_d1768676878ea885"
+    },
+    {
+      "family": "Noto Sans CJK KR",
+      "reason": "existing file records",
+      "versionId": "ver_d1f4ab28bfb5c538"
+    },
+    {
+      "family": "LXGW WenKai Mono TC",
+      "reason": "existing file records",
+      "versionId": "ver_d4a2543dff34b043"
+    },
+    {
+      "family": "worksans",
+      "reason": "existing file records",
+      "versionId": "ver_d532dd6a3d3ac6a3"
+    },
+    {
+      "family": "Noto Serif JP",
+      "reason": "existing file records",
+      "versionId": "ver_d6a2e32e409e76fc"
+    },
+    {
+      "family": "Long Cang",
+      "reason": "existing file records",
+      "versionId": "ver_da3b0c22dba57f93"
+    },
+    {
+      "family": "manrope",
+      "reason": "existing file records",
+      "versionId": "ver_dae6032537a93eeb"
+    },
+    {
+      "family": "Font Awesome 7 Brands",
+      "reason": "existing file records",
+      "versionId": "ver_e20d94cfbd3ee7a3"
+    },
+    {
+      "family": "Noto Serif SC",
+      "reason": "existing file records",
+      "versionId": "ver_e764b60b702cc7f2"
+    },
+    {
+      "family": "BIZ UDGothic",
+      "reason": "existing file records",
+      "versionId": "ver_e9866b868d8b7f40"
+    },
+    {
+      "family": "Noto Sans Mono CJK JP",
+      "reason": "existing file records",
+      "versionId": "ver_ed0689f79d44ef9c"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "reason": "existing file records",
+      "versionId": "ver_ee0d9be693f64fd4"
+    },
+    {
+      "family": "Ubuntu",
+      "reason": "existing file records",
+      "versionId": "ver_ee3565ed281a95bb"
+    },
+    {
+      "family": "Hack",
+      "reason": "existing file records",
+      "versionId": "ver_f0a279e81fe90e87"
+    },
+    {
+      "family": "bootstrap-icons",
+      "reason": "existing file records",
+      "versionId": "ver_f3c5cc67df908e8b"
+    },
+    {
+      "family": "LXGW WenKai Mono KR",
+      "reason": "existing file records",
+      "versionId": "ver_f8321ec79b59617b"
+    },
+    {
+      "family": "LXGW WenKai Lite",
+      "reason": "existing file records",
+      "versionId": "ver_fc33cb900742171a"
+    },
+    {
+      "family": "Shippori Mincho",
+      "reason": "existing file records",
+      "versionId": "ver_fe430a79d0107c21"
+    }
+  ],
+  "totalBytes": 1311880,
+  "versionsProcessed": 112
 }

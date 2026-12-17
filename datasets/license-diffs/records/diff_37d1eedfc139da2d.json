@@ -1,0 +1,478 @@
+{
+  "affectedDimensions": [
+    "template",
+    "modification",
+    "redistribution",
+    "standalone_resale"
+  ],
+  "after": {
+    "byteLength": 4400,
+    "contentHash": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "evidenceId": null,
+    "label": "Montserrat (current)",
+    "normalizedHash": "8c5246b5f9482aaae645b8cdea78eeb91c90339aaba6981048f2c281a52c5a41",
+    "retrievedAt": "2026-12-17T14:51:15.999Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt",
+    "version": null
+  },
+  "before": {
+    "byteLength": 4415,
+    "contentHash": "c54957d55e7c9e66c28e474cd39de75dc044e8f69056788cae44eb78841ceef1",
+    "evidenceId": null,
+    "label": "Montserrat (licenseHistory)",
+    "normalizedHash": "a373694ce111c4e551996e3fada5b8012a493572cc7ded7544e75d63d327df66",
+    "retrievedAt": "2026-12-17T14:51:15.979Z",
+    "source": "source",
+    "url": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt",
+    "version": null
+  },
+  "changeTypes": [
+    "copyright_notice_changed",
+    "attribution_changed",
+    "modification_changed",
+    "other_text_change"
+  ],
+  "changes": [
+    {
+      "affectedDimensions": [
+        "modification"
+      ],
+      "afterParagraphIndex": null,
+      "afterSentenceIndex": null,
+      "afterText": null,
+      "beforeParagraphIndex": 0,
+      "beforeSentenceIndex": 0,
+      "beforeText": "Copyright (c) 2011-2012, Julieta Ulanovsky (julieta.ulanovsky@gmail.com), with Reserved Font Names 'Montserrat'",
+      "changeTypes": [
+        "attribution_changed",
+        "modification_changed"
+      ],
+      "id": "chg_0f100338a5b42d22",
+      "kind": "removed",
+      "paragraphId": "para_7d10a223a828",
+      "signals": [
+        "reserved font name"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [
+        "template",
+        "modification",
+        "redistribution",
+        "standalone_resale"
+      ],
+      "afterParagraphIndex": 0,
+      "afterSentenceIndex": 0,
+      "afterText": "Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)",
+      "beforeParagraphIndex": null,
+      "beforeSentenceIndex": null,
+      "beforeText": null,
+      "changeTypes": [
+        "copyright_notice_changed",
+        "attribution_changed"
+      ],
+      "id": "chg_ae9eea397974b7cf",
+      "kind": "added",
+      "paragraphId": "para_6e42a81b22a6",
+      "signals": [
+        "copyright",
+        "notice/attribution"
+      ],
+      "similarity": 0
+    },
+    {
+      "affectedDimensions": [],
+      "afterParagraphIndex": 1,
+      "afterSentenceIndex": 1,
+      "afterText": "This license is copied below, and is also available with a FAQ at: https://openfontlicense.org",
+      "beforeParagraphIndex": 1,
+      "beforeSentenceIndex": 1,
+      "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "changeTypes": [
+        "other_text_change"
+      ],
+      "id": "chg_ca0fddd7eb9ecf7c",
+      "kind": "modified",
+      "paragraphId": "para_67e622e2f3c7",
+      "signals": [],
+      "similarity": 0.8125
+    }
+  ],
+  "conflictRefs": [
+    {
+      "familyId": "fam_2438d67cd4e99454",
+      "familyName": "Montserrat",
+      "note": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
+      "sourceId": "gf-montserrat",
+      "type": "license_revision",
+      "versionId": "ver_970d810a49c0acf6"
+    }
+  ],
+  "display": {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "modification_changed",
+      "other_text_change"
+    ],
+    "clauseCount": 3,
+    "clauses": [
+      {
+        "affectedDimensions": [
+          "modification"
+        ],
+        "afterText": null,
+        "beforeText": "Copyright (c) 2011-2012, Julieta Ulanovsky (julieta.ulanovsky@gmail.com), with Reserved Font Names 'Montserrat'",
+        "changeTypes": [
+          "attribution_changed",
+          "modification_changed"
+        ],
+        "id": "chg_0f100338a5b42d22",
+        "kind": "removed"
+      },
+      {
+        "affectedDimensions": [
+          "template",
+          "modification",
+          "redistribution",
+          "standalone_resale"
+        ],
+        "afterText": "Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)",
+        "beforeText": null,
+        "changeTypes": [
+          "copyright_notice_changed",
+          "attribution_changed"
+        ],
+        "id": "chg_ae9eea397974b7cf",
+        "kind": "added"
+      },
+      {
+        "affectedDimensions": [],
+        "afterText": "This license is copied below, and is also available with a FAQ at: https://openfontlicense.org",
+        "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+        "changeTypes": [
+          "other_text_change"
+        ],
+        "id": "chg_ca0fddd7eb9ecf7c",
+        "kind": "modified"
+      }
+    ],
+    "mode": "text_change_and_dimensions_only"
+  },
+  "formattingOnly": false,
+  "id": "diff_37d1eedfc139da2d",
+  "identical": false,
+  "paragraphs": [
+    {
+      "afterIndex": null,
+      "afterText": null,
+      "beforeIndex": 0,
+      "beforeText": "Copyright (c) 2011-2012, Julieta Ulanovsky (julieta.ulanovsky@gmail.com), with Reserved Font Names 'Montserrat'",
+      "id": "para_7d10a223a828",
+      "kind": "removed",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 1,
+      "sentences": [
+        {
+          "afterIndex": null,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": "Copyright (c) 2011-2012, Julieta Ulanovsky (julieta.ulanovsky@gmail.com), with Reserved Font Names 'Montserrat'",
+          "kind": "removed",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 0,
+      "afterText": "Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)",
+      "beforeIndex": null,
+      "beforeText": null,
+      "id": "para_6e42a81b22a6",
+      "kind": "added",
+      "sentenceCountAfter": 1,
+      "sentenceCountBefore": 0,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": "Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)",
+          "beforeIndex": null,
+          "beforeText": null,
+          "kind": "added",
+          "similarity": 0
+        }
+      ],
+      "similarity": 0
+    },
+    {
+      "afterIndex": 1,
+      "afterText": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: https://openfontlicense.org",
+      "beforeIndex": 1,
+      "beforeText": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "id": "para_67e622e2f3c7",
+      "kind": "modified",
+      "sentenceCountAfter": 2,
+      "sentenceCountBefore": 2,
+      "sentences": [
+        {
+          "afterIndex": 0,
+          "afterText": null,
+          "beforeIndex": 0,
+          "beforeText": null,
+          "kind": "unchanged",
+          "similarity": 1
+        },
+        {
+          "afterIndex": 1,
+          "afterText": "This license is copied below, and is also available with a FAQ at: https://openfontlicense.org",
+          "beforeIndex": 1,
+          "beforeText": "This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+          "kind": "modified",
+          "similarity": 0.8125
+        }
+      ],
+      "similarity": 0.898
+    },
+    {
+      "afterIndex": 2,
+      "afterText": null,
+      "beforeIndex": 2,
+      "beforeText": null,
+      "id": "para_b052e1ead692",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 3,
+      "afterText": null,
+      "beforeIndex": 3,
+      "beforeText": null,
+      "id": "para_19cb21aeda9a",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 4,
+      "afterText": null,
+      "beforeIndex": 4,
+      "beforeText": null,
+      "id": "para_dc99741d1d37",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 5,
+      "afterText": null,
+      "beforeIndex": 5,
+      "beforeText": null,
+      "id": "para_fbb884432d58",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 6,
+      "afterText": null,
+      "beforeIndex": 6,
+      "beforeText": null,
+      "id": "para_d10c65f2df81",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 7,
+      "afterText": null,
+      "beforeIndex": 7,
+      "beforeText": null,
+      "id": "para_2c585a227adb",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 8,
+      "afterText": null,
+      "beforeIndex": 8,
+      "beforeText": null,
+      "id": "para_f07bd48e4a33",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 9,
+      "afterText": null,
+      "beforeIndex": 9,
+      "beforeText": null,
+      "id": "para_058c2299e766",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 10,
+      "afterText": null,
+      "beforeIndex": 10,
+      "beforeText": null,
+      "id": "para_e02a7f654472",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 11,
+      "afterText": null,
+      "beforeIndex": 11,
+      "beforeText": null,
+      "id": "para_be076caddc50",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 12,
+      "afterText": null,
+      "beforeIndex": 12,
+      "beforeText": null,
+      "id": "para_bbc14cbb11c6",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 13,
+      "afterText": null,
+      "beforeIndex": 13,
+      "beforeText": null,
+      "id": "para_b65a022fd64c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 14,
+      "afterText": null,
+      "beforeIndex": 14,
+      "beforeText": null,
+      "id": "para_489b9107fc16",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 15,
+      "afterText": null,
+      "beforeIndex": 15,
+      "beforeText": null,
+      "id": "para_5624b374850c",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 16,
+      "afterText": null,
+      "beforeIndex": 16,
+      "beforeText": null,
+      "id": "para_da0c3d203ea0",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    },
+    {
+      "afterIndex": 17,
+      "afterText": null,
+      "beforeIndex": 17,
+      "beforeText": null,
+      "id": "para_682fb2144f83",
+      "kind": "unchanged",
+      "sentenceCountAfter": 0,
+      "sentenceCountBefore": 0,
+      "sentences": [],
+      "similarity": 1
+    }
+  ],
+  "review": {
+    "queueItemId": "ldq_2f063628ca41fa98",
+    "reasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "required": true
+  },
+  "schemaVersion": "1.0",
+  "source": {
+    "familyId": "fam_2438d67cd4e99454",
+    "familyName": "Montserrat",
+    "id": "gf-montserrat",
+    "name": "Montserrat",
+    "versionId": "ver_970d810a49c0acf6"
+  },
+  "summary": {
+    "changedClauses": 3,
+    "paragraphsAdded": 1,
+    "paragraphsAfter": 18,
+    "paragraphsBefore": 18,
+    "paragraphsModified": 1,
+    "paragraphsRemoved": 1,
+    "paragraphsUnchanged": 16,
+    "sentencesAdded": 1,
+    "sentencesAfter": 27,
+    "sentencesBefore": 27,
+    "sentencesModified": 1,
+    "sentencesRemoved": 1,
+    "sentencesUnchanged": 25,
+    "substantiveChanges": true,
+    "textSimilarity": 0.9713,
+    "unchangedRatio": 0.9358
+  },
+  "tool": "fontledger-license-diff",
+  "wordingGate": {
+    "externalExplanatoryCopy": null,
+    "mode": "text_change_and_dimensions_only",
+    "status": "pending_legal_review"
+  }
+}

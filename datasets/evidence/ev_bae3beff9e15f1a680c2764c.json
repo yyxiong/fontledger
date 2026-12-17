@@ -1,0 +1,22 @@
+{
+  "contentHash": "bae3beff9e15f1a680c2764c4bbdb25b995b9bf539aeaf8467482a495c75ad0c",
+  "finalUrl": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_d1768676878ea885"
+  ],
+  "id": "ev_bae3beff9e15f1a680c2764c",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:26.428Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-julia-mono",
+  "sourceRevision": "5c85612615eb521dde5976b032ac259dd976387c",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/cormullion/JuliaMono/5c85612615eb521dde5976b032ac259dd976387c/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

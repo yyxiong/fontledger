@@ -1,0 +1,25 @@
+{
+  "contentHash": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+  "finalUrl": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/49e1358e4017577429c9f8c39a3e6e879093264e/LICENSE",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_26489172ecbfd163",
+    "ver_4c84359d3853209c",
+    "ver_70a5a8ba2506b76c",
+    "ver_f1423852500c5367"
+  ],
+  "id": "ev_93fed46019c38bbe566b479d",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:46.734Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-liberation-fonts",
+  "sourceRevision": "49e1358e4017577429c9f8c39a3e6e879093264e",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/liberationfonts/liberation-fonts/49e1358e4017577429c9f8c39a3e6e879093264e/LICENSE",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

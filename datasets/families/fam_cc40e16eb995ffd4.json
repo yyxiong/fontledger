@@ -1,0 +1,19 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:58:46.909Z",
+  "foundry": "Adobe / Google",
+  "id": "fam_cc40e16eb995ffd4",
+  "name": "Noto Sans Mono CJK JP",
+  "normalizedName": "noto sans mono cjk jp",
+  "officialUrl": "https://github.com/notofonts/noto-cjk",
+  "repositoryUrl": "https://github.com/notofonts/noto-cjk",
+  "rights": "own-cc0",
+  "tags": [
+    "cjk",
+    "monospace",
+    "multilingual",
+    "ofl"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

@@ -1,0 +1,151 @@
+{
+  "fileSize": 361072,
+  "filename": "WorkSans[wght].ttf",
+  "fontVersionId": "ver_d532dd6a3d3ac6a3",
+  "format": "ttf",
+  "id": "file_daf5a6362db7bcf2",
+  "sha256": "f50f61f2ba738e239442d40bf1069adb195c224b6a5a73a581fc2f3ed62a9f63",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/WorkSans%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 930,
+    "axes": [
+      {
+        "default": 400,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 660,
+    "descender": -243,
+    "error": null,
+    "features": [
+      "aalt",
+      "c2sc",
+      "calt",
+      "case",
+      "ccmp",
+      "cpsp",
+      "cswh",
+      "dlig",
+      "dnom",
+      "frac",
+      "hist",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "nalt",
+      "numr",
+      "onum",
+      "ordn",
+      "ornm",
+      "pnum",
+      "rvrn",
+      "salt",
+      "sinf",
+      "smcp",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "ss06",
+      "subs",
+      "sups",
+      "swsh",
+      "titl",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1349,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 500
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "fileSize": 336756,
+  "filename": "WorkSans-Italic[wght].ttf",
+  "fontVersionId": "ver_d532dd6a3d3ac6a3",
+  "format": "ttf",
+  "id": "file_0d8a35b9fab26310",
+  "sha256": "0a9f935ea490d3477fc97e40248f356c29bce11a1973939056c4316b122341ec",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/worksans/WorkSans-Italic%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 930,
+    "axes": [
+      {
+        "default": 400,
+        "max": 900,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 660,
+    "descender": -243,
+    "error": null,
+    "features": [
+      "aalt",
+      "c2sc",
+      "calt",
+      "case",
+      "ccmp",
+      "cpsp",
+      "dlig",
+      "dnom",
+      "frac",
+      "hist",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "nalt",
+      "numr",
+      "onum",
+      "ordn",
+      "ornm",
+      "pnum",
+      "rvrn",
+      "salt",
+      "sinf",
+      "smcp",
+      "ss02",
+      "ss03",
+      "ss04",
+      "ss05",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1229,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 500
+  }
+}

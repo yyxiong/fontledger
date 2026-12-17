@@ -1,0 +1,54 @@
+{
+  "admissions": [
+    {
+      "aliases": [],
+      "candidateId": "cand_2bcd55b22b02a240",
+      "expectedLicense": "Apache-2.0",
+      "foundry": "Google",
+      "officialUrl": "https://github.com/google/material-design-icons",
+      "tags": [
+        "apache-license",
+        "font-license-apache-2.0",
+        "icon-font",
+        "icon-license-apache-2.0",
+        "icon-symbol",
+        "symbol"
+      ],
+      "version": "2.978"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_5d921eb7dd61ae4b",
+      "expectedLicense": "Apache-2.0",
+      "foundry": "Google",
+      "officialUrl": "https://github.com/google/material-design-icons",
+      "tags": [
+        "apache-license",
+        "font-license-apache-2.0",
+        "icon-font",
+        "icon-license-apache-2.0",
+        "icon-symbol",
+        "symbol"
+      ],
+      "version": "2.978"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e6696daaa7e6122b",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Fonticons, Inc.",
+      "officialUrl": "https://fontawesome.com/",
+      "tags": [
+        "dual-license",
+        "font-license-ofl-1.1",
+        "icon-font",
+        "icon-license-cc-by-4.0",
+        "icon-symbol",
+        "ofl",
+        "symbol"
+      ],
+      "version": "7.3.1"
+    }
+  ],
+  "schemaVersion": 1
+}

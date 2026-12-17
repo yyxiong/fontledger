@@ -1,0 +1,118 @@
+{
+  "fileSize": 62632,
+  "filename": "Figtree-Italic[wght].ttf",
+  "fontVersionId": "ver_d0a78f6cf991a500",
+  "format": "ttf",
+  "id": "file_28451c9e1290135d",
+  "sha256": "94dec1f18b9275d69e8b4a91b6514bdc18199048347e1c36e1285b11b0b87653",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/figtree/Figtree-Italic%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 950,
+    "axes": [
+      {
+        "default": 300,
+        "max": 900,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 700,
+    "descender": -250,
+    "error": null,
+    "features": [
+      "aalt",
+      "case",
+      "ccmp",
+      "dnom",
+      "frac",
+      "kern",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "ordn",
+      "pnum",
+      "rvrn",
+      "sinf",
+      "ss01",
+      "ss02",
+      "subs",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 459,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 500
+  }
+}

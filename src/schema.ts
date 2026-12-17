@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { isPublicHttpsUrl } from './public-url.js';
 
 export const VerificationStatus = z.enum([
   'official_verified',
@@ -69,6 +70,13 @@ export const SourceType = z.enum([
   'other',
 ]);
 
+export const HttpsUrl = z
+  .string()
+  .min(1)
+  .refine((value) => isPublicHttpsUrl(value), 'must be a public credential-free HTTPS URL');
+
+export const CommitSha = z.string().regex(/^[0-9a-f]{40}$/i, 'must be a 40-character commit SHA');
+
 // 字体自身版本（nameID 5 / fontRevision）或 null；不得存放 commit hash。
 const FontVersionString = z
   .string()
@@ -90,7 +98,7 @@ export const SourceRecord = z.object({
   id: z.string().min(1),
   name: z.string().min(1),
   foundry: z.string().optional(),
-  type: z.string().min(1),
+  type: SourceType,
   repositoryUrl: z.string().optional(),
   repoPath: z.string().optional(),
   pinnedCommit: z.string().nullable().optional(),
@@ -133,6 +141,22 @@ export const CandidateRecord = z.object({
   licenseHistory: z.array(z.string().min(1)).optional(),
   // 从 source 继承的冲突类型与说明。
   conflict: ConflictMeta.optional(),
+  // 人工准入时写入的家族别名；normalize 会并入 Family.aliases。
+  aliases: z.array(z.string().min(1)).optional(),
+  // 发现适配器解析出的官方字体文件下载清单（GPT release 资产 / 受审 manifest）。
+  files: z
+    .array(
+      z.object({
+        url: HttpsUrl,
+        filename: z.string().min(1).optional(),
+        path: z.string().min(1).optional(),
+      }),
+    )
+    .optional(),
+  // 受审确认的官方文件缺口原因（pinned commit 无直接字体二进制时记录，阻止无意义网络回退）。
+  fileGapReason: z.string().min(1).optional(),
+  // 可选官方校验和文件（如 SHA256SUMS）。
+  checksumUrls: z.array(HttpsUrl).optional(),
   discoveredAt: z.string().min(1),
 });
 
@@ -520,6 +544,13 @@ export const FileImportReportRecord = z.object({
   recordsTotal: z.number().int().nonnegative(),
   totalBytes: z.number().int().nonnegative(),
   failures: z.array(FileImportFailureRecord),
+  skips: z.array(FileImportFailureRecord).default([]),
+  catalogPilot: z
+    .object({
+      familyNames: z.array(z.string().min(1)),
+      candidateIds: z.array(z.string().min(1)),
+    })
+    .optional(),
 });
 
 export const PromotionReportRecord = z.object({
@@ -533,6 +564,411 @@ export const PromotionReportRecord = z.object({
   unmatched: z.array(z.string()),
 });
 
+export const TriageSignal = z.enum([
+  'already_deep',
+  'not_in_gf_metadata',
+  'duplicate_name',
+  'stale_pin',
+]);
+
+export const TriageCandidateRecord = z.object({
+  candidateId: z.string().min(1),
+  name: z.string().min(1),
+  sourceId: z.string().min(1),
+  metadataKey: z.string(),
+  repositoryCommit: z.string().nullable(),
+  licenseUrl: z.string().min(1),
+  inGfMetadata: z.boolean().nullable(),
+  signals: z.array(TriageSignal),
+});
+
+export const TriageSummaryRecord = z.object({
+  queued: z.number().int().nonnegative(),
+  alreadyDeep: z.number().int().nonnegative(),
+  notInGfMetadata: z.number().int().nonnegative(),
+  duplicateName: z.number().int().nonnegative(),
+  stalePin: z.number().int().nonnegative(),
+  matchedGfMetadata: z.number().int().nonnegative(),
+  unclassified: z.number().int().nonnegative(),
+  metadataIndexAvailable: z.boolean(),
+});
+
+export const TriageReportRecord = z.object({
+  schemaVersion: z.literal(1),
+  summary: TriageSummaryRecord,
+  candidates: z.array(TriageCandidateRecord),
+});
+
+export const TriageDecisionReason = z.enum([
+  'already_deep',
+  'not_in_gf_metadata',
+  'duplicate_name',
+  'stale_pin',
+  'other',
+]);
+
+export const TriageDecisionRecord = z.object({
+  candidateId: z.string().min(1),
+  action: z.literal('dismiss'),
+  reason: TriageDecisionReason,
+  note: z.string().min(1).optional(),
+});
+
+export const TriageDecisionsRecord = z
+  .object({
+    schemaVersion: z.literal(1),
+    decisions: z.array(TriageDecisionRecord).min(1),
+  })
+  .refine(
+    (value) => new Set(value.decisions.map((item) => item.candidateId)).size === value.decisions.length,
+    { message: 'duplicate candidateId in decisions', path: ['decisions'] },
+  );
+
+const CoverageCountMap = z.record(z.string(), z.number().int().nonnegative());
+
+export const CoverageReportRecord = z.object({
+  schemaVersion: z.literal(1),
+  families: z.object({
+    total: z.number().int().nonnegative(),
+    byTier: CoverageCountMap,
+    byLicense: CoverageCountMap,
+    byTag: CoverageCountMap,
+  }),
+  versions: z.object({
+    total: z.number().int().nonnegative(),
+    byTier: CoverageCountMap,
+    byLicense: CoverageCountMap,
+    withFiles: z.number().int().nonnegative(),
+  }),
+  files: z.object({
+    total: z.number().int().nonnegative(),
+    uniqueSha256: z.number().int().nonnegative(),
+    missingSha256: z.number().int().nonnegative(),
+    familiesWithFiles: z.number().int().nonnegative(),
+    byFormat: CoverageCountMap,
+  }),
+  licenses: z.object({
+    total: z.number().int().nonnegative(),
+    byCategory: CoverageCountMap,
+    byRedistributionPolicy: CoverageCountMap,
+  }),
+  sources: z.object({
+    total: z.number().int().nonnegative(),
+    byType: CoverageCountMap,
+    byRepository: CoverageCountMap,
+  }),
+  candidates: z.object({
+    total: z.number().int().nonnegative(),
+    byStatus: CoverageCountMap,
+    byTier: CoverageCountMap,
+  }),
+  evidence: z.object({
+    total: z.number().int().nonnegative(),
+    uniqueContentHash: z.number().int().nonnegative(),
+    bySourceType: CoverageCountMap,
+    byVerificationStatus: CoverageCountMap,
+  }),
+  rules: z.object({
+    total: z.number().int().nonnegative(),
+    byStatus: CoverageCountMap,
+  }),
+});
+
+export const CoverageRequestStatus = z.enum(['queued', 'already_covered']);
+
+export const CoverageRequestEntryRecord = z.object({
+  id: z.string().regex(/^creq_[a-f0-9]{16}$/),
+  familyName: z.string().min(1),
+  normalizedName: z.string().min(1),
+  officialUrl: HttpsUrl,
+  licenseUrl: HttpsUrl.nullable(),
+  status: CoverageRequestStatus,
+  knownFamilyId: z.string().min(1).nullable(),
+  requestCount: z.number().int().positive(),
+  issueNumbers: z.array(z.number().int().positive()).min(1),
+  firstRequestedAt: z.string().min(1),
+  lastRequestedAt: z.string().min(1),
+});
+
+export const CoverageRequestsRecord = z
+  .object({
+    schemaVersion: z.literal(1),
+    generatedAt: z.string().min(1),
+    entries: z.array(CoverageRequestEntryRecord),
+  })
+  .superRefine((value, ctx) => {
+    const names = new Set<string>();
+    const issues = new Set<number>();
+    let previous: { requestCount: number; normalizedName: string } | null = null;
+    value.entries.forEach((entry, index) => {
+      if (names.has(entry.normalizedName)) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['entries', index, 'normalizedName'],
+          message: `duplicate coverage request for ${entry.normalizedName}`,
+        });
+      }
+      names.add(entry.normalizedName);
+      if (entry.requestCount !== entry.issueNumbers.length) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['entries', index, 'requestCount'],
+          message: 'requestCount must equal issueNumbers length',
+        });
+      }
+      for (let i = 0; i < entry.issueNumbers.length; i += 1) {
+        const issueNumber = entry.issueNumbers[i];
+        if (issues.has(issueNumber)) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['entries', index, 'issueNumbers', i],
+            message: `duplicate issue number ${issueNumber}`,
+          });
+        }
+        issues.add(issueNumber);
+        if (i > 0 && issueNumber <= entry.issueNumbers[i - 1]) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['entries', index, 'issueNumbers', i],
+            message: 'issueNumbers must be strictly ascending',
+          });
+        }
+      }
+      if (entry.status === 'already_covered' && !entry.knownFamilyId) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['entries', index, 'knownFamilyId'],
+          message: 'already_covered requires knownFamilyId',
+        });
+      }
+      if (entry.status === 'queued' && entry.knownFamilyId !== null) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['entries', index, 'knownFamilyId'],
+          message: 'queued requires knownFamilyId to be null',
+        });
+      }
+      if (
+        previous &&
+        (entry.requestCount > previous.requestCount ||
+          (entry.requestCount === previous.requestCount &&
+            entry.normalizedName < previous.normalizedName))
+      ) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['entries', index],
+          message: 'entries must be sorted by requestCount desc then normalizedName asc',
+        });
+      }
+      previous = { requestCount: entry.requestCount, normalizedName: entry.normalizedName };
+    });
+  });
+
+const RegexPattern = z
+  .string()
+  .min(1)
+  .refine((value) => {
+    try {
+      new RegExp(value);
+      return true;
+    } catch {
+      return false;
+    }
+  }, 'must be a valid regular expression');
+
+function isGitHubRepoUrl(value: string): boolean {
+  if (!isPublicHttpsUrl(value)) return false;
+  const url = new URL(value);
+  if (url.hostname.toLowerCase() !== 'github.com') return false;
+  const segments = url.pathname.split('/').filter(Boolean);
+  return segments.length === 2;
+}
+
+const GitHubRepoUrl = HttpsUrl.refine(isGitHubRepoUrl, 'must be a GitHub repository URL');
+
+export const DiscoveryNameRuleRecord = z.object({
+  // github-tree：路径段索引；regex 优先于 segment。
+  segment: z.number().int().nonnegative().optional(),
+  regex: RegexPattern.optional(),
+  stripPrefix: z.string().min(1).optional(),
+  stripSuffix: z.string().min(1).optional(),
+});
+
+export const DiscoveryFileRulesRecord = z.object({
+  include: z.array(RegexPattern).default([]),
+  exclude: z.array(RegexPattern).default([]),
+});
+
+const DiscoveryRecipeBase = {
+  id: z.string().min(1).regex(/^[a-z0-9][a-z0-9._-]*$/, 'must be a slug-like id'),
+  name: z.string().min(1),
+  sourceType: SourceType.optional(),
+  expectedLicense: z.string().min(1).optional(),
+  officialUrl: HttpsUrl.optional(),
+  include: z.array(RegexPattern).default([]),
+  exclude: z.array(RegexPattern).default([]),
+  licenseFiles: z.array(z.string().min(1)).default(['OFL.txt']),
+  nameRule: DiscoveryNameRuleRecord.default({}),
+  fileRules: DiscoveryFileRulesRecord.default({ include: [], exclude: [] }),
+  checksumFiles: z.array(z.string().min(1)).default([]),
+  tags: z.array(z.string().min(1)).default([]),
+  version: z.string().nullable().optional(),
+};
+
+export const GithubTreeRecipeRecord = z.object({
+  ...DiscoveryRecipeBase,
+  adapter: z.literal('github-tree'),
+  repositoryUrl: GitHubRepoUrl,
+  pinnedCommit: CommitSha,
+  // 可选：监控 pin 漂移时只检查该目录/文件的提交。
+  repoPath: z.string().min(1).optional(),
+});
+
+export const GithubReleaseRecipeRecord = z.object({
+  ...DiscoveryRecipeBase,
+  adapter: z.literal('github-release'),
+  repositoryUrl: GitHubRepoUrl,
+  pinnedTag: z.string().min(1),
+  pinnedCommit: CommitSha.optional(),
+  familyName: z.string().min(1).optional(),
+  // 可直接指定官方发布资产 URL，否则按 licenseFiles 匹配 release 资产名。
+  licenseUrl: HttpsUrl.optional(),
+});
+
+export const DiscoveryManifestEntryRecord = z.object({
+  name: z.string().min(1),
+  licenseUrl: HttpsUrl,
+  officialUrl: HttpsUrl.optional(),
+  repositoryUrl: HttpsUrl.optional(),
+  repositoryCommit: CommitSha.nullable().optional(),
+  version: z.string().nullable().optional(),
+  expectedLicense: z.string().min(1).optional(),
+  tags: z.array(z.string().min(1)).default([]),
+  files: z
+    .array(
+      z.object({
+        url: HttpsUrl,
+        filename: z.string().min(1).optional(),
+        path: z.string().min(1).optional(),
+      }),
+    )
+    .default([]),
+  checksumUrls: z.array(HttpsUrl).default([]),
+  // 受审确认的官方文件缺口原因（pinned commit 无直接字体二进制时记录）。
+  fileGapReason: z.string().min(1).optional(),
+});
+
+export const DiscoveryManifestRecipeRecord = z.object({
+  ...DiscoveryRecipeBase,
+  adapter: z.literal('manifest'),
+  // 受审清单自身的不可变快照标签（人工评审后更新）。
+  pinnedTag: z.string().min(1),
+  entries: z.array(DiscoveryManifestEntryRecord).min(1),
+});
+
+export const DiscoveryRecipeRecord = z.discriminatedUnion('adapter', [
+  GithubTreeRecipeRecord,
+  GithubReleaseRecipeRecord,
+  DiscoveryManifestRecipeRecord,
+]);
+
+export const DiscoveryRecord = z
+  .object({
+    schemaVersion: z.literal(1),
+    recipes: z.array(DiscoveryRecipeRecord),
+  })
+  .refine(
+    (value) => new Set(value.recipes.map((recipe) => recipe.id)).size === value.recipes.length,
+    { message: 'duplicate recipe id', path: ['recipes'] },
+  );
+
+export const AdmissionSupportedLicense = z.enum([
+  'OFL-1.1',
+  'OFL-1.0',
+  'Apache-2.0',
+  'MIT',
+  'Ubuntu Font License',
+  'DejaVu Font License',
+  'IBM Plex License',
+  'unknown',
+]);
+
+export const AdmissionRecord = z.object({
+  candidateId: z.string().min(1),
+  foundry: z.string().trim().min(1),
+  officialUrl: HttpsUrl,
+  version: z
+    .string()
+    .min(1)
+    .regex(/^(?!\b[0-9a-f]{40}\b).+/i, 'version must be a font version, not a commit hash')
+    .nullable(),
+  expectedLicense: AdmissionSupportedLicense,
+  aliases: z.array(z.string().trim().min(1)).default([]),
+  tags: z.array(z.string().trim().min(1)).default([]),
+});
+
+export const AdmissionsInputRecord = z
+  .object({
+    schemaVersion: z.literal(1),
+    admissions: z.array(AdmissionRecord).min(1),
+  })
+  .refine(
+    (value) =>
+      new Set(value.admissions.map((item) => item.candidateId)).size === value.admissions.length,
+    { message: 'duplicate candidateId in admissions', path: ['admissions'] },
+  );
+
+export const AdmissionReportEntryRecord = z.object({
+  candidateId: z.string().min(1),
+  name: z.string().min(1),
+  sourceId: z.string().min(1),
+  foundry: z.string().min(1),
+  officialUrl: HttpsUrl,
+  version: z.string().min(1).nullable(),
+  expectedLicense: z.string().min(1),
+  aliases: z.array(z.string().min(1)),
+  tags: z.array(z.string().min(1)),
+});
+
+export const AdmissionReportRecord = z.object({
+  schemaVersion: z.literal(1),
+  generatedAt: z.string().min(1),
+  admissions: z.array(AdmissionReportEntryRecord),
+});
+
+export const CatalogFilePilotEntryRecord = z.object({
+  candidateId: z.string().min(1),
+  familyId: z.string().min(1),
+  familyName: z.string().min(1),
+  candidateName: z.string().min(1),
+  popularity: z.number().int().positive(),
+  reason: z.string().min(1),
+  files: z
+    .array(
+      z.object({
+        url: HttpsUrl,
+        filename: z.string().min(1),
+        path: z.string().min(1),
+      }),
+    )
+    .min(1)
+    .max(6),
+});
+
+export const CatalogFilePilotRecord = z
+  .object({
+    schemaVersion: z.literal(1),
+    generatedAt: z.string().min(1),
+    selectionRule: z.string().min(1),
+    entries: z.array(CatalogFilePilotEntryRecord).min(1).max(20),
+  })
+  .refine(
+    (value) =>
+      new Set(value.entries.map((entry) => entry.candidateId)).size === value.entries.length &&
+      new Set(value.entries.map((entry) => entry.familyId)).size === value.entries.length,
+    { message: 'duplicate candidateId or familyId in catalog file pilot', path: ['entries'] },
+  );
+
 export const IMPORT_SCHEMAS = {
   'discover-cache': DiscoverCacheRecord,
   'fetch-errors': z.array(FetchErrorRecord),
@@ -540,6 +976,12 @@ export const IMPORT_SCHEMAS = {
   'file-import-report': FileImportReportRecord,
   'gf-metadata': GfMetadataRecord,
   'promotion-report': PromotionReportRecord,
+  'admission-report': AdmissionReportRecord,
+  'catalog-file-pilot': CatalogFilePilotRecord,
+  'triage-report': TriageReportRecord,
+  'triage-decisions': TriageDecisionsRecord,
+  'coverage-report': CoverageReportRecord,
+  'coverage-requests': CoverageRequestsRecord,
 } as const;
 
 export const ReviewEventRecord = z.object({
@@ -636,4 +1078,5 @@ export const ALL_SCHEMAS = {
   'usage-rules': UsageRuleRecord,
   corrections: CorrectionRecord,
   manifest: ManifestRecord,
+  discovery: DiscoveryRecord,
 } as const;

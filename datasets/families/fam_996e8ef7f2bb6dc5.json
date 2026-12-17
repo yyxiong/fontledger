@@ -1,0 +1,19 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "Adobe",
+  "id": "fam_996e8ef7f2bb6dc5",
+  "name": "Source Han Serif TC",
+  "normalizedName": "source han serif tc",
+  "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+  "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+  "rights": "own-cc0",
+  "tags": [
+    "cjk",
+    "multilingual",
+    "ofl",
+    "serif"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

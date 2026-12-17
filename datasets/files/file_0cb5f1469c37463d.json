@@ -1,0 +1,40 @@
+{
+  "fileSize": 87340,
+  "filename": "Font Awesome 7 Free-Regular-400.otf",
+  "fontVersionId": "ver_b540f250195b5ddf",
+  "format": "otf",
+  "id": "file_0cb5f1469c37463d",
+  "sha256": "6ea0b33b149ce7e38573067b5d55ceccd49b245b38c053bcfde563e7ed343246",
+  "sourceUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/otfs/Font%20Awesome%207%20Free-Regular-400.otf",
+  "technical": {
+    "ascender": 448,
+    "axes": [],
+    "capHeight": 512,
+    "descender": -64,
+    "error": null,
+    "features": [
+      "liga"
+    ],
+    "fsType": 0,
+    "glyphCount": 209,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 512
+  }
+}

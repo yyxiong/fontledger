@@ -1,0 +1,21 @@
+{
+  "id": "case-non-ofl-unreviewed",
+  "description": "非 OFL（Apache-2.0）且无人工复核规则 → 11 维全部保持 unknown，不推断 allowed",
+  "input": {
+    "sourceId": "eval-apache-unreviewed",
+    "name": "Apache Unreviewed Sans",
+    "expectedLicense": "Apache-2.0",
+    "repositoryCommit": "1212121212121212121212121212121212121212",
+    "licenseTexts": [
+      "Apache License Version 2.0, January 2004. Licensed under the Apache License, Version 2.0."
+    ]
+  },
+  "expect": {
+    "verificationStatus": "needs_review",
+    "ruleVersion": "unknown-v1",
+    "ruleStatusAll": "unknown",
+    "license": {
+      "spdxId": "Apache-2.0"
+    }
+  }
+}

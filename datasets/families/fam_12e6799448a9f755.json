@@ -1,0 +1,19 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:58:46.909Z",
+  "foundry": "Adobe",
+  "id": "fam_12e6799448a9f755",
+  "name": "Source Han Serif K",
+  "normalizedName": "source han serif k",
+  "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+  "repositoryUrl": "https://github.com/adobe-fonts/source-han-serif",
+  "rights": "own-cc0",
+  "tags": [
+    "cjk",
+    "multilingual",
+    "ofl",
+    "serif"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

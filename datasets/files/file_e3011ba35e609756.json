@@ -1,0 +1,40 @@
+{
+  "fileSize": 414704,
+  "filename": "Font Awesome 7 Free-Solid-900.otf",
+  "fontVersionId": "ver_b540f250195b5ddf",
+  "format": "otf",
+  "id": "file_e3011ba35e609756",
+  "sha256": "6beb23abfcf4d938c01fc7a109c636f0a84f9032ea698990a57d2fd30b010a26",
+  "sourceUrl": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/otfs/Font%20Awesome%207%20Free-Solid-900.otf",
+  "technical": {
+    "ascender": 448,
+    "axes": [],
+    "capHeight": 512,
+    "descender": -64,
+    "error": null,
+    "features": [
+      "liga"
+    ],
+    "fsType": 0,
+    "glyphCount": 1426,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "CFF ",
+      "GSUB",
+      "OS/2",
+      "cmap",
+      "head",
+      "hhea",
+      "hmtx",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "unitsPerEm": 512,
+    "xHeight": 512
+  }
+}

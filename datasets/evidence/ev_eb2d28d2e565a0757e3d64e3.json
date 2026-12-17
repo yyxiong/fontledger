@@ -1,0 +1,22 @@
+{
+  "contentHash": "eb2d28d2e565a0757e3d64e34ebb452e75a0cad87c0ab3faf4e08ba7596de902",
+  "finalUrl": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_8a1b6ace26f0f877"
+  ],
+  "id": "ev_eb2d28d2e565a0757e3d64e3",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:47.087Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-maple-mono",
+  "sourceRevision": "1de515664bd67c29787512b155317104029d4a57",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/subframe7536/maple-font/1de515664bd67c29787512b155317104029d4a57/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

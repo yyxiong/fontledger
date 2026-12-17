@@ -1,0 +1,127 @@
+{
+  "fileSize": 124024,
+  "filename": "PaperMono[wght].ttf",
+  "fontVersionId": "ver_83ca28e0a9870541",
+  "format": "ttf",
+  "id": "file_8297b1d7e49f4241",
+  "sha256": "43369c40e211aab9dda29464b0d715c9f20d90118626a56659607108c9c03dfe",
+  "sourceUrl": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/fonts/variable/PaperMono%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 955,
+    "axes": [
+      {
+        "default": 400,
+        "max": 800,
+        "min": 100,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 710,
+    "descender": -245,
+    "error": null,
+    "features": [
+      "aalt",
+      "calt",
+      "case",
+      "ccmp",
+      "cv01",
+      "dnom",
+      "frac",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "ordn",
+      "rvrn",
+      "sinf",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "subs",
+      "sups",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 800,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "wght": 200
+        },
+        "name": "ExtraLight"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold"
+      },
+      {
+        "coordinates": {
+          "wght": 100
+        },
+        "name": "Thin"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "meta",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 509
+  }
+}

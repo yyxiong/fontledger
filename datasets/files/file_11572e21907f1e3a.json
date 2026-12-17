@@ -1,0 +1,124 @@
+{
+  "fileSize": 354984,
+  "filename": "Rubik-Italic[wght].ttf",
+  "fontVersionId": "ver_6affcf86960315d5",
+  "format": "ttf",
+  "id": "file_11572e21907f1e3a",
+  "sha256": "08c6c4018a5ada8b517407b46897e46cf6ebb106853fbd3e89addb51d3b59c62",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rubik/Rubik-Italic%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 935,
+    "axes": [
+      {
+        "default": 300,
+        "max": 900,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 700,
+    "descender": -250,
+    "error": null,
+    "features": [
+      "aalt",
+      "case",
+      "ccmp",
+      "dlig",
+      "dnom",
+      "fina",
+      "frac",
+      "init",
+      "kern",
+      "liga",
+      "locl",
+      "mark",
+      "medi",
+      "mkmk",
+      "numr",
+      "ordn",
+      "pnum",
+      "rlig",
+      "rvrn",
+      "sinf",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 1174,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 900
+        },
+        "name": "Black Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 800
+        },
+        "name": "ExtraBold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 300
+        },
+        "name": "Light Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 520
+  }
+}

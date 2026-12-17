@@ -1,0 +1,18 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "Source Foundry Authors",
+  "id": "fam_a8c65f3b9cb7c846",
+  "name": "Hack",
+  "normalizedName": "hack",
+  "officialUrl": "https://sourcefoundry.org/hack/",
+  "repositoryUrl": "https://github.com/source-foundry/Hack",
+  "rights": "own-cc0",
+  "tags": [
+    "mit",
+    "monospace",
+    "programming"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

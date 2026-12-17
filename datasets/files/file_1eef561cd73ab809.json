@@ -1,0 +1,95 @@
+{
+  "fileSize": 221232,
+  "filename": "Lora-Italic[wght].ttf",
+  "fontVersionId": "ver_c603dbc8d42d9433",
+  "format": "ttf",
+  "id": "file_1eef561cd73ab809",
+  "sha256": "22d8d8854b53807aa664ca34f2031a9ed57a1d0dea296b8b96cdd3aad937a2b3",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lora/Lora-Italic%5Bwght%5D.ttf",
+  "technical": {
+    "ascender": 1006,
+    "axes": [
+      {
+        "default": 400,
+        "max": 700,
+        "min": 400,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 700,
+    "descender": -274,
+    "error": null,
+    "features": [
+      "aalt",
+      "calt",
+      "case",
+      "ccmp",
+      "frac",
+      "kern",
+      "liga",
+      "locl",
+      "mark",
+      "mkmk",
+      "ordn",
+      "pnum",
+      "rvrn",
+      "sups",
+      "tnum"
+    ],
+    "fsType": 0,
+    "glyphCount": 889,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "wght": 700
+        },
+        "name": "Bold Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 400
+        },
+        "name": "Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 500
+        },
+        "name": "Medium Italic"
+      },
+      {
+        "coordinates": {
+          "wght": 600
+        },
+        "name": "SemiBold Italic"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "OS/2",
+      "STAT",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 500
+  }
+}

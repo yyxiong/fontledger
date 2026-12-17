@@ -1,0 +1,283 @@
+{
+  "admissions": [
+    {
+      "aliases": [],
+      "candidateId": "cand_7b9273f827628451",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a38cec7d251accdf",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a3b82b8ba47b6778",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_929fce718c4826c8",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_7e4c951d503574e9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_47feec7fb301133c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_404fa98146ae31db",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "officialUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "0.902"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_414ac4db1077d78a",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Maple Mono Project Authors",
+      "officialUrl": "https://github.com/subframe7536/maple-font",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "7.000"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_91372a67e89d6288",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Microsoft",
+      "officialUrl": "https://github.com/microsoft/cascadia-code",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "2407.24"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ca71a989ac47c1e4",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "The Inter Project Authors",
+      "officialUrl": "https://rsms.me/inter/",
+      "tags": [
+        "display",
+        "ofl",
+        "sans-serif",
+        "upstream-foundry"
+      ],
+      "version": "4.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_be17b022f1fd43a2",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "JetBrains",
+      "officialUrl": "https://www.jetbrains.com/lp/mono/",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "2.305"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_7fdbbd95e4b9f3b4",
+      "expectedLicense": "MIT",
+      "foundry": "Source Foundry Authors",
+      "officialUrl": "https://sourcefoundry.org/hack/",
+      "tags": [
+        "mit",
+        "monospace",
+        "programming"
+      ],
+      "version": "3.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_14a5bb2ab308ec8f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Cormullion",
+      "officialUrl": "https://github.com/cormullion/JuliaMono",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "0.64.0"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c0c5cb89a786e439",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "IBM",
+      "officialUrl": "https://www.ibm.com/plex/",
+      "tags": [
+        "math",
+        "ofl",
+        "upstream-foundry"
+      ],
+      "version": "1.000"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a2c1049c9ace49f6",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "tags": [
+        "custom-license",
+        "serif",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_b95c6e3a75acad6e",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "tags": [
+        "custom-license",
+        "monospace",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9254455db3f1556d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "tags": [
+        "ofl",
+        "sans-serif",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_300e0fb377426ca3",
+      "expectedLicense": "Apache-2.0",
+      "foundry": "Google",
+      "officialUrl": "https://github.com/google/material-design-icons",
+      "tags": [
+        "apache-license",
+        "font-license-apache-2.0",
+        "icon-font",
+        "icon-license-apache-2.0",
+        "icon-symbol",
+        "symbol"
+      ],
+      "version": "2.978"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d4ef2402025804be",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Fonticons, Inc.",
+      "officialUrl": "https://fontawesome.com/",
+      "tags": [
+        "dual-license",
+        "font-license-ofl-1.1",
+        "icon-font",
+        "icon-license-cc-by-4.0",
+        "icon-symbol",
+        "ofl",
+        "symbol"
+      ],
+      "version": "7.3.1"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a3444df8bfa2a961",
+      "expectedLicense": "MIT",
+      "foundry": "The Bootstrap Authors",
+      "officialUrl": "https://icons.getbootstrap.com/",
+      "tags": [
+        "font-license-mit",
+        "icon-font",
+        "icon-license-mit",
+        "icon-symbol",
+        "mit",
+        "symbol"
+      ],
+      "version": "1.13.2"
+    }
+  ],
+  "schemaVersion": 1
+}

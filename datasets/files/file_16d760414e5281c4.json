@@ -1,0 +1,43 @@
+{
+  "fileSize": 209100,
+  "filename": "JetBrainsMonoNL-Medium.ttf",
+  "fontVersionId": "ver_4fe03d0744fa520c",
+  "format": "ttf",
+  "id": "file_16d760414e5281c4",
+  "sha256": "377a84bb99462c299f4847cc03bc0d3f8ac2feed44862f46c0c42d2545729cff",
+  "sourceUrl": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-Medium.ttf",
+  "technical": {
+    "ascender": 1020,
+    "axes": [],
+    "capHeight": 730,
+    "descender": -300,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 1594,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "OS/2",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 550
+  }
+}

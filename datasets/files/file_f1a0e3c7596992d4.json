@@ -1,0 +1,53 @@
+{
+  "fileSize": 322288,
+  "filename": "Hack-BoldItalic.ttf",
+  "fontVersionId": "ver_f0a279e81fe90e87",
+  "format": "ttf",
+  "id": "file_f1a0e3c7596992d4",
+  "sha256": "64f74a079700b7dfe128551a1e28875d5ba980971e55f5e0f0596e37bdc6a6bc",
+  "sourceUrl": "https://raw.githubusercontent.com/source-foundry/Hack/a737c121cabb337fdfe655d8c7304729f351e30f/build/ttf/Hack-BoldItalic.ttf",
+  "technical": {
+    "ascender": 1901,
+    "axes": [],
+    "capHeight": 1495,
+    "descender": -483,
+    "error": null,
+    "features": [
+      "aalt",
+      "frac",
+      "locl",
+      "ordn",
+      "sinf",
+      "subs",
+      "sups"
+    ],
+    "fsType": 0,
+    "glyphCount": 1602,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "DSIG",
+      "GSUB",
+      "OS/2",
+      "TTFA",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2048,
+    "xHeight": 1120
+  }
+}

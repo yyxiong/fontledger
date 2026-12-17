@@ -1,0 +1,23 @@
+{
+  "contentHash": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+  "finalUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/f4cc16fa07f7d115135d203065e711d43c3076d3/OFL.txt",
+  "fontFileIds": [],
+  "fontVersionIds": [
+    "ver_616577958428bd54",
+    "ver_ceccd1c56a153780"
+  ],
+  "id": "ev_1a25e35da1031c6c3436fde5",
+  "licenseIds": [
+    "lic_a0ed475e091f0916"
+  ],
+  "notes": "Fetched text/plain; charset=utf-8; full text not stored by default.",
+  "retrievedAt": "2026-12-17T10:57:46.735Z",
+  "rights": "third-party-original",
+  "sourceId": "p2-lxgw-wenkai",
+  "sourceRevision": "f4cc16fa07f7d115135d203065e711d43c3076d3",
+  "sourceType": "license_file",
+  "sourceUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/f4cc16fa07f7d115135d203065e711d43c3076d3/OFL.txt",
+  "textStorage": "external_only",
+  "verificationStatus": "community_submitted",
+  "verifiedAt": null
+}

@@ -14,6 +14,8 @@
     "ruleStatus": {
       "commercial_website": "unknown",
       "standalone_resale": "unknown"
-    }
+    },
+    "validateRejected": true,
+    "validateErrorIncludes": "requires at least 1 evidence record"
   }
 }

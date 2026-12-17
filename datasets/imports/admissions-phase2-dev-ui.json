@@ -1,0 +1,122 @@
+{
+  "admissions": [
+    {
+      "aliases": [],
+      "candidateId": "cand_5365f82acae6e0fb",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e212c2e38e9c5169",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a2c93029905f6f8f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_1d38023e0c5377d6",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f8bdb48bc49d93e0",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_926882f0e2f9d18b",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_4d184aa1ae76befd",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f0df6372048dcadb",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c7525c00841a67a9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Microsoft",
+      "officialUrl": "https://github.com/microsoft/cascadia-code",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "2407.24"
+    }
+  ],
+  "schemaVersion": 1
+}

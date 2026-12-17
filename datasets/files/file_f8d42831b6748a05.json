@@ -1,0 +1,43 @@
+{
+  "fileSize": 214768,
+  "filename": "JetBrainsMonoNL-BoldItalic.ttf",
+  "fontVersionId": "ver_4fe03d0744fa520c",
+  "format": "ttf",
+  "id": "file_f8d42831b6748a05",
+  "sha256": "1365c569f89f2548082eaa1c3cf492f4ce80817c9b081cab0003edc934e5a181",
+  "sourceUrl": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/archives/ttf/JetBrainsMonoNL-BoldItalic.ttf",
+  "technical": {
+    "ascender": 1020,
+    "axes": [],
+    "capHeight": 730,
+    "descender": -300,
+    "error": null,
+    "features": [],
+    "fsType": 0,
+    "glyphCount": 1581,
+    "lineGap": 0,
+    "namedInstances": [],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "OS/2",
+      "cmap",
+      "cvt ",
+      "fpgm",
+      "gasp",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 1000,
+    "xHeight": 550
+  }
+}

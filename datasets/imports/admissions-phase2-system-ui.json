@@ -1,0 +1,83 @@
+{
+  "admissions": [
+    {
+      "aliases": [],
+      "candidateId": "cand_562bfda54100f90f",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "tags": [
+        "custom-license",
+        "sans-serif",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a1696f5deabf74f4",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "tags": [
+        "custom-license",
+        "serif",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_0e43ae8df85a9983",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "tags": [
+        "custom-license",
+        "math",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_159b95b83580db53",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "tags": [
+        "ofl",
+        "serif",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9a422263e2919ee9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "tags": [
+        "monospace",
+        "ofl",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c95bd214264eeb7f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "tags": [
+        "ofl",
+        "sans-serif",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    }
+  ],
+  "schemaVersion": 1
+}

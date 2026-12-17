@@ -1,0 +1,1394 @@
+{
+  "admissions": [
+    {
+      "aliases": [],
+      "candidateId": "cand_0183c5f5e098da0d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa UI HC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_0ac1d23d2d8a8caf",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Serif CJK JP",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_0e43ae8df85a9983",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "name": "DejaVu Math TeX Gyre",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "sourceId": "p2-dejavu-fonts",
+      "tags": [
+        "custom-license",
+        "math",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_1195076082a775b6",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans Mono CJK SC",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_11fa36aef48f7bfa",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Serif CJK TC",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_13bdf496ea2ae773",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai Mono GB",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+      "sourceId": "p2-lxgw-wenkai-gb",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_14a5bb2ab308ec8f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Cormullion",
+      "name": "JuliaMono",
+      "officialUrl": "https://github.com/cormullion/JuliaMono",
+      "sourceId": "p2-julia-mono",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "0.64.0"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_159b95b83580db53",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "name": "Liberation Serif",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "sourceId": "p2-liberation-fonts",
+      "tags": [
+        "ofl",
+        "serif",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_1d38023e0c5377d6",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Slab",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_2bcd55b22b02a240",
+      "expectedLicense": "Apache-2.0",
+      "foundry": "Google",
+      "name": "Material Symbols Rounded",
+      "officialUrl": "https://github.com/google/material-design-icons",
+      "sourceId": "p2-material-symbols",
+      "tags": [
+        "apache-license",
+        "font-license-apache-2.0",
+        "icon-font",
+        "icon-license-apache-2.0",
+        "icon-symbol",
+        "symbol"
+      ],
+      "version": "2.978"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_2d0a2f04c04402d3",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Gothic K",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_2dc19fed54ecc668",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa UI J",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_300e0fb377426ca3",
+      "expectedLicense": "Apache-2.0",
+      "foundry": "Google",
+      "name": "Material Symbols Outlined",
+      "officialUrl": "https://github.com/google/material-design-icons",
+      "sourceId": "p2-material-symbols",
+      "tags": [
+        "apache-license",
+        "font-license-apache-2.0",
+        "icon-font",
+        "icon-license-apache-2.0",
+        "icon-symbol",
+        "symbol"
+      ],
+      "version": "2.978"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_33a39c98a72a8100",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans Mono CJK TC",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_37211804f868be44",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Term TC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_396ec4f52e9471a0",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Sans K",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "sourceId": "p2-source-han-sans",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_39ae42984f5d756d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Mono CL",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3a6d3f852a3a5abc",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Serif K",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "sourceId": "p2-source-han-serif",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3d3a816e9b1a310a",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai KR",
+      "officialUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+      "sourceId": "p2-lxgw-wenkai-kr",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "0.902"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3ec9da9025f7ce57",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Serif",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "sourceId": "p2-source-han-serif",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_3f404a977530ca34",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Mono SC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_404fa98146ae31db",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai Mono KR",
+      "officialUrl": "https://github.com/lxgw/LxgwWenkaiKR",
+      "sourceId": "p2-lxgw-wenkai-kr",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "0.902"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_414ac4db1077d78a",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Maple Mono Project Authors",
+      "name": "Maple Mono",
+      "officialUrl": "https://github.com/subframe7536/maple-font",
+      "sourceId": "p2-maple-mono",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "7.000"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_45f6e8ebe2dcebca",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Serif CJK HK",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_47feec7fb301133c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai",
+      "sourceId": "p2-lxgw-wenkai",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_4d184aa1ae76befd",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Curly",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_5365f82acae6e0fb",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_562bfda54100f90f",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "name": "DejaVu Sans Condensed",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "sourceId": "p2-dejavu-fonts",
+      "tags": [
+        "custom-license",
+        "sans-serif",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_59f1cca54f9c28c8",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa UI TC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_5d921eb7dd61ae4b",
+      "expectedLicense": "Apache-2.0",
+      "foundry": "Google",
+      "name": "Material Symbols Sharp",
+      "officialUrl": "https://github.com/google/material-design-icons",
+      "sourceId": "p2-material-symbols",
+      "tags": [
+        "apache-license",
+        "font-license-apache-2.0",
+        "icon-font",
+        "icon-license-apache-2.0",
+        "icon-symbol",
+        "symbol"
+      ],
+      "version": "2.978"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6605500124be3c75",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Mono HC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6abf7250c566a9a8",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans CJK HK",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6d694d83aa995e93",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans CJK KR",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_6f9b0272f78fca5c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai Mono Lite",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+      "sourceId": "p2-lxgw-wenkai-lite",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_703f4873198c6fae",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Mono TC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_74b2279302fc392c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans Mono CJK JP",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_78d59c3af2b378f0",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans CJK SC",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_7b9273f827628451",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans CJK JP",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_7e4c951d503574e9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Gothic SC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_7fdbbd95e4b9f3b4",
+      "expectedLicense": "MIT",
+      "foundry": "Source Foundry Authors",
+      "name": "Hack",
+      "officialUrl": "https://sourcefoundry.org/hack/",
+      "sourceId": "p2-hack",
+      "tags": [
+        "mit",
+        "monospace",
+        "programming"
+      ],
+      "version": "3.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_821d677d0bb3f43d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Serif SC",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "sourceId": "p2-source-han-serif",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_85322aaf4b37cebb",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Serif CJK KR",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_8b5fdf590ffe44a6",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Gothic TC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_91372a67e89d6288",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Microsoft",
+      "name": "Cascadia Code PL",
+      "officialUrl": "https://github.com/microsoft/cascadia-code",
+      "sourceId": "p2-cascadia-code",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "2407.24"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9254455db3f1556d",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "name": "Liberation Sans",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "sourceId": "p2-liberation-fonts",
+      "tags": [
+        "ofl",
+        "sans-serif",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_926882f0e2f9d18b",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Fixed Slab",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_929fce718c4826c8",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Serif TC",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "sourceId": "p2-source-han-serif",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9337271e775688a9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Sans TC",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "sourceId": "p2-source-han-sans",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9767d551c905fc18",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans Mono CJK KR",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9a422263e2919ee9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "name": "Liberation Mono",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "sourceId": "p2-liberation-fonts",
+      "tags": [
+        "monospace",
+        "ofl",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9b7651cf84380694",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans Mono CJK HK",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9ccd3b873b0dba21",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Mono J",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_9e6b4c41f8552202",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Sans HC",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "sourceId": "p2-source-han-sans",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a1696f5deabf74f4",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "name": "DejaVu Serif Condensed",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "sourceId": "p2-dejavu-fonts",
+      "tags": [
+        "custom-license",
+        "serif",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a2c1049c9ace49f6",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "name": "DejaVu Serif",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "sourceId": "p2-dejavu-fonts",
+      "tags": [
+        "custom-license",
+        "serif",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a2c93029905f6f8f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Fixed",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a3444df8bfa2a961",
+      "expectedLicense": "MIT",
+      "foundry": "The Bootstrap Authors",
+      "name": "bootstrap-icons",
+      "officialUrl": "https://icons.getbootstrap.com/",
+      "sourceId": "p2-bootstrap-icons",
+      "tags": [
+        "font-license-mit",
+        "icon-font",
+        "icon-license-mit",
+        "icon-symbol",
+        "mit",
+        "symbol"
+      ],
+      "version": "1.13.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a34a5a5b11843f1f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Term SC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a38cec7d251accdf",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Serif CJK SC",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_a3b82b8ba47b6778",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Sans SC",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-sans/releases/tag/2.005R",
+      "sourceId": "p2-source-han-sans",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.005"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ad82e09255f6bb08",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa UI SC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ae642c41072a3395",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Gothic J",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_b514bd640e36b081",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Term CL",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_b95c6e3a75acad6e",
+      "expectedLicense": "DejaVu Font License",
+      "foundry": "DejaVu community (Bitstream Vera derivative)",
+      "name": "DejaVu Sans Mono",
+      "officialUrl": "https://dejavu-fonts.github.io/",
+      "sourceId": "p2-dejavu-fonts",
+      "tags": [
+        "custom-license",
+        "monospace",
+        "system-font"
+      ],
+      "version": "2.37"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_be17b022f1fd43a2",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "JetBrains",
+      "name": "JetBrains Mono NL",
+      "officialUrl": "https://www.jetbrains.com/lp/mono/",
+      "sourceId": "p2-jetbrains-mono-nl",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "2.305"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c076058469c2dab3",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Term K",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c0c5cb89a786e439",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "IBM",
+      "name": "IBM Plex Math",
+      "officialUrl": "https://www.ibm.com/plex/",
+      "sourceId": "p2-ibm-plex-math",
+      "tags": [
+        "math",
+        "ofl",
+        "upstream-foundry"
+      ],
+      "version": "1.000"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c7525c00841a67a9",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Microsoft",
+      "name": "Cascadia Mono PL",
+      "officialUrl": "https://github.com/microsoft/cascadia-code",
+      "sourceId": "p2-cascadia-code",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "2407.24"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c7982b41215b15ed",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe / Google",
+      "name": "Noto Sans CJK TC",
+      "officialUrl": "https://github.com/notofonts/noto-cjk",
+      "sourceId": "p2-noto-cjk",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "2.004"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_c95bd214264eeb7f",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Liberation Fonts Project",
+      "name": "Liberation Sans Narrow",
+      "officialUrl": "https://github.com/liberationfonts/liberation-fonts",
+      "sourceId": "p2-liberation-fonts",
+      "tags": [
+        "ofl",
+        "sans-serif",
+        "system-font"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ca5245a4a4c2d08c",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Gothic HC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ca71a989ac47c1e4",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "The Inter Project Authors",
+      "name": "Inter Display",
+      "officialUrl": "https://rsms.me/inter/",
+      "sourceId": "p2-inter-display",
+      "tags": [
+        "display",
+        "ofl",
+        "sans-serif",
+        "upstream-foundry"
+      ],
+      "version": "4.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d0a709efa564a4ff",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai Lite",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+      "sourceId": "p2-lxgw-wenkai-lite",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d49bcd02b7493939",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Term HC",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d4ef2402025804be",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Fonticons, Inc.",
+      "name": "Font Awesome 7 Free",
+      "officialUrl": "https://fontawesome.com/",
+      "sourceId": "p2-font-awesome",
+      "tags": [
+        "dual-license",
+        "font-license-ofl-1.1",
+        "icon-font",
+        "icon-license-cc-by-4.0",
+        "icon-symbol",
+        "ofl",
+        "symbol"
+      ],
+      "version": "7.3.1"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_d93a0dcaed1dfe08",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa UI K",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_ddf19c3a37c92024",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai GB",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKaiGB",
+      "sourceId": "p2-lxgw-wenkai-gb",
+      "tags": [
+        "cjk",
+        "handwriting",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e212c2e38e9c5169",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Term",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e3ddcd0c6644e887",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Term J",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl",
+        "programming"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e6696daaa7e6122b",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Fonticons, Inc.",
+      "name": "Font Awesome 7 Brands",
+      "officialUrl": "https://fontawesome.com/",
+      "sourceId": "p2-font-awesome",
+      "tags": [
+        "dual-license",
+        "font-license-ofl-1.1",
+        "icon-font",
+        "icon-license-cc-by-4.0",
+        "icon-symbol",
+        "ofl",
+        "symbol"
+      ],
+      "version": "7.3.1"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_e6bef428a5e7785a",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa UI CL",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_efbf8908c3a24b58",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Mono K",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f0df6372048dcadb",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Curly Slab",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f32c1cd477bc1334",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "be5invis",
+      "name": "Sarasa Gothic CL",
+      "officialUrl": "https://github.com/be5invis/Sarasa-Gothic",
+      "sourceId": "p2-sarasa-gothic",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "sans-serif"
+      ],
+      "version": "1.0.44"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f81af513da184dab",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Adobe",
+      "name": "Source Han Serif HC",
+      "officialUrl": "https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R",
+      "sourceId": "p2-source-han-serif",
+      "tags": [
+        "cjk",
+        "multilingual",
+        "ofl",
+        "serif"
+      ],
+      "version": "2.003"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_f8bdb48bc49d93e0",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "Renzhi Li (Belleve Invis)",
+      "name": "Iosevka Term Slab",
+      "officialUrl": "https://github.com/be5invis/Iosevka",
+      "sourceId": "p2-iosevka",
+      "tags": [
+        "monospace",
+        "ofl",
+        "programming"
+      ],
+      "version": "34.9.2"
+    },
+    {
+      "aliases": [],
+      "candidateId": "cand_feabf065b86b5606",
+      "expectedLicense": "OFL-1.1",
+      "foundry": "LXGW",
+      "name": "LXGW WenKai Mono",
+      "officialUrl": "https://github.com/lxgw/LxgwWenKai",
+      "sourceId": "p2-lxgw-wenkai",
+      "tags": [
+        "cjk",
+        "monospace",
+        "multilingual",
+        "ofl"
+      ],
+      "version": "1.530"
+    }
+  ],
+  "generatedAt": "2026-12-17T11:00:24.095Z",
+  "schemaVersion": 1
+}

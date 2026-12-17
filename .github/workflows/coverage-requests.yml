@@ -1,0 +1,169 @@
+name: coverage-requests
+
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: coverage-request-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  queue:
+    if: >-
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'coverage-request') &&
+      !contains(github.event.issue.labels.*.name, 'coverage-request-hold') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'coverage-request')
+    runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Ensure labels exist
+        run: |
+          gh label create coverage-request --color 1d76db --force 2>/dev/null || true
+          gh label create coverage-request-hold --color fbca04 --force 2>/dev/null || true
+          gh label create needs_review --color e99695 --force 2>/dev/null || true
+
+      - name: Read issue
+        run: gh issue view "$ISSUE_NUMBER" --json number,url,title,body,author,createdAt,state,labels > /tmp/issue.json
+
+      - name: Validate and queue coverage request
+        id: request
+        continue-on-error: true
+        run: npm run coverage-requests -- --issue-file /tmp/issue.json --report /tmp/coverage-request-report.json
+
+      - name: Handle result
+        id: result
+        run: |
+          set -euo pipefail
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = '/tmp/coverage-request-report.json';
+          if (!fs.existsSync(path)) {
+            console.error('::error::coverage request report was not written');
+            process.exit(1);
+          }
+          const report = JSON.parse(fs.readFileSync(path, 'utf8'));
+          const issue = String(process.env.ISSUE_NUMBER || '');
+          const entry = Array.isArray(report.entries) ? report.entries[0] : null;
+          const warnings = Array.isArray(report.warnings) ? report.warnings : [];
+          const lines = [];
+          lines.push(`<!-- coverage-request-bot:${issue} -->`);
+          lines.push(`Coverage request check for #${issue}: **${report.status}**`);
+          if (report.reason) lines.push('', `Reason: ${report.reason}`);
+          if (entry) {
+            lines.push(
+              '',
+              `Family: **${entry.familyName}** (${entry.status})`,
+              `Queue entry: \`${entry.entryId}\``,
+              `Frequency: ${entry.requestCount} linked issue${entry.requestCount === 1 ? '' : 's'}`,
+            );
+          }
+          if (warnings.length) lines.push('', 'Notes:', ...warnings.map((warning) => `- ${warning}`));
+          if (report.status === 'applied') {
+            lines.push(
+              '',
+              'The coverage queue PR records the request for review. Queue position is ordered by request frequency; inclusion in a future approval batch still requires official source verification and normal admission review.',
+            );
+          } else if (report.status === 'unchanged') {
+            lines.push('', 'The coverage queue already matches this issue; no file change is needed.');
+          } else if (report.status === 'rejected') {
+            lines.push('', 'No queue file was changed. Fix the issue fields and edit the issue to retry.');
+          }
+          fs.writeFileSync('/tmp/issue-comment.md', lines.join('\n') + '\n');
+
+          const out = [`status=${report.status}`, `entriesTotal=${report.entriesTotal ?? 0}`];
+          if (entry) {
+            out.push(`entryId=${entry.entryId}`, `familyName=${entry.familyName}`, `requestCount=${entry.requestCount}`);
+          }
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, out.join('\n') + '\n');
+
+          if (report.status === 'applied' && entry) {
+            const body = [
+              `Coverage request queue update for #${issue}.`,
+              '',
+              `- Issue: https://github.com/${process.env.GITHUB_REPOSITORY}/issues/${issue}`,
+              `- Family: ${entry.familyName} (\`${entry.normalizedName}\`)`,
+              `- Queue entry: \`${entry.entryId}\``,
+              `- Current status: ${entry.status}${entry.knownFamilyId ? ` (\`${entry.knownFamilyId}\`)` : ''}`,
+              `- Linked requests: ${entry.requestCount}`,
+              '',
+              'This PR only updates `datasets/imports/coverage-requests.json`. It does not admit a family, fetch evidence or change license rules. Requests are ordered by frequency and still require official source verification through the normal discovery/admission workflow.',
+              '',
+              `Refs #${issue}`,
+              '',
+            ].join('\n');
+            fs.writeFileSync('/tmp/pr-body.md', body);
+            const title = `data: coverage request #${issue} - ${entry.familyName}`;
+            fs.writeFileSync('/tmp/pr-title.txt', title);
+            fs.writeFileSync('/tmp/commit-message.txt', `${title}\n\n${body}`);
+          }
+          console.log(lines.join('\n'));
+          NODE
+          cat /tmp/issue-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/issue-comment.md
+          status=$(grep '^status=' "$GITHUB_OUTPUT" | tail -n1 | cut -d= -f2-)
+          if [ "$status" = "rejected" ]; then
+            exit 1
+          fi
+
+      - name: Validate queue
+        if: steps.result.outputs.status == 'applied'
+        run: npm run validate
+
+      - name: Open coverage queue PR
+        if: steps.result.outputs.status == 'applied'
+        run: |
+          set -euo pipefail
+          branch="data-bot/coverage-request-${ISSUE_NUMBER}"
+          git config user.name "fontledger-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add datasets/imports/coverage-requests.json
+          if git diff --cached --quiet; then
+            echo "No queue changes after coverage request."
+            exit 0
+          fi
+          git commit -s -F /tmp/commit-message.txt
+          git push -f origin "$branch"
+          if gh pr view "$branch" >/dev/null 2>&1; then
+            gh pr edit "$branch" --add-label coverage-request --add-label needs_review --body-file /tmp/pr-body.md
+          elif ! gh pr create --base main --head "$branch" \
+            --label coverage-request --label needs_review \
+            --title "$(cat /tmp/pr-title.txt)" \
+            --body-file /tmp/pr-body.md; then
+            echo "::warning::Could not create PR (enable 'Allow GitHub Actions to create and approve pull requests'). Branch $branch was pushed."
+            exit 1
+          fi
+          pr_url=$(gh pr view "$branch" --json url --jq .url)
+          printf 'Validated coverage queue PR: %s\n\nReview the queue entry and merge when ready.\n' "$pr_url" > /tmp/pr-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/pr-comment.md
+
+      - name: Comment unexpected failure
+        if: failure() && steps.result.outputs.status != 'rejected'
+        run: |
+          {
+            echo "Coverage request automation failed before a result could be applied."
+            echo ""
+            echo "No queue changes were pushed. See the workflow log for details."
+          } > /tmp/failure-comment.md
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/failure-comment.md || true

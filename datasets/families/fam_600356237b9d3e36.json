@@ -1,0 +1,21 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "The Bootstrap Authors",
+  "id": "fam_600356237b9d3e36",
+  "name": "bootstrap-icons",
+  "normalizedName": "bootstrap-icons",
+  "officialUrl": "https://icons.getbootstrap.com/",
+  "repositoryUrl": "https://github.com/twbs/icons",
+  "rights": "own-cc0",
+  "tags": [
+    "font-license-mit",
+    "icon-font",
+    "icon-license-mit",
+    "icon-symbol",
+    "mit",
+    "symbol"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

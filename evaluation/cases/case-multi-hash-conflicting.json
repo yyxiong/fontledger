@@ -1,0 +1,24 @@
+{
+  "id": "case-multi-hash-conflicting",
+  "description": "同一来源两份不同 hash 的许可证文本 → 11 维全部保持 conflicting（不推断 allowed）",
+  "input": {
+    "sourceId": "eval-multi-hash-conflict",
+    "name": "Multi Hash Conflict Sans",
+    "expectedLicense": "OFL-1.1",
+    "repositoryCommit": "3434343434343434343434343434343434343434",
+    "licenseTexts": [
+      "OFL-1.1 revision one for Multi Hash Conflict Sans",
+      "OFL-1.1 revision two for Multi Hash Conflict Sans"
+    ],
+    "conflict": {
+      "type": "source_mismatch",
+      "note": "two different license text hashes in the same pinned source"
+    }
+  },
+  "expect": {
+    "verificationStatus": "conflicting",
+    "ruleVersion": "conflict-v1",
+    "ruleStatusAll": "conflicting",
+    "conflictType": "source_mismatch"
+  }
+}

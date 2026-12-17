@@ -1,0 +1,1443 @@
+{
+  "candidates": [
+    {
+      "candidateId": "cand_05e09e805508405b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskannadaui/OFL.txt",
+      "metadataKey": "notosanskannadaui",
+      "name": "notosanskannadaui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_06576850e18a72e2",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersinlinedisplaysc/OFL.txt",
+      "metadataKey": "bigshouldersinlinedisplaysc",
+      "name": "bigshouldersinlinedisplaysc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_07cfe3ad4fedd777",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersstencildisplay/OFL.txt",
+      "metadataKey": "bigshouldersstencildisplay",
+      "name": "bigshouldersstencildisplay",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_084171b7a883538d",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansdevanagariui/OFL.txt",
+      "metadataKey": "notosansdevanagariui",
+      "name": "notosansdevanagariui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_08556c43d39a844e",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mashanzheng/OFL.txt",
+      "metadataKey": "mashanzheng",
+      "name": "mashanzheng",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_0acfb7833b8046c2",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yinmar/OFL.txt",
+      "metadataKey": "yinmar",
+      "name": "yinmar",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_0b5dfe649becfdc9",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/batang/OFL.txt",
+      "metadataKey": "batang",
+      "name": "batang",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_0cac6aa07aa3d79e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserratsubrayada/OFL.txt",
+      "metadataKey": "montserratsubrayada",
+      "name": "montserratsubrayada",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_12cdc8587d418eb9",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gulim/OFL.txt",
+      "metadataKey": "gulim",
+      "name": "gulim",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_14c4452b2f4aefb1",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ibmplexsans/OFL.txt",
+      "metadataKey": "ibmplexsans",
+      "name": "ibmplexsans",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_1563eadf79f2f636",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gungsuh/OFL.txt",
+      "metadataKey": "gungsuh",
+      "name": "gungsuh",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_15f94921e7354607",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/myanmarsanspro/OFL.txt",
+      "metadataKey": "myanmarsanspro",
+      "name": "myanmarsanspro",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_16ae0a9f0327798b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gungsuhche/OFL.txt",
+      "metadataKey": "gungsuhche",
+      "name": "gungsuhche",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_172167b7f67b2f1b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansteluguui/OFL.txt",
+      "metadataKey": "notosansteluguui",
+      "name": "notosansteluguui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_187cd1d3dc03f550",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/strong/OFL.txt",
+      "metadataKey": "strong",
+      "name": "strong",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_197460314c545a6c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanssinhalaui/OFL.txt",
+      "metadataKey": "notosanssinhalaui",
+      "name": "notosanssinhalaui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_19b88e6c4a8d9a03",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersdisplay/OFL.txt",
+      "metadataKey": "bigshouldersdisplay",
+      "name": "bigshouldersdisplay",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_23528985535498f0",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/podkovavfbeta/OFL.txt",
+      "metadataKey": "podkovavfbeta",
+      "name": "podkovavfbeta",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_23a62fea61f6db0a",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rokkittvfbeta/OFL.txt",
+      "metadataKey": "rokkittvfbeta",
+      "name": "rokkittvfbeta",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_24594dd774f9d902",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dhyana/OFL.txt",
+      "metadataKey": "dhyana",
+      "name": "dhyana",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_26044e9d99e6ab71",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sansitaone/OFL.txt",
+      "metadataKey": "sansitaone",
+      "name": "sansitaone",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_2719e83bb1bcffc7",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersstenciltextsc/OFL.txt",
+      "metadataKey": "bigshouldersstenciltextsc",
+      "name": "bigshouldersstenciltextsc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_2810d9b7992a591c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersstenciltext/OFL.txt",
+      "metadataKey": "bigshouldersstenciltext",
+      "name": "bigshouldersstenciltext",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_2c0ee6b7e689197c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mavenprovfbeta/OFL.txt",
+      "metadataKey": "mavenprovfbeta",
+      "name": "mavenprovfbeta",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_324531b573681931",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jejuhallasan/OFL.txt",
+      "metadataKey": "jejuhallasan",
+      "name": "jejuhallasan",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_33f19f6c8dbae50a",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersinlinetext/OFL.txt",
+      "metadataKey": "bigshouldersinlinetext",
+      "name": "bigshouldersinlinetext",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_370bbd645fc200c6",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/signikanegativesc/OFL.txt",
+      "metadataKey": "signikanegativesc",
+      "name": "signikanegativesc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_4079b3c5edda249c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nosifercaps/OFL.txt",
+      "metadataKey": "nosifercaps",
+      "name": "nosifercaps",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_42b9dc54e3f8c886",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/adobeblank/OFL.txt",
+      "metadataKey": "adobeblank",
+      "name": "adobeblank",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_435bddfdc80d543e",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthai/OFL.txt",
+      "metadataKey": "notosansthai",
+      "name": "notosansthai",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_46c4445429409db3",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lohitdevanagari/OFL.txt",
+      "metadataKey": "lohitdevanagari",
+      "name": "lohitdevanagari",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_48b2d49aa4a3fb50",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dotum/OFL.txt",
+      "metadataKey": "dotum",
+      "name": "dotum",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_49fbee7138a8b275",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/decovaralpha/OFL.txt",
+      "metadataKey": "decovaralpha",
+      "name": "decovaralpha",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_4c454f0f5696c42f",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/batangche/OFL.txt",
+      "metadataKey": "batangche",
+      "name": "batangche",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_4ccdb742b2a73499",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshoulderstext/OFL.txt",
+      "metadataKey": "bigshoulderstext",
+      "name": "bigshoulderstext",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_4f0319cbb356e9e5",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lemonadavfbeta/OFL.txt",
+      "metadataKey": "lemonadavfbeta",
+      "name": "lemonadavfbeta",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_500ac33c92aa1a6e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/fragmentmonosc/OFL.txt",
+      "metadataKey": "fragmentmonosc",
+      "name": "fragmentmonosc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_5023bd39e61eb47d",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/OFL.txt",
+      "metadataKey": "roboto",
+      "name": "roboto",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_559b8c4d5ffc7a69",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersinlinetextsc/OFL.txt",
+      "metadataKey": "bigshouldersinlinetextsc",
+      "name": "bigshouldersinlinetextsc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_55bf25c5248826a9",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersstencildisplaysc/OFL.txt",
+      "metadataKey": "bigshouldersstencildisplaysc",
+      "name": "bigshouldersstencildisplaysc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_586f1d692f02b714",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sourcecodepro/OFL.txt",
+      "metadataKey": "sourcecodepro",
+      "name": "sourcecodepro",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_5c0968095eab82a7",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifnyiakengpuachuehmong/OFL.txt",
+      "metadataKey": "notoserifnyiakengpuachuehmong",
+      "name": "notoserifnyiakengpuachuehmong",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_5cce17ec1169eb9c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/miama/OFL.txt",
+      "metadataKey": "miama",
+      "name": "miama",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_604a4df21d627a39",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansbengaliui/OFL.txt",
+      "metadataKey": "notosansbengaliui",
+      "name": "notosansbengaliui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_60507357c474f738",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersinlinedisplay/OFL.txt",
+      "metadataKey": "bigshouldersinlinedisplay",
+      "name": "bigshouldersinlinedisplay",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_62a825e6ca47ea43",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kopubbatang/OFL.txt",
+      "metadataKey": "kopubbatang",
+      "name": "kopubbatang",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_69aef6337905045d",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshouldersdisplaysc/OFL.txt",
+      "metadataKey": "bigshouldersdisplaysc",
+      "name": "bigshouldersdisplaysc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_6d79c75ba814675b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstamilui/OFL.txt",
+      "metadataKey": "notosanstamilui",
+      "name": "notosanstamilui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_6fb4a25b5428379b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansgurmukhiui/OFL.txt",
+      "metadataKey": "notosansgurmukhiui",
+      "name": "notosansgurmukhiui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_743f71cb5d54ef13",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/opensans/OFL.txt",
+      "metadataKey": "opensans",
+      "name": "opensans",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_78e4a7c82dc6597f",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jejugothic/OFL.txt",
+      "metadataKey": "jejugothic",
+      "name": "jejugothic",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_7a2d88e8a63da326",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt",
+      "metadataKey": "playfairdisplay",
+      "name": "playfairdisplay",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_7b516fd79647a08e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/markazitextvfbeta/OFL.txt",
+      "metadataKey": "markazitextvfbeta",
+      "name": "markazitextvfbeta",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_7db61805227f6e10",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bungeecolor/OFL.txt",
+      "metadataKey": "bungeecolor",
+      "name": "bungeecolor",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_7f3f5a8310a4f88e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hindkochi/OFL.txt",
+      "metadataKey": "hindkochi",
+      "name": "hindkochi",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_803eef1e5413e85e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansgujaratiui/OFL.txt",
+      "metadataKey": "notosansgujaratiui",
+      "name": "notosansgujaratiui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_84a6624f20c8385c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/souliyo/OFL.txt",
+      "metadataKey": "souliyo",
+      "name": "souliyo",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_85bfc70cf5479d63",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mervalescript/OFL.txt",
+      "metadataKey": "mervalescript",
+      "name": "mervalescript",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_85d2eb0fbd7a1951",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roundedmplus1c/OFL.txt",
+      "metadataKey": "roundedmplus1c",
+      "name": "roundedmplus1c",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_8646fb1128e115a3",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/thabit/OFL.txt",
+      "metadataKey": "thabit",
+      "name": "thabit",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_88427e521e89e8dd",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansnko_todelist/OFL.txt",
+      "metadataKey": "notosansnkotodelist",
+      "name": "notosansnko_todelist",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_8a07718607ef3090",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jejumyeongjo/OFL.txt",
+      "metadataKey": "jejumyeongjo",
+      "name": "jejumyeongjo",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_8b35635e567c31a2",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zcoolqingkehuangyou/OFL.txt",
+      "metadataKey": "zcoolqingkehuangyou",
+      "name": "zcoolqingkehuangyou",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_8d306ec4a76536d7",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/briemhand/OFL.txt",
+      "metadataKey": "briemhand",
+      "name": "briemhand",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_8e0d8b1a6ea78a7f",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rubikone/OFL.txt",
+      "metadataKey": "rubikone",
+      "name": "rubikone",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_8f2bd675829059c3",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/tharlon/OFL.txt",
+      "metadataKey": "tharlon",
+      "name": "tharlon",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_90a2d1a0e3fb3091",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/gulimche/OFL.txt",
+      "metadataKey": "gulimche",
+      "name": "gulimche",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_90f3eac42953e847",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/finlandica/OFL.txt",
+      "metadataKey": "finlandica",
+      "name": "finlandica",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_913ed1373afd6e15",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bhavuka/OFL.txt",
+      "metadataKey": "bhavuka",
+      "name": "bhavuka",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_91c4e10362472f92",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hannari/OFL.txt",
+      "metadataKey": "hannari",
+      "name": "hannari",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_949d885ee8a15f5e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notocoloremojicompattest/OFL.txt",
+      "metadataKey": "notocoloremojicompattest",
+      "name": "notocoloremojicompattest",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_970cb9b7f058369f",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt",
+      "metadataKey": "montserrat",
+      "name": "montserrat",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_99a26491c4b2f207",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nats/OFL.txt",
+      "metadataKey": "nats",
+      "name": "nats",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_9b3ea51e4e7f3032",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/oflsortsmillgoudytt/OFL.txt",
+      "metadataKey": "oflsortsmillgoudytt",
+      "name": "oflsortsmillgoudytt",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_9ba7ff8802f7d911",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/amstelvaralpha/OFL.txt",
+      "metadataKey": "amstelvaralpha",
+      "name": "amstelvaralpha",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_9ca5e1c37efbb3d1",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bigshoulderstextsc/OFL.txt",
+      "metadataKey": "bigshoulderstextsc",
+      "name": "bigshoulderstextsc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_9d60cb0dd545f22a",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hindcolombo/OFL.txt",
+      "metadataKey": "hindcolombo",
+      "name": "hindcolombo",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_9e8951b7812e7ebe",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lohittamil/OFL.txt",
+      "metadataKey": "lohittamil",
+      "name": "lohittamil",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_a2757b7d74982e7d",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hindjalandhar/OFL.txt",
+      "metadataKey": "hindjalandhar",
+      "name": "hindjalandhar",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_a5ab6777d438af9a",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/aksarabaligalang/OFL.txt",
+      "metadataKey": "aksarabaligalang",
+      "name": "aksarabaligalang",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_a60daec0141b6926",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/mergeone/OFL.txt",
+      "metadataKey": "mergeone",
+      "name": "mergeone",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_a6274d7c64a974c1",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lato/OFL.txt",
+      "metadataKey": "lato",
+      "name": "lato",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_a65d3755f0d594b5",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nicomoji/OFL.txt",
+      "metadataKey": "nicomoji",
+      "name": "nicomoji",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_aa5162e8174c8056",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/portersansblock/OFL.txt",
+      "metadataKey": "portersansblock",
+      "name": "portersansblock",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_aac421f3e22db047",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/ekmukta/OFL.txt",
+      "metadataKey": "ekmukta",
+      "name": "ekmukta",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_b95e9568e352c803",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanslaoui/OFL.txt",
+      "metadataKey": "notosanslaoui",
+      "name": "notosanslaoui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_b9fd8e417d59961b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansoriyaui/OFL.txt",
+      "metadataKey": "notosansoriyaui",
+      "name": "notosansoriyaui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_bac3f3dd910ce03b",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pushster/OFL.txt",
+      "metadataKey": "pushster",
+      "name": "pushster",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_bc67e1747336d4f7",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firacode/OFL.txt",
+      "metadataKey": "firacode",
+      "name": "firacode",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_be3b78e31dbe016f",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/dotumche/OFL.txt",
+      "metadataKey": "dotumche",
+      "name": "dotumche",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_c37a69f56a017866",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanshebrew/OFL.txt",
+      "metadataKey": "notosanshebrew",
+      "name": "notosanshebrew",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_c6a888ed9def152f",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/yaldevicolombo/OFL.txt",
+      "metadataKey": "yaldevicolombo",
+      "name": "yaldevicolombo",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_c8a095f15881dec2",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/otomanopeeone/OFL.txt",
+      "metadataKey": "otomanopeeone",
+      "name": "otomanopeeone",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_c8f1ec5e3f8f2be3",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansarabic/OFL.txt",
+      "metadataKey": "notosansarabic",
+      "name": "notosansarabic",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_cfba09ad6fc2f193",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/signikasc/OFL.txt",
+      "metadataKey": "signikasc",
+      "name": "signikasc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d1b2edcb57abb0c4",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansmyanmarui/OFL.txt",
+      "metadataKey": "notosansmyanmarui",
+      "name": "notosansmyanmarui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d2310caf781191d7",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/khyay/OFL.txt",
+      "metadataKey": "khyay",
+      "name": "khyay",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d4e8f60e2ae43dc4",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoseriftc/OFL.txt",
+      "metadataKey": "notoseriftc",
+      "name": "notoseriftc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d80c31b538900390",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sitara/OFL.txt",
+      "metadataKey": "sitara",
+      "name": "sitara",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d88b307f9700ebad",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansmalayalamui/OFL.txt",
+      "metadataKey": "notosansmalayalamui",
+      "name": "notosansmalayalamui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d89997a3d2d4c52b",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/jetbrainsmono/OFL.txt",
+      "metadataKey": "jetbrainsmono",
+      "name": "jetbrainsmono",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d8c22459dcf6b81e",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/digitalnumbers/OFL.txt",
+      "metadataKey": "digitalnumbers",
+      "name": "digitalnumbers",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d9426e045ef86cc1",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hermeneusone/OFL.txt",
+      "metadataKey": "hermeneusone",
+      "name": "hermeneusone",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_d99953d51c509423",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/alumnisanscollegiateonesc/OFL.txt",
+      "metadataKey": "alumnisanscollegiateonesc",
+      "name": "alumnisanscollegiateonesc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_da6db2d6a999d39a",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskhmerui/OFL.txt",
+      "metadataKey": "notosanskhmerui",
+      "name": "notosanskhmerui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_dc337a475174e4b7",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthaiui/OFL.txt",
+      "metadataKey": "notosansthaiui",
+      "name": "notosansthaiui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_deb3a95e7a03dbaf",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/hanna/OFL.txt",
+      "metadataKey": "hanna",
+      "name": "hanna",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_e1afd1d59db78576",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notonaskharabicui/OFL.txt",
+      "metadataKey": "notonaskharabicui",
+      "name": "notonaskharabicui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_e4537fa1cb513786",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/betaniapatmosguideline/OFL.txt",
+      "metadataKey": "betaniapatmosguideline",
+      "name": "betaniapatmosguideline",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_e4e73fe4474df87b",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifjp/OFL.txt",
+      "metadataKey": "notoserifjp",
+      "name": "notoserifjp",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_e8173c4d8cec3c60",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/sairastencilone/OFL.txt",
+      "metadataKey": "sairastencilone",
+      "name": "sairastencilone",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_ec799670ac1a4f8c",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansarabicui/OFL.txt",
+      "metadataKey": "notosansarabicui",
+      "name": "notosansarabicui",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_ee21f36b415f8311",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nikukyu/OFL.txt",
+      "metadataKey": "nikukyu",
+      "name": "nikukyu",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_f34f73c456bae491",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/kokoro/OFL.txt",
+      "metadataKey": "kokoro",
+      "name": "kokoro",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_f51562965fd23fc3",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/lohitbengali/OFL.txt",
+      "metadataKey": "lohitbengali",
+      "name": "lohitbengali",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_f60018e219becd6e",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskr/OFL.txt",
+      "metadataKey": "notosanskr",
+      "name": "notosanskr",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_f9e93dedb54b3269",
+      "inGfMetadata": true,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notoserifsc/OFL.txt",
+      "metadataKey": "notoserifsc",
+      "name": "notoserifsc",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "already_deep"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_fa8f1846b1d82a49",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/42dotsans/OFL.txt",
+      "metadataKey": "42dotsans",
+      "name": "42dotsans",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    },
+    {
+      "candidateId": "cand_fe51f0f3a43ef723",
+      "inGfMetadata": false,
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/nevermind/OFL.txt",
+      "metadataKey": "nevermind",
+      "name": "nevermind",
+      "repositoryCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+      "signals": [
+        "not_in_gf_metadata"
+      ],
+      "sourceId": "tree-scan"
+    }
+  ],
+  "schemaVersion": 1,
+  "summary": {
+    "alreadyDeep": 18,
+    "duplicateName": 0,
+    "matchedGfMetadata": 18,
+    "metadataIndexAvailable": true,
+    "notInGfMetadata": 101,
+    "queued": 119,
+    "stalePin": 0,
+    "unclassified": 0
+  }
+}

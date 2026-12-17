@@ -1,0 +1,21 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:57:49.933Z",
+  "foundry": "Google",
+  "id": "fam_99d15a1a4356aacd",
+  "name": "Material Symbols Outlined",
+  "normalizedName": "material symbols outlined",
+  "officialUrl": "https://github.com/google/material-design-icons",
+  "repositoryUrl": "https://github.com/google/material-design-icons",
+  "rights": "own-cc0",
+  "tags": [
+    "apache-license",
+    "font-license-apache-2.0",
+    "icon-font",
+    "icon-license-apache-2.0",
+    "icon-symbol",
+    "symbol"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

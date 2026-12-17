@@ -13,14 +13,18 @@ async function main(): Promise<void> {
           '  discover       读取 sources.json，生成候选',
           '  enrich         拉取 Google Fonts 元数据，建立候选 → 显示名/官方页索引',
           '  promote        将匹配元数据的 OFL 排队候选提升为 catalog（--all | --batch N）',
+          '  admit          显式将 queued 候选准入为 confirmed/deep（--file <path>）',
           '  fetch          抓取官方授权文本，写 evidence（--force | --concurrency N）',
-          '  import-files   从 pinned commit 下载字体二进制，记录 sha256/size 元数据（--force | --family X | --concurrency N）',
+          '  import-files   从 pinned commit 下载字体二进制，记录 sha256/size 元数据（--force | --family X | --catalog-pilot FILE | --concurrency N）',
           '  inspect-files  下载官方字体文件并写入技术档案（--force | --family X | --id file_X | --concurrency N）',
           '  normalize      生成 families / versions / licenses / usage-rules',
           '  validate       schema / 引用 / 规则 / 合规门禁',
+          '  triage         生成 queued 候选分类报告；--apply <file> 按人工决定逐条 dismissed',
+          '  coverage-report 生成确定性的数据集覆盖指标报告',
           '  monitor        检查上游 commit 变化',
           '  metrics        计算 D1/D2/D2b/D9 指标写入 manifest',
           '  correction     应用社区修正 issue（--issue-file <path> [--dry-run] [--report <path>]）',
+          '  coverage-requests 整理缺失家族请求 issue 到 imports/coverage-requests.json（--issue-file <path> [--dry-run] [--report <path>]）',
           '  release        生成 dist/dataset.json、freshness.json、history.json 与 SHA256SUMS',
           '  history-snapshot  写入不可变 release 历史快照（--release data-vX.Y.Z）',
           '  inspect-font   本地字体元数据（需要文件路径）',
@@ -44,6 +48,28 @@ async function main(): Promise<void> {
       const { promote } = await import('./commands.js');
       return promote(args);
     }
+    case 'admit': {
+      const { admit } = await import('./commands.js');
+      let input: string | undefined;
+      for (let index = 0; index < args.length; index += 1) {
+        const arg = args[index];
+        if (arg === '--file' || arg === '--input') {
+          const value = args[index + 1];
+          if (!value) throw new Error('admit requires a file path after ' + arg);
+          input = value;
+          index += 1;
+        } else if (arg.startsWith('-')) {
+          throw new Error(`unknown admit option: ${arg}`);
+        } else if (!input) {
+          input = arg;
+        } else {
+          throw new Error(`unexpected admit argument: ${arg}`);
+        }
+      }
+      if (!input) throw new Error('admit requires --file <path>');
+      await admit(input);
+      return;
+    }
     case 'fetch': {
       const { fetch } = await import('./commands.js');
       const force = args.includes('--force');
@@ -59,7 +85,17 @@ async function main(): Promise<void> {
       const concurrencyIndex = args.indexOf('--concurrency');
       const concurrency =
         concurrencyIndex >= 0 ? Number(args[concurrencyIndex + 1]) : undefined;
-      return importFiles({ family, concurrency, force: args.includes('--force') });
+      const pilotIndex = args.indexOf('--catalog-pilot');
+      const catalogPilot = pilotIndex >= 0 ? args[pilotIndex + 1] : undefined;
+      if (pilotIndex >= 0 && (!catalogPilot || catalogPilot.startsWith('--'))) {
+        throw new Error('import-files: --catalog-pilot requires a file path');
+      }
+      return importFiles({
+        family,
+        concurrency,
+        force: args.includes('--force'),
+        catalogPilot,
+      });
     }
     case 'inspect-files': {
       const { inspectFiles } = await import('./commands.js');
@@ -90,6 +126,28 @@ async function main(): Promise<void> {
       if (!result.ok || evaluation.failures.length > 0) process.exitCode = 1;
       return;
     }
+    case 'triage': {
+      const { triage } = await import('./commands.js');
+      let apply: string | undefined;
+      for (let index = 0; index < args.length; index += 1) {
+        if (args[index] === '--apply') {
+          const value = args[index + 1];
+          if (!value) throw new Error('triage --apply requires a decisions file path');
+          apply = value;
+          index += 1;
+        } else {
+          throw new Error(`unknown triage option: ${args[index]}`);
+        }
+      }
+      await triage(apply ? { apply } : {});
+      return;
+    }
+    case 'coverage-report': {
+      if (args.length > 0) throw new Error(`unknown coverage-report option: ${args[0]}`);
+      const { coverageReport } = await import('./commands.js');
+      await coverageReport();
+      return;
+    }
     case 'monitor': {
       const { monitor } = await import('./commands.js');
       return monitor();
@@ -111,6 +169,35 @@ async function main(): Promise<void> {
         dryRun: args.includes('--dry-run'),
         reportPath: reportIndex >= 0 ? args[reportIndex + 1] : undefined,
       });
+      console.log(JSON.stringify(result, null, 2));
+      if (result.status === 'rejected') process.exitCode = 1;
+      return;
+    }
+    case 'coverage-requests': {
+      const { applyCoverageRequests } = await import('./coverage-requests.js');
+      let issueFile: string | undefined;
+      let reportPath: string | undefined;
+      let dryRun = false;
+      for (let index = 0; index < args.length; index += 1) {
+        const arg = args[index];
+        if (arg === '--issue-file') {
+          const value = args[index + 1];
+          if (!value) throw new Error('coverage-requests requires a path after --issue-file');
+          issueFile = value;
+          index += 1;
+        } else if (arg === '--report') {
+          const value = args[index + 1];
+          if (!value) throw new Error('coverage-requests requires a path after --report');
+          reportPath = value;
+          index += 1;
+        } else if (arg === '--dry-run') {
+          dryRun = true;
+        } else {
+          throw new Error(`unknown coverage-requests option: ${arg}`);
+        }
+      }
+      if (!issueFile) throw new Error('coverage-requests requires --issue-file <path>');
+      const result = await applyCoverageRequests({ issueFile, reportPath, dryRun });
       console.log(JSON.stringify(result, null, 2));
       if (result.status === 'rejected') process.exitCode = 1;
       return;

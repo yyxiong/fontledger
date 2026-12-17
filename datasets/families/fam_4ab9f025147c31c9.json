@@ -1,0 +1,19 @@
+{
+  "aliases": [],
+  "createdAt": "2026-12-17T10:58:46.909Z",
+  "foundry": "LXGW",
+  "id": "fam_4ab9f025147c31c9",
+  "name": "LXGW WenKai Mono Lite",
+  "normalizedName": "lxgw wenkai mono lite",
+  "officialUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+  "repositoryUrl": "https://github.com/lxgw/LxgwWenKai-Lite",
+  "rights": "own-cc0",
+  "tags": [
+    "cjk",
+    "monospace",
+    "multilingual",
+    "ofl"
+  ],
+  "tier": "deep",
+  "updatedAt": "2026-12-17T14:54:55.856Z"
+}

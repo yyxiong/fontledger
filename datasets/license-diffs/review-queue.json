@@ -1,0 +1,781 @@
+[
+  {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+    "beforeHash": "9fb77dcb5cfef0de20f4b1ba296e3127320bcd7cc408ded5f61cd884f7bbb4dc",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 2,
+    "conflictRef": null,
+    "correctionDraft": {
+      "conflictNote": null,
+      "conflictType": null,
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/fonts/113bac0943d5b85dcc6c2c01b48fae88d4b5c52a/ofl/roboto/OFL.txt",
+      "expectedSha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+      "expectedText": "License texts differ: 2 changed clause(s) (types: copyright_notice_changed, attribution_changed, other_text_change); affected dimensions: template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_2ec8c15143991b9f",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/roboto/OFL.txt",
+      "versionId": "ver_30ce7c9121bd7806"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_fd132450aae7d9ea",
+    "familyId": "fam_2ec8c15143991b9f",
+    "familyName": "Roboto",
+    "formattingOnly": false,
+    "id": "ldq_11e84a410d1b3cc3",
+    "reviewReasons": [
+      "substantive_text_change"
+    ],
+    "sourceId": "gf-roboto",
+    "status": "pending",
+    "textSimilarity": 0.9904,
+    "versionId": "ver_30ce7c9121bd7806",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
+    "beforeHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 6,
+    "conflictRef": null,
+    "correctionDraft": {
+      "conflictNote": null,
+      "conflictType": null,
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/fonts/a559a6efcfed22bf50219f52ecefcf20b9522408/ofl/notosansthai/OFL.txt",
+      "expectedSha256": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
+      "expectedText": "License texts differ: 6 changed clause(s) (types: copyright_notice_changed, attribution_changed, other_text_change); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_2bfb91ddadffbd1a",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosansthai/OFL.txt",
+      "versionId": "ver_990cbf06a4fa7390"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_21becff3c6671bb8",
+    "familyId": "fam_2bfb91ddadffbd1a",
+    "familyName": "Noto Sans Thai",
+    "formattingOnly": false,
+    "id": "ldq_14a6e569f1b5733d",
+    "reviewReasons": [
+      "substantive_text_change"
+    ],
+    "sourceId": "gf-notosansthai",
+    "status": "pending",
+    "textSimilarity": 0.9711,
+    "versionId": "ver_990cbf06a4fa7390",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "beforeHash": "36be9f15bdccfc1992e35f56123723652e8a31e753b8d8caafab97a8d53e8693",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed"
+    ],
+    "changedClauses": 1,
+    "conflictRef": null,
+    "correctionDraft": {
+      "conflictNote": null,
+      "conflictType": null,
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/rsms/inter/3b1fffade1473f20f2558733fbd218f4580fc7c3/LICENSE.txt",
+      "expectedSha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "expectedText": "License texts differ: 1 changed clause(s) (types: copyright_notice_changed, attribution_changed); affected dimensions: template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_bba6147401abc7bc",
+      "sourceUrl": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+      "versionId": "ver_9c3cfa73ea934d75"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_a69d12f50fd696ed",
+    "familyId": "fam_bba6147401abc7bc",
+    "familyName": "Inter",
+    "formattingOnly": false,
+    "id": "ldq_1707de35ccdcd92e",
+    "reviewReasons": [
+      "substantive_text_change"
+    ],
+    "sourceId": "rsms-inter@4.1",
+    "status": "pending",
+    "textSimilarity": 0.9847,
+    "versionId": "ver_9c3cfa73ea934d75",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369",
+    "beforeHash": "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 3,
+    "conflictRef": null,
+    "correctionDraft": {
+      "conflictNote": null,
+      "conflictType": null,
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/fonts/a5b584e16d11b7895a12dcd87055ae3923476803/ofl/firacode/OFL.txt",
+      "expectedSha256": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369",
+      "expectedText": "License texts differ: 3 changed clause(s) (types: copyright_notice_changed, attribution_changed, other_text_change); affected dimensions: template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_577bd176dc9720ff",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/firacode/OFL.txt",
+      "versionId": "ver_4f6502889b081bd6"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_c3d442185997447c",
+    "familyId": "fam_577bd176dc9720ff",
+    "familyName": "Fira Code",
+    "formattingOnly": false,
+    "id": "ldq_2e7dc1ddd8053d25",
+    "reviewReasons": [
+      "substantive_text_change"
+    ],
+    "sourceId": "gf-firacode",
+    "status": "pending",
+    "textSimilarity": 0.9655,
+    "versionId": "ver_4f6502889b081bd6",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "beforeHash": "c54957d55e7c9e66c28e474cd39de75dc044e8f69056788cae44eb78841ceef1",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "modification_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 3,
+    "conflictRef": {
+      "familyId": "fam_2438d67cd4e99454",
+      "familyName": "Montserrat",
+      "note": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
+      "sourceId": "gf-montserrat",
+      "type": "license_revision",
+      "versionId": "ver_970d810a49c0acf6"
+    },
+    "correctionDraft": {
+      "conflictNote": "Google Fonts OFL.txt copyright line changed from Julieta Ulanovsky 2011-2012 with Reserved Font Names 'Montserrat' at 90abd17b to Montserrat.Git Project Authors 2024 at the current pin; the Reserved Font Names declaration was removed.",
+      "conflictType": "license_revision",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/montserrat/OFL.txt",
+      "expectedSha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+      "expectedText": "License texts differ: 3 changed clause(s) (types: copyright_notice_changed, attribution_changed, modification_changed, other_text_change); affected dimensions: template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_2438d67cd4e99454",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/montserrat/OFL.txt",
+      "versionId": "ver_970d810a49c0acf6"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_37d1eedfc139da2d",
+    "familyId": "fam_2438d67cd4e99454",
+    "familyName": "Montserrat",
+    "formattingOnly": false,
+    "id": "ldq_2f063628ca41fa98",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "gf-montserrat",
+    "status": "pending",
+    "textSimilarity": 0.9713,
+    "versionId": "ver_970d810a49c0acf6",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "beforeHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "changeTypes": [
+      "attribution_changed",
+      "modification_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 4,
+    "conflictRef": {
+      "familyId": "fam_17cdeb19f20df5e1",
+      "familyName": "Noto Sans KR",
+      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
+      "sourceId": "gf-notosanskr",
+      "type": "source_mismatch",
+      "versionId": "ver_3642b45242b2ea49"
+    },
+    "correctionDraft": {
+      "conflictNote": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans KR.",
+      "conflictType": "source_mismatch",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+      "expectedSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "expectedText": "License texts differ: 4 changed clause(s) (types: attribution_changed, modification_changed, other_text_change); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_17cdeb19f20df5e1",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanskr/OFL.txt",
+      "versionId": "ver_3642b45242b2ea49"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_f7d64def9325b518",
+    "familyId": "fam_17cdeb19f20df5e1",
+    "familyName": "Noto Sans KR",
+    "formattingOnly": false,
+    "id": "ldq_492b6bdbe3f9e1a8",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "gf-notosanskr",
+    "status": "pending",
+    "textSimilarity": 0.9883,
+    "versionId": "ver_3642b45242b2ea49",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "beforeHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "modification_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 6,
+    "conflictRef": {
+      "familyId": "fam_3b22172e4ae52b21",
+      "familyName": "Noto Sans SC",
+      "note": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
+      "sourceId": "gf-noto-sans-sc@revision-review",
+      "type": "license_revision",
+      "versionId": "ver_37a1ad13760f6322"
+    },
+    "correctionDraft": {
+      "conflictNote": "Google Fonts OFL.txt hash differs between revision 2894aab3 (current) and beff1d82 (Adobe/Google attribution with RFN Source). Copyright attribution and Reserved Font Name 'Source' differ.",
+      "conflictType": "license_revision",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/fonts/beff1d8226e598dfaf06f9f8312c01021f70e9d2/ofl/notosanssc/OFL.txt",
+      "expectedSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "expectedText": "License texts differ: 6 changed clause(s) (types: copyright_notice_changed, attribution_changed, modification_changed, other_text_change); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_3b22172e4ae52b21",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt",
+      "versionId": "ver_37a1ad13760f6322"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_a95e5bfd1d14896a",
+    "familyId": "fam_3b22172e4ae52b21",
+    "familyName": "Noto Sans SC",
+    "formattingOnly": false,
+    "id": "ldq_75653aa5d921ba57",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "gf-noto-sans-sc@revision-review",
+    "status": "pending",
+    "textSimilarity": 0.9787,
+    "versionId": "ver_37a1ad13760f6322",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "modification"
+    ],
+    "afterHash": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+    "beforeHash": "04121cc1103e6000878792da201584fc564f02442b74a77aafe4e8b543910960",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "modification_changed"
+    ],
+    "changedClauses": 1,
+    "conflictRef": {
+      "familyId": "fam_b397e34b5b4daeee",
+      "familyName": "Playfair Display",
+      "note": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
+      "sourceId": "gf-playfairdisplay",
+      "type": "license_revision",
+      "versionId": "ver_a3f945c3393a706b"
+    },
+    "correctionDraft": {
+      "conflictNote": "Google Fonts OFL.txt copyright line changed from Claus Eggers Sørensen to Playfair Display Project Authors 2017 and the Reserved Font Name changed from 'Playfair' to 'Playfair Display'.",
+      "conflictType": "license_revision",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/playfairdisplay/OFL.txt",
+      "expectedSha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "expectedText": "License texts differ: 1 changed clause(s) (types: copyright_notice_changed, attribution_changed, modification_changed); affected dimensions: modification. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_b397e34b5b4daeee",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/playfairdisplay/OFL.txt",
+      "versionId": "ver_a3f945c3393a706b"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_eb6fd89eb6b60422",
+    "familyId": "fam_b397e34b5b4daeee",
+    "familyName": "Playfair Display",
+    "formattingOnly": false,
+    "id": "ldq_7c3fc87c19ded7b4",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "gf-playfairdisplay",
+    "status": "pending",
+    "textSimilarity": 0.9676,
+    "versionId": "ver_a3f945c3393a706b",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+    "beforeHash": "2ca6fada369794fb76573c242ce196441a6c967a44f786124e00114361e2fc31",
+    "changeTypes": [
+      "license_replaced"
+    ],
+    "changedClauses": 74,
+    "conflictRef": {
+      "familyId": "fam_f81fc7a020733d5c",
+      "familyName": "Source Han Sans",
+      "note": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+      "sourceId": "adobe-source-han-sans",
+      "type": "license_change",
+      "versionId": "ver_8ea659a1d0bfd670"
+    },
+    "correctionDraft": {
+      "conflictNote": "LICENSE.txt changed from Apache-2.0 at f25136e6 to OFL-1.1 with RFN Source at the current 2.005 pin. Applies to Source Han Sans 2.005 vs pre-2.0 releases.",
+      "conflictType": "license_change",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/f25136e6c310c99be8354d447b7e17404075415f/LICENSE.txt",
+      "expectedSha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "expectedText": "License texts differ: 74 changed clause(s) (types: license_replaced); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_f81fc7a020733d5c",
+      "sourceUrl": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt",
+      "versionId": "ver_8ea659a1d0bfd670"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_24514331982f54f6",
+    "familyId": "fam_f81fc7a020733d5c",
+    "familyName": "Source Han Sans",
+    "formattingOnly": false,
+    "id": "ldq_971a00f849cc50a5",
+    "reviewReasons": [
+      "substantive_text_change",
+      "license_replaced",
+      "matches_conflict_record"
+    ],
+    "sourceId": "adobe-source-han-sans",
+    "status": "pending",
+    "textSimilarity": 0.4042,
+    "versionId": "ver_8ea659a1d0bfd670",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "beforeHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "changeTypes": [
+      "attribution_changed",
+      "modification_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 4,
+    "conflictRef": {
+      "familyId": "fam_cdcfbd04f8c0337e",
+      "familyName": "Noto Sans TC",
+      "note": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+      "sourceId": "gf-noto-sans-tc",
+      "type": "source_mismatch",
+      "versionId": "ver_b62c46a2ed822691"
+    },
+    "correctionDraft": {
+      "conflictNote": "Google Fonts OFL.txt includes Adobe copyright and the RFN Source; notofonts/noto-cjk LICENSE is plain OFL-1.1. Both are official texts for Noto Sans TC.",
+      "conflictType": "source_mismatch",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+      "expectedSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "expectedText": "License texts differ: 4 changed clause(s) (types: attribution_changed, modification_changed, other_text_change); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_cdcfbd04f8c0337e",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notosanstc/OFL.txt",
+      "versionId": "ver_b62c46a2ed822691"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_d473ff3a0557afc8",
+    "familyId": "fam_cdcfbd04f8c0337e",
+    "familyName": "Noto Sans TC",
+    "formattingOnly": false,
+    "id": "ldq_be8f198023532a55",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "gf-noto-sans-tc",
+    "status": "pending",
+    "textSimilarity": 0.9883,
+    "versionId": "ver_b62c46a2ed822691",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "beforeHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "changeTypes": [
+      "copyright_notice_changed",
+      "attribution_changed",
+      "redistribution_changed",
+      "modification_changed",
+      "commercial_use_changed",
+      "embedding_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 3,
+    "conflictRef": {
+      "familyId": "fam_bba6147401abc7bc",
+      "familyName": "Inter",
+      "note": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+      "sourceId": "gf-inter",
+      "type": "source_mismatch",
+      "versionId": "ver_20787a41ea708b34"
+    },
+    "correctionDraft": {
+      "conflictNote": "Google Fonts OFL.txt differs from the upstream rsms/inter LICENSE (copyright holder and permission wording). Both are official texts for Inter; applicable to the Google Fonts catalog revision.",
+      "conflictType": "source_mismatch",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/rsms/inter/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+      "expectedSha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "expectedText": "License texts differ: 3 changed clause(s) (types: copyright_notice_changed, attribution_changed, redistribution_changed, modification_changed, commercial_use_changed, embedding_changed, other_text_change); affected dimensions: template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_bba6147401abc7bc",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/inter/OFL.txt",
+      "versionId": "ver_20787a41ea708b34"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_3ace6150392cfd4f",
+    "familyId": "fam_bba6147401abc7bc",
+    "familyName": "Inter",
+    "formattingOnly": false,
+    "id": "ldq_d434a2d972b00128",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "gf-inter",
+    "status": "pending",
+    "textSimilarity": 0.9923,
+    "versionId": "ver_20787a41ea708b34",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "beforeHash": "a0bd498de6b7991f563789715e3cf9f9a77860b6bb5b2c2b072fb3bb36361008",
+    "changeTypes": [
+      "license_replaced"
+    ],
+    "changedClauses": 236,
+    "conflictRef": {
+      "familyId": "fam_9b0e990dade8d19c",
+      "familyName": "Material Icons",
+      "note": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+      "sourceId": "google-material-icons",
+      "type": "license_change",
+      "versionId": "ver_6e210309d120aea4"
+    },
+    "correctionDraft": {
+      "conflictNote": "LICENSE changed from CC BY-SA 4.0 at 95c4d7af to Apache-2.0 at the current pin.",
+      "conflictType": "license_change",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/google/material-design-icons/95c4d7afc1909d357a81ec5bfe43f1228342771d/LICENSE",
+      "expectedSha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "expectedText": "License texts differ: 236 changed clause(s) (types: license_replaced); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_9b0e990dade8d19c",
+      "sourceUrl": "https://raw.githubusercontent.com/google/material-design-icons/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE",
+      "versionId": "ver_6e210309d120aea4"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_3b6960abe56ac909",
+    "familyId": "fam_9b0e990dade8d19c",
+    "familyName": "Material Icons",
+    "formattingOnly": false,
+    "id": "ldq_e6c45de02d673921",
+    "reviewReasons": [
+      "substantive_text_change",
+      "license_replaced",
+      "matches_conflict_record"
+    ],
+    "sourceId": "google-material-icons",
+    "status": "pending",
+    "textSimilarity": 0.439,
+    "versionId": "ver_6e210309d120aea4",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
+    "beforeHash": "bb3220530d633955399636167ed2366b7d826fa59e5b3a9f06246c42b954f830",
+    "changeTypes": [
+      "license_replaced"
+    ],
+    "changedClauses": 1425,
+    "conflictRef": null,
+    "correctionDraft": {
+      "conflictNote": null,
+      "conflictType": null,
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://canonical.com/legal/trademarks",
+      "expectedSha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
+      "expectedText": "License texts differ: 1425 changed clause(s) (types: license_replaced); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_2b7e42dea8f5cba3",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ufl/ubuntu/UFL.txt",
+      "versionId": "ver_ee3565ed281a95bb"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_ab37077f92b76367",
+    "familyId": "fam_2b7e42dea8f5cba3",
+    "familyName": "Ubuntu",
+    "formattingOnly": false,
+    "id": "ldq_eec689d701ba280b",
+    "reviewReasons": [
+      "substantive_text_change",
+      "license_replaced"
+    ],
+    "sourceId": "gf-ubuntu-ufl",
+    "status": "pending",
+    "textSimilarity": 0.078,
+    "versionId": "ver_ee3565ed281a95bb",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  },
+  {
+    "affectedDimensions": [
+      "commercial_website",
+      "logo_branding",
+      "mobile_app",
+      "desktop_software",
+      "print",
+      "merchandise",
+      "video",
+      "template",
+      "modification",
+      "redistribution",
+      "standalone_resale"
+    ],
+    "afterHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
+    "beforeHash": "6b07a2a6b192d39baeca18f3491d7c25a1999ba11384588e0ed0f063a856bfb8",
+    "changeTypes": [
+      "restriction_added",
+      "obligation_added",
+      "scope_expanded",
+      "attribution_changed",
+      "redistribution_changed",
+      "modification_changed",
+      "commercial_use_changed",
+      "embedding_changed",
+      "warranty_liability_changed",
+      "patent_trademark_changed",
+      "other_text_change"
+    ],
+    "changedClauses": 25,
+    "conflictRef": {
+      "familyId": "fam_72e548ffa107a6fd",
+      "familyName": "DejaVu Sans",
+      "note": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+      "sourceId": "dejavu-sans",
+      "type": "additional_terms",
+      "versionId": "ver_28fdfd09115a3ab1"
+    },
+    "correctionDraft": {
+      "conflictNote": "Current LICENSE aggregates Bitstream Vera terms with TeX Gyre DJV Math/Euler Fraktur notices; the earlier 358190f4 text does not include these component licenses.",
+      "conflictType": "additional_terms",
+      "correctionType": "license_text",
+      "currentEvidenceUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/358190f40e90e1b633b7a93f6a4b0da33d2b8cdd/LICENSE",
+      "expectedSha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
+      "expectedText": "License texts differ: 25 changed clause(s) (types: restriction_added, obligation_added, scope_expanded, attribution_changed, redistribution_changed, modification_changed, commercial_use_changed, embedding_changed, warranty_liability_changed, patent_trademark_changed, other_text_change); affected dimensions: commercial_website, logo_branding, mobile_app, desktop_software, print, merchandise, video, template, modification, redistribution, standalone_resale. Review required; text changes only, no legal conclusion.",
+      "familyId": "fam_72e548ffa107a6fd",
+      "sourceUrl": "https://raw.githubusercontent.com/dejavu-fonts/dejavu-fonts/9b5d1b2ffeec20c7b46aa89c0223d783c02762cf/LICENSE",
+      "versionId": "ver_28fdfd09115a3ab1"
+    },
+    "detectedAt": "2026-12-17T00:00:00.000Z",
+    "diffId": "diff_8b3dddbc12355082",
+    "familyId": "fam_72e548ffa107a6fd",
+    "familyName": "DejaVu Sans",
+    "formattingOnly": false,
+    "id": "ldq_f517dd9f2f24db10",
+    "reviewReasons": [
+      "substantive_text_change",
+      "matches_conflict_record"
+    ],
+    "sourceId": "dejavu-sans",
+    "status": "pending",
+    "textSimilarity": 0.7651,
+    "versionId": "ver_28fdfd09115a3ab1",
+    "wordingGate": {
+      "externalExplanatoryCopy": null,
+      "mode": "text_change_and_dimensions_only",
+      "status": "pending_legal_review"
+    }
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "fileSize": 4628080,
+  "filename": "Merriweather[opsz,wdth,wght].ttf",
+  "fontVersionId": "ver_8292da6e4d14b8b9",
+  "format": "ttf",
+  "id": "file_b5af04b728037aa0",
+  "sha256": "d0ed0e359e396af7ad05e73dffd11a3a4c326ea0d0283c56bd9361cb2cc86a96",
+  "sourceUrl": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/merriweather/Merriweather%5Bopsz%2Cwdth%2Cwght%5D.ttf",
+  "technical": {
+    "ascender": 1968,
+    "axes": [
+      {
+        "default": 18,
+        "max": 144,
+        "min": 18,
+        "tag": "opsz"
+      },
+      {
+        "default": 100,
+        "max": 112,
+        "min": 87,
+        "tag": "wdth"
+      },
+      {
+        "default": 300,
+        "max": 900,
+        "min": 300,
+        "tag": "wght"
+      }
+    ],
+    "capHeight": 1486,
+    "descender": -546,
+    "error": null,
+    "features": [
+      "aalt",
+      "c2sc",
+      "calt",
+      "case",
+      "ccmp",
+      "dlig",
+      "dnom",
+      "frac",
+      "kern",
+      "liga",
+      "lnum",
+      "locl",
+      "mark",
+      "mkmk",
+      "numr",
+      "onum",
+      "ordn",
+      "pnum",
+      "sinf",
+      "smcp",
+      "ss01",
+      "ss02",
+      "ss03",
+      "ss04",
+      "subs",
+      "sups",
+      "tnum",
+      "zero"
+    ],
+    "fsType": 0,
+    "glyphCount": 2384,
+    "lineGap": 0,
+    "namedInstances": [
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 900
+        },
+        "name": "Black"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 700
+        },
+        "name": "Bold"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 800
+        },
+        "name": "ExtraBold"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 300
+        },
+        "name": "Light"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 500
+        },
+        "name": "Medium"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 400
+        },
+        "name": "Regular"
+      },
+      {
+        "coordinates": {
+          "opsz": 18,
+          "wdth": 100,
+          "wght": 600
+        },
+        "name": "SemiBold"
+      }
+    ],
+    "parser": "fontkit@3.0.0",
+    "schemaVersion": 1,
+    "status": "parsed",
+    "tables": [
+      "GDEF",
+      "GPOS",
+      "GSUB",
+      "HVAR",
+      "MVAR",
+      "OS/2",
+      "STAT",
+      "avar",
+      "cmap",
+      "fvar",
+      "gasp",
+      "glyf",
+      "gvar",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "meta",
+      "name",
+      "post",
+      "prep"
+    ],
+    "unitsPerEm": 2000,
+    "xHeight": 1110
+  }
+}
