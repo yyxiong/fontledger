@@ -84,6 +84,10 @@ import {
   validateReleaseSnapshotFile,
   writeReleaseSnapshot,
 } from './history-release.js';
+import {
+  RENDER_SNAPSHOT_HISTORY_DIR,
+  validateRenderSnapshotHistoryFile,
+} from './render-snapshot-history.js';
 
 const COLLECTIONS = [
   'candidates',
@@ -2872,6 +2876,51 @@ export async function validate(): Promise<{ ok: boolean; errors: string[] }> {
       }
       seenReleases.add(snapshot.release);
       previous = { release: snapshot.release, generatedAt: snapshot.generatedAt };
+    }
+  }
+
+  {
+    const historyFiles = await listJson(join(getDataDir(), RENDER_SNAPSHOT_HISTORY_DIR));
+    const releaseShas = new Map<string, string>();
+    for (const file of await listJson(join(getDataDir(), HISTORY_RELEASES_DIR))) {
+      try {
+        const parsed = JSON.parse(await readFile(file, 'utf8')) as {
+          release?: unknown;
+          datasetSha256?: unknown;
+        };
+        if (typeof parsed.release === 'string' && typeof parsed.datasetSha256 === 'string') {
+          releaseShas.set(parsed.release, parsed.datasetSha256);
+        }
+      } catch {
+        // Release snapshot errors are reported by the history/releases block above.
+      }
+    }
+    const seenRenderReleases = new Set<string>();
+    for (const file of historyFiles) {
+      const fileName = file.split('/').pop() ?? file;
+      const raw = await readFile(file, 'utf8');
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (error) {
+        errors.push(
+          `${RENDER_SNAPSHOT_HISTORY_DIR}/${fileName}: invalid JSON (${String(error)})`,
+        );
+        continue;
+      }
+      const recordErrors = validateRenderSnapshotHistoryFile({
+        fileName,
+        raw,
+        parsed,
+        releaseDatasetSha256: releaseShas.get(fileName.replace(/\.json$/, '')),
+      });
+      errors.push(...recordErrors);
+      if (recordErrors.length > 0) continue;
+      const release = (parsed as { release: string }).release;
+      if (seenRenderReleases.has(release)) {
+        errors.push(`${RENDER_SNAPSHOT_HISTORY_DIR}/${fileName}: duplicate release ${release}`);
+      }
+      seenRenderReleases.add(release);
     }
   }
 

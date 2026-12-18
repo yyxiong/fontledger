@@ -27,6 +27,7 @@ async function main(): Promise<void> {
           '  coverage-requests 整理缺失家族请求 issue 到 imports/coverage-requests.json（--issue-file <path> [--dry-run] [--report <path>]）',
           '  release        生成 dist/dataset.json、freshness.json、history.json 与 SHA256SUMS',
           '  history-snapshot  写入不可变 release 历史快照（--release data-vX.Y.Z）',
+          '  render-snapshot:record 写入独立的渲染快照聚合历史记录（--manifest <manifest.json>）',
           '  inspect-font   本地字体元数据（需要文件路径）',
           '  lockfile       生成 / 对比 font-license.lock.json（generate | drift）',
           '  license-diff   条款级 License 文本 diff、复核队列与回测（diff | source | backtest）',
@@ -209,6 +210,10 @@ async function main(): Promise<void> {
     case 'history-snapshot': {
       const { historySnapshot } = await import('./commands.js');
       return historySnapshot(args);
+    }
+    case 'render-snapshot:record': {
+      const { recordRenderSnapshotHistory } = await import('./render-snapshot-history.js');
+      return recordRenderSnapshotHistory(args);
     }
     case 'inspect-font': {
       const { inspectFont } = await import('./commands.js');

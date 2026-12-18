@@ -24,6 +24,7 @@
     "metrics": "tsx src/cli.ts metrics",
     "release": "tsx src/cli.ts release",
     "history:snapshot": "tsx src/cli.ts history-snapshot",
+    "render-snapshot:record": "tsx src/cli.ts render-snapshot:record",
     "release:data": "tsx scripts/create-data-release.ts",
     "correction": "tsx src/cli.ts correction",
     "coverage-requests": "tsx src/cli.ts coverage-requests",

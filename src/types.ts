@@ -19,6 +19,9 @@ import type {
   HistoryFamilySnapshotRecord,
   HistoryReleaseSnapshotRecord,
   HistoryRuleStatusCountsRecord,
+  RenderSnapshotHistoryRecord,
+  RenderSnapshotHistoryScriptRecord,
+  RenderSnapshotStatusCountsRecord,
   LicenseRecord,
   ManifestRecord,
   ReviewEventRecord,
@@ -45,6 +48,9 @@ export type HistoryFamilySnapshot = z.infer<typeof HistoryFamilySnapshotRecord>;
 export type HistoryRuleStatusCounts = z.infer<typeof HistoryRuleStatusCountsRecord>;
 export type HistoryReleaseSnapshot = z.infer<typeof HistoryReleaseSnapshotRecord>;
 export type HistoryArtifact = z.infer<typeof HistoryArtifactRecord>;
+export type RenderSnapshotHistory = z.infer<typeof RenderSnapshotHistoryRecord>;
+export type RenderSnapshotHistoryScript = z.infer<typeof RenderSnapshotHistoryScriptRecord>;
+export type RenderSnapshotStatusCounts = z.infer<typeof RenderSnapshotStatusCountsRecord>;
 export type TriageReport = z.infer<typeof TriageReportRecord>;
 export type TriageDecisions = z.infer<typeof TriageDecisionsRecord>;
 export type CoverageReport = z.infer<typeof CoverageReportRecord>;

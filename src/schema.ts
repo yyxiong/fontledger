@@ -1066,6 +1066,55 @@ export const HistoryArtifactRecord = z.object({
   releases: z.array(HistoryReleaseSnapshotRecord),
 });
 
+const NonNegativeCount = z.number().int().nonnegative();
+
+export const RenderSnapshotStatusCountsRecord = z.object({
+  pass: NonNegativeCount,
+  fail: NonNegativeCount,
+  known_issue: NonNegativeCount,
+  not_supported: NonNegativeCount,
+});
+
+export const RenderSnapshotHistoryScriptRecord = z.object({
+  script: z.string().min(1),
+  families: NonNegativeCount,
+  familiesWithSnapshot: NonNegativeCount,
+  familiesWithPass: NonNegativeCount,
+  snapshots: NonNegativeCount,
+  totalBytes: NonNegativeCount,
+  statusCounts: RenderSnapshotStatusCountsRecord,
+  issueCounts: z.record(z.string().min(1), NonNegativeCount),
+});
+
+export const RenderSnapshotHistoryRecord = z.object({
+  schemaVersion: z.literal(1),
+  release: z.string().regex(/^data-v[0-9][0-9A-Za-z.-]*$/),
+  datasetSha256: Sha256Hex,
+  manifestSha256: Sha256Hex,
+  generatedAt: HistoryTimestamp,
+  engine: z.object({
+    renderer: z.string().min(1),
+    harfbuzzjs: z.string().min(1),
+    harfbuzz: z.string().min(1),
+    node: z.string().min(1),
+    browserRasterization: z.literal('not_applied'),
+  }),
+  summary: z.object({
+    families: NonNegativeCount,
+    familiesWithSnapshots: NonNegativeCount,
+    snapshots: NonNegativeCount,
+    snapshotBytes: NonNegativeCount,
+    familyStatusCounts: z.object({
+      ready: NonNegativeCount,
+      unavailable: NonNegativeCount,
+    }),
+    statusCounts: RenderSnapshotStatusCountsRecord,
+    scriptClasses: z.array(z.string().min(1)),
+    issueCounts: z.record(z.string().min(1), NonNegativeCount),
+  }),
+  scripts: z.array(RenderSnapshotHistoryScriptRecord),
+});
+
 export const ALL_SCHEMAS = {
   sources: SourceRecord,
   aliases: AliasRecord,

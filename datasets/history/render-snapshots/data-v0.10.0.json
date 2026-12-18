@@ -1,0 +1,147 @@
+{
+  "datasetSha256": "831463baf9da9f8c66b3f7eb0db4c09cfaa3ba6ffbf68bbcc4828ca1333e12c9",
+  "engine": {
+    "browserRasterization": "not_applied",
+    "harfbuzz": "15.0.0",
+    "harfbuzzjs": "1.6.4",
+    "node": "v24.15.0",
+    "renderer": "harfbuzzjs-outline-svg"
+  },
+  "generatedAt": "2026-12-17T17:07:14.858Z",
+  "manifestSha256": "7a0ee49601d7853600b5a1d5a6d596e1b014b77ab72e2401acfc18605e41fb97",
+  "release": "data-v0.10.0",
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "families": 8,
+      "familiesWithPass": 1,
+      "familiesWithSnapshot": 1,
+      "issueCounts": {},
+      "script": "arabic",
+      "snapshots": 3,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 7,
+        "pass": 1
+      },
+      "totalBytes": 16060
+    },
+    {
+      "families": 8,
+      "familiesWithPass": 3,
+      "familiesWithSnapshot": 3,
+      "issueCounts": {},
+      "script": "cjk",
+      "snapshots": 5,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 5,
+        "pass": 3
+      },
+      "totalBytes": 41248
+    },
+    {
+      "families": 8,
+      "familiesWithPass": 1,
+      "familiesWithSnapshot": 1,
+      "issueCounts": {},
+      "script": "hangul",
+      "snapshots": 2,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 7,
+        "pass": 1
+      },
+      "totalBytes": 9969
+    },
+    {
+      "families": 8,
+      "familiesWithPass": 1,
+      "familiesWithSnapshot": 1,
+      "issueCounts": {},
+      "script": "hebrew",
+      "snapshots": 3,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 7,
+        "pass": 1
+      },
+      "totalBytes": 6980
+    },
+    {
+      "families": 8,
+      "familiesWithPass": 3,
+      "familiesWithSnapshot": 3,
+      "issueCounts": {},
+      "script": "kana",
+      "snapshots": 3,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 5,
+        "pass": 3
+      },
+      "totalBytes": 21801
+    },
+    {
+      "families": 8,
+      "familiesWithPass": 8,
+      "familiesWithSnapshot": 8,
+      "issueCounts": {},
+      "script": "latin",
+      "snapshots": 12,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 0,
+        "pass": 8
+      },
+      "totalBytes": 124837
+    },
+    {
+      "families": 8,
+      "familiesWithPass": 1,
+      "familiesWithSnapshot": 1,
+      "issueCounts": {},
+      "script": "thai",
+      "snapshots": 3,
+      "statusCounts": {
+        "fail": 0,
+        "known_issue": 0,
+        "not_supported": 7,
+        "pass": 1
+      },
+      "totalBytes": 10164
+    }
+  ],
+  "summary": {
+    "families": 8,
+    "familiesWithSnapshots": 8,
+    "familyStatusCounts": {
+      "ready": 8,
+      "unavailable": 0
+    },
+    "issueCounts": {},
+    "scriptClasses": [
+      "arabic",
+      "cjk",
+      "hangul",
+      "hebrew",
+      "kana",
+      "latin",
+      "thai"
+    ],
+    "snapshotBytes": 231059,
+    "snapshots": 31,
+    "statusCounts": {
+      "fail": 0,
+      "known_issue": 0,
+      "not_supported": 38,
+      "pass": 18
+    }
+  }
+}
