@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19T16:44:25.767Z",
+  "evidenceIds": [
+    "ev_04121cc1103e6000878792da",
+    "ev_566be814f8e96e93dfa16101"
+  ],
+  "familyId": "fam_b397e34b5b4daeee",
+  "id": "rev_1b19f965479c4966",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-playfairdisplay (pinned 9710da1eacb3 → latest f4f3b47f2c7e)",
+  "versionId": "ver_a3f945c3393a706b"
+}

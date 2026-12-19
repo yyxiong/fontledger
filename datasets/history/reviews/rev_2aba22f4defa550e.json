@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19T16:44:19.029Z",
+  "evidenceIds": [
+    "ev_2ca6fada369794fb76573c24",
+    "ev_fcac737e761ec63dbfbdce11"
+  ],
+  "familyId": "fam_f81fc7a020733d5c",
+  "id": "rev_2aba22f4defa550e",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: adobe-source-han-sans (pinned 6c709ca72d3d → latest 0b993716f691)",
+  "versionId": "ver_3858c4d537b74a41"
+}

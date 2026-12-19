@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_6a73f9541c2de74158c0e7cf"
+  ],
+  "familyId": "fam_3b22172e4ae52b21",
+  "id": "rev_88563ed9deae3e3b",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "523d033d6cb47f4a80c58a35753646f5c3608a78 → a99a4354c68964f6bfac488d01010b1fb6d9178a",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for notofonts-noto-sans-sc@2.004 (pending review)",
+  "versionId": "ver_0bdeac989052f58a"
+}

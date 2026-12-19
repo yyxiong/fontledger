@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19T16:44:27.575Z",
+  "evidenceIds": [
+    "ev_26a2d7fdb01093ed0dfdeef0",
+    "ev_2f0015108d68627bd788d313"
+  ],
+  "familyId": "fam_2b7e42dea8f5cba3",
+  "id": "rev_edc3d5561e37ab11",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-ubuntu-ufl (pinned 9710da1eacb3 → latest bed55e0de5cf)",
+  "versionId": "ver_ee3565ed281a95bb"
+}

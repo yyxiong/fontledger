@@ -1,7 +1,7 @@
 [
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:34.450Z",
+    "checkedAt": "2026-12-19T16:44:29.390Z",
     "consecutiveFailures": 0,
     "currentHash": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
     "knownHashes": [
@@ -15,7 +15,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:34.826Z",
+    "checkedAt": "2026-12-19T16:44:29.478Z",
     "consecutiveFailures": 0,
     "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
     "knownHashes": [
@@ -28,7 +28,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:35.168Z",
+    "checkedAt": "2026-12-19T16:44:29.515Z",
     "consecutiveFailures": 0,
     "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
     "knownHashes": [
@@ -41,7 +41,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:35.518Z",
+    "checkedAt": "2026-12-19T16:44:29.562Z",
     "consecutiveFailures": 0,
     "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
     "knownHashes": [
@@ -55,7 +55,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:35.885Z",
+    "checkedAt": "2026-12-19T16:44:29.618Z",
     "consecutiveFailures": 0,
     "currentHash": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
     "knownHashes": [
@@ -69,7 +69,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:36.206Z",
+    "checkedAt": "2026-12-19T16:44:29.674Z",
     "consecutiveFailures": 0,
     "currentHash": "0983abed9371adc8958c321bf8d8036324b4a2e8cc324682b0fe0c699e63a009",
     "knownHashes": [
@@ -82,7 +82,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:36.564Z",
+    "checkedAt": "2026-12-19T16:44:29.772Z",
     "consecutiveFailures": 0,
     "currentHash": "2ca6fada369794fb76573c242ce196441a6c967a44f786124e00114361e2fc31",
     "knownHashes": [
@@ -95,7 +95,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:36.939Z",
+    "checkedAt": "2026-12-19T16:44:29.849Z",
     "consecutiveFailures": 0,
     "currentHash": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
     "knownHashes": [
@@ -109,7 +109,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:37.235Z",
+    "checkedAt": "2026-12-19T16:44:29.892Z",
     "consecutiveFailures": 0,
     "currentHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
     "knownHashes": [
@@ -122,7 +122,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:37.277Z",
+    "checkedAt": "2026-12-19T16:44:29.951Z",
     "consecutiveFailures": 0,
     "currentHash": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
     "knownHashes": [
@@ -135,7 +135,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:37.316Z",
+    "checkedAt": "2026-12-19T16:44:29.959Z",
     "consecutiveFailures": 0,
     "currentHash": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
     "knownHashes": [
@@ -148,7 +148,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:37.628Z",
+    "checkedAt": "2026-12-19T16:44:30.021Z",
     "consecutiveFailures": 0,
     "currentHash": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
     "knownHashes": [
@@ -162,7 +162,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:37.962Z",
+    "checkedAt": "2026-12-19T16:44:30.122Z",
     "consecutiveFailures": 0,
     "currentHash": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
     "knownHashes": [
@@ -176,7 +176,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:38.291Z",
+    "checkedAt": "2026-12-19T16:44:30.172Z",
     "consecutiveFailures": 0,
     "currentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
     "knownHashes": [],
@@ -187,7 +187,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:38.666Z",
+    "checkedAt": "2026-12-19T16:44:30.215Z",
     "consecutiveFailures": 0,
     "currentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
     "knownHashes": [],
@@ -198,7 +198,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:39.002Z",
+    "checkedAt": "2026-12-19T16:44:30.270Z",
     "consecutiveFailures": 0,
     "currentHash": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
     "knownHashes": [
@@ -212,7 +212,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:39.363Z",
+    "checkedAt": "2026-12-19T16:44:30.341Z",
     "consecutiveFailures": 0,
     "currentHash": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
     "knownHashes": [],
@@ -223,7 +223,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:39.708Z",
+    "checkedAt": "2026-12-19T16:44:30.426Z",
     "consecutiveFailures": 0,
     "currentHash": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
     "knownHashes": [
@@ -236,7 +236,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:40.058Z",
+    "checkedAt": "2026-12-19T16:44:30.470Z",
     "consecutiveFailures": 0,
     "currentHash": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
     "knownHashes": [
@@ -249,7 +249,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:40.392Z",
+    "checkedAt": "2026-12-19T16:44:30.516Z",
     "consecutiveFailures": 0,
     "currentHash": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
     "knownHashes": [
@@ -262,7 +262,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:40.760Z",
+    "checkedAt": "2026-12-19T16:44:30.590Z",
     "consecutiveFailures": 0,
     "currentHash": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
     "knownHashes": [
@@ -276,7 +276,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:41.095Z",
+    "checkedAt": "2026-12-19T16:44:30.656Z",
     "consecutiveFailures": 0,
     "currentHash": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "knownHashes": [
@@ -289,7 +289,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:41.433Z",
+    "checkedAt": "2026-12-19T16:44:30.721Z",
     "consecutiveFailures": 0,
     "currentHash": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602",
     "knownHashes": [
@@ -302,7 +302,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:41.810Z",
+    "checkedAt": "2026-12-19T16:44:30.804Z",
     "consecutiveFailures": 0,
     "currentHash": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
     "knownHashes": [
@@ -315,7 +315,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:42.145Z",
+    "checkedAt": "2026-12-19T16:44:30.885Z",
     "consecutiveFailures": 0,
     "currentHash": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
     "knownHashes": [
@@ -328,7 +328,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:42.471Z",
+    "checkedAt": "2026-12-19T16:44:30.946Z",
     "consecutiveFailures": 0,
     "currentHash": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
     "knownHashes": [
@@ -342,7 +342,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:42.853Z",
+    "checkedAt": "2026-12-19T16:44:31.003Z",
     "consecutiveFailures": 0,
     "currentHash": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
     "knownHashes": [
@@ -356,7 +356,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:43.181Z",
+    "checkedAt": "2026-12-19T16:44:31.051Z",
     "consecutiveFailures": 0,
     "currentHash": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369",
     "knownHashes": [
@@ -370,7 +370,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:43.507Z",
+    "checkedAt": "2026-12-19T16:44:31.114Z",
     "consecutiveFailures": 0,
     "currentHash": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
     "knownHashes": [
@@ -383,7 +383,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:43.950Z",
+    "checkedAt": "2026-12-19T16:44:31.161Z",
     "consecutiveFailures": 0,
     "currentHash": "cb30d3086a8b3ce0b9e3690bf48d6620402b61160bc658076f95180ccd9e9dae",
     "knownHashes": [
@@ -396,7 +396,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:44.281Z",
+    "checkedAt": "2026-12-19T16:44:31.241Z",
     "consecutiveFailures": 0,
     "currentHash": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
     "knownHashes": [
@@ -409,7 +409,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:44.615Z",
+    "checkedAt": "2026-12-19T16:44:31.298Z",
     "consecutiveFailures": 0,
     "currentHash": "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d",
     "knownHashes": [
@@ -422,7 +422,7 @@
   },
   {
     "changed": false,
-    "checkedAt": "2026-12-11T13:39:44.981Z",
+    "checkedAt": "2026-12-19T16:44:31.392Z",
     "consecutiveFailures": 0,
     "currentHash": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
     "knownHashes": [
@@ -433,5 +433,18 @@
     "normalizedHash": "52fdffecb23a020de527f68c516cac16dbbaf2dbb73fd9e29e2149703b881c82",
     "sourceId": "gf-ubuntu-ufl",
     "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ufl/ubuntu/UFL.txt"
+  },
+  {
+    "changed": false,
+    "checkedAt": "2026-12-19T16:44:31.458Z",
+    "consecutiveFailures": 0,
+    "currentHash": "6c09ddf064a0b0f7cfffd555c674bfa08bb1e1a75a3e4b7b1a63c8f7cbb5a1f2",
+    "knownHashes": [
+      "6c09ddf064a0b0f7cfffd555c674bfa08bb1e1a75a3e4b7b1a63c8f7cbb5a1f2"
+    ],
+    "linkStatus": "ok",
+    "normalizedHash": "e2f05002adb78f7bd28470479fdeeda81e14efb49ac9d61ec6534a3e32f7410d",
+    "sourceId": "paper-mono",
+    "url": "https://raw.githubusercontent.com/paper-design/paper-mono/e6eaeceaef02e77e3db997711e07a16378de2bd7/LICENSE.txt"
   }
 ]

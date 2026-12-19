@@ -1,1 +1,282 @@
-[]
+[
+  {
+    "detail": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37 → 0b993716f6910f0c8e00f957c767ab3cf5cb7602",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "adobe-source-han-sans"
+  },
+  {
+    "detail": "f25136e6c310c99be8354d447b7e17404075415f → 0b993716f6910f0c8e00f957c767ab3cf5cb7602",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "adobe-source-han-sans@1.000"
+  },
+  {
+    "detail": "a69eda09a2fb57836e055bddb0a9a61b162ad1e6 → 0b993716f6910f0c8e00f957c767ab3cf5cb7602",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "adobe-source-han-sans@2.001"
+  },
+  {
+    "detail": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf → 07522768850b2dd674fe45f5f9e144588805a599",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "dejavu-sans"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 11b01af086713d61eabfea108b6406f2717be7db",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-firacode"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → dbfdcd6cf817c18d0ea706577a40d9c490f2d821",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-inter"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 5b2a790a0441798066e4271b1052c4aa2237eeee",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-jetbrainsmono"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 15e8fc68b03a0214ace8b52ca0153e1b597345ec",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-lato"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 406197b91ff39a93061c2c2eeaee67ddf2ae1f0d",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-mashanzheng"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 26975696d3c3e450ebae6be2da3f2b86ad65500e",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-montserrat"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → a85815a42757630ce188fdad368c2dfc444d4773",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-noto-sans-sc"
+  },
+  {
+    "detail": "2894aab31764f10f29c421bdfd2340d3b382d384 → a85815a42757630ce188fdad368c2dfc444d4773",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-noto-sans-sc@revision-review"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 3be1884c48c3e45b52ecc725676a08f87776373e",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-noto-sans-tc"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notosansarabic"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notosanshebrew"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → b38c5c93af322c45f633e17ac440ec1e6c94d489",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notosanskr"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notosansthai"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notoserifjp"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notoserifsc"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-notoseriftc"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-opensans"
+  },
+  {
+    "detail": "49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd → 57311b5baf175fa1bdbf055d5ccb50e53d19e745",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-opensans@apache"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → f4f3b47f2c7e88edeb26d0127d314f75be2b1bb3",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-playfairdisplay"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 1c627bfa375fc51cf86fabeca4f6e08a95f0aa5c",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-roboto"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → bd62bd8b4715f007af6905b0c9fd030f8410b289",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-sourcecodepro"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → bed55e0de5cfa8f5fb94f9a1f49409b5ec504469",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-ubuntu-ufl"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 7f1b83ecdae8ccb7507fa6e06396e57bc0a5665d",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "gf-zcoolqingkehuangyou"
+  },
+  {
+    "detail": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7 → 68e015dbbb6b730b5fe4934e8507cd5a465c8a3d",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "google-material-icons"
+  },
+  {
+    "detail": "ab4876f650a4aeb9b661c83fee47f908c739bb70 → ba03b84b90b50afd99f9688059447bc545e5c0e1",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "google-roboto@2.138"
+  },
+  {
+    "detail": "ba3013d72a8419a22c758cc51c44e04ac7ea565b → 2d89ed6610c5e67b148f7bce6768e65c4abef979",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "ibm-plex-sans"
+  },
+  {
+    "detail": "523d033d6cb47f4a80c58a35753646f5c3608a78 → a99a4354c68964f6bfac488d01010b1fb6d9178a",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "notofonts-noto-sans-sc@2.004"
+  },
+  {
+    "detail": "523d033d6cb47f4a80c58a35753646f5c3608a78 → a99a4354c68964f6bfac488d01010b1fb6d9178a",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "notofonts-noto-sans-tc@2.004"
+  },
+  {
+    "detail": "e6eaeceaef02e77e3db997711e07a16378de2bd7 → edb240bd8455067b7ed09fa0a8f067ce0ca67f83",
+    "firstDetectedAt": "2026-12-17T12:39:38.254Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "paper-mono"
+  },
+  {
+    "detail": "e3a3d4c57d5ecc01453a575621882a384c1995a3 → 3ac1bd32a473ea60d40d8f444820247e96dd7e70",
+    "firstDetectedAt": "2026-12-15T09:47:59.418Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "rsms-inter@4.1"
+  },
+  {
+    "detail": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 99c71a05dd6b9e1224bd42d3ecef52ad91f72f65",
+    "firstDetectedAt": "2026-12-18T12:15:31.266Z",
+    "kind": "commit",
+    "lastSeenAt": "2026-12-19T16:44:38.284Z",
+    "resolvedAt": null,
+    "sourceId": "tree-scan"
+  }
+]

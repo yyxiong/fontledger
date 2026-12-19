@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19T16:44:25.120Z",
+  "evidenceIds": [
+    "ev_74ba064d03f1f1c4a952da93"
+  ],
+  "familyId": "fam_9590662df1b9bf17",
+  "id": "rev_ab64052a06879d0f",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-lato (pinned 9710da1eacb3 → latest 15e8fc68b03a)",
+  "versionId": "ver_9723f02e3a504856"
+}

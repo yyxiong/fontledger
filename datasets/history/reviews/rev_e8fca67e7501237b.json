@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19T16:44:21.124Z",
+  "evidenceIds": [
+    "ev_6b07a2a6b192d39baeca18f3",
+    "ev_7a083b136e64d064794c3419"
+  ],
+  "familyId": "fam_72e548ffa107a6fd",
+  "id": "rev_e8fca67e7501237b",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: dejavu-sans (pinned 9b5d1b2ffeec → latest 07522768850b)",
+  "versionId": "ver_28fdfd09115a3ab1"
+}

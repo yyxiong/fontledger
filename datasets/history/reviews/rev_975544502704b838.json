@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19T16:44:23.635Z",
+  "evidenceIds": [
+    "ev_061402327a96aadb0bfb694a",
+    "ev_9fb77dcb5cfef0de20f4b1ba"
+  ],
+  "familyId": "fam_2ec8c15143991b9f",
+  "id": "rev_975544502704b838",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-roboto (pinned 9710da1eacb3 → latest 1c627bfa375f)",
+  "versionId": "ver_30ce7c9121bd7806"
+}

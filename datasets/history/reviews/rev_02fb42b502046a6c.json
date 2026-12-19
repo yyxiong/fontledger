@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19T16:44:19.721Z",
+  "evidenceIds": [
+    "ev_262481e844521b326f5ecd05",
+    "ev_36be9f15bdccfc1992e35f56"
+  ],
+  "familyId": "fam_bba6147401abc7bc",
+  "id": "rev_02fb42b502046a6c",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: rsms-inter@4.1 (pinned e3a3d4c57d5e → latest 3ac1bd32a473)",
+  "versionId": "ver_1dd47a3696dafd6c"
+}

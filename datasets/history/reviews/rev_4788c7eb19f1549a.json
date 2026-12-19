@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17T12:39:38.254Z",
+  "evidenceIds": [
+    "ev_6c09ddf064a0b0f7cfffd555"
+  ],
+  "familyId": "fam_1e26b8d57ff667bd",
+  "id": "rev_4788c7eb19f1549a",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "e6eaeceaef02e77e3db997711e07a16378de2bd7 → edb240bd8455067b7ed09fa0a8f067ce0ca67f83",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for paper-mono (pending review)",
+  "versionId": "ver_83ca28e0a9870541"
+}

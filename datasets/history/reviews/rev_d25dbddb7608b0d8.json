@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_6b07a2a6b192d39baeca18f3",
+    "ev_7a083b136e64d064794c3419"
+  ],
+  "familyId": "fam_72e548ffa107a6fd",
+  "id": "rev_d25dbddb7608b0d8",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9b5d1b2ffeec20c7b46aa89c0223d783c02762cf → 07522768850b2dd674fe45f5f9e144588805a599",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for dejavu-sans (pending review)",
+  "versionId": "ver_28fdfd09115a3ab1"
+}

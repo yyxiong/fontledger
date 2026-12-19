@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19T16:44:23.461Z",
+  "evidenceIds": [
+    "ev_9b9fe028b5ba74d231659a1b"
+  ],
+  "familyId": "fam_be87e506a441ea04",
+  "id": "rev_d8a3f32fbe051bce",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-notosanshebrew (pinned 9710da1eacb3 → latest 8b0a1d0f5983)",
+  "versionId": "ver_60e9650ac2d8e9a1"
+}

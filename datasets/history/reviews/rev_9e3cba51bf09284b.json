@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_1c05c68c34f9708415aada51"
+  ],
+  "familyId": "fam_3b22172e4ae52b21",
+  "id": "rev_9e3cba51bf09284b",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → a85815a42757630ce188fdad368c2dfc444d4773",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-noto-sans-sc (pending review)",
+  "versionId": "ver_98df1727d9ebd6f7"
+}

@@ -6,7 +6,7 @@
     "d2VersionBinding": 1,
     "d2bFileBinding": 0.6667,
     "d9DriftResolutionDays": null,
-    "d9OpenDriftEvents": 0,
+    "d9OpenDriftEvents": 35,
     "d9ResolvedDriftEvents": 0
   },
   "notes": "由 npm run normalize / release 更新；上游 commit 与核验日期逐条记录在 sources.json 与 evidence 中。",
