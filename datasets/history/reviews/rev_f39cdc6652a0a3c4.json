@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19T16:44:20.306Z",
+  "evidenceIds": [
+    "ev_7e6b2818edbd8f6a01ae8064"
+  ],
+  "familyId": "fam_6ce7059f7c572e42",
+  "id": "rev_f39cdc6652a0a3c4",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: ibm-plex-sans (pinned ba3013d72a84 → latest 2d89ed6610c5)",
+  "versionId": "ver_092aa1129b4f1ed2"
+}

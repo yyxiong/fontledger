@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19T16:44:21.817Z",
+  "evidenceIds": [
+    "ev_5e0da210fb04058a8c008798"
+  ],
+  "familyId": "fam_531b6af12ba5f1cb",
+  "id": "rev_2f2715d617640f7f",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-notoseriftc (pinned 9710da1eacb3 → latest 8b0a1d0f5983)",
+  "versionId": "ver_b4873634e8f8a88c"
+}

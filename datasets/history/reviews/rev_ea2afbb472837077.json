@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_2ca6fada369794fb76573c24",
+    "ev_fcac737e761ec63dbfbdce11"
+  ],
+  "familyId": "fam_f81fc7a020733d5c",
+  "id": "rev_ea2afbb472837077",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37 → 0b993716f6910f0c8e00f957c767ab3cf5cb7602",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for adobe-source-han-sans (pending review)",
+  "versionId": "ver_3858c4d537b74a41"
+}

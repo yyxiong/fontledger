@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_cb30d3086a8b3ce0b9e3690b"
+  ],
+  "familyId": "fam_9648735cf4e6bdcb",
+  "id": "rev_911bc7d292dfff08",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → bd62bd8b4715f007af6905b0c9fd030f8410b289",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-sourcecodepro (pending review)",
+  "versionId": "ver_baf368ee6172b0a5"
+}

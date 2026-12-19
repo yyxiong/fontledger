@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19T16:44:27.378Z",
+  "evidenceIds": [
+    "ev_f1bce31b817dee01c1e4ef8b"
+  ],
+  "familyId": "fam_7aceb2a83e78f245",
+  "id": "rev_3a969746783d18a2",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-zcoolqingkehuangyou (pinned 9710da1eacb3 → latest 7f1b83ecdae8)",
+  "versionId": "ver_2d6ea42657a64a07"
+}
