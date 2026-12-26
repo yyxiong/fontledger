@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:16.228Z",
+  "evidenceIds": [
+    "ev_8b7141c03fa4f8d44e6345d5",
+    "ev_c54957d55e7c9e66c28e474c"
+  ],
+  "familyId": "fam_2438d67cd4e99454",
+  "id": "rev_c20f0c40598fe870",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-montserrat (pinned 9710da1eacb3 → latest 26975696d3c3)",
+  "versionId": "ver_71904123da8ffc4a"
+}

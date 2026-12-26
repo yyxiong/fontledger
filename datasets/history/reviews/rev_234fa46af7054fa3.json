@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:10.634Z",
+  "evidenceIds": [
+    "ev_1c05c68c34f9708415aada51",
+    "ev_6a73f9541c2de74158c0e7cf"
+  ],
+  "familyId": "fam_cdcfbd04f8c0337e",
+  "id": "rev_234fa46af7054fa3",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-noto-sans-tc (pinned 9710da1eacb3 → latest 3be1884c48c3)",
+  "versionId": "ver_3642b45242b2ea49"
+}

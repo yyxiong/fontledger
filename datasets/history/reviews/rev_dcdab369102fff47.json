@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:16.656Z",
+  "evidenceIds": [
+    "ev_8f24842e9174beda18a556c2",
+    "ev_926041dac670e6922505e35a"
+  ],
+  "familyId": "fam_577bd176dc9720ff",
+  "id": "rev_dcdab369102fff47",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-firacode (pinned 9710da1eacb3 → latest 11b01af08671)",
+  "versionId": "ver_4f6502889b081bd6"
+}

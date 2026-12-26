@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:17.412Z",
+  "evidenceIds": [
+    "ev_d7bdb1cee215b689e23c2f95"
+  ],
+  "familyId": "fam_6902c8bbcb2d4504",
+  "id": "rev_f6fd3bf1786f10d4",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-mashanzheng (pinned 9710da1eacb3 → latest 406197b91ff3)",
+  "versionId": "ver_42fd3478b77e4f57"
+}

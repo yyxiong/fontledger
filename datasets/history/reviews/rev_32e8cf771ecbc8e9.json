@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:11.749Z",
+  "evidenceIds": [
+    "ev_6a73f9541c2de74158c0e7cf"
+  ],
+  "familyId": "fam_cdcfbd04f8c0337e",
+  "id": "rev_32e8cf771ecbc8e9",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: notofonts-noto-sans-tc@2.004 (pinned 523d033d6cb4 → latest a99a4354c689)",
+  "versionId": "ver_3019fbb0361f8464"
+}

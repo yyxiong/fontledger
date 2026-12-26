@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:14.054Z",
+  "evidenceIds": [
+    "ev_07fc70bfeb985cc1a87a8587"
+  ],
+  "familyId": "fam_6762f20523e2b17c",
+  "id": "rev_b70e1db594f1c9fe",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-notosansarabic (pinned 9710da1eacb3 → latest 8b0a1d0f5983)",
+  "versionId": "ver_6681e958baf76968"
+}

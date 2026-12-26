@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:12.369Z",
+  "evidenceIds": [
+    "ev_58d1e17ffe5109a7ae296caa",
+    "ev_a0bd498de6b7991f56378971"
+  ],
+  "familyId": "fam_9b0e990dade8d19c",
+  "id": "rev_3070e58e3160303f",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: google-material-icons (pinned 10ecc1479061 → latest 68e015dbbb6b)",
+  "versionId": "ver_2165ea83044389bb"
+}

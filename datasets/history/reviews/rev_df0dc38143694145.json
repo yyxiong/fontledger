@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:16.850Z",
+  "evidenceIds": [
+    "ev_b2fe5e8987594e9ffd1d2ca5"
+  ],
+  "familyId": "fam_a0073d0b1fe9e9fd",
+  "id": "rev_df0dc38143694145",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-jetbrainsmono (pinned 9710da1eacb3 → latest 5b2a790a0441)",
+  "versionId": "ver_9373eb4477105fec"
+}
