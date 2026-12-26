@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_04121cc1103e6000878792da",
+    "ev_566be814f8e96e93dfa16101"
+  ],
+  "familyId": "fam_b397e34b5b4daeee",
+  "id": "rev_14668bca8498365c",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → f4f3b47f2c7e88edeb26d0127d314f75be2b1bb3",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-playfairdisplay (pending review)",
+  "versionId": "ver_a3f945c3393a706b"
+}

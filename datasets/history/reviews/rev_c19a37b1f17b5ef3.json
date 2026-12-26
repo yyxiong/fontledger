@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_d7bdb1cee215b689e23c2f95"
+  ],
+  "familyId": "fam_6902c8bbcb2d4504",
+  "id": "rev_c19a37b1f17b5ef3",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 406197b91ff39a93061c2c2eeaee67ddf2ae1f0d",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-mashanzheng (pending review)",
+  "versionId": "ver_42fd3478b77e4f57"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:09.982Z",
+  "evidenceIds": [
+    "ev_262481e844521b326f5ecd05",
+    "ev_5b9321a4298cfeb6b3435416"
+  ],
+  "familyId": "fam_bba6147401abc7bc",
+  "id": "rev_faca4276f4fcf162",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-inter (pinned 9710da1eacb3 → latest dbfdcd6cf817)",
+  "versionId": "ver_20787a41ea708b34"
+}

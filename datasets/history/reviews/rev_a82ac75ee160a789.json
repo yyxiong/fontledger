@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_061402327a96aadb0bfb694a",
+    "ev_9fb77dcb5cfef0de20f4b1ba"
+  ],
+  "familyId": "fam_2ec8c15143991b9f",
+  "id": "rev_a82ac75ee160a789",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 1c627bfa375fc51cf86fabeca4f6e08a95f0aa5c",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-roboto (pending review)",
+  "versionId": "ver_30ce7c9121bd7806"
+}

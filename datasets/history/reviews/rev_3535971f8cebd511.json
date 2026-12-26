@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:17.153Z",
+  "evidenceIds": [
+    "ev_cb30d3086a8b3ce0b9e3690b"
+  ],
+  "familyId": "fam_9648735cf4e6bdcb",
+  "id": "rev_3535971f8cebd511",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-sourcecodepro (pinned 9710da1eacb3 → latest bd62bd8b4715)",
+  "versionId": "ver_baf368ee6172b0a5"
+}

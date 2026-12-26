@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:13.285Z",
+  "evidenceIds": [
+    "ev_1c05c68c34f9708415aada51",
+    "ev_6a73f9541c2de74158c0e7cf"
+  ],
+  "familyId": "fam_17cdeb19f20df5e1",
+  "id": "rev_6c3b474b7328038b",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-notosanskr (pinned 9710da1eacb3 → latest b38c5c93af32)",
+  "versionId": "ver_3642b45242b2ea49"
+}

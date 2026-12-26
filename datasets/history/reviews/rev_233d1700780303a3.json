@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:15.653Z",
+  "evidenceIds": [
+    "ev_3ddf9be5c28fe27dad143a5d"
+  ],
+  "familyId": "fam_4e47bd237b4cef50",
+  "id": "rev_233d1700780303a3",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-opensans@apache (pinned 49fbebd3dc75 → latest 57311b5baf17)",
+  "versionId": "ver_cd88b1975ceb56d3"
+}

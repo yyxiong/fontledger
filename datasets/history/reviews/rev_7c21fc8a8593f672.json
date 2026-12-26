@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_f1bce31b817dee01c1e4ef8b"
+  ],
+  "familyId": "fam_7aceb2a83e78f245",
+  "id": "rev_7c21fc8a8593f672",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 7f1b83ecdae8ccb7507fa6e06396e57bc0a5665d",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-zcoolqingkehuangyou (pending review)",
+  "versionId": "ver_2d6ea42657a64a07"
+}

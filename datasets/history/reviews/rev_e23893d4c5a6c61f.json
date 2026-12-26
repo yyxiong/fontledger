@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:18.113Z",
+  "evidenceIds": [
+    "ev_6c09ddf064a0b0f7cfffd555"
+  ],
+  "familyId": "fam_1e26b8d57ff667bd",
+  "id": "rev_e23893d4c5a6c61f",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: paper-mono (pinned e6eaeceaef02 → latest edb240bd8455)",
+  "versionId": "ver_83ca28e0a9870541"
+}

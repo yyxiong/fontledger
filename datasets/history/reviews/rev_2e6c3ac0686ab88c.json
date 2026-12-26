@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26T05:10:15.193Z",
+  "evidenceIds": [
+    "ev_c71d239df91726fc519c6eb7"
+  ],
+  "familyId": "fam_2ec8c15143991b9f",
+  "id": "rev_2e6c3ac0686ab88c",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: google-roboto@2.138 (pinned ab4876f650a4 → latest ba03b84b90b5)",
+  "versionId": "ver_e0e760ceeae11a81"
+}

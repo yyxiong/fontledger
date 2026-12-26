@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26T05:10:10.337Z",
+  "evidenceIds": [
+    "ev_1c05c68c34f9708415aada51",
+    "ev_5e0da210fb04058a8c008798"
+  ],
+  "familyId": "fam_3b22172e4ae52b21",
+  "id": "rev_c23f63d767381cde",
+  "issueUrl": null,
+  "kind": "pending_change",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": null,
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream source change pending review: gf-noto-sans-sc@revision-review (pinned 2894aab31764 → latest a85815a42757)",
+  "versionId": "ver_37a1ad13760f6322"
+}

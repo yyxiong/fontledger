@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_262481e844521b326f5ecd05",
+    "ev_5b9321a4298cfeb6b3435416"
+  ],
+  "familyId": "fam_bba6147401abc7bc",
+  "id": "rev_703812141702d7aa",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → dbfdcd6cf817c18d0ea706577a40d9c490f2d821",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-inter (pending review)",
+  "versionId": "ver_20787a41ea708b34"
+}

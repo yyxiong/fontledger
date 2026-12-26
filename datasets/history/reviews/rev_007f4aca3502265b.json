@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_1c05c68c34f9708415aada51",
+    "ev_6a73f9541c2de74158c0e7cf"
+  ],
+  "familyId": "fam_17cdeb19f20df5e1",
+  "id": "rev_007f4aca3502265b",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → b38c5c93af322c45f633e17ac440ec1e6c94d489",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-notosanskr (pending review)",
+  "versionId": "ver_3642b45242b2ea49"
+}

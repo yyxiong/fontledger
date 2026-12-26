@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_b2fe5e8987594e9ffd1d2ca5"
+  ],
+  "familyId": "fam_a0073d0b1fe9e9fd",
+  "id": "rev_e43adb72a1fb097a",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 5b2a790a0441798066e4271b1052c4aa2237eeee",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-jetbrainsmono (pending review)",
+  "versionId": "ver_9373eb4477105fec"
+}
