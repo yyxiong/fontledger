@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_c71d239df91726fc519c6eb7"
+  ],
+  "familyId": "fam_2ec8c15143991b9f",
+  "id": "rev_19c06a927c2393e5",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "ab4876f650a4aeb9b661c83fee47f908c739bb70 → ba03b84b90b50afd99f9688059447bc545e5c0e1",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for google-roboto@2.138 (pending review)",
+  "versionId": "ver_e0e760ceeae11a81"
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_8f24842e9174beda18a556c2",
+    "ev_926041dac670e6922505e35a"
+  ],
+  "familyId": "fam_577bd176dc9720ff",
+  "id": "rev_0cfef6d98034eeef",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 11b01af086713d61eabfea108b6406f2717be7db",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-firacode (pending review)",
+  "versionId": "ver_4f6502889b081bd6"
+}

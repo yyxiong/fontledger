@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_8b7141c03fa4f8d44e6345d5",
+    "ev_c54957d55e7c9e66c28e474c"
+  ],
+  "familyId": "fam_2438d67cd4e99454",
+  "id": "rev_855755702d49c80e",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 26975696d3c3e450ebae6be2da3f2b86ad65500e",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-montserrat (pending review)",
+  "versionId": "ver_71904123da8ffc4a"
+}

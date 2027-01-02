@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_2e98fd23a52d253db8612cd5",
+    "ev_5e0da210fb04058a8c008798"
+  ],
+  "familyId": "fam_2bfb91ddadffbd1a",
+  "id": "rev_e87e32a0e6b5bb9c",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-notosansthai (pending review)",
+  "versionId": "ver_990cbf06a4fa7390"
+}

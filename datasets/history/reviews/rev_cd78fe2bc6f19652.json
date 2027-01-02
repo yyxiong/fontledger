@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_262481e844521b326f5ecd05",
+    "ev_36be9f15bdccfc1992e35f56"
+  ],
+  "familyId": "fam_bba6147401abc7bc",
+  "id": "rev_cd78fe2bc6f19652",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "e3a3d4c57d5ecc01453a575621882a384c1995a3 → 3ac1bd32a473ea60d40d8f444820247e96dd7e70",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for rsms-inter@4.1 (pending review)",
+  "versionId": "ver_1dd47a3696dafd6c"
+}
