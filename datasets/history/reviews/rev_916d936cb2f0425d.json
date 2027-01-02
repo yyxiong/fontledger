@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_3ddf9be5c28fe27dad143a5d"
+  ],
+  "familyId": "fam_4e47bd237b4cef50",
+  "id": "rev_916d936cb2f0425d",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "49fbebd3dc75d42fe72c4a3eef6524f8fcc335fd → 57311b5baf175fa1bdbf055d5ccb50e53d19e745",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-opensans@apache (pending review)",
+  "versionId": "ver_cd88b1975ceb56d3"
+}

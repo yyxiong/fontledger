@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_74ba064d03f1f1c4a952da93"
+  ],
+  "familyId": "fam_9590662df1b9bf17",
+  "id": "rev_8c7eca373244fd40",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → 15e8fc68b03a0214ace8b52ca0153e1b597345ec",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-lato (pending review)",
+  "versionId": "ver_9723f02e3a504856"
+}

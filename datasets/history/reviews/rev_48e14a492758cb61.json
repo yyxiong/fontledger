@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T09:47:59.418Z",
+  "evidenceIds": [
+    "ev_26a2d7fdb01093ed0dfdeef0",
+    "ev_2f0015108d68627bd788d313"
+  ],
+  "familyId": "fam_2b7e42dea8f5cba3",
+  "id": "rev_48e14a492758cb61",
+  "issueUrl": null,
+  "kind": "drift",
+  "origin": "generated",
+  "pullRequestUrl": null,
+  "reason": "9710da1eacb3be272583c3224dcb70f9da6eadbb → bed55e0de5cfa8f5fb94f9a1f49409b5ec504469",
+  "reviewer": null,
+  "source": "upstream",
+  "status": "pending",
+  "summary": "Upstream commit drift detected for gf-ubuntu-ufl (pending review)",
+  "versionId": "ver_ee3565ed281a95bb"
+}
